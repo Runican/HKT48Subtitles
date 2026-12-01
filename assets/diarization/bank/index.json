@@ -5,7 +5,7 @@
  "embedding_dim": 256,
  "normalisation": "L2 per row, float32",
  "policy": "append-only: one npz+json pair per show/batch, never rewritten; add new shows with scripts/bank_add.py",
- "total_rows": 5856,
+ "total_rows": 6596,
  "files": [
   {
    "id": "250405_legacy",
@@ -395,50 +395,78 @@
    "per_member": {
     "Ishibashi Ibuki": 122
    }
+  },
+  {
+   "id": "261103_review",
+   "show": "261103",
+   "batch": "review",
+   "rows": 740,
+   "npz": "261103_review.npz",
+   "json": "261103_review.json",
+   "sha256_npz": "4d22f276604fe15209769a64a89febb9263d29809e973f801d704d895a1a3dcd",
+   "sha256_json": "84d50a857f3dcbb889a89293e6288f6a456494daee61567ddb92f685b2bb4bef",
+   "per_member": {
+    "Fuchigami Mai": 23,
+    "Fujino Kokoha": 9,
+    "Ichimura Airi": 27,
+    "Ikuno Rina": 16,
+    "Ishibashi Ibuki": 393,
+    "Ishimatsu Yuina": 10,
+    "Kitagawa Hiiro": 31,
+    "Kurihara Sae": 17,
+    "Matsunaga Yui": 21,
+    "Nakano Minami": 29,
+    "Ryuto Ayane": 21,
+    "Shibui Mina": 26,
+    "Toyonaga Aki": 50,
+    "Yamauchi Yuna": 16,
+    "Yanase Reia": 26,
+    "Yoshida Mei": 25
+   }
   }
  ],
  "per_member_total": {
   "Akiyoshi Yuka": 248,
   "Eguchi Kokoha": 153,
   "Eura Yuka": 48,
-  "Fuchigami Mai": 33,
-  "Fujino Kokoha": 154,
+  "Fuchigami Mai": 56,
+  "Fujino Kokoha": 163,
   "Fukui Karen": 135,
-  "Ichimura Airi": 379,
+  "Ichimura Airi": 406,
   "Ihara Hanna": 560,
   "Ijima Riria": 62,
-  "Ikuno Rina": 78,
+  "Ikuno Rina": 94,
   "Imamura Maria": 173,
-  "Ishibashi Ibuki": 236,
+  "Ishibashi Ibuki": 629,
   "Ishii Ayane": 151,
   "Ishikawa Amiyu": 32,
-  "Ishimatsu Yuina": 63,
+  "Ishimatsu Yuina": 73,
   "Izawa Miyu": 182,
   "Jitoe Nene": 111,
-  "Kitagawa Hiiro": 148,
+  "Kitagawa Hiiro": 179,
   "Kudo Riko": 7,
-  "Kurihara Sae": 150,
+  "Kurihara Sae": 167,
   "Kuriyama Rina": 401,
   "Matsumoto Moka": 33,
-  "Matsunaga Yui": 33,
+  "Matsunaga Yui": 54,
   "Morisaki Saaya": 136,
   "Nagano Rara": 29,
-  "Nakano Minami": 94,
+  "Nakano Minami": 123,
   "Oba Risaki": 85,
   "Ouchi Rinka": 214,
   "Ozaki Serika": 2,
-  "Ryuto Ayane": 117,
+  "Ryuto Ayane": 138,
   "Sakamoto Erena": 154,
   "Sakamoto Rino": 165,
-  "Shibui Mina": 107,
+  "Shibui Mina": 133,
   "Tachibana Kokoro": 109,
   "Takemoto Kurumi": 184,
   "Tanaka Iori": 107,
-  "Toyonaga Aki": 400,
-  "Yamauchi Yuna": 83,
-  "Yanase Reia": 159,
+  "Toyonaga Aki": 450,
+  "Yamauchi Yuna": 99,
+  "Yanase Reia": 185,
   "Yasui Hina": 127,
-  "Yoshida Mei": 14
+  "Yoshida Mei": 39
  },
  "per_member_files": {
   "Akiyoshi Yuka": [
@@ -464,7 +492,8 @@
   ],
   "Fuchigami Mai": [
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Fujino Kokoha": [
    "250408_legacy",
@@ -473,7 +502,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Fukui Karen": [
    "250405_legacy",
@@ -493,7 +523,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Ihara Hanna": [
    "250405_legacy",
@@ -516,7 +547,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Imamura Maria": [
    "250405_legacy",
@@ -531,7 +563,8 @@
    "261029_review",
    "261030_review",
    "261031H_review",
-   "261102_review"
+   "261102_review",
+   "261103_review"
   ],
   "Ishii Ayane": [
    "250408_legacy",
@@ -548,7 +581,8 @@
    "250411_legacyintro",
    "250416_legacy",
    "250416_legacyintro",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Izawa Miyu": [
    "250405_legacy",
@@ -577,7 +611,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Kudo Riko": [
    "250406_legacy"
@@ -589,7 +624,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Kuriyama Rina": [
    "250405_legacy",
@@ -605,7 +641,8 @@
   ],
   "Matsunaga Yui": [
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Morisaki Saaya": [
    "250405_legacy",
@@ -623,7 +660,8 @@
    "250411_legacy",
    "250411_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Oba Risaki": [
    "250405_legacy",
@@ -647,7 +685,8 @@
    "250406_legacy",
    "250408_legacy",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Sakamoto Erena": [
    "250405_legacy",
@@ -667,7 +706,8 @@
    "250411_legacy",
    "250411_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Tachibana Kokoro": [
    "250405_legacy",
@@ -701,7 +741,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Yamauchi Yuna": [
    "250411_legacy",
@@ -709,7 +750,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Yanase Reia": [
    "250411_legacy",
@@ -717,7 +759,8 @@
    "250416_legacy",
    "250416_legacyintro",
    "261030_review",
-   "261031H_review"
+   "261031H_review",
+   "261103_review"
   ],
   "Yasui Hina": [
    "250405_legacy",
@@ -730,7 +773,8 @@
    "261031K4_review"
   ],
   "Yoshida Mei": [
-   "261030_review"
+   "261030_review",
+   "261103_review"
   ]
  }
 }

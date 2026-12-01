@@ -1,0 +1,1682 @@
+[Script Info]
+Title: HKT48 261103 H6 1700 Ishibashi Ibuki Graduation Performance@UNITEDLAB
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:05:13.74,0:05:17.72,Default,Ibuki,0,0,60,,Today, welcome to HKT48 Team H's Mokugekisha performance—
+Dialogue: 0,0:05:17.80,0:05:21.68,Default,Ibuki,0,0,60,,thank you so much for coming to Ishibashi Ibuki's graduation show.
+Dialogue: 0,0:05:25.44,0:05:31.05,Default,Ibuki,0,0,60,,Before we begin, we have a few requests for our audience.
+Dialogue: 0,0:05:31.49,0:05:36.85,Default,Ibuki,0,0,60,,Except when unavoidable, standing up or leaving your seat to move around during the show,
+Dialogue: 0,0:05:36.93,0:05:43.43,Default,Ibuki,0,0,60,,or anything that would disrupt the performance, is dangerous and a nuisance to other guests, so please don't do it.
+Dialogue: 0,0:05:45.20,0:05:45.90,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:05:46.96,0:05:50.84,Default,Ibuki,0,0,60,,Bringing in or using cameras or recording equipment is prohibited.
+Dialogue: 0,0:05:51.90,0:05:55.66,Default,Ibuki,0,0,60,,If you have any with you, please leave them with a staff member.
+Dialogue: 0,0:05:55.75,0:05:56.70,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:05:56.90,0:06:00.10,Default,Ibuki,0,0,60,,Please also set your phones to silent mode,
+Dialogue: 0,0:06:02.22,0:06:04.94,Default,Ibuki,0,0,60,,or turn them off.
+Dialogue: 0,0:06:05.10,0:06:06.20,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:06:06.72,0:06:09.74,Default,Ibuki,0,0,60,,Eating and smoking are strictly not allowed.
+Dialogue: 0,0:06:10.42,0:06:16.43,Default,Ibuki,0,0,60,,You may bring in drinks for hydration,
+Dialogue: 0,0:06:16.51,0:06:18.97,Default,Ibuki,0,0,60,,but please use a container with a lid,
+Dialogue: 0,0:06:19.05,0:06:22.59,Default,Ibuki,0,0,60,,and be considerate of those around you.
+Dialogue: 0,0:06:22.80,0:06:24.00,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:06:24.69,0:06:29.59,Default,Ibuki,0,0,60,,For today's staging, the emergency exit lights in the seating area will be turned off.
+Dialogue: 0,0:06:29.67,0:06:33.83,Default,Ibuki,0,0,60,,In an emergency the lights will be turned on and staff will guide you,
+Dialogue: 0,0:06:36.31,0:06:39.93,Default,Ibuki,0,0,60,,but please take a moment now to check the exits.
+Dialogue: 0,0:06:40.10,0:06:41.30,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:06:42.02,0:06:45.02,Default,Ibuki,0,0,60,,Everyone, are you ready to have a great time today?
+Dialogue: 0,0:06:45.10,0:06:47.40,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:06:48.50,0:06:51.70,Default,Ibuki,0,0,60,,I'm so full of excitement, I'm smiling right now.
+Dialogue: 0,0:06:53.88,0:06:55.68,Default,Ibuki,0,0,60,,Let's get fired up together!
+Dialogue: 0,0:06:55.76,0:06:57.58,Default,Ibuki,0,0,60,,That was Ishibashi Ibuki.
+Dialogue: 0,0:06:57.66,0:06:58.94,Default,Ibuki,0,0,60,,The show will begin shortly.
+Dialogue: 0,0:06:59.02,0:07:00.90,Default,Ibuki,0,0,60,,Wait just a little longer, okay?
+Dialogue: 0,0:07:01.10,0:07:03.50,Default,Crowd,0,0,60,,Ibuki!
+Dialogue: 0,0:27:55.65,0:27:58.40,Default,Ibuki,0,0,60,,Good evening, everyone! We're HKT48
+Dialogue: 0,0:27:58.41,0:27:59.89,Default,All,0,0,60,,Team H.
+Dialogue: 0,0:28:06.37,0:28:09.60,Default,Ibuki,0,0,60,,Team H's Mokugekisha — Ibuki's graduation performance — is about to begin!
+Dialogue: 0,0:28:09.68,0:28:11.20,Default,Ibuki,0,0,60,,Are you all fired up?
+Dialogue: 0,0:28:14.60,0:28:15.19,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,0:28:16.16,0:28:18.76,Default,Ibuki,0,0,60,,First off, you've just heard Mokugekisha, Zenjin Mitou,
+Dialogue: 0,0:28:18.84,0:28:19.96,Default,Ibuki,0,0,60,,Ibitsuna Shinju,
+Dialogue: 0,0:28:20.04,0:28:23.40,Default,Ibuki,0,0,60,,and Akogare no Popstar — four songs in a row.
+Dialogue: 0,0:28:23.84,0:28:26.24,Default,Ibuki,0,0,60,,Now we'd like to take some photographs.
+Dialogue: 0,0:28:26.66,0:28:27.52,Default,Ibuki,0,0,60,,Photographer,
+Dialogue: 0,0:28:28.58,0:28:29.82,Default,All,0,0,60,,if you would, please.
+Dialogue: 0,0:28:37.66,0:28:39.38,Default,Hiiro,0,0,60,,So, what pose should we do?
+Dialogue: 0,0:28:39.46,0:28:39.94,Default,Ibuki,0,0,60,,So—
+Dialogue: 0,0:28:42.89,0:28:43.34,Default,Ibuki,0,0,60,,A bear!
+Dialogue: 0,0:28:43.52,0:28:44.21,Default,Hiiro,0,0,60,,Bear!
+Dialogue: 0,0:28:51.57,0:28:52.51,Default,Ibuki,0,0,60,,Okay, a heart!
+Dialogue: 0,0:28:52.75,0:28:53.31,Default,Hiiro,0,0,60,,A heart?
+Dialogue: 0,0:28:55.45,0:28:56.49,Default,Aki,0,0,60,,Toward Ibu?
+Dialogue: 0,0:28:57.52,0:28:57.88,Default,Ibuki,0,0,60,,Yeah.
+Dialogue: 0,0:29:05.66,0:29:08.68,Default,Ibuki,0,0,60,,Okay, say "you're nervous, so do your best!"
+Dialogue: 0,0:29:08.76,0:29:09.64,Default,Hiiro,0,0,60,,Okay!
+Dialogue: 0,0:29:09.72,0:29:11.66,Default,Hiiro,0,0,60,,You're super nervous, aren't you?
+Dialogue: 0,0:29:12.61,0:29:15.38,Default,Ibuki,0,0,60,,Well, I did cry during the shadow announcement.
+Dialogue: 0,0:29:16.25,0:29:18.02,Default,Ibuki,0,0,60,,That's probably the most ever.
+Dialogue: 0,0:29:18.37,0:29:19.37,Default,Hiiro,0,0,60,,The fastest, too.
+Dialogue: 0,0:29:23.08,0:29:27.02,Default,Ibuki,0,0,60,,Why do I have to hear this kind of thing right up to my graduation?
+Dialogue: 0,0:29:27.56,0:29:29.38,Default,Ibuki,0,0,60,,Alright — "you're nervous, so—"
+Dialogue: 0,0:29:40.23,0:29:40.82,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,0:29:41.19,0:29:44.29,Default,Ibuki,0,0,60,,These photos will be sold in the lobby after the show,
+Dialogue: 0,0:29:44.37,0:29:47.74,Default,Ibuki,0,0,60,,so please stop by on your way out. Thank you very much.
+Dialogue: 0,0:29:48.74,0:29:49.92,Default,All,0,0,60,,Thank you very much!
+Dialogue: 0,0:29:52.31,0:29:52.90,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,0:29:54.33,0:29:55.93,Default,Ibuki,0,0,60,,Next, following today's theme,
+Dialogue: 0,0:29:56.01,0:29:57.75,Default,Ibuki,0,0,60,,we'd like each of us to introduce ourselves.
+Dialogue: 0,0:29:57.83,0:29:59.29,Default,Ibuki,0,0,60,,Today's theme is—
+Dialogue: 0,0:30:01.53,0:30:03.55,Default,Ibuki,0,0,60,,memories with Ibuki.
+Dialogue: 0,0:30:04.95,0:30:06.95,Default,Ibuki,0,0,60,,Fujikoko, you're up first, please.
+Dialogue: 0,0:30:07.39,0:30:09.92,Default,Kokoha,0,0,60,,When I say "se-no," please answer "Kokoha!"
+Dialogue: 0,0:30:11.59,0:30:13.42,Default,Kokoha,0,0,60,,Where is this place? Who am I?
+Dialogue: 0,0:30:13.60,0:30:15.92,Default,Crowd,0,0,60,,Se-no — Kokoha!
+Dialogue: 0,0:30:16.40,0:30:20.74,Default,Kokoha,0,0,60,,Thank you! I'm an 18-year-old high-school senior, Fujino Kokoha.
+Dialogue: 0,0:30:21.06,0:30:22.00,Default,Crowd,0,0,60,,Kokoha!
+Dialogue: 0,0:30:24.68,0:30:25.27,Default,Kokoha,0,0,60,,Thank you.
+Dialogue: 0,0:30:26.38,0:30:28.50,Default,Kokoha,0,0,60,,My memory with Ibuki is—
+Dialogue: 0,0:30:28.70,0:30:33.30,Default,Kokoha,0,0,60,,a few of us went over to Ibuki's house,
+Dialogue: 0,0:30:34.58,0:30:37.82,Default,Kokoha,0,0,60,,and at night we played The Game of Life, watched dramas, and things like that,
+Dialogue: 0,0:30:37.90,0:30:40.22,Default,Kokoha,0,0,60,,and they even let us stay over,
+Dialogue: 0,0:30:40.30,0:30:44.42,Default,Kokoha,0,0,60,,and four or five of us slept crammed into one bed,
+Dialogue: 0,0:30:44.50,0:30:46.96,Default,Kokoha,0,0,60,,all piled in together—
+Dialogue: 0,0:30:47.04,0:30:49.38,Default,Kokoha,0,0,60,,I think that's my favorite memory.
+Dialogue: 0,0:30:49.46,0:30:51.42,Default,Kokoha,0,0,60,,I look forward to today. Thank you!
+Dialogue: 0,0:30:51.50,0:30:53.50,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:30:55.30,0:30:56.70,Default,Hiiro,0,0,60,,When I say "super,"
+Dialogue: 0,0:30:56.78,0:30:57.92,Default,Hiiro,0,0,60,,please say "hero!"
+Dialogue: 0,0:30:59.88,0:31:01.74,Default,Hiiro,0,0,60,,Vivid like the sun—
+Dialogue: 0,0:31:01.82,0:31:03.12,Default,Hiiro,0,0,60,,Hakata's super—
+Dialogue: 0,0:31:05.42,0:31:05.91,Default,Hiiro,0,0,60,,Thank you!
+Dialogue: 0,0:31:06.02,0:31:07.78,Default,Hiiro,0,0,60,,22, from Fukuoka—
+Dialogue: 0,0:31:07.86,0:31:09.74,Default,Hiiro,0,0,60,,Kitagawa Hero of Team H!
+Dialogue: 0,0:31:13.64,0:31:15.46,Default,Hiiro,0,0,60,,Thank you! Thank you!
+Dialogue: 0,0:31:15.70,0:31:18.72,Default,Hiiro,0,0,60,,I have so many memories with Ibuki.
+Dialogue: 0,0:31:18.80,0:31:22.50,Default,Hiiro,0,0,60,,We've gone out all kinds of places, there are so many, but
+Dialogue: 0,0:31:22.58,0:31:26.90,Default,Hiiro,0,0,60,,even on ordinary work days, when nothing special is going on,
+Dialogue: 0,0:31:27.54,0:31:32.44,Default,Hiiro,0,0,60,,we often stay over at each other's places,
+Dialogue: 0,0:31:32.52,0:31:35.28,Default,Hiiro,0,0,60,,and Ibuki comes over to my house too, so
+Dialogue: 0,0:31:35.90,0:31:37.60,Default,Hiiro,0,0,60,,so she'd be ready whenever she stayed over,
+Dialogue: 0,0:31:37.68,0:31:41.02,Default,Hiiro,0,0,60,,Ibuki would leave her contact-lens solution
+Dialogue: 0,0:31:41.10,0:31:44.52,Default,Hiiro,0,0,60,,at my house and go home.
+Dialogue: 0,0:31:44.65,0:31:46.55,Default,Hiiro,0,0,60,,Well, that part's fine, but
+Dialogue: 0,0:31:46.68,0:31:49.46,Default,Hiiro,0,0,60,,I wear contacts every day too, so
+Dialogue: 0,0:31:49.54,0:31:52.80,Default,Hiiro,0,0,60,,I use my own contact solution, but
+Dialogue: 0,0:31:53.24,0:31:55.60,Default,Hiiro,0,0,60,,one time when Ibuki wasn't at my house,
+Dialogue: 0,0:31:56.00,0:31:59.16,Default,Hiiro,0,0,60,,I ran out of my contact solution.
+Dialogue: 0,0:31:59.88,0:32:03.72,Default,Hiiro,0,0,60,,I was wondering what I should do about my contacts, and
+Dialogue: 0,0:32:03.80,0:32:04.78,Default,Hiiro,0,0,60,,then I looked, and
+Dialogue: 0,0:32:04.86,0:32:08.80,Default,Hiiro,0,0,60,,there was the solution Ibuki had left behind, so
+Dialogue: 0,0:32:09.30,0:32:10.80,Default,Hiiro,0,0,60,,honestly, I used it about three times.
+Dialogue: 0,0:32:10.88,0:32:11.23,Default,Ibuki,0,0,60,,Oh no.
+Dialogue: 0,0:32:12.57,0:32:14.49,Default,Ibuki,0,0,60,,I forgot I'd even left it there.
+Dialogue: 0,0:32:14.57,0:32:16.75,Default,Hiiro,0,0,60,,I'd already used it all up.
+Dialogue: 0,0:32:21.30,0:32:22.93,Default,Ibuki,0,0,60,,It's not like I asked or anything, but
+Dialogue: 0,0:32:23.01,0:32:26.32,Default,Ibuki,0,0,60,,I thought, I left it there, but it's gone,
+Dialogue: 0,0:32:26.40,0:32:29.24,Default,Ibuki,0,0,60,,maybe I didn't leave it after all,
+Dialogue: 0,0:32:29.32,0:32:30.50,Default,Ibuki,0,0,60,,and I just let it go — oh well—
+Dialogue: 0,0:32:30.58,0:32:32.23,Default,Ibuki,0,0,60,,so it really was being used.
+Dialogue: 0,0:32:33.00,0:32:35.44,Default,Hiiro,0,0,60,,I thought maybe I hadn't been found out, since she hadn't noticed, but
+Dialogue: 0,0:32:35.52,0:32:37.82,Default,Hiiro,0,0,60,,I figured I'd tell her now.
+Dialogue: 0,0:32:37.90,0:32:40.52,Default,Hiiro,0,0,60,,She's always so good to me, so
+Dialogue: 0,0:32:40.60,0:32:43.46,Default,Hiiro,0,0,60,,I want to do my best so today can be the best day for Ibuki.
+Dialogue: 0,0:32:43.54,0:32:44.26,Default,Hiiro,0,0,60,,I'll do my best.
+Dialogue: 0,0:32:44.34,0:32:46.00,Default,Hiiro,0,0,60,,I look forward to spending today with you. Thank you!
+Dialogue: 0,0:32:50.32,0:32:51.60,Default,Ibuki,0,0,60,,Okay, when I point the mic at you,
+Dialogue: 0,0:32:51.68,0:32:52.96,Default,Ibuki,0,0,60,,please say "Ibuki!"
+Dialogue: 0,0:32:53.04,0:32:54.30,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:32:54.84,0:32:56.06,Default,Ibuki,0,0,60,,Ibu-ibu-ibu-ibu!
+Dialogue: 0,0:32:58.34,0:32:58.93,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,0:32:59.46,0:33:01.90,Default,Ibuki,0,0,60,,I've blown a new wind into HKT.
+Dialogue: 0,0:33:02.03,0:33:04.71,Default,Ibuki,0,0,60,,I love kickboxing, I'm from Fukuoka,
+Dialogue: 0,0:33:04.79,0:33:05.75,Default,Ibuki,0,0,60,,Ishibashi Ibuki.
+Dialogue: 0,0:33:05.83,0:33:06.91,Default,Crowd,0,0,60,,Ibuki!
+Dialogue: 0,0:33:10.25,0:33:10.84,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,0:33:13.26,0:33:15.86,Default,Ibuki,0,0,60,,Okay, as for a memory with myself—
+Dialogue: 0,0:33:16.30,0:33:16.84,Default,Ibuki,0,0,60,,um—
+Dialogue: 0,0:33:17.72,0:33:20.80,Default,Aki,0,0,60,,it's not one with all of you, or with the team, exactly,
+Dialogue: 0,0:33:20.88,0:33:25.52,Default,Ibuki,0,0,60,,it's a memory of myself during my years here, but
+Dialogue: 0,0:33:26.56,0:33:30.30,Default,Ibuki,0,0,60,,so it does involve memories with the fans and the members, but
+Dialogue: 0,0:33:30.38,0:33:31.88,Default,Ibuki,0,0,60,,a memory with Ibuki is—
+Dialogue: 0,0:33:36.04,0:33:39.28,Default,Ibuki,0,0,60,,back at the start I was really bad at dancing, but
+Dialogue: 0,0:33:39.36,0:33:44.42,Default,Ibuki,0,0,60,,even as a kid I feel like I was trying so hard, and
+Dialogue: 0,0:33:44.50,0:33:45.82,Default,Ibuki,0,0,60,,when I look back
+Dialogue: 0,0:33:46.00,0:33:50.24,Default,Ibuki,0,0,60,,at myself back then, I feel like I lean on everyone now, and
+Dialogue: 0,0:33:50.32,0:33:56.02,Default,Ibuki,0,0,60,,I mix up my words and everyone says "that's okay," and for example when we're doing writing,
+Dialogue: 0,0:33:56.10,0:34:01.74,Default,Ibuki,0,0,60,,right? And when the writing gets a bit tangled, and the staff come over and say
+Dialogue: 0,0:34:01.82,0:34:05.62,Default,Ibuki,0,0,60,,"you got this part wrong," and I can only say this now, but
+Dialogue: 0,0:34:05.70,0:34:10.96,Default,Ibuki,0,0,60,,every time, when it was my own fans,
+Dialogue: 0,0:34:11.04,0:34:14.48,Default,Ibuki,0,0,60,,I'd say, "It's fine — I think they'll be happy about this,"
+Dialogue: 0,0:34:14.56,0:34:16.24,Default,Yuuna,0,0,60,,That's not okay, that's not okay!
+Dialogue: 0,0:34:16.32,0:34:18.96,Default,Ibuki,0,0,60,,and I'd be thinking that, and I'd say it, and—
+Dialogue: 0,0:34:19.04,0:34:21.16,Default,Aki,0,0,60,,and you all think those slip-ups are cute,
+Dialogue: 0,0:34:21.24,0:34:23.80,Default,Ibuki,0,0,60,,and I figured you'd forgive me, so
+Dialogue: 0,0:34:23.88,0:34:27.52,Default,Ibuki,0,0,60,,I'd say, "Ah, the fans — oh, that's fine, let's just go with this,"
+Dialogue: 0,0:34:27.60,0:34:31.00,Default,Ibuki,0,0,60,,and looking back I feel a little sorry toward all of you, but
+Dialogue: 0,0:34:31.08,0:34:33.32,Default,Ibuki,0,0,60,,still, I'd say, "the fans are here, you know, over there,"
+Dialogue: 0,0:34:33.40,0:34:38.82,Default,Ibuki,0,0,60,,and you'd all laugh at that, and that really saved me.
+Dialogue: 0,0:34:38.90,0:34:42.14,Default,Ibuki,0,0,60,,Today I want to give it everything I've got. Thank you!
+Dialogue: 0,0:34:46.10,0:34:48.57,Default,Ryuto,0,0,60,,If I say sparkling eyes and round cheeks—?
+Dialogue: 0,0:34:49.02,0:34:49.78,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:34:50.76,0:34:51.75,Default,Ryuto,0,0,60,,Thank you.
+Dialogue: 0,0:34:51.87,0:34:56.65,Default,Ryuto,0,0,60,,On my right cheek is Ibu, and on my left cheek is packed with lots of love for Ibu.
+Dialogue: 0,0:34:56.73,0:34:59.20,Default,Ryuto,0,0,60,,Today I'll send my power Ibuki's way, too.
+Dialogue: 0,0:35:00.86,0:35:01.45,Default,Ryuto,0,0,60,,Thank you.
+Dialogue: 0,0:35:01.78,0:35:05.26,Default,Ryuto,0,0,60,,I'm 15...16! From Nagasaki — Ryuto Ayane.
+Dialogue: 0,0:35:05.34,0:35:06.34,Default,Ryuto,0,0,60,,Nice to meet you.
+Dialogue: 0,0:35:06.76,0:35:07.42,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:35:10.38,0:35:10.97,Default,Ryuto,0,0,60,,Thank you.
+Dialogue: 0,0:35:12.04,0:35:15.36,Default,Ryuto,0,0,60,,I have so many memories with Ibuki, but
+Dialogue: 0,0:35:15.44,0:35:18.04,Default,Ryuto,0,0,60,,like just now, I think it's how much my cheeks
+Dialogue: 0,0:35:18.12,0:35:20.78,Default,Ryuto,0,0,60,,have been squished and kneaded all this time.
+Dialogue: 0,0:35:20.86,0:35:23.48,Default,Ryuto,0,0,60,,People touch my cheeks a lot, but
+Dialogue: 0,0:35:23.56,0:35:26.74,Default,Ryuto,0,0,60,,from early on, the way Ibuki does it has been different.
+Dialogue: 0,0:35:26.82,0:35:28.74,Default,Ryuto,0,0,60,,She gives them a squeeze first, and then
+Dialogue: 0,0:35:28.82,0:35:31.10,Default,Ryuto,0,0,60,,squish-squish-squish, she works my cheeks around.
+Dialogue: 0,0:35:31.18,0:35:34.30,Default,Ryuto,0,0,60,,And lately it's not just touching my cheeks —
+Dialogue: 0,0:35:34.38,0:35:36.94,Default,Ryuto,0,0,60,,she'll say "can I eat them?" or "can I take a bite?"
+Dialogue: 0,0:35:37.02,0:35:39.42,Default,Ryuto,0,0,60,,and go right up to the point of actually taking a bite.
+Dialogue: 0,0:35:39.50,0:35:41.04,Default,Ryuto,0,0,60,,And the other day I said to my mom,
+Dialogue: 0,0:35:41.12,0:35:44.90,Default,Ryuto,0,0,60,,"Ibu keeps trying to bite my cheeks, you know?"
+Dialogue: 0,0:35:44.98,0:35:45.35,Default,Ryuto,0,0,60,,And then
+Dialogue: 0,0:35:45.40,0:35:46.90,Default,Ibuki,0,0,60,,Yikes, she's been asking people for advice.
+Dialogue: 0,0:35:46.98,0:35:48.10,Default,Ryuto,0,0,60,,That's what I said.
+Dialogue: 0,0:35:48.18,0:35:48.58,Default,Ryuto,0,0,60,,And then,
+Dialogue: 0,0:35:48.66,0:35:52.95,Default,Ryuto,0,0,60,,she said, "It's Ibuki's last time, so she can take a bite at least once."
+Dialogue: 0,0:35:53.24,0:35:55.82,Default,Ryuto,0,0,60,,So I thought, well, that's true,
+Dialogue: 0,0:35:55.94,0:35:59.53,Default,Ryuto,0,0,60,,so today, as a special exception, I'll let her have one bite.
+Dialogue: 0,0:35:59.72,0:36:02.84,Default,Ryuto,0,0,60,,Today I'll tell Ibuki how much I love her. Thank you!
+Dialogue: 0,0:36:07.53,0:36:12.86,Default,Aichi,0,0,60,,Okay, today again: safety first, health first, everyone's—
+Dialogue: 0,0:36:13.58,0:36:16.12,Default,Aichi,0,0,60,,from Kanagawa, I'm Ai-chii — Ichimura Airi.
+Dialogue: 0,0:36:16.28,0:36:17.12,Default,Crowd,0,0,60,,Ai-chii!
+Dialogue: 0,0:36:19.97,0:36:20.56,Default,Aichi,0,0,60,,Thank you.
+Dialogue: 0,0:36:21.81,0:36:23.65,Default,Aichi,0,0,60,,My memories with Ibuki —
+Dialogue: 0,0:36:23.73,0:36:25.87,Default,Aichi,0,0,60,,there are all kinds, but
+Dialogue: 0,0:36:25.95,0:36:27.77,Default,Aichi,0,0,60,,when Ibuki turned 20
+Dialogue: 0,0:36:27.85,0:36:29.97,Default,Aichi,0,0,60,,and we could toast with a drink,
+Dialogue: 0,0:36:31.89,0:36:33.65,Default,Aichi,0,0,60,,I had this really complicated feeling.
+Dialogue: 0,0:36:33.73,0:36:36.65,Default,Aichi,0,0,60,,In 5th gen we used to do the Nounai Paradise stage
+Dialogue: 0,0:36:36.73,0:36:38.65,Default,Aichi,0,0,60,,back when we were trainees, so
+Dialogue: 0,0:36:39.35,0:36:41.97,Default,Aichi,0,0,60,,seeing the Ibuki who used to dance Honebone Waltz
+Dialogue: 0,0:36:42.05,0:36:43.91,Default,Aichi,0,0,60,,turn 20 —
+Dialogue: 0,0:36:44.51,0:36:46.23,Default,Aichi,0,0,60,,it brought up all kinds of feelings, and
+Dialogue: 0,0:36:46.31,0:36:48.35,Default,Aichi,0,0,60,,from when we were really little,
+Dialogue: 0,0:36:48.43,0:36:51.15,Default,Aichi,0,0,60,,I've looked at Ibuki as my generation-mate, and
+Dialogue: 0,0:36:51.23,0:36:56.39,Default,Aichi,0,0,60,,even though she was so small, I had this impression she had it together.
+Dialogue: 0,0:36:56.47,0:37:00.13,Default,Aichi,0,0,60,,Our trainee period was pretty long, so
+Dialogue: 0,0:37:00.87,0:37:03.46,Default,Aichi,0,0,60,,we've told this story quite a few times, but
+Dialogue: 0,0:37:04.17,0:37:07.63,Default,Aichi,0,0,60,,there was a stretch when money was really tight,
+Dialogue: 0,0:37:08.09,0:37:13.15,Default,Aichi,0,0,60,,and the Ishibashi family sent us a huge amount of retort curry
+Dialogue: 0,0:37:13.65,0:37:16.83,Default,Aichi,0,0,60,,and microwave rice packs and things,
+Dialogue: 0,0:37:16.91,0:37:20.73,Default,Aichi,0,0,60,,a whole lot of it, and that's how we made it through.
+Dialogue: 0,0:37:20.81,0:37:24.03,Default,Ibuki,0,0,60,,When I told that story to my dad and mom,
+Dialogue: 0,0:37:24.11,0:37:27.47,Default,Ibuki,0,0,60,,Dad said, "that's a bit much, that's too sad,"
+Dialogue: 0,0:37:27.55,0:37:29.63,Default,Ibuki,0,0,60,,and "we should buy you some and send it," and
+Dialogue: 0,0:37:29.71,0:37:32.27,Default,Ibuki,0,0,60,,Mom said "put plenty in for them," and
+Dialogue: 0,0:37:33.55,0:37:35.67,Default,Ibuki,0,0,60,,I was saying "it's okay, it's okay,"
+Dialogue: 0,0:37:36.37,0:37:38.43,Default,Aichi,0,0,60,,generation-mates, generation-mates.
+Dialogue: 0,0:37:38.77,0:37:42.23,Default,Aichi,0,0,60,,We're the ones from far away, so there were some hard times, but
+Dialogue: 0,0:37:42.31,0:37:45.05,Default,Aichi,0,0,60,,back then, she really helped us —
+Dialogue: 0,0:37:45.13,0:37:45.87,Default,Aichi,0,0,60,,a lifesaver,
+Dialogue: 0,0:37:46.00,0:37:48.26,Default,Aichi,0,0,60,,I really think of her as someone I'm indebted to, so
+Dialogue: 0,0:37:48.34,0:37:50.18,Default,Aichi,0,0,60,,today, with that gratitude too,
+Dialogue: 0,0:37:50.26,0:37:51.84,Default,Aichi,0,0,60,,I want to fire things up to the very end.
+Dialogue: 0,0:37:51.92,0:37:54.27,Default,Aichi,0,0,60,,I'm looking forward to today. Thank you!
+Dialogue: 0,0:37:59.16,0:38:01.54,Default,Shibui,0,0,60,,I love Ibuki's smiles and laughter—
+Dialogue: 0,0:38:01.62,0:38:03.08,Default,Shibui,0,0,60,,everyone will make everyone smile, so
+Dialogue: 0,0:38:03.16,0:38:03.86,Default,Shibui,0,0,60,,keep watching me, okay?
+Dialogue: 0,0:38:03.94,0:38:07.34,Default,Shibui,0,0,60,,I'm a 17-year-old high-school senior from Tokyo, Shibui Mina.
+Dialogue: 0,0:38:07.42,0:38:09.22,Default,Crowd,0,0,60,,Mina-chan!
+Dialogue: 0,0:38:11.54,0:38:12.13,Default,Shibui,0,0,60,,Thank you.
+Dialogue: 0,0:38:13.16,0:38:15.12,Default,Shibui,0,0,60,,From before I even joined,
+Dialogue: 0,0:38:15.20,0:38:17.04,Default,Shibui,0,0,60,,I've really loved Ibuki,
+Dialogue: 0,0:38:17.12,0:38:19.06,Default,Shibui,0,0,60,,and I used to watch her SNS all the time.
+Dialogue: 0,0:38:19.14,0:38:20.98,Default,Shibui,0,0,60,,Ibuki's TikToks and all that —
+Dialogue: 0,0:38:21.06,0:38:23.02,Default,Shibui,0,0,60,,I'd think, "her style is so good,"
+Dialogue: 0,0:38:23.10,0:38:25.32,Default,Shibui,0,0,60,,and "what's her secret?" and look it all up,
+Dialogue: 0,0:38:25.40,0:38:27.52,Default,Shibui,0,0,60,,and just, really, truly,
+Dialogue: 0,0:38:27.92,0:38:30.16,Default,Shibui,0,0,60,,and I'd watch fan lyric videos of Ibuki and think,
+Dialogue: 0,0:38:30.24,0:38:32.20,Default,Shibui,0,0,60,,"Ibuki is just so cute,"
+Dialogue: 0,0:38:32.28,0:38:34.04,Default,Shibui,0,0,60,,that's how much I loved her.
+Dialogue: 0,0:38:34.12,0:38:35.52,Default,Shibui,0,0,60,,But once I actually joined,
+Dialogue: 0,0:38:35.60,0:38:39.36,Default,Shibui,0,0,60,,Ibuki is so kind and lets you be close to her, so
+Dialogue: 0,0:38:39.44,0:38:42.22,Default,Shibui,0,0,60,,I feel like I ended up being a bit of a cheeky kouhai,
+Dialogue: 0,0:38:42.30,0:38:44.72,Default,Shibui,0,0,60,,and with Ibuki's word mix-ups and
+Dialogue: 0,0:38:45.54,0:38:48.88,Default,Shibui,0,0,60,,that lovely spacey side of hers,
+Dialogue: 0,0:38:48.96,0:38:52.08,Default,Shibui,0,0,60,,I think I pointed those out a little too much.
+Dialogue: 0,0:38:52.52,0:38:57.42,Default,Shibui,0,0,60,,And even with a slightly annoying, difficult kouhai like me,
+Dialogue: 0,0:38:57.50,0:38:59.20,Default,Shibui,0,0,60,,she'd take me out to eat a lot,
+Dialogue: 0,0:38:59.28,0:39:01.00,Default,Shibui,0,0,60,,and let me stay over,
+Dialogue: 0,0:39:01.38,0:39:02.52,Default,Shibui,0,0,60,,and she's been so good to me,
+Dialogue: 0,0:39:02.60,0:39:06.00,Default,Shibui,0,0,60,,so I love Ibuki even more than I did before I joined.
+Dialogue: 0,0:39:06.08,0:39:09.02,Default,Shibui,0,0,60,,I want to tell her: please stay close with me forever.
+Dialogue: 0,0:39:09.10,0:39:11.34,Default,Shibui,0,0,60,,Please treat me well today. Thank you!
+Dialogue: 0,0:39:15.35,0:39:18.47,Default,Reia,0,0,60,,Pure, proper, and beautiful — I play 30 kinds of instruments,
+Dialogue: 0,0:39:18.55,0:39:20.49,Default,Reia,0,0,60,,the all-around Reiwa Reia Princess.
+Dialogue: 0,0:39:20.57,0:39:23.13,Default,Reia,0,0,60,,I'm 20, from Kanagawa, Yanase Reia.
+Dialogue: 0,0:39:26.66,0:39:28.05,Default,Reia,0,0,60,,Thank you.
+Dialogue: 0,0:39:28.11,0:39:31.63,Default,Reia,0,0,60,,My memories with Ibuki are really about the radio.
+Dialogue: 0,0:39:32.23,0:39:34.39,Default,Reia,0,0,60,,Every Tuesday from 11:30 at night,
+Dialogue: 0,0:39:35.11,0:39:37.57,Default,Reia,0,0,60,,we do Momochi-hama Radio Station,
+Dialogue: 0,0:39:37.65,0:39:38.99,Default,Reia,0,0,60,,and I've been doing it with Ibuki
+Dialogue: 0,0:39:39.07,0:39:42.11,Default,Reia,0,0,60,,for about three and a half years, the whole time.
+Dialogue: 0,0:39:42.63,0:39:45.05,Default,Reia,0,0,60,,At first I was still a trainee,
+Dialogue: 0,0:39:45.13,0:39:45.92,Default,Reia,0,0,60,,and with Ibuki
+Dialogue: 0,0:39:46.00,0:39:48.88,Default,Reia,0,0,60,,it was like we'd barely ever talked, so
+Dialogue: 0,0:39:48.96,0:39:50.88,Default,Reia,0,0,60,,the radio was awkward,
+Dialogue: 0,0:39:51.40,0:39:52.24,Default,Reia,0,0,60,,and it was a pre-record, but
+Dialogue: 0,0:39:52.32,0:39:53.88,Default,Reia,0,0,60,,we almost had on-air accidents over and over,
+Dialogue: 0,0:39:53.96,0:39:56.98,Default,Reia,0,0,60,,sitting there in silence, we came that close to on-air accidents —
+Dialogue: 0,0:39:57.06,0:39:59.18,Default,Reia,0,0,60,,it was a pretty awkward relationship, but
+Dialogue: 0,0:39:59.26,0:40:02.12,Default,Reia,0,0,60,,now we're really friendly,
+Dialogue: 0,0:40:02.62,0:40:05.12,Default,Reia,0,0,60,,and I can talk without being so careful,
+Dialogue: 0,0:40:05.20,0:40:08.04,Default,Reia,0,0,60,,and I'm really happy about that.
+Dialogue: 0,0:40:08.12,0:40:10.70,Default,Reia,0,0,60,,We're on Momochi-hama Radio Station again today, and
+Dialogue: 0,0:40:10.78,0:40:13.28,Default,Reia,0,0,60,,last time we aired Ibuki's graduation episode,
+Dialogue: 0,0:40:13.36,0:40:16.20,Default,Reia,0,0,60,,and tonight, the new member who will carry on Ibuki's will—
+Dialogue: 0,0:40:16.28,0:40:17.22,Default,Yuuna,0,0,60,,An announcement?
+Dialogue: 0,0:40:17.40,0:40:18.30,Default,Reia,0,0,60,,No, no, that's not it.
+Dialogue: 0,0:40:18.38,0:40:19.32,Default,Yuuna,0,0,60,,An announcement?
+Dialogue: 0,0:40:19.78,0:40:25.52,Default,Reia,0,0,60,,it's a reveal of the new member who will carry on your oshimen Ibuki's will.
+Dialogue: 0,0:40:25.60,0:40:26.36,Default,Yuuna,0,0,60,,It is an announcement.
+Dialogue: 0,0:40:26.44,0:40:30.86,Default,Reia,0,0,60,,I'd love for Ibuki's fans to tune in,
+Dialogue: 0,0:40:30.94,0:40:31.98,Default,Reia,0,0,60,,so I hope you will.
+Dialogue: 0,0:40:32.06,0:40:35.26,Default,Reia,0,0,60,,Ibuki puts a smile on my face every day, so
+Dialogue: 0,0:40:35.34,0:40:37.84,Default,Reia,0,0,60,,today let's all put lots of smiles on Ibuki's face.
+Dialogue: 0,0:40:37.92,0:40:39.29,Default,Reia,0,0,60,,Thank you!
+Dialogue: 0,0:40:43.66,0:40:45.12,Default,Aki,0,0,60,,The "A" in Aki is the "A" in Asura,
+Dialogue: 0,0:40:45.20,0:40:46.38,Default,Aki,0,0,60,,but at heart I'm a bodhisattva.
+Dialogue: 0,0:40:46.46,0:40:48.20,Default,Aki,0,0,60,,Still in training, 27 years old,
+Dialogue: 0,0:40:48.28,0:40:49.64,Default,Aki,0,0,60,,Aki — Toyonaga Aki.
+Dialogue: 0,0:40:54.00,0:40:54.59,Default,Aki,0,0,60,,Thank you.
+Dialogue: 0,0:40:55.45,0:40:58.74,Default,Aki,0,0,60,,I really have all kinds of memories with Ibuki, too, but
+Dialogue: 0,0:40:59.05,0:41:00.79,Default,Aki,0,0,60,,on tours and all sorts of jobs
+Dialogue: 0,0:41:00.87,0:41:03.51,Default,Aki,0,0,60,,we've gone so many places,
+Dialogue: 0,0:41:03.59,0:41:06.36,Default,Aki,0,0,60,,and every time we've made so many memories, but
+Dialogue: 0,0:41:06.63,0:41:09.13,Default,Aki,0,0,60,,among them, the farthest we ever went
+Dialogue: 0,0:41:09.21,0:41:12.45,Default,Aki,0,0,60,,was going to Vietnam together.
+Dialogue: 0,0:41:12.83,0:41:15.97,Default,Aki,0,0,60,,We shared a room, just the two of us,
+Dialogue: 0,0:41:16.05,0:41:19.43,Default,Aki,0,0,60,,so we spent every day together, and
+Dialogue: 0,0:41:19.51,0:41:22.07,Default,Aki,0,0,60,,in the evenings we had some free time,
+Dialogue: 0,0:41:22.51,0:41:26.21,Default,Aki,0,0,60,,and there happened to be a kind of festival on in Vietnam,
+Dialogue: 0,0:41:26.55,0:41:30.95,Default,Aki,0,0,60,,but walking around at night in a country you don't know is a bit scary, right?
+Dialogue: 0,0:41:31.03,0:41:33.63,Default,Aki,0,0,60,,So everyone else was like, maybe we shouldn't,
+Dialogue: 0,0:41:33.71,0:41:35.37,Default,Aki,0,0,60,,let's just take it easy, but
+Dialogue: 0,0:41:35.45,0:41:38.21,Default,Aki,0,0,60,,only Ibuki and I really wanted to go,
+Dialogue: 0,0:41:38.59,0:41:41.59,Default,Aki,0,0,60,,so we had a staff member come with us, and the two of us went.
+Dialogue: 0,0:41:41.67,0:41:43.45,Default,Aki,0,0,60,,And when you go to a place like that,
+Dialogue: 0,0:41:43.53,0:41:45.91,Default,Aki,0,0,60,,you buy souvenir trinkets and
+Dialogue: 0,0:41:46.48,0:41:48.66,Default,Aki,0,0,60,,eat the local food, right?
+Dialogue: 0,0:41:48.74,0:41:52.62,Default,Aki,0,0,60,,And Ibuki's eyes just lit up, and
+Dialogue: 0,0:41:52.70,0:41:55.05,Default,Aki,0,0,60,,there was something she said she wanted,
+Dialogue: 0,0:41:55.56,0:41:58.34,Default,Aki,0,0,60,,and she bought this unbelievably huge balloon.
+Dialogue: 0,0:41:59.48,0:42:01.46,Default,Aki,0,0,60,,The kind you carry around at a theme park,
+Dialogue: 0,0:42:01.54,0:42:04.14,Default,Aki,0,0,60,,one of those floaty ones, and
+Dialogue: 0,0:42:04.68,0:42:08.32,Default,Aki,0,0,60,,I was thinking, she's going home after this, what's she going to do with that?
+Dialogue: 0,0:42:08.40,0:42:12.46,Default,Aki,0,0,60,,Even in the crowds you could always tell exactly where Ibuki was, and
+Dialogue: 0,0:42:12.68,0:42:15.62,Default,Aki,0,0,60,,I was saying, she's definitely going to deflate this and take it back to Japan,
+Dialogue: 0,0:42:15.70,0:42:16.70,Default,Aki,0,0,60,,but then
+Dialogue: 0,0:42:16.78,0:42:20.25,Default,Aki,0,0,60,,there was a child looking at it like they really wanted it,
+Dialogue: 0,0:42:20.62,0:42:22.90,Default,Aki,0,0,60,,sending these longing looks,
+Dialogue: 0,0:42:22.98,0:42:24.72,Default,Aki,0,0,60,,a local kid,
+Dialogue: 0,0:42:25.14,0:42:26.90,Default,Aki,0,0,60,,and that's what's amazing about Ibuki —
+Dialogue: 0,0:42:26.98,0:42:29.38,Default,Aki,0,0,60,,her ability to connect with people,
+Dialogue: 0,0:42:29.46,0:42:31.78,Default,Aki,0,0,60,,how she's fearless, I think, but
+Dialogue: 0,0:42:32.20,0:42:33.85,Default,Aki,0,0,60,,she gave in to that look and
+Dialogue: 0,0:42:33.94,0:42:35.47,Default,Aki,0,0,60,,said, "you can have this,"
+Dialogue: 0,0:42:35.84,0:42:37.00,Default,Aki,0,0,60,,and she'd bought it, and
+Dialogue: 0,0:42:37.08,0:42:39.68,Default,Aki,0,0,60,,within an hour or two she gave it to that child.
+Dialogue: 0,0:42:39.76,0:42:42.86,Default,Aki,0,0,60,,And I thought, Ibuki's gift for connecting with people
+Dialogue: 0,0:42:42.94,0:42:44.66,Default,Aki,0,0,60,,really is worldwide, so
+Dialogue: 0,0:42:44.74,0:42:49.58,Default,Aki,0,0,60,,I can see a future where, with that gift,
+Dialogue: 0,0:42:49.66,0:42:53.52,Default,Aki,0,0,60,,Ibuki's life becomes something really bright and rich,
+Dialogue: 0,0:42:53.60,0:42:55.94,Default,Aki,0,0,60,,and I'm so looking forward to that, but
+Dialogue: 0,0:42:56.02,0:42:58.96,Default,Aki,0,0,60,,today I'll be standing next to Ibuki a lot too, so
+Dialogue: 0,0:42:59.08,0:43:03.54,Default,Aki,0,0,60,,I want to make lots of memories with her to the very end, and enjoy it, so
+Dialogue: 0,0:43:03.62,0:43:05.32,Default,Aki,0,0,60,,everyone, please stay with us to the end.
+Dialogue: 0,0:43:05.40,0:43:08.46,Default,Aki,0,0,60,,I look forward to working with you today. Thank you!
+Dialogue: 0,0:43:11.12,0:43:14.26,Default,Yuuna,0,0,60,,I'm Yuuna of HKT48 Team H — Yamauchi Yuuna.
+Dialogue: 0,0:43:14.34,0:43:15.10,Default,Crowd,0,0,60,,Yuuna!
+Dialogue: 0,0:43:17.93,0:43:18.52,Default,Yuuna,0,0,60,,Thank you.
+Dialogue: 0,0:43:18.89,0:43:20.73,Default,Yuuna,0,0,60,,My memory with Ibuki is
+Dialogue: 0,0:43:20.81,0:43:24.43,Default,Yuuna,0,0,60,,yesterday's Ibu-con Final.
+Dialogue: 0,0:43:24.51,0:43:26.21,Default,Yuuna,0,0,60,,You all came, of course, right?
+Dialogue: 0,0:43:26.29,0:43:26.89,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:43:27.77,0:43:29.05,Default,Yuuna,0,0,60,,Good kids.
+Dialogue: 0,0:43:29.85,0:43:32.23,Default,Yuuna,0,0,60,,I got to be in Ibu-con Final, and
+Dialogue: 0,0:43:32.31,0:43:35.39,Default,Yuuna,0,0,60,,it was such an Ibuki-like setlist and so much fun, but
+Dialogue: 0,0:43:35.47,0:43:38.93,Default,Yuuna,0,0,60,,there was a day I couldn't make rehearsal,
+Dialogue: 0,0:43:39.01,0:43:41.45,Default,Yuuna,0,0,60,,and when I arrived yesterday they suddenly told me
+Dialogue: 0,0:43:41.53,0:43:44.37,Default,Yuuna,0,0,60,,"you'll be in First Rabbit too,"
+Dialogue: 0,0:43:45.07,0:43:45.92,Default,Yuuna,0,0,60,,and I thought, oh no,
+Dialogue: 0,0:43:46.11,0:43:49.79,Default,Yuuna,0,0,60,,I have to check the choreography, I thought, but
+Dialogue: 0,0:43:49.87,0:43:55.09,Default,Yuuna,0,0,60,,then I thought, Ibuki really wants us in all these songs, and
+Dialogue: 0,0:43:55.17,0:43:59.05,Default,Yuuna,0,0,60,,and then it turned out my only part was to bring out a rabbit balloon.
+Dialogue: 0,0:43:59.13,0:44:03.13,Default,Yuuna,0,0,60,,And on top of that, they told me to put them on before the lights came up,
+Dialogue: 0,0:44:03.21,0:44:05.51,Default,Yuuna,0,0,60,,so I was barely even visible, but that kind of thing too
+Dialogue: 0,0:44:05.59,0:44:07.43,Default,Yuuna,0,0,60,,is so like Ibuki, I thought, and
+Dialogue: 0,0:44:07.51,0:44:11.69,Default,Yuuna,0,0,60,,today I want to do my best so we can send Ibuki off with bright smiles.
+Dialogue: 0,0:44:12.03,0:44:14.48,Default,Yuuna,0,0,60,,I'll do my best today. Thank you!
+Dialogue: 0,0:44:17.36,0:44:21.24,Default,Sae,0,0,60,,Yes, I'm Sae-chan of HKT48 Team H — Kurihara Sae.
+Dialogue: 0,0:44:21.32,0:44:22.82,Default,Crowd,0,0,60,,Sae-chan!
+Dialogue: 0,0:44:23.68,0:44:24.27,Default,Sae,0,0,60,,Thank you.
+Dialogue: 0,0:44:25.56,0:44:26.15,Default,Sae,0,0,60,,Thank you.
+Dialogue: 0,0:44:26.66,0:44:30.72,Default,Sae,0,0,60,,My memories with Ibuki are going out to eat in private and all kinds of things, but
+Dialogue: 0,0:44:30.80,0:44:34.92,Default,Sae,0,0,60,,one time for work, me and Mogami Nanaka
+Dialogue: 0,0:44:35.40,0:44:39.40,Default,Sae,0,0,60,,and Takemoto Kurutan and Ibuki, the four of us, went on a location shoot,
+Dialogue: 0,0:44:39.48,0:44:43.78,Default,Sae,0,0,60,,and we stayed in a kind of cottage.
+Dialogue: 0,0:44:43.86,0:44:48.08,Default,Sae,0,0,60,,They told us to split two and two and stay in separate rooms, but
+Dialogue: 0,0:44:48.16,0:44:52.74,Default,Sae,0,0,60,,Ibuki said she wanted all four of us to sleep together, she was scared,
+Dialogue: 0,0:44:52.82,0:44:56.46,Default,Sae,0,0,60,,and in the end all four of us slept in one room.
+Dialogue: 0,0:44:57.00,0:45:01.42,Default,Sae,0,0,60,,And Ibuki was so scared then, even of the bath, so
+Dialogue: 0,0:45:01.50,0:45:04.60,Default,Sae,0,0,60,,she told me, "Sae-chan, sit in front of the bathroom,"
+Dialogue: 0,0:45:04.68,0:45:08.86,Default,Sae,0,0,60,,and I sat there the whole time she was in the bath, with the door open,
+Dialogue: 0,0:45:09.16,0:45:12.54,Default,Sae,0,0,60,,and she'd say "are you there, are you there?" while she was washing her hair, "are you still there?"
+Dialogue: 0,0:45:12.62,0:45:18.48,Default,Sae,0,0,60,,and I'd say "I'm here!" — I have this vivid memory of watching over Ibuki's bath the whole time.
+Dialogue: 0,0:45:18.56,0:45:23.16,Default,Sae,0,0,60,,And that Ibuki who was such a baby back then is now standing as Team H's center,
+Dialogue: 0,0:45:23.24,0:45:28.16,Default,Sae,0,0,60,,leading everyone, and it's like parental feelings, you know, everyone,
+Dialogue: 0,0:45:28.74,0:45:30.56,Default,Sae,0,0,60,,it's so yellow today, everyone,
+Dialogue: 0,0:45:30.68,0:45:31.16,Default,Aki,0,0,60,,I thought,
+Dialogue: 0,0:45:31.24,0:45:32.62,Default,Member,0,0,60,,it's amazing,
+Dialogue: 0,0:45:32.70,0:45:34.34,Default,Sae,0,0,60,,I was so surprised,
+Dialogue: 0,0:45:34.42,0:45:36.82,Default,Aki,0,0,60,,I didn't know the audience could be this bright,
+Dialogue: 0,0:45:36.90,0:45:38.50,Default,Yuuna,0,0,60,,and yesterday you were all in yellow too,
+Dialogue: 0,0:45:38.58,0:45:39.88,Default,Aki,0,0,60,,it's lovely.
+Dialogue: 0,0:45:40.32,0:45:45.92,Default,Sae,0,0,60,,But I want today to be Ibuki's happiest, best memory, so
+Dialogue: 0,0:45:46.00,0:45:50.18,Default,Sae,0,0,60,,I'd love it if you'd support us with big calls.
+Dialogue: 0,0:45:50.26,0:45:51.40,Default,Sae,0,0,60,,Thank you!
+Dialogue: 0,0:45:56.11,0:45:57.81,Default,Yuina,0,0,60,,A worried face and droopy eyes are my charm point,
+Dialogue: 0,0:45:57.89,0:45:58.67,Default,Yuina,0,0,60,,always smiling—
+Dialogue: 0,0:45:58.75,0:45:59.85,Default,Crowd,0,0,60,,Yuina!
+Dialogue: 0,0:46:00.37,0:46:01.17,Default,Yuina,0,0,60,,It's Yuina!
+Dialogue: 0,0:46:01.25,0:46:03.89,Default,Yuina,0,0,60,,I'm a 14-year-old third-year middle schooler, Ishimatsu Yuina.
+Dialogue: 0,0:46:03.97,0:46:04.81,Default,Yuina,0,0,60,,It's nice to meet you.
+Dialogue: 0,0:46:04.89,0:46:05.85,Default,Crowd,0,0,60,,Yuina!
+Dialogue: 0,0:46:07.51,0:46:08.10,Default,Yuina,0,0,60,,Thank you.
+Dialogue: 0,0:46:09.97,0:46:13.93,Default,Yuina,0,0,60,,About two years ago Ibuki gave me a present,
+Dialogue: 0,0:46:14.01,0:46:15.97,Default,Yuina,0,0,60,,a lip balm,
+Dialogue: 0,0:46:16.05,0:46:17.61,Default,Yuina,0,0,60,,and I was so happy
+Dialogue: 0,0:46:17.69,0:46:22.07,Default,Yuina,0,0,60,,I left it unopened and never used it until today, but
+Dialogue: 0,0:46:22.15,0:46:24.11,Default,Yuina,0,0,60,,today I finally used it, so
+Dialogue: 0,0:46:25.35,0:46:29.13,Default,Yuina,0,0,60,,today I'll do my best with Ibuki right here on my lips.
+Dialogue: 0,0:46:29.21,0:46:31.74,Default,Yuina,0,0,60,,I look forward to a great today. Thank you!
+Dialogue: 0,0:46:35.88,0:46:38.56,Default,Mai,0,0,60,,From Fukuoka — today I'll drop in on your dreams again.
+Dialogue: 0,0:46:38.64,0:46:41.72,Default,Mai,0,0,60,,Hakata's Sleeping Beauty, Mai-chan of Team H — Fuchigami Mai.
+Dialogue: 0,0:46:41.80,0:46:43.68,Default,Crowd,0,0,60,,Mai-chan!
+Dialogue: 0,0:46:45.19,0:46:45.78,Default,Mai,0,0,60,,Thank you.
+Dialogue: 0,0:46:46.45,0:46:48.07,Default,Mai,0,0,60,,My memories with Ibuki —
+Dialogue: 0,0:46:48.15,0:46:52.01,Default,Mai,0,0,60,,I've really been watching over her since she was in elementary school.
+Dialogue: 0,0:46:52.09,0:46:54.15,Default,Mai,0,0,60,,We were on Team KIV together,
+Dialogue: 0,0:46:54.23,0:46:58.75,Default,Mai,0,0,60,,and back then I was the oldest and Ibuki was the youngest, but
+Dialogue: 0,0:46:58.83,0:47:02.05,Default,Mai,0,0,60,,now before I knew it the roles are reversed, and
+Dialogue: 0,0:47:02.13,0:47:05.41,Default,Mai,0,0,60,,Ibuki is the older one, and the youngest, Yuina-chan, has joined, and
+Dialogue: 0,0:47:05.49,0:47:07.03,Default,Mai,0,0,60,,I think she's grown up so much, but
+Dialogue: 0,0:47:07.11,0:47:11.59,Default,Mai,0,0,60,,personally I love how solid and reliable Ibuki is,
+Dialogue: 0,0:47:11.67,0:47:15.01,Default,Mai,0,0,60,,and I can tell you're all not quite buying that, but
+Dialogue: 0,0:47:15.09,0:47:17.41,Default,Mai,0,0,60,,we're both the youngest of three sisters,
+Dialogue: 0,0:47:17.49,0:47:20.20,Default,Mai,0,0,60,,and we both like messing around in secret, and
+Dialogue: 0,0:47:20.57,0:47:23.21,Default,Mai,0,0,60,,we once formed a youngest-sister alliance,
+Dialogue: 0,0:47:23.29,0:47:25.53,Default,Mai,0,0,60,,and from then on, where no one else could see,
+Dialogue: 0,0:47:25.61,0:47:27.75,Default,Mai,0,0,60,,getting into a little mischief with Ibuki
+Dialogue: 0,0:47:27.83,0:47:29.21,Default,Mai,0,0,60,,was so much fun for me, but
+Dialogue: 0,0:47:29.29,0:47:32.73,Default,Mai,0,0,60,,Ibuki really knows so much about makeup, too,
+Dialogue: 0,0:47:32.81,0:47:36.22,Default,Mai,0,0,60,,and before a show she'd put glitter right here for me, and
+Dialogue: 0,0:47:36.57,0:47:39.07,Default,Mai,0,0,60,,I'd think, when did you get this grown-up? But
+Dialogue: 0,0:47:39.15,0:47:41.75,Default,Mai,0,0,60,,I hope she'll keep that innocent, Ibuki-like side
+Dialogue: 0,0:47:41.83,0:47:43.89,Default,Mai,0,0,60,,from here on out, too.
+Dialogue: 0,0:47:43.97,0:47:45.37,Default,Mai,0,0,60,,And the two of us have never gone out to eat, so
+Dialogue: 0,0:47:45.45,0:47:49.24,Default,Mai,0,0,60,,I'd really love to. I look forward to today. Thank you!
+Dialogue: 0,0:47:52.26,0:47:54.94,Default,Ikuno,0,0,60,,Yes — I'm going to go see everyone!
+Dialogue: 0,0:47:55.46,0:47:58.14,Default,Ikuno,0,0,60,,I love gymnastics, I love dance, I'll give it everything I've got.
+Dialogue: 0,0:47:58.22,0:48:02.51,Default,Ikuno,0,0,60,,I'm a 16-year-old first-year high schooler, Ikuno Rina. Nice to meet you.
+Dialogue: 0,0:48:02.60,0:48:04.16,Default,Crowd,0,0,60,,Ikuno!
+Dialogue: 0,0:48:04.80,0:48:05.39,Default,Ikuno,0,0,60,,Thank you.
+Dialogue: 0,0:48:06.50,0:48:10.28,Default,Ikuno,0,0,60,,My memory with Ibuki is when the two of us went out,
+Dialogue: 0,0:48:10.70,0:48:13.48,Default,Ikuno,0,0,60,,we went to eat donuts.
+Dialogue: 0,0:48:13.56,0:48:15.56,Default,Ikuno,0,0,60,,It was so much fun, and
+Dialogue: 0,0:48:15.64,0:48:17.24,Default,Ikuno,0,0,60,,but then the conversation kind of
+Dialogue: 0,0:48:17.32,0:48:18.32,Default,Ikuno,0,0,60,,hit a lull, and then
+Dialogue: 0,0:48:18.40,0:48:21.60,Default,Ikuno,0,0,60,,Ibuki said, "let's play would-you-rather!"
+Dialogue: 0,0:48:21.68,0:48:23.20,Default,Ikuno,0,0,60,,and it was so fun,
+Dialogue: 0,0:48:23.28,0:48:25.42,Default,Ikuno,0,0,60,,we had such a happy time, but
+Dialogue: 0,0:48:25.98,0:48:27.06,Default,Ikuno,0,0,60,,we haven't been able to go recently,
+Dialogue: 0,0:48:27.14,0:48:29.38,Default,Ikuno,0,0,60,,and she graduates today, so
+Dialogue: 0,0:48:29.84,0:48:31.10,Default,Ikuno,0,0,60,,after she graduates
+Dialogue: 0,0:48:34.16,0:48:34.96,Default,Ikuno,0,0,60,,I'd still love to
+Dialogue: 0,0:48:35.04,0:48:35.94,Default,Ikuno,0,0,60,,go out to eat sometime.
+Dialogue: 0,0:48:36.02,0:48:38.20,Default,Ikuno,0,0,60,,I hope you'll enjoy today. Thank you!
+Dialogue: 0,0:48:41.48,0:48:42.84,Default,Mei,0,0,60,,When I ask a question,
+Dialogue: 0,0:48:42.92,0:48:44.04,Default,Mei,0,0,60,,please answer "Mei-mei."
+Dialogue: 0,0:48:44.12,0:48:45.36,Default,Mei,0,0,60,,If you would, please.
+Dialogue: 0,0:48:46.80,0:48:48.60,Default,Mei,0,0,60,,Mei-mei who loves melon,
+Dialogue: 0,0:48:48.68,0:48:50.24,Default,Mei,0,0,60,,Mei-mei who's always energetic,
+Dialogue: 0,0:48:50.32,0:48:52.06,Default,Mei,0,0,60,,Mei-mei who loves Ibuki.
+Dialogue: 0,0:48:52.14,0:48:52.73,Default,Mei,0,0,60,,Thank you.
+Dialogue: 0,0:48:53.06,0:48:56.62,Default,Mei,0,0,60,,I'm a 17-year-old second-year high schooler from Yamaguchi, Mei-mei — Yoshida Mei.
+Dialogue: 0,0:48:56.70,0:48:57.70,Default,Mei,0,0,60,,Good to meet you.
+Dialogue: 0,0:48:58.02,0:48:58.90,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:49:01.60,0:49:02.19,Default,Mei,0,0,60,,Thank you.
+Dialogue: 0,0:49:02.88,0:49:07.02,Default,Mei,0,0,60,,A memory I have with Ibuki is
+Dialogue: 0,0:49:07.44,0:49:10.04,Default,Mei,0,0,60,,at Jitoe Nene-san's graduation concert,
+Dialogue: 0,0:49:10.12,0:49:12.50,Default,Mei,0,0,60,,we did "The Ferris Wheel That Won't Stop"
+Dialogue: 0,0:49:12.58,0:49:16.70,Default,Mei,0,0,60,,with Jitoe Nene-san, as trainees at the time, and
+Dialogue: 0,0:49:16.78,0:49:19.54,Default,Mei,0,0,60,,I was so nervous,
+Dialogue: 0,0:49:20.16,0:49:22.86,Default,Mei,0,0,60,,but I really practiced so hard, and
+Dialogue: 0,0:49:22.94,0:49:26.50,Default,Mei,0,0,60,,backstage then,
+Dialogue: 0,0:49:26.58,0:49:27.76,Default,Mei,0,0,60,,Ibuki was next to me and said,
+Dialogue: 0,0:49:27.84,0:49:30.54,Default,Mei,0,0,60,,"Mei-mei, I was watching The Ferris Wheel That Won't Stop rehearsal, and
+Dialogue: 0,0:49:30.62,0:49:32.22,Default,Mei,0,0,60,,you looked so cool,"
+Dialogue: 0,0:49:32.30,0:49:35.86,Default,Mei,0,0,60,,and in that moment I almost teared up.
+Dialogue: 0,0:49:35.94,0:49:38.10,Default,Mei,0,0,60,,She's just so kind, and
+Dialogue: 0,0:49:39.12,0:49:40.72,Default,Mei,0,0,60,,she's such a sparkling idol, so
+Dialogue: 0,0:49:40.80,0:49:42.62,Default,Mei,0,0,60,,so today, that Ibuki,
+Dialogue: 0,0:49:42.70,0:49:45.98,Default,Mei,0,0,60,,Ibuki and all of you,
+Dialogue: 0,0:49:46.62,0:49:49.10,Default,Mei,0,0,60,,I want to work as hard as I can to make sure you have a good time.
+Dialogue: 0,0:49:49.18,0:49:51.30,Default,Mei,0,0,60,,Looking forward to today. Thank you!
+Dialogue: 0,0:49:54.31,0:49:55.67,Default,Minami,0,0,60,,When I point the mic at you,
+Dialogue: 0,0:49:55.75,0:50:00.52,Default,Minami,0,0,60,,please say south, south-facing, southwest, and after her name, "twinkle twinkle."
+Dialogue: 0,0:50:01.02,0:50:03.31,Default,Minami,0,0,60,,Of the four directions, my favorite is?
+Dialogue: 0,0:50:04.15,0:50:05.80,Default,Minami,0,0,60,,When I'm looking for a room?
+Dialogue: 0,0:50:06.82,0:50:08.64,Default,Minami,0,0,60,,When I'm looking for a cute girl?
+Dialogue: 0,0:50:09.50,0:50:10.09,Default,Minami,0,0,60,,Thank you.
+Dialogue: 0,0:50:10.34,0:50:13.00,Default,Minami,0,0,60,,Hakata's Southern Cross, Miina — Nakano Minami.
+Dialogue: 0,0:50:13.08,0:50:14.20,Default,All,0,0,60,,Twinkle twinkle!
+Dialogue: 0,0:50:14.96,0:50:16.08,Default,Minami,0,0,60,,Lovely to meet you.
+Dialogue: 0,0:50:19.56,0:50:19.91,Default,Minami,0,0,60,,Thank you.
+Dialogue: 0,0:50:19.99,0:50:23.96,Default,Minami,0,0,60,,Thank you. I have so many memories with Ibuki, but
+Dialogue: 0,0:50:24.04,0:50:29.00,Default,Minami,0,0,60,,among them, after the Team H members who could make it went cherry-blossom viewing,
+Dialogue: 0,0:50:29.08,0:50:34.04,Default,Minami,0,0,60,,the ones who could went out for an after-party, and
+Dialogue: 0,0:50:34.12,0:50:38.08,Default,Minami,0,0,60,,Ibuki and I played a game where when ghosts appeared you'd
+Dialogue: 0,0:50:38.16,0:50:40.96,Default,Minami,0,0,60,,shoot them, bang-bang, and take them down, but
+Dialogue: 0,0:50:41.04,0:50:43.66,Default,Minami,0,0,60,,I kept getting game over really fast, and
+Dialogue: 0,0:50:43.74,0:50:49.18,Default,Minami,0,0,60,,once you get game over you have to put more money in to continue, and
+Dialogue: 0,0:50:49.26,0:50:51.56,Default,Minami,0,0,60,,I kept getting game over over and over, so
+Dialogue: 0,0:50:51.64,0:50:53.76,Default,Minami,0,0,60,,Ibuki was taking them down all by herself the whole time.
+Dialogue: 0,0:50:53.84,0:50:56.68,Default,Minami,0,0,60,,And when I got game over,
+Dialogue: 0,0:50:56.76,0:50:59.18,Default,Minami,0,0,60,,Ibuki said, "use my money, go again,"
+Dialogue: 0,0:50:59.26,0:51:00.50,Default,Minami,0,0,60,,and she let me do it over and over,
+Dialogue: 0,0:51:00.58,0:51:02.70,Default,Minami,0,0,60,,I think it went on about five times,
+Dialogue: 0,0:51:02.98,0:51:04.90,Default,Minami,0,0,60,,but my memories with Ibuki
+Dialogue: 0,0:51:04.98,0:51:07.22,Default,Minami,0,0,60,,are almost all of really fun times, so
+Dialogue: 0,0:51:07.86,0:51:09.57,Default,Minami,0,0,60,,coming to this theater today,
+Dialogue: 0,0:51:10.68,0:51:12.54,Default,Minami,0,0,60,,I've been getting really sad a lot,
+Dialogue: 0,0:51:12.62,0:51:14.96,Default,Minami,0,0,60,,and I often couldn't stop crying, but
+Dialogue: 0,0:51:16.22,0:51:16.90,Default,Minami,0,0,60,,all of you, too,
+Dialogue: 0,0:51:16.98,0:51:19.54,Default,Minami,0,0,60,,I think you've been saved by Ibuki's energy and brightness, so
+Dialogue: 0,0:51:19.62,0:51:21.68,Default,Minami,0,0,60,,today, for Ibuki,
+Dialogue: 0,0:51:21.76,0:51:22.96,Default,Minami,0,0,60,,I'd love it if you'd give her
+Dialogue: 0,0:51:23.04,0:51:25.14,Default,Minami,0,0,60,,lots of bright, loving calls.
+Dialogue: 0,0:51:25.22,0:51:26.86,Default,Minami,0,0,60,,I'd be so happy if you would.
+Dialogue: 0,0:51:26.94,0:51:29.00,Default,Minami,0,0,60,,I'm looking forward to today. Thank you so much!
+Dialogue: 0,0:51:32.78,0:51:34.11,Default,Yuipan,0,0,60,,When Yui points the mic at you,
+Dialogue: 0,0:51:34.19,0:51:37.07,Default,Yuipan,0,0,60,,please say "mentaiko French bread" and "Yui-pan."
+Dialogue: 0,0:51:37.79,0:51:39.29,Default,Yuipan,0,0,60,,The bread Yui likes is?
+Dialogue: 0,0:51:39.65,0:51:41.51,Default,Crowd,0,0,60,,Mentaiko French bread!
+Dialogue: 0,0:51:41.59,0:51:43.29,Default,Yuipan,0,0,60,,The bread that likes everyone is?
+Dialogue: 0,0:51:43.37,0:51:44.77,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:51:44.85,0:51:45.45,Default,Yuipan,0,0,60,,Thank you.
+Dialogue: 0,0:51:46.00,0:51:48.74,Default,Yuipan,0,0,60,,I'm 16, from Fukuoka, Matsunaga Yui.
+Dialogue: 0,0:51:48.82,0:51:50.00,Default,Yuipan,0,0,60,,Pleased to meet you.
+Dialogue: 0,0:51:54.04,0:51:55.33,Default,Yuipan,0,0,60,,Thank you.
+Dialogue: 0,0:51:55.36,0:51:57.40,Default,Yuipan,0,0,60,,The memory I have with Ibuki is
+Dialogue: 0,0:51:57.48,0:52:02.54,Default,Yuipan,0,0,60,,from when I still hadn't really talked with her much.
+Dialogue: 0,0:52:02.62,0:52:06.12,Default,Yuipan,0,0,60,,Ibuki posted on her Instagram story
+Dialogue: 0,0:52:06.20,0:52:10.42,Default,Yuipan,0,0,60,,asking someone to make her bread,
+Dialogue: 0,0:52:10.50,0:52:13.24,Default,Yuipan,0,0,60,,and also "kouhai I want to get closer with,"
+Dialogue: 0,0:52:13.32,0:52:16.02,Default,Yuipan,0,0,60,,and I saw that on X,
+Dialogue: 0,0:52:16.10,0:52:19.22,Default,Yuipan,0,0,60,,and that's the first time I made bread for Ibuki, and
+Dialogue: 0,0:52:19.50,0:52:22.56,Default,Yuipan,0,0,60,,that's the first time I handed bread to her, and
+Dialogue: 0,0:52:23.28,0:52:25.94,Default,Yuipan,0,0,60,,I feel like that's when we got closer, so
+Dialogue: 0,0:52:26.02,0:52:30.06,Default,Yuipan,0,0,60,,I'm really glad Ibuki likes bread.
+Dialogue: 0,0:52:30.90,0:52:34.14,Default,Yuipan,0,0,60,,Today I want to do my best to send Ibuki lots of love.
+Dialogue: 0,0:52:34.22,0:52:36.16,Default,Yuipan,0,0,60,,I look forward to the day. Thank you!
+Dialogue: 0,0:52:36.24,0:52:37.38,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:52:39.59,0:52:43.75,Default,Yuipan,0,0,60,,Alright, everyone — can you send Ibuki lots of love from here on?
+Dialogue: 0,0:52:50.20,0:52:51.20,Default,Yuipan,0,0,60,,Thank you!
+Dialogue: 0,0:52:51.28,0:52:56.14,Default,Yuipan,0,0,60,,HKT48 Team H's Mokugekisha, Ibuki's graduation performance,
+Dialogue: 0,0:52:56.22,0:52:57.96,Default,Yuipan,0,0,60,,will be brought to you by the members you've just met.
+Dialogue: 0,0:52:58.04,0:53:01.75,Default,Yuipan,0,0,60,,Next, various units will take the stage. First, from over here.
+Dialogue: 0,1:14:03.76,1:14:07.34,Default,Ikuno,0,0,60,,Ude wo Kunde, Enjou Rosen, Itoshisa no Accel, Hoshi no Mukougawa,
+Dialogue: 0,1:14:07.42,1:14:10.62,Default,Ikuno,0,0,60,,and Saboten to Gold Rush — you've just heard five songs in a row, but
+Dialogue: 0,1:14:10.70,1:14:12.18,Default,Ikuno,0,0,60,,is everyone fired up?
+Dialogue: 0,1:14:14.40,1:14:14.99,Default,Ikuno,0,0,60,,Thank you!
+Dialogue: 0,1:14:15.46,1:14:18.70,Default,Ikuno,0,0,60,,In this MC, we'd like to talk with this group of members.
+Dialogue: 0,1:14:18.78,1:14:19.32,Default,All,0,0,60,,Yes.
+Dialogue: 0,1:14:20.00,1:14:21.53,Default,Ikuno,0,0,60,,Yuipan, what do you think?
+Dialogue: 0,1:14:21.68,1:14:25.34,Default,Yuipan,0,0,60,,I have a story about my first impression of Ibuki.
+Dialogue: 0,1:14:26.26,1:14:31.62,Default,Yuipan,0,0,60,,From before I even joined, I was always watching Ibuki's TikToks and
+Dialogue: 0,1:14:31.70,1:14:33.68,Default,Yuipan,0,0,60,,I'd been looking at a lot of them, and
+Dialogue: 0,1:14:33.76,1:14:36.80,Default,Yuipan,0,0,60,,even from then I thought she was really cute, but
+Dialogue: 0,1:14:37.00,1:14:40.06,Default,Yuipan,0,0,60,,the first time, at a concert,
+Dialogue: 0,1:14:40.14,1:14:44.26,Default,Yuipan,0,0,60,,at a concert,
+Dialogue: 0,1:14:44.34,1:14:48.92,Default,Yuipan,0,0,60,,when it was "nice to meet you, senpai, I'm 7th gen,"
+Dialogue: 0,1:14:49.00,1:14:51.86,Default,Yuipan,0,0,60,,I'd been looking for Ibuki the whole time, and
+Dialogue: 0,1:14:52.80,1:14:56.98,Default,Yuipan,0,0,60,,if you look back now and saw my face, maybe you'd think so, but
+Dialogue: 0,1:14:57.10,1:14:59.28,Default,Yuipan,0,0,60,,I was definitely looking all around for Ibuki, and
+Dialogue: 0,1:14:59.36,1:15:02.30,Default,Yuipan,0,0,60,,and even from then she was just so cute,
+Dialogue: 0,1:15:02.84,1:15:05.14,Default,Yuipan,0,0,60,,her eyes curl, and her lashes are so long, and
+Dialogue: 0,1:15:05.22,1:15:07.98,Default,Yuipan,0,0,60,,her face is so small, and her legs are so long,
+Dialogue: 0,1:15:09.43,1:15:13.55,Default,Yuipan,0,0,60,,I was basically an Ibuki stan, honestly.
+Dialogue: 0,1:15:14.41,1:15:15.11,Default,Minami,0,0,60,,You like her?
+Dialogue: 0,1:15:15.19,1:15:15.77,Default,Yuipan,0,0,60,,I love her.
+Dialogue: 0,1:15:15.85,1:15:19.45,Default,Mai,0,0,60,,That's true — even on the debut stream you said you were an Ibuki-oshi, right?
+Dialogue: 0,1:15:19.53,1:15:20.51,Default,Yuipan,0,0,60,,That's right, I did.
+Dialogue: 0,1:15:20.59,1:15:23.79,Default,Minami,0,0,60,,But lately haven't you been saying that to all kinds of senpai?
+Dialogue: 0,1:15:23.87,1:15:25.45,Default,Yuipan,0,0,60,,No, no, no, no, no, no!
+Dialogue: 0,1:15:25.53,1:15:26.39,Default,Minami,0,0,60,,That's not true?
+Dialogue: 0,1:15:26.47,1:15:31.58,Default,Yuipan,0,0,60,,See, because it can be taken the wrong way, it got back to Ibuki-san herself, and
+Dialogue: 0,1:15:31.66,1:15:35.08,Default,Yuipan,0,0,60,,and she thinks, "Yuipan says that to all kinds of senpai."
+Dialogue: 0,1:15:35.16,1:15:37.16,Default,Minami,0,0,60,,What? You haven't?
+Dialogue: 0,1:15:37.26,1:15:38.32,Default,Yuipan,0,0,60,,No, I haven't, I haven't.
+Dialogue: 0,1:15:38.40,1:15:39.35,Default,Member,0,0,60,,You haven't, right?
+Dialogue: 0,1:15:39.36,1:15:39.81,Default,Minami,0,0,60,,Have you not?
+Dialogue: 0,1:15:39.89,1:15:40.88,Default,Member,0,0,60,,I haven't, right?
+Dialogue: 0,1:15:41.16,1:15:41.48,Default,Yuipan,0,0,60,,Huh?
+Dialogue: 0,1:15:42.26,1:15:43.50,Default,Mai,0,0,60,,That's pretty common, isn't it?
+Dialogue: 0,1:15:43.58,1:15:46.72,Default,Mai,0,0,60,,When Ikuno-chan first joined she told me she was my oshi, and then
+Dialogue: 0,1:15:46.80,1:15:50.15,Default,Mai,0,0,60,,before I knew it she'd spread out to all kinds of senpai.
+Dialogue: 0,1:15:50.66,1:15:52.98,Default,Mai,0,0,60,,Of course, everyone is popular, but
+Dialogue: 0,1:15:53.06,1:15:53.66,Default,Yuipan,0,0,60,,she's cute, after all.
+Dialogue: 0,1:15:53.74,1:15:56.21,Default,Mai,0,0,60,,But your first oshi doesn't change, right?
+Dialogue: 0,1:16:01.14,1:16:04.64,Default,Minami,0,0,60,,Okay, can I go? I also have a first-impression story about Ibuki.
+Dialogue: 0,1:16:04.72,1:16:08.62,Default,Minami,0,0,60,,When I first saw Ibuki I thought, so this is what an idol is —
+Dialogue: 0,1:16:08.70,1:16:13.22,Default,Minami,0,0,60,,if you say "idol," you think Ishibashi Ibuki. That's the kind of person she is.
+Dialogue: 0,1:16:13.30,1:16:14.60,Default,Yuipan,0,0,60,,I get it, I get it, I totally get it.
+Dialogue: 0,1:16:14.68,1:16:15.68,Default,Mai,0,0,60,,A natural, right?
+Dialogue: 0,1:16:16.38,1:16:17.80,Default,Yuipan,0,0,60,,I love her, so I totally get it.
+Dialogue: 0,1:16:17.88,1:16:22.40,Default,Minami,0,0,60,,Right? I used to think "idol" equals Ishibashi Ibuki, but
+Dialogue: 0,1:16:22.48,1:16:27.20,Default,Minami,0,0,60,,the more you spend time with her, you find these funny sides of her.
+Dialogue: 0,1:16:27.28,1:16:32.08,Default,Minami,0,0,60,,She's so Ibuki. Yesterday, at the October 31st Mokugekisha show,
+Dialogue: 0,1:16:32.16,1:16:35.18,Default,Minami,0,0,60,,I got to do Enjou Rosen with Ibuki, but
+Dialogue: 0,1:16:35.26,1:16:38.26,Default,Minami,0,0,60,,our timing for coming in on the chorus was off, so
+Dialogue: 0,1:16:38.34,1:16:41.54,Default,Minami,0,0,60,,when I was about to move, Ibuki, the "bad" one,
+Dialogue: 0,1:16:42.30,1:16:44.50,Default,Minami,0,0,60,,when I was about to go to standby,
+Dialogue: 0,1:16:44.58,1:16:46.34,Default,Minami,0,0,60,,she said, "Minami, wait a second," and
+Dialogue: 0,1:16:46.42,1:16:51.14,Default,Minami,0,0,60,,then she said, "I'm glad I got to do Enjou Rosen with Minami at the end."
+Dialogue: 0,1:16:51.22,1:16:55.52,Default,Minami,0,0,60,,She's so kind, but because of that I couldn't stop crying.
+Dialogue: 0,1:16:56.42,1:16:58.00,Default,Minami,0,0,60,,And that, I think, is really
+Dialogue: 0,1:16:58.08,1:16:59.80,Default,Minami,0,0,60,,the reason people love Ibuki —
+Dialogue: 0,1:16:59.88,1:17:03.16,Default,Minami,0,0,60,,that's her charm, I thought.
+Dialogue: 0,1:17:03.24,1:17:04.02,Default,Mai,0,0,60,,That's true.
+Dialogue: 0,1:17:04.42,1:17:05.04,Default,Ikuno,0,0,60,,Yes, it is.
+Dialogue: 0,1:17:05.12,1:17:06.26,Default,Ikuno,0,0,60,,Ibuki's...
+Dialogue: 0,1:17:07.72,1:17:08.48,Default,Minami,0,0,60,,carelessness?
+Dialogue: 0,1:17:08.80,1:17:10.30,Default,Ikuno,0,0,60,,No — that's not what I was about to say.
+Dialogue: 0,1:17:10.38,1:17:11.06,Default,Minami,0,0,60,,Sorry, sorry.
+Dialogue: 0,1:17:11.14,1:17:15.46,Default,Ikuno,0,0,60,,So that was an MC packed with all of Ibuki's good sides.
+Dialogue: 0,1:17:16.68,1:17:18.08,Default,Ikuno,0,0,60,,We'd like to move on, but
+Dialogue: 0,1:17:18.16,1:17:20.06,Default,Ikuno,0,0,60,,the second half is still going,
+Dialogue: 0,1:17:20.14,1:17:22.49,Default,Ikuno,0,0,60,,are you ready to get even more fired up?
+Dialogue: 0,1:17:24.01,1:17:27.33,Default,Ikuno,0,0,60,,Are you ready to tell Ibuki how much you love her?
+Dialogue: 0,1:17:28.92,1:17:29.51,Default,Ikuno,0,0,60,,Thank you!
+Dialogue: 0,1:17:29.68,1:17:31.52,Default,Ikuno,0,0,60,,The second half starts with this song.
+Dialogue: 0,1:17:31.60,1:17:32.25,Default,Ikuno,0,0,60,,Here we go!
+Dialogue: 0,1:29:19.68,1:29:20.66,Default,Hiiro,0,0,60,,Utsukushiki Mono,
+Dialogue: 0,1:29:20.80,1:29:24.56,Default,Hiiro,0,0,60,,Ai o Kure, and Matenrou no Kyori — you've just heard those three songs in a row, but
+Dialogue: 0,1:29:24.64,1:29:26.94,Default,Hiiro,0,0,60,,is everyone having a good time?
+Dialogue: 0,1:29:30.34,1:29:32.48,Default,Hiiro,0,0,60,,That was a huge call.
+Dialogue: 0,1:29:33.84,1:29:35.64,Default,Hiiro,0,0,60,,How has it been so far, Ibuki?
+Dialogue: 0,1:29:35.72,1:29:40.62,Default,Ibuki,0,0,60,,Um, I still... it hasn't sunk in yet.
+Dialogue: 0,1:29:41.28,1:29:44.04,Default,Ibuki,0,0,60,,Everyone's just all in yellow, like normal, and
+Dialogue: 0,1:29:46.00,1:29:50.06,Default,Ibuki,0,0,60,,it really hasn't sunk in, so everyone's all in yellow, and
+Dialogue: 0,1:29:50.14,1:29:52.28,Default,Ibuki,0,0,60,,the Ibuki calls are huge, and
+Dialogue: 0,1:29:52.68,1:29:55.39,Default,Ibuki,0,0,60,,I'm just like, wow, Ibuki's side is so strong,
+Dialogue: 0,1:29:56.20,1:29:58.62,Default,Ibuki,0,0,60,,that's about as far as the feeling goes, but
+Dialogue: 0,1:29:58.70,1:30:01.37,Default,Ibuki,0,0,60,,I've been so full of happiness the whole time.
+Dialogue: 0,1:30:01.45,1:30:05.18,Default,Ibuki,0,0,60,,I've been smiling so much my cheeks hurt.
+Dialogue: 0,1:30:07.02,1:30:08.20,Default,Aki,0,0,60,,It's overflowing.
+Dialogue: 0,1:30:08.28,1:30:08.98,Default,Hiiro,0,0,60,,It is.
+Dialogue: 0,1:30:10.89,1:30:12.97,Default,Hiiro,0,0,60,,Ryuto-chan, do you have something to share?
+Dialogue: 0,1:30:13.05,1:30:17.57,Default,Ryuto,0,0,60,,Yes. There's something that's really stayed with me.
+Dialogue: 0,1:30:17.97,1:30:22.21,Default,Ryuto,0,0,60,,It was right around when the 7th generation was unveiled.
+Dialogue: 0,1:30:22.81,1:30:25.21,Default,Ryuto,0,0,60,,When you join HKT, around the unveiling,
+Dialogue: 0,1:30:25.29,1:30:30.67,Default,Ryuto,0,0,60,,there's a form where you write your favorite foods and the senpai you look up to.
+Dialogue: 0,1:30:30.75,1:30:31.90,Default,Aki,0,0,60,,There's a questionnaire.
+Dialogue: 0,1:30:31.95,1:30:35.77,Default,Ryuto,0,0,60,,There's a questionnaire and everyone in the 7th generation wrote the senpai they look up to.
+Dialogue: 0,1:30:36.05,1:30:38.57,Default,Ryuto,0,0,60,,I of course wrote Ibuki-san, but
+Dialogue: 0,1:30:39.05,1:30:42.41,Default,Ryuto,0,0,60,,when I asked everyone, "who did you write? who did you write?"
+Dialogue: 0,1:30:42.49,1:30:45.85,Default,Ryuto,0,0,60,,it was like, "I wrote Ibuki-san," "I wrote Ibuki-san," "me too, Ibuki-san,"
+Dialogue: 0,1:30:45.93,1:30:49.61,Default,Ryuto,0,0,60,,about five people wrote Ibuki-san, and I thought, she's so popular,
+Dialogue: 0,1:30:49.69,1:30:52.15,Default,Ryuto,0,0,60,,and even with the 6th generation,
+Dialogue: 0,1:30:52.23,1:30:55.41,Default,Hiiro,0,0,60,,when the 6th generation filled in the senpai they look up to,
+Dialogue: 0,1:30:55.49,1:30:58.45,Default,Hiiro,0,0,60,,so many members wrote Ishibashi Ibuki-san.
+Dialogue: 0,1:30:59.27,1:31:02.57,Default,Ibuki,0,0,60,,For me, I was popular with the kouhai from the start —
+Dialogue: 0,1:31:05.75,1:31:08.35,Default,Aichi,0,0,60,,From the start? From the very start, huh!
+Dialogue: 0,1:31:08.85,1:31:10.15,Default,Ibuki,0,0,60,,I was popular from the beginning.
+Dialogue: 0,1:31:10.38,1:31:11.60,Default,Ibuki,0,0,60,,I think maybe
+Dialogue: 0,1:31:12.00,1:31:15.62,Default,Ibuki,0,0,60,,Shibui, as a 6th-gen, wrote me at first, too, but
+Dialogue: 0,1:31:18.00,1:31:22.62,Default,Ibuki,0,0,60,,she wrote me, and when I asked her recently, "why isn't it me anymore?"
+Dialogue: 0,1:31:23.06,1:31:24.38,Default,Ibuki,0,0,60,,"Why isn't it me anymore?"
+Dialogue: 0,1:31:24.46,1:31:25.66,Default,Shibui,0,0,60,,No, Ibuki-san is—
+Dialogue: 0,1:31:26.98,1:31:29.46,Default,Shibui,0,0,60,,Wait, wait, this might be misleading, it might be misleading, but
+Dialogue: 0,1:31:29.54,1:31:31.48,Default,Shibui,0,0,60,,Ibuki-san is a friend.
+Dialogue: 0,1:31:33.56,1:31:37.78,Default,Ibuki,0,0,60,,Before I knew it, I wasn't in the "senpai" box,
+Dialogue: 0,1:31:37.86,1:31:41.26,Default,Ibuki,0,0,60,,she'd become more like a friend to all of us, and
+Dialogue: 0,1:31:41.34,1:31:43.12,Default,Shibui,0,0,60,,She is a senpai, of course she's a senpai, right?
+Dialogue: 0,1:31:43.20,1:31:44.92,Default,Shibui,0,0,60,,I do respect her, you know.
+Dialogue: 0,1:31:44.95,1:31:46.02,Default,Hiiro,0,0,60,,I think so too, but
+Dialogue: 0,1:31:46.10,1:31:47.60,Default,Hiiro,0,0,60,,That's Ibuki-san's personality, isn't it?
+Dialogue: 0,1:31:47.68,1:31:50.34,Default,Hiiro,0,0,60,,She's friendly.
+Dialogue: 0,1:31:50.42,1:31:51.42,Default,Hiiro,0,0,60,,Very friendly.
+Dialogue: 0,1:31:51.50,1:31:52.68,Default,Aichi,0,0,60,,She feels close, and
+Dialogue: 0,1:31:53.15,1:31:54.05,Default,Ibuki,0,0,60,,I feel close?
+Dialogue: 0,1:31:54.38,1:31:55.40,Default,Aichi,0,0,60,,when you're talking with her,
+Dialogue: 0,1:31:55.48,1:31:57.68,Default,Aichi,0,0,60,,if you're not talking,
+Dialogue: 0,1:31:57.76,1:32:01.08,Default,Aichi,0,0,60,,it's like, that's Ishibashi Ibuki-san, and
+Dialogue: 0,1:32:01.16,1:32:02.90,Default,Aichi,0,0,60,,it's overwhelming, right?
+Dialogue: 0,1:32:03.58,1:32:04.64,Default,Aki,0,0,60,,With that look,
+Dialogue: 0,1:32:04.72,1:32:07.08,Default,Aki,0,0,60,,you'd think she'd be full-on Hakata dialect,
+Dialogue: 0,1:32:07.16,1:32:07.86,Default,Shibui,0,0,60,,full-on,
+Dialogue: 0,1:32:07.94,1:32:09.44,Default,Aichi,0,0,60,,and with the dialect mixed in,
+Dialogue: 0,1:32:09.52,1:32:12.04,Default,Aichi,0,0,60,,it's just really easy to talk to her, I think.
+Dialogue: 0,1:32:12.12,1:32:13.62,Default,Ibuki,0,0,60,,But Yuipan,
+Dialogue: 0,1:32:13.70,1:32:15.12,Default,Ibuki,0,0,60,,when we were talking about that,
+Dialogue: 0,1:32:15.20,1:32:17.90,Default,Ibuki,0,0,60,,at a birthday festival, everyone
+Dialogue: 0,1:32:17.98,1:32:20.40,Default,Ibuki,0,0,60,,takes photos for SNS, and
+Dialogue: 0,1:32:20.48,1:32:22.50,Default,Ibuki,0,0,60,,when we were taking photos together,
+Dialogue: 0,1:32:22.58,1:32:24.06,Default,Ibuki,0,0,60,,Yuipan was crying, going,
+Dialogue: 0,1:32:24.14,1:32:26.48,Default,Ibuki,0,0,60,,"I really, Ibuki-san,
+Dialogue: 0,1:32:26.56,1:32:27.74,Default,Ibuki,0,0,60,,I love her so much,"
+Dialogue: 0,1:32:28.82,1:32:30.35,Default,Ibuki,0,0,60,,she was crying for me, and
+Dialogue: 0,1:32:30.64,1:32:36.44,Default,Ibuki,0,0,60,,"I know I've turned into a bit of a DD who likes everyone, but
+Dialogue: 0,1:32:37.55,1:32:41.75,Default,Ibuki,0,0,60,,I really love Ibuki-san. I love her the most,"
+Dialogue: 0,1:32:41.80,1:32:43.90,Default,Ibuki,0,0,60,,she said, crying for me.
+Dialogue: 0,1:32:44.58,1:32:46.48,Default,Ibuki,0,0,60,,to be loved enough that she cries like that —
+Dialogue: 0,1:32:46.56,1:32:48.64,Default,Hiiro,0,0,60,,isn't that a little something to be happy about?
+Dialogue: 0,1:32:48.72,1:32:50.00,Default,Hiiro,0,0,60,,She looks so happy.
+Dialogue: 0,1:32:50.08,1:32:51.40,Default,Yuipan,0,0,60,,And Ibuki-san
+Dialogue: 0,1:32:51.48,1:32:52.34,Default,Yuipan,0,0,60,,is always saying Yuipan talks about all kinds of senpai, but
+Dialogue: 0,1:32:52.42,1:32:54.54,Default,Yuipan,0,0,60,,"I talk about all kinds of senpai, but
+Dialogue: 0,1:32:54.62,1:32:56.70,Default,Yuipan,0,0,60,,I really love Ibuki-san the most."
+Dialogue: 0,1:32:58.76,1:33:00.64,Default,Aki,0,0,60,,She got called inconsistent, and
+Dialogue: 0,1:33:00.72,1:33:01.38,Default,Aki,0,0,60,,on her own, and
+Dialogue: 0,1:33:01.46,1:33:02.26,Default,Ibuki,0,0,60,,that's why
+Dialogue: 0,1:33:02.34,1:33:04.38,Default,Ibuki,0,0,60,,she's just so cute I can't stand it,
+Dialogue: 0,1:33:04.46,1:33:05.18,Default,Ibuki,0,0,60,,Yuipan is.
+Dialogue: 0,1:33:05.26,1:33:07.58,Default,Ibuki,0,0,60,,I want to eat bread already.
+Dialogue: 0,1:33:10.78,1:33:11.54,Default,Aki,0,0,60,,But you know,
+Dialogue: 0,1:33:12.11,1:33:15.63,Default,Aki,0,0,60,,Ibu-chan, who's looked up to like that,
+Dialogue: 0,1:33:16.13,1:33:21.77,Default,Aki,0,0,60,,at first, the 4th generation was taking the audition together.
+Dialogue: 0,1:33:21.85,1:33:23.95,Default,Aki,0,0,60,,I've told this story many times, but
+Dialogue: 0,1:33:24.03,1:33:26.57,Default,Aki,0,0,60,,she came to see our concerts, and
+Dialogue: 0,1:33:26.65,1:33:28.91,Default,Aki,0,0,60,,when she joined after that, she said,
+Dialogue: 0,1:33:28.99,1:33:33.63,Default,Aki,0,0,60,,"I took the 5th-gen audition because I wanted to see Aki-chan again,"
+Dialogue: 0,1:33:33.71,1:33:37.97,Default,Aki,0,0,60,,which means I have a debt of gratitude to all of you
+Dialogue: 0,1:33:38.37,1:33:41.55,Default,Aki,0,0,60,,that I could never fully repay, and yet
+Dialogue: 0,1:33:41.63,1:33:44.05,Default,Aki,0,0,60,,she's never once named me as the senpai she looks up to.
+Dialogue: 0,1:33:44.13,1:33:45.95,Default,Sae,0,0,60,,I've never heard it.
+Dialogue: 0,1:33:47.11,1:33:49.25,Default,Aichi,0,0,60,,We're the same generation, but I've never heard it.
+Dialogue: 0,1:33:49.33,1:33:51.15,Default,Ibuki,0,0,60,,I did a little ranking, though.
+Dialogue: 0,1:33:51.23,1:33:52.79,Default,Ibuki,0,0,60,,Just let me tell this one thing.
+Dialogue: 0,1:33:52.87,1:33:54.85,Default,Ibuki,0,0,60,,So I said, I was in the 4th-gen [audition],
+Dialogue: 0,1:33:54.93,1:33:56.69,Default,Ibuki,0,0,60,,I was ten years old, and
+Dialogue: 0,1:33:56.77,1:33:58.59,Default,Ibuki,0,0,60,,at the final screening,
+Dialogue: 0,1:33:58.95,1:34:00.69,Default,Ibuki,0,0,60,,Aki-chan hadn't even passed yet,
+Dialogue: 0,1:34:00.77,1:34:02.87,Default,Ibuki,0,0,60,,and even so, to this kid, me,
+Dialogue: 0,1:34:02.95,1:34:04.60,Default,Ibuki,0,0,60,,she taught me the dance, and
+Dialogue: 0,1:34:05.67,1:34:07.49,Default,Ibuki,0,0,60,,even in lessons,
+Dialogue: 0,1:34:07.57,1:34:08.87,Default,Ibuki,0,0,60,,while Aki-chan was studying,
+Dialogue: 0,1:34:08.95,1:34:11.54,Default,Ibuki,0,0,60,,even when I was bouncing around next to her,
+Dialogue: 0,1:34:11.73,1:34:14.93,Default,Ibuki,0,0,60,,she paid attention to me and took such good care of me.
+Dialogue: 0,1:34:15.01,1:34:17.33,Default,Ibuki,0,0,60,,So I wanted to see Aki-chan again,
+Dialogue: 0,1:34:17.41,1:34:20.70,Default,Ibuki,0,0,60,,I wanted to work with Aki-chan, and that's why I joined.
+Dialogue: 0,1:34:21.75,1:34:22.69,Default,Member,0,0,60,,You did join.
+Dialogue: 0,1:34:23.69,1:34:25.69,Default,Aki,0,0,60,,And at the unveiling, usually
+Dialogue: 0,1:34:26.99,1:34:28.01,Default,Aki,0,0,60,,you name the senpai you look up to, right?
+Dialogue: 0,1:34:28.09,1:34:29.07,Default,Sae,0,0,60,,You could have just said it.
+Dialogue: 0,1:34:29.15,1:34:29.93,Default,Aki,0,0,60,,Who did you say?
+Dialogue: 0,1:34:30.01,1:34:30.75,Default,Aichi,0,0,60,,Who did you say?
+Dialogue: 0,1:34:30.83,1:34:32.03,Default,Ibuki,0,0,60,,Nacchan and Nako-san.
+Dialogue: 0,1:34:33.91,1:34:35.09,Default,Aki,0,0,60,,Why? Was that still not enough?
+Dialogue: 0,1:34:36.27,1:34:37.05,Default,Hiiro,0,0,60,,Well then...
+Dialogue: 0,1:34:37.13,1:34:40.71,Default,Aki,0,0,60,,I wasn't someone whose name she could put out there yet, right?
+Dialogue: 0,1:34:40.79,1:34:41.57,Default,Ibuki,0,0,60,,No, no, no, that's not it, but
+Dialogue: 0,1:34:41.65,1:34:43.23,Default,Aki,0,0,60,,I'm getting hurt, maybe I should go home.
+Dialogue: 0,1:34:43.31,1:34:46.55,Default,Ibuki,0,0,60,,Absolutely, absolutely.
+Dialogue: 0,1:34:46.63,1:34:48.19,Default,Hiiro,0,0,60,,The people who wrote a senpai they look up to on the form
+Dialogue: 0,1:34:48.27,1:34:49.57,Default,Hiiro,0,0,60,,and never changed that name
+Dialogue: 0,1:34:49.65,1:34:51.29,Default,Hiiro,0,0,60,,are probably the minority, I think, and
+Dialogue: 0,1:34:51.37,1:34:52.11,Default,Hiiro,0,0,60,,that was our MC.
+Dialogue: 0,1:34:52.19,1:34:54.25,Default,Hiiro,0,0,60,,Alright, second-half group, please.
+Dialogue: 0,1:35:01.74,1:35:04.62,Default,Yuina,0,0,60,,The second-half group will talk with this lineup.
+Dialogue: 0,1:35:04.78,1:35:05.19,Default,All,0,0,60,,Please.
+Dialogue: 0,1:35:06.12,1:35:07.14,Default,Yuina,0,0,60,,Alright, Meimei.
+Dialogue: 0,1:35:07.22,1:35:10.26,Default,Mei,0,0,60,,Mine is about Ibuki-san's
+Dialogue: 0,1:35:10.34,1:35:11.92,Default,Mei,0,0,60,,recent post
+Dialogue: 0,1:35:12.00,1:35:13.48,Default,Mei,0,0,60,,that went up on X.
+Dialogue: 0,1:35:13.56,1:35:16.52,Default,Mei,0,0,60,,I really love Ibuki-san's performances, and
+Dialogue: 0,1:35:16.60,1:35:19.26,Default,Mei,0,0,60,,I love her singing, her dancing, and her expressions, but
+Dialogue: 0,1:35:19.34,1:35:19.98,Default,Mei,0,0,60,,the other day —
+Dialogue: 0,1:35:20.06,1:35:21.20,Default,Mei,0,0,60,,I already said that.
+Dialogue: 0,1:35:21.28,1:35:23.86,Default,Mei,0,0,60,,Ibuki-san's
+Dialogue: 0,1:35:23.94,1:35:25.28,Default,Mei,0,0,60,,video from when she was little,
+Dialogue: 0,1:35:25.36,1:35:27.72,Default,Mei,0,0,60,,practicing the "Make Some Noise"
+Dialogue: 0,1:35:27.80,1:35:30.50,Default,Mei,0,0,60,,dance at home,
+Dialogue: 0,1:35:30.58,1:35:31.98,Default,Mei,0,0,60,,went up, and
+Dialogue: 0,1:35:32.36,1:35:33.62,Default,Mei,0,0,60,,I watched it, and
+Dialogue: 0,1:35:34.26,1:35:34.80,Default,Mei,0,0,60,,it was
+Dialogue: 0,1:35:35.46,1:35:38.54,Default,Mei,0,0,60,,incredibly cute, of course, but
+Dialogue: 0,1:35:38.62,1:35:40.10,Default,Mei,0,0,60,,she was working so hard,
+Dialogue: 0,1:35:40.18,1:35:43.60,Default,Mei,0,0,60,,and that really shocked me.
+Dialogue: 0,1:35:45.54,1:35:48.12,Default,Mei,0,0,60,,I love Ibuki-san's performances now, so
+Dialogue: 0,1:35:48.46,1:35:52.08,Default,Mei,0,0,60,,seeing that Ibuki-san, too, kept practicing
+Dialogue: 0,1:35:52.16,1:35:53.46,Default,Mei,0,0,60,,the parts she kept getting wrong,
+Dialogue: 0,1:35:53.54,1:35:57.76,Default,Mei,0,0,60,,over and over, with her older sister practicing with her,
+Dialogue: 0,1:35:58.22,1:35:59.76,Default,Mei,0,0,60,,I was really shocked, and
+Dialogue: 0,1:36:00.24,1:36:02.72,Default,Mei,0,0,60,,so I want to be like Ibuki-san, too,
+Dialogue: 0,1:36:03.74,1:36:06.92,Default,Mei,0,0,60,,and go over the things I'm not good at, one by one,
+Dialogue: 0,1:36:07.00,1:36:09.59,Default,Mei,0,0,60,,and have my older brother teach me, too, and
+Dialogue: 0,1:36:10.60,1:36:11.66,Default,Mei,0,0,60,,work hard.
+Dialogue: 0,1:36:11.74,1:36:12.90,Default,Reia,0,0,60,,Cute.
+Dialogue: 0,1:36:13.52,1:36:14.44,Default,Reia,0,0,60,,That's right, I
+Dialogue: 0,1:36:14.52,1:36:17.02,Default,Reia,0,0,60,,Ibuki-san's video —
+Dialogue: 0,1:36:17.64,1:36:19.70,Default,Reia,0,0,60,,she's such a good dancer now, right?
+Dialogue: 0,1:36:19.78,1:36:21.84,Default,Reia,0,0,60,,It's hard to believe
+Dialogue: 0,1:36:21.92,1:36:23.16,Default,Reia,0,0,60,,that era existed, but
+Dialogue: 0,1:36:23.44,1:36:25.08,Default,Reia,0,0,60,,Ibuki-san herself
+Dialogue: 0,1:36:25.16,1:36:27.52,Default,Reia,0,0,60,,has of course worked incredibly hard, and
+Dialogue: 0,1:36:27.60,1:36:30.12,Default,Reia,0,0,60,,that's why the Ibuki we have now exists, so
+Dialogue: 0,1:36:30.20,1:36:32.38,Default,Reia,0,0,60,,I think maybe she wants to show
+Dialogue: 0,1:36:32.46,1:36:34.70,Default,Reia,0,0,60,,a little of the Ibuki who couldn't do it back then.
+Dialogue: 0,1:36:34.78,1:36:35.78,Default,Reia,0,0,60,,That video —
+Dialogue: 0,1:36:35.86,1:36:38.70,Default,Reia,0,0,60,,haven't you all seen it a few times?
+Dialogue: 0,1:36:38.78,1:36:39.76,Default,Yuuna,0,0,60,,That's true, yeah.
+Dialogue: 0,1:36:39.84,1:36:43.02,Default,Reia,0,0,60,,I've actually seen it too, but
+Dialogue: 0,1:36:43.76,1:36:47.88,Default,Reia,0,0,60,,when she said "watch this," she showed me the video about three times.
+Dialogue: 0,1:36:48.94,1:36:50.44,Default,Reia,0,0,60,,I thought, she really wants to show it.
+Dialogue: 0,1:36:50.52,1:36:51.82,Default,Reia,0,0,60,,Each time with a first-time reaction,
+Dialogue: 0,1:36:51.90,1:36:52.90,Default,Reia,0,0,60,,"wow, this much?"
+Dialogue: 0,1:36:53.98,1:36:54.84,Default,Yuuna,0,0,60,,Wonderful.
+Dialogue: 0,1:36:54.92,1:36:56.70,Default,Yuuna,0,0,60,,A wonderful kouhai.
+Dialogue: 0,1:36:56.78,1:36:58.20,Default,Yuuna,0,0,60,,A wonderful kouhai.
+Dialogue: 0,1:36:58.28,1:36:58.90,Default,Reia,0,0,60,,That's right.
+Dialogue: 0,1:36:58.98,1:37:00.34,Default,Reia,0,0,60,,If you all react like it's the first time, too, and
+Dialogue: 0,1:37:00.42,1:37:03.54,Default,Reia,0,0,60,,say "Ibuki, that's amazing," I think she'll be happy.
+Dialogue: 0,1:37:03.86,1:37:05.46,Default,Yuuna,0,0,60,,I thought that girl is pretty funny,
+Dialogue: 0,1:37:05.54,1:37:07.46,Default,Yuuna,0,0,60,,because she shows it with the same energy every time.
+Dialogue: 0,1:37:07.54,1:37:08.72,Default,Reia,0,0,60,,That's right.
+Dialogue: 0,1:37:08.80,1:37:10.02,Default,Reia,0,0,60,,There is that, isn't there.
+Dialogue: 0,1:37:10.10,1:37:11.63,Default,Reia,0,0,60,,That's the kind of thing —
+Dialogue: 0,1:37:12.00,1:37:16.74,Default,Yuuna,0,0,60,,But you know, even before Ibuki-san's graduation — today's the graduation, right —
+Dialogue: 0,1:37:16.82,1:37:21.82,Default,Yuuna,0,0,60,,her catchphrase has been that she has nothing to be scared of, and
+Dialogue: 0,1:37:21.94,1:37:25.62,Default,Yuuna,0,0,60,,when I told her earlier I had something I was a little anxious about,
+Dialogue: 0,1:37:25.70,1:37:27.42,Default,Yuuna,0,0,60,,she said, "Yuuna can do it" — oh, sorry,
+Dialogue: 0,1:37:27.50,1:37:29.70,Default,Yuuna,0,0,60,,I thought she had nothing to be scared of.
+Dialogue: 0,1:37:29.78,1:37:32.06,Default,Kokoha,0,0,60,,She's suddenly dropping honorifics with her senpai.
+Dialogue: 0,1:37:32.14,1:37:34.38,Default,Yuuna,0,0,60,,Not "Yuuna-chan," just "Yuuna." Sorry, sorry, sorry.
+Dialogue: 0,1:37:34.46,1:37:37.71,Default,Yuuna,0,0,60,,She's a difficult one.
+Dialogue: 0,1:37:37.79,1:37:38.87,Default,Reia,0,0,60,,Is that so?
+Dialogue: 0,1:37:39.07,1:37:41.60,Default,Yuuna,0,0,60,,Yeah, because I've lost the scary mode now.
+Dialogue: 0,1:37:41.95,1:37:43.67,Default,Yuuna,0,0,60,,I think it's cute, though.
+Dialogue: 0,1:37:44.37,1:37:46.13,Default,Yuuna,0,0,60,,Fujikoko, don't you have something?
+Dialogue: 0,1:37:46.21,1:37:49.63,Default,Mai,0,0,60,,Don't you already have nothing to be scared of, if it's a graduation meeting?
+Dialogue: 0,1:37:49.71,1:37:51.25,Default,Kokoha,0,0,60,,Please don't say that.
+Dialogue: 0,1:37:51.82,1:37:52.17,Default,Yuuna,0,0,60,,It is, that's true.
+Dialogue: 0,1:37:52.25,1:37:53.17,Default,Mai,0,0,60,,It's not even like it's before my graduation.
+Dialogue: 0,1:37:53.25,1:37:54.47,Default,Kokoha,0,0,60,,No, no, I also, technically,
+Dialogue: 0,1:37:54.55,1:37:56.55,Default,Kokoha,0,0,60,,how should I put it,
+Dialogue: 0,1:37:56.63,1:37:57.21,Default,Yuuna,0,0,60,,"Technically," "technically," huh?
+Dialogue: 0,1:37:57.29,1:38:00.69,Default,Kokoha,0,0,60,,I live with that kouhai spirit in my heart.
+Dialogue: 0,1:38:00.77,1:38:01.71,Default,Yuuna,0,0,60,,Of course.
+Dialogue: 0,1:38:02.45,1:38:03.27,Default,Reia,0,0,60,,Kouhai spirit?
+Dialogue: 0,1:38:03.35,1:38:07.89,Default,Kokoha,0,0,60,,But a time I thought Ibuki-san was kind
+Dialogue: 0,1:38:08.37,1:38:10.39,Default,Kokoha,0,0,60,,was when I was a trainee,
+Dialogue: 0,1:38:11.57,1:38:15.98,Default,Kokoha,0,0,60,,she went out of her way to come tell me, "you've gotten better at dancing."
+Dialogue: 0,1:38:17.01,1:38:19.01,Default,Kokoha,0,0,60,,And I was so happy, and
+Dialogue: 0,1:38:19.79,1:38:22.19,Default,Kokoha,0,0,60,,I also watched that video on X, and
+Dialogue: 0,1:38:22.27,1:38:26.04,Default,Kokoha,0,0,60,,it can be a hope for the kouhai, right, if you watch that video.
+Dialogue: 0,1:38:26.97,1:38:29.01,Default,Kokoha,0,0,60,,I thought, she's nothing but potential, and
+Dialogue: 0,1:38:29.09,1:38:33.53,Default,Kokoha,0,0,60,,Ibuki-san has praised me a lot, things like that, so
+Dialogue: 0,1:38:33.61,1:38:37.53,Default,Kokoha,0,0,60,,I thought she's kind, and I want to become a senpai like that.
+Dialogue: 0,1:38:38.31,1:38:40.25,Default,Yuuna,0,0,60,,Sorry, did you prepare a script?
+Dialogue: 0,1:38:40.51,1:38:40.99,Default,Kokoha,0,0,60,,No I didn't.
+Dialogue: 0,1:38:41.07,1:38:42.49,Default,Reia,0,0,60,,There's a bit of a reading-aloud feel.
+Dialogue: 0,1:38:42.57,1:38:44.80,Default,Yuuna,0,0,60,,"I want to become a senpai like that."
+Dialogue: 0,1:38:45.09,1:38:47.85,Default,Kokoha,0,0,60,,That was from the heart, from the heart, I thought that.
+Dialogue: 0,1:38:47.93,1:38:50.73,Default,Ikuno,0,0,60,,I found something incredibly cute about Ibuki-san
+Dialogue: 0,1:38:50.81,1:38:52.89,Default,Ikuno,0,0,60,,at the Nagoya concert.
+Dialogue: 0,1:38:53.37,1:38:56.39,Default,Ikuno,0,0,60,,I saw Ibuki-san going to get food when the catering came, and
+Dialogue: 0,1:38:56.47,1:38:58.47,Default,Ikuno,0,0,60,,I thought, oh, she's going to eat.
+Dialogue: 0,1:38:58.61,1:38:59.61,Default,Ikuno,0,0,60,,She does eat, but
+Dialogue: 0,1:39:01.35,1:39:03.11,Default,Ikuno,0,0,60,,she sits down to eat, and
+Dialogue: 0,1:39:03.19,1:39:05.87,Default,Ikuno,0,0,60,,when she took a bite, her eyes went completely round, and
+Dialogue: 0,1:39:05.95,1:39:08.97,Default,Ikuno,0,0,60,,she made this huge "it's delicious" face, and
+Dialogue: 0,1:39:09.05,1:39:10.25,Default,Ikuno,0,0,60,,I thought it was so cute, and
+Dialogue: 0,1:39:10.33,1:39:12.29,Default,Ikuno,0,0,60,,we won't get to see that anymore, either. It's lonely.
+Dialogue: 0,1:39:12.30,1:39:14.86,Default,Reia,0,0,60,,It is. She ate her food looking like it was so good.
+Dialogue: 0,1:39:14.94,1:39:16.65,Default,Kokoha,0,0,60,,She eats like it's delicious.
+Dialogue: 0,1:39:16.88,1:39:17.53,Default,Yuuna,0,0,60,,That's all?
+Dialogue: 0,1:39:20.35,1:39:21.11,Default,Yuuna,0,0,60,,That's all!?
+Dialogue: 0,1:39:21.51,1:39:23.31,Default,Yuina,0,0,60,,So, everyone, please come out.
+Dialogue: 0,1:39:33.22,1:39:34.34,Default,Yuina,0,0,60,,Now, please listen.
+Dialogue: 0,1:39:34.86,1:39:35.70,Default,Yuina,0,0,60,,Inochi no Imi.
+Dialogue: 0,1:47:22.80,1:47:27.70,Default,Crowd,0,0,60,,Today is the graduation show of Ishibashi Ibuki-san, whom we all love.
+Dialogue: 0,1:47:31.80,1:47:37.00,Default,Crowd,0,0,60,,It's been about eight years since Ishibashi Ibuki-san joined HKT48.
+Dialogue: 0,1:47:41.90,1:47:46.90,Default,Crowd,0,0,60,,Ishibashi Ibuki-san brought us so many smiles and so much happiness.
+Dialogue: 0,1:47:51.22,1:47:53.08,Default,Crowd,0,0,60,,Your determined figure gave us courage.
+Dialogue: 0,1:47:53.16,1:47:56.10,Default,Crowd,0,0,60,,Even our ordinary days were thanks to Ibuki.
+Dialogue: 0,1:48:13.56,1:48:14.82,Default,Member,0,0,60,,Thank you so much.
+Dialogue: 0,1:48:16.32,1:48:19.50,Default,Member,0,0,60,,The fun memories, and the times that stay in our hearts,
+Dialogue: 0,1:48:23.86,1:48:25.88,Default,Member,0,0,60,,are irreplaceable to us.
+Dialogue: 0,1:49:08.98,1:49:11.90,Default,Member,0,0,60,,Thank you so, so much for all the happiness.
+Dialogue: 0,1:49:14.22,1:49:18.18,Default,Member,0,0,60,,And finally, our gratitude, and all our love—
+Dialogue: 0,2:02:40.03,2:02:42.91,Default,Aki,0,0,60,,That was a huge Ibuki call — thank you, everyone!
+Dialogue: 0,2:02:50.96,2:02:54.42,Default,Aki,0,0,60,,You've just heard two songs including Zutto Zutto, and
+Dialogue: 0,2:02:54.50,2:02:57.40,Default,Aki,0,0,60,,here we'd like to hear your thoughts on the show, so
+Dialogue: 0,2:02:57.48,2:02:59.36,Default,Aki,0,0,60,,first, Hiiro-chan.
+Dialogue: 0,2:03:03.98,2:03:06.96,Default,Hiiro,0,0,60,,Today is Ibuki's graduation performance, and
+Dialogue: 0,2:03:07.60,2:03:12.48,Default,Hiiro,0,0,60,,it really hit me during rehearsal, and
+Dialogue: 0,2:03:12.88,2:03:16.88,Default,Hiiro,0,0,60,,I was wondering what kind of feelings Ibuki was having today, so
+Dialogue: 0,2:03:16.96,2:03:21.78,Default,Hiiro,0,0,60,,during the show I asked her, "how are you feeling today?"
+Dialogue: 0,2:03:21.86,2:03:24.92,Default,Hiiro,0,0,60,,and she suddenly said, "Hiiro, close your eyes," and
+Dialogue: 0,2:03:25.42,2:03:26.64,Default,Hiiro,0,0,60,,I thought, what? and then
+Dialogue: 0,2:03:26.72,2:03:30.07,Default,Hiiro,0,0,60,,apparently her lashes had come out really well today, and
+Dialogue: 0,2:03:30.40,2:03:34.72,Default,Hiiro,0,0,60,,then she stuck those lashes into my nostril and
+Dialogue: 1,2:03:34.90,2:03:36.10,Default,Aki,0,0,105,,Oh no!
+Dialogue: 0,2:03:36.76,2:03:37.40,Default,Ibuki,0,0,60,,What?
+Dialogue: 0,2:03:37.94,2:03:39.18,Default,Aki,0,0,60,,Hiiro, ask her.
+Dialogue: 0,2:03:39.26,2:03:40.28,Default,Aki,0,0,60,,Ibuki's feelings —
+Dialogue: 0,2:03:40.36,2:03:42.22,Default,Hiiro,0,0,60,,how are you feeling today?
+Dialogue: 0,2:03:42.58,2:03:43.87,Default,Ibuki,0,0,60,,Close your eyes first.
+Dialogue: 0,2:03:44.34,2:03:45.58,Default,Ibuki,0,0,60,,And close your mouth.
+Dialogue: 0,2:03:49.36,2:03:51.40,Default,Aki,0,0,60,,What footage is this?
+Dialogue: 0,2:03:51.90,2:03:53.76,Default,Aichi,0,0,60,,You won't be able to cry after this.
+Dialogue: 0,2:03:55.26,2:03:57.06,Default,Ibuki,0,0,60,,Her lashes really are amazing.
+Dialogue: 0,2:03:57.14,2:03:58.70,Default,Hiiro,0,0,60,,They're very pretty.
+Dialogue: 0,2:03:58.78,2:04:00.12,Default,Hiiro,0,0,60,,Anyway, putting that aside,
+Dialogue: 0,2:04:00.20,2:04:04.46,Default,Hiiro,0,0,60,,she always livens up the room so much, but
+Dialogue: 0,2:04:04.54,2:04:08.86,Default,Hiiro,0,0,60,,today she's being even more playful than usual.
+Dialogue: 0,2:04:08.94,2:04:10.26,Default,Aki,0,0,60,,She is being goofy.
+Dialogue: 0,2:04:10.34,2:04:13.74,Default,Hiiro,0,0,60,,When I see that, I can tell she's nervous,
+Dialogue: 0,2:04:13.82,2:04:14.92,Default,Hiiro,0,0,60,,it comes through, and
+Dialogue: 0,2:04:15.00,2:04:17.16,Default,Hiiro,0,0,60,,that's so like Ibuki, too, I thought, and
+Dialogue: 0,2:04:17.24,2:04:19.82,Default,Hiiro,0,0,60,,it actually made me a little sad, but
+Dialogue: 0,2:04:20.80,2:04:23.92,Default,Hiiro,0,0,60,,in Mokugekisha, just for a little while,
+Dialogue: 0,2:04:24.44,2:04:27.92,Default,Hiiro,0,0,60,,getting to stand next to her made me so happy, and
+Dialogue: 0,2:04:28.00,2:04:29.92,Default,Hiiro,0,0,60,,today too, getting to see that sparkling figure
+Dialogue: 0,2:04:30.00,2:04:34.86,Default,Hiiro,0,0,60,,up close made me so happy. Thank you for today.
+Dialogue: 0,2:04:37.74,2:04:41.92,Default,Aki,0,0,60,,And Ibu-chan — from when this
+Dialogue: 0,2:04:42.00,2:04:43.92,Default,Aki,0,0,60,,Mokugekisha stage first started,
+Dialogue: 1,2:04:44.10,2:04:44.50,Default,Ibuki,0,0,105,,Yes.
+Dialogue: 0,2:04:44.60,2:04:47.92,Default,Aki,0,0,60,,we're down to one last song. How do you feel?
+Dialogue: 0,2:04:48.00,2:04:51.80,Default,Ibuki,0,0,60,,Yes — in Mokugekisha, at first,
+Dialogue: 0,2:04:51.88,2:04:55.17,Default,Ibuki,0,0,60,,I was in a different position than this center position,
+Dialogue: 0,2:04:55.42,2:04:57.66,Default,Ibuki,0,0,60,,that's where I started, but
+Dialogue: 0,2:04:57.74,2:04:59.82,Default,Ibuki,0,0,60,,after Hirona-chan graduated,
+Dialogue: 0,2:04:59.90,2:05:03.72,Default,Ibuki,0,0,60,,when I was given this position,
+Dialogue: 0,2:05:04.38,2:05:07.70,Default,Ibuki,0,0,60,,um, during the "Baketsu" period,
+Dialogue: 0,2:05:07.78,2:05:13.34,Default,Ibuki,0,0,60,,it was like the day after we shot the music video
+Dialogue: 0,2:05:13.79,2:05:16.72,Default,Ibuki,0,0,60,,that I was already in this position on opening day, so
+Dialogue: 0,2:05:16.80,2:05:18.88,Default,Ibuki,0,0,60,,there was a lot of pressure, and
+Dialogue: 0,2:05:19.50,2:05:22.58,Default,Ibuki,0,0,60,,I hadn't had much time to learn it, and
+Dialogue: 0,2:05:23.92,2:05:26.02,Default,Ibuki,0,0,60,,I really thought I couldn't do it.
+Dialogue: 0,2:05:26.10,2:05:29.02,Default,Ibuki,0,0,60,,Right before the show I was crying, saying I didn't want to,
+Dialogue: 0,2:05:29.10,2:05:32.18,Default,Ibuki,0,0,60,,I can't do this position — that's how I was,
+Dialogue: 0,2:05:32.26,2:05:34.62,Default,Ibuki,0,0,60,,I was so full of anxiety, but
+Dialogue: 0,2:05:35.12,2:05:38.32,Default,Ibuki,0,0,60,,even so, all of you helped me grow, so
+Dialogue: 0,2:05:38.40,2:05:42.52,Default,Ibuki,0,0,60,,I feel like I can stand in this position with my head high now.
+Dialogue: 0,2:05:42.60,2:05:45.78,Default,Ibuki,0,0,60,,Thank you so much for today's Mokugekisha performance.
+Dialogue: 0,2:05:50.85,2:05:53.53,Default,Aki,0,0,60,,Really, Ibu-chan in this show
+Dialogue: 0,2:05:53.61,2:05:55.51,Default,Aki,0,0,60,,has shown us so many faces, and
+Dialogue: 0,2:05:55.59,2:05:59.49,Default,Aki,0,0,60,,in all those forms, by example, she
+Dialogue: 0,2:05:59.57,2:06:02.11,Default,Aki,0,0,60,,gave this show its color, I think, so
+Dialogue: 0,2:06:02.19,2:06:06.03,Default,Aki,0,0,60,,getting to stand with everyone and
+Dialogue: 0,2:06:06.11,2:06:10.07,Default,Aki,0,0,60,,sing this last song
+Dialogue: 0,2:06:10.15,2:06:11.91,Default,Aki,0,0,60,,alongside Ibuki means so much, I think, so
+Dialogue: 0,2:06:11.99,2:06:15.89,Default,Aki,0,0,60,,everyone, please raise your voices for the next song.
+Dialogue: 0,2:06:23.25,2:06:23.84,Default,Aki,0,0,60,,Thank you!
+Dialogue: 0,2:06:24.63,2:06:26.81,Default,Aki,0,0,60,,Now, please listen to our final song.
+Dialogue: 0,2:06:27.19,2:06:27.99,Default,Aki,0,0,60,,Pioneer.
+Dialogue: 0,2:06:34.32,2:06:35.32,Default,Aki,0,0,60,,Team H, let's go!
+Dialogue: 0,2:10:21.50,2:10:22.30,Default,Aki,0,0,60,,Alright, so
+Dialogue: 0,2:10:22.38,2:10:26.70,Default,Aki,0,0,60,,that brings our Mokugekisha performance to a close, and
+Dialogue: 0,2:10:26.82,2:10:32.72,Default,Aki,0,0,60,,from here, Ibu-chan's graduation block is finally about to begin, but
+Dialogue: 0,2:10:32.80,2:10:33.98,Default,Aki,0,0,60,,how are you feeling?
+Dialogue: 0,2:10:35.42,2:10:36.90,Default,Ibuki,0,0,60,,You know...
+Dialogue: 0,2:10:36.90,2:10:38.38,Default,Aki,0,0,60,,You're never going to wear this again.
+Dialogue: 0,2:10:38.52,2:10:39.66,Default,Ibuki,0,0,60,,Eh!
+Dialogue: 0,2:10:40.55,2:10:42.25,Default,Aki,0,0,60,,She froze.
+Dialogue: 0,2:10:42.34,2:10:42.74,Default,Ibuki,0,0,60,,This —
+Dialogue: 0,2:10:42.86,2:10:45.98,Default,Ibuki,0,0,60,,to whoever wears it next, there's just one thing I want to say sorry about.
+Dialogue: 0,2:10:46.56,2:10:48.98,Default,Ibuki,0,0,60,,Every time I cried, I was doing this to it.
+Dialogue: 0,2:10:49.92,2:10:53.16,Default,Ibuki,0,0,60,,So this is probably covered in Ibuki's tears and sweat.
+Dialogue: 0,2:10:57.38,2:11:02.50,Default,Ibuki,0,0,60,,But if through my sweat and tears I can pass something on to the kouhai,
+Dialogue: 0,2:11:02.58,2:11:03.26,Default,Yuuna,0,0,60,,Okay, okay, that's enough.
+Dialogue: 0,2:11:05.04,2:11:08.02,Default,Ibuki,0,0,60,,if through this costume I can pass that sweat and those tears
+Dialogue: 0,2:11:08.10,2:11:11.92,Default,Ibuki,0,0,60,,on to the kouhai, that would make me happy.
+Dialogue: 0,2:11:13.06,2:11:15.50,Default,Aki,0,0,60,,And from here it's the graduation block, so
+Dialogue: 0,2:11:15.58,2:11:18.44,Default,Aki,0,0,60,,Ibuki, please go get ready,
+Dialogue: 0,2:11:18.52,2:11:22.99,Default,Aki,0,0,60,,and from here we'll talk about the things we can't say when Ibuki is around.
+Dialogue: 0,2:11:23.44,2:11:24.36,Default,Member,0,0,60,,Nice, nice.
+Dialogue: 0,2:11:24.44,2:11:25.44,Default,Member,0,0,60,,Maybe I'll stay here?
+Dialogue: 0,2:11:26.34,2:11:27.02,Default,Ibuki,0,0,60,,Alright, I'll go get ready.
+Dialogue: 0,2:11:27.10,2:11:27.66,Default,Ibuki,0,0,60,,I'm off!
+Dialogue: 0,2:11:27.74,2:11:28.54,Default,Member,0,0,60,,See you in a bit.
+Dialogue: 0,2:11:30.14,2:11:33.74,Default,Aki,0,0,60,,So, we'd like to talk, but
+Dialogue: 0,2:11:34.98,2:11:37.10,Default,Aki,0,0,60,,of course it's lonely, it's lonely, but
+Dialogue: 0,2:11:37.18,2:11:39.44,Default,Aki,0,0,60,,Ibuki is in that kind of mood, so
+Dialogue: 0,2:11:39.52,2:11:41.12,Default,Aki,0,0,60,,we end up getting a bit giggly.
+Dialogue: 0,2:11:41.20,2:11:43.68,Default,Reia,0,0,60,,It still doesn't feel real at all.
+Dialogue: 0,2:11:43.76,2:11:46.20,Default,Aichi,0,0,60,,She's been so bright the whole time, and
+Dialogue: 0,2:11:46.28,2:11:49.18,Default,Aichi,0,0,60,,the fans, too, really take after Ibuki —
+Dialogue: 0,2:11:49.26,2:11:51.86,Default,Aichi,0,0,60,,a lot of them are bright, and
+Dialogue: 0,2:11:51.94,2:11:54.70,Default,Aichi,0,0,60,,the calls today were amazing too, and
+Dialogue: 0,2:11:54.78,2:11:59.54,Default,Aichi,0,0,60,,Ibuki, both backstage and on stage I think,
+Dialogue: 0,2:11:59.62,2:12:01.12,Default,Aichi,0,0,60,,her voice is loud, right?
+Dialogue: 0,2:12:01.20,2:12:04.70,Default,Aichi,0,0,60,,It really carries, so
+Dialogue: 0,2:12:05.00,2:12:10.82,Default,Aichi,0,0,60,,I think we'll really feel how lonely it is without her
+Dialogue: 0,2:12:10.90,2:12:17.28,Default,Aichi,0,0,60,,at the high-fives or the online talk events, even more, but
+Dialogue: 0,2:12:18.44,2:12:21.26,Default,Aki,0,0,60,,Ibuki's voice is so loud it's almost disruptive.
+Dialogue: 0,2:12:21.44,2:12:27.06,Default,Aichi,0,0,60,,On the next lane over, Ibuki's voice comes booming in, and
+Dialogue: 0,2:12:27.72,2:12:32.58,Default,Aichi,0,0,60,,even when you're talking with a fan, you can't help noticing it.
+Dialogue: 0,2:12:33.20,2:12:37.04,Default,Aichi,0,0,60,,You find yourself paying attention to Ibuki's lane, and
+Dialogue: 0,2:12:37.44,2:12:40.20,Default,Aichi,0,0,60,,that's so Ibuki, too, somehow.
+Dialogue: 0,2:12:40.96,2:12:42.96,Default,Hiiro,0,0,60,,At the high-fives,
+Dialogue: 0,2:12:43.04,2:12:46.14,Default,Hiiro,0,0,60,,the dressing room is divided by a wall like this, but
+Dialogue: 0,2:12:46.22,2:12:51.42,Default,Hiiro,0,0,60,,up above it's the same space as the fans, connected, right?
+Dialogue: 0,2:12:51.50,2:12:54.88,Default,Hiiro,0,0,60,,When I was chatting with Ibuki in the dressing room,
+Dialogue: 0,2:12:54.96,2:12:58.28,Default,Hiiro,0,0,60,,Ibuki suddenly went, "Hiiro, cut it out,"
+Dialogue: 0,2:12:59.20,2:13:01.74,Default,Hiiro,0,0,60,,because I was on the other side of the wall,
+Dialogue: 0,2:13:01.82,2:13:05.12,Default,Hiiro,0,0,60,,and the fans thought I was doing something to Ibuki, like "stop that!"
+Dialogue: 0,2:13:05.20,2:13:06.00,Default,Hiiro,0,0,60,,Why?
+Dialogue: 0,2:13:08.16,2:13:10.24,Default,Hiiro,0,0,60,,That happened
+Dialogue: 0,2:13:10.32,2:13:12.18,Default,Hiiro,0,0,60,,more times than I can count on one hand, I think.
+Dialogue: 0,2:13:12.26,2:13:13.70,Default,Hiiro,0,0,60,,So.
+Dialogue: 0,2:13:13.78,2:13:15.36,Default,Hiiro,0,0,60,,And that kind of thing will be gone too.
+Dialogue: 0,2:13:15.44,2:13:17.72,Default,Aichi,0,0,60,,You do get up to no good.
+Dialogue: 0,2:13:17.80,2:13:18.46,Default,Sae,0,0,60,,That's how it is.
+Dialogue: 0,2:13:18.54,2:13:22.36,Default,Aichi,0,0,60,,We also had that vinegar somen
+Dialogue: 0,2:13:22.44,2:13:24.16,Default,Aichi,0,0,60,,on Shibui-chan's
+Dialogue: 0,2:13:24.24,2:13:25.44,Default,Aichi,0,0,60,,head, we
+Dialogue: 0,2:13:25.52,2:13:27.94,Default,Aichi,0,0,60,,poured it — that incident, and
+Dialogue: 0,2:13:28.02,2:13:29.52,Default,Aichi,0,0,60,,that was
+Dialogue: 0,2:13:29.60,2:13:31.34,Default,Aichi,0,0,60,,on Ibuki's orders, after all.
+Dialogue: 0,2:13:31.42,2:13:32.48,Default,Ibuki,0,0,60,,Yes, that's right.
+Dialogue: 0,2:13:32.98,2:13:34.60,Default,Shibui,0,0,60,,We were keeping our distance at first, but
+Dialogue: 0,2:13:34.68,2:13:36.96,Default,Shibui,0,0,60,,Ibuki kept coming closer and closer, and
+Dialogue: 0,2:13:37.04,2:13:39.76,Default,Shibui,0,0,60,,I was wondering where this was going.
+Dialogue: 0,2:13:39.84,2:13:41.66,Default,Aichi,0,0,60,,Her mind works so fast,
+Dialogue: 0,2:13:41.74,2:13:42.44,Default,Aichi,0,0,60,,incredibly fast,
+Dialogue: 0,2:13:42.52,2:13:44.26,Default,Aki,0,0,60,,especially in that direction,
+Dialogue: 0,2:13:44.34,2:13:47.56,Default,Aichi,0,0,60,,though the Japanese doesn't always come out,
+Dialogue: 0,2:13:49.02,2:13:51.40,Default,Aki,0,0,60,,she doesn't have the vocabulary to say she has no vocabulary,
+Dialogue: 0,2:13:51.48,2:13:52.82,Default,Aki,0,0,60,,Ibuki has no words.
+Dialogue: 0,2:13:56.12,2:13:57.26,Default,Aki,0,0,60,,But even so,
+Dialogue: 0,2:13:57.88,2:13:59.56,Default,Aki,0,0,60,,she's become more and more reliable, and
+Dialogue: 0,2:13:59.64,2:14:01.40,Default,Aki,0,0,60,,she's been the center of this show
+Dialogue: 0,2:14:01.48,2:14:03.28,Default,Aki,0,0,60,,the whole time, but
+Dialogue: 0,2:14:03.36,2:14:04.92,Default,Aki,0,0,60,,in the middle of those performances,
+Dialogue: 0,2:14:05.00,2:14:07.94,Default,Aki,0,0,60,,in the middle of that, Reia has a story, right?
+Dialogue: 0,2:14:08.02,2:14:10.96,Default,Reia,0,0,60,,Yes, I have a story I'd like to share here.
+Dialogue: 0,2:14:11.04,2:14:12.04,Default,Aichi,0,0,60,,What? What is it?
+Dialogue: 0,2:14:12.40,2:14:18.72,Default,Reia,0,0,60,,It's about the Tokyo matinee on the 15th anniversary tour.
+Dialogue: 0,2:14:18.80,2:14:20.10,Default,Aki,0,0,60,,That was streamed, too.
+Dialogue: 0,2:14:20.18,2:14:23.10,Default,Reia,0,0,60,,There's something I really want to say sorry for.
+Dialogue: 0,2:14:25.86,2:14:29.30,Default,Reia,0,0,60,,First, in the song "Biisan wa Naze Nakunaru no ka,"
+Dialogue: 0,2:14:29.38,2:14:31.26,Default,Reia,0,0,60,,Ibuki is the center, right?
+Dialogue: 0,2:14:31.34,2:14:34.34,Default,Reia,0,0,60,,Ibuki does that thing she always does, you know,
+Dialogue: 0,2:14:34.42,2:14:38.96,Default,Reia,0,0,60,,that Biisan thing she always does, and
+Dialogue: 0,2:14:39.42,2:14:39.90,Default,Aki,0,0,60,,right here,
+Dialogue: 0,2:14:39.98,2:14:40.56,Default,Reia,0,0,60,,Right.
+Dialogue: 0,2:14:40.64,2:14:41.88,Default,Sae,0,0,60,,Come here, come here.
+Dialogue: 0,2:14:42.48,2:14:43.94,Default,Sae,0,0,60,,the four of us do this part, and
+Dialogue: 0,2:14:44.02,2:14:48.78,Default,Sae,0,0,60,,I'm in the middle, and first I take Ibuki's mic, and
+Dialogue: 0,2:14:48.86,2:14:51.66,Default,Sae,0,0,60,,then Ibuki does the choreography with both hands like this, and
+Dialogue: 0,2:14:51.74,2:14:53.10,Default,Aki,0,0,60,,you've seen it, right?
+Dialogue: 0,2:14:53.18,2:14:54.16,Default,Reia,0,0,60,,Aki-san and I
+Dialogue: 0,2:14:54.24,2:14:55.44,Default,Sae,0,0,60,,were doing this, and
+Dialogue: 0,2:14:55.52,2:14:57.86,Default,Sae,0,0,60,,Ibuki is actually supposed to be here.
+Dialogue: 0,2:14:57.94,2:14:58.66,Default,Reia,0,0,60,,That's it.
+Dialogue: 0,2:14:58.74,2:15:03.56,Default,Reia,0,0,60,,And from the previous song, during that "oh, oh, oh" part,
+Dialogue: 0,2:15:03.64,2:15:04.86,Default,Reia,0,0,60,,I was thinking, Ibuki isn't here,
+Dialogue: 0,2:15:04.94,2:15:06.86,Default,Reia,0,0,60,,Ibuki isn't here, and
+Dialogue: 0,2:15:06.94,2:15:08.64,Default,Reia,0,0,60,,then the chorus starts, right?
+Dialogue: 0,2:15:08.72,2:15:10.48,Default,Reia,0,0,60,,and I did this and she still wasn't there.
+Dialogue: 0,2:15:10.56,2:15:11.48,Default,Reia,0,0,60,,Ibuki isn't here,
+Dialogue: 0,2:15:11.56,2:15:13.50,Default,Reia,0,0,60,,she's not here, even though she should be here,
+Dialogue: 0,2:15:13.58,2:15:17.14,Default,Reia,0,0,60,,so I thought Ibuki must have stepped out,
+Dialogue: 0,2:15:17.60,2:15:19.31,Default,Aki,0,0,60,,something had gone wrong, and
+Dialogue: 0,2:15:19.56,2:15:23.80,Default,Reia,0,0,60,,I thought she was having so much trouble backstage she couldn't even do this center part, and
+Dialogue: 0,2:15:23.88,2:15:25.34,Default,Reia,0,0,60,,I was thinking, what do I do, what do I do, and
+Dialogue: 0,2:15:25.42,2:15:26.18,Default,Reia,0,0,60,,I went like this and
+Dialogue: 0,2:15:26.26,2:15:26.97,Default,Aichi,0,0,60,,You went in?
+Dialogue: 0,2:15:29.02,2:15:29.96,Default,Multiple,0,0,60,,on a slider,
+Dialogue: 0,2:15:33.78,2:15:35.37,Default,Yuuna,0,0,60,,You were aiming for center?
+Dialogue: 0,2:15:35.80,2:15:37.99,Default,Aki,0,0,60,,No, but I had to cover like this, or else—
+Dialogue: 0,2:15:41.00,2:15:43.62,Default,Aki,0,0,60,,and then
+Dialogue: 0,2:15:43.70,2:15:45.23,Default,Reia,0,0,60,,Ibuki was right behind me.
+Dialogue: 0,2:15:48.34,2:15:50.20,Default,Reia,0,0,60,,First, Aki-chan and Reia are there, right?
+Dialogue: 0,2:15:50.28,2:15:53.10,Default,Reia,0,0,60,,and Ibuki couldn't really get forward like this, and
+Dialogue: 0,2:15:53.18,2:15:54.82,Default,Reia,0,0,60,,I was pushing Ibuki the whole time,
+Dialogue: 0,2:15:54.90,2:15:56.16,Default,Reia,0,0,60,,"go now, go now,"
+Dialogue: 0,2:15:56.24,2:15:58.94,Default,Reia,0,0,60,,but Ibuki, under the pressure from you two,
+Dialogue: 0,2:16:03.80,2:16:06.30,Default,Reia,0,0,60,,got scared of the pressure and said she couldn't,
+Dialogue: 0,2:16:07.10,2:16:09.90,Default,Yuuna,0,0,60,,I lost, and my center spot got taken too.
+Dialogue: 0,2:16:09.98,2:16:12.58,Default,Reia,0,0,60,,and the moment Reia stepped into the center,
+Dialogue: 0,2:16:12.66,2:16:13.96,Default,Reia,0,0,60,,somehow Ibuki went this way.
+Dialogue: 0,2:16:15.44,2:16:16.34,Default,Reia,0,0,60,,That's weird.
+Dialogue: 0,2:16:17.36,2:16:19.64,Default,Member,0,0,60,,No, no, no.
+Dialogue: 0,2:16:20.04,2:16:21.10,Default,Reia,0,0,60,,That's weird, that's weird.
+Dialogue: 0,2:16:21.18,2:16:23.78,Default,Reia,0,0,60,,Why was that—
+Dialogue: 0,2:16:26.00,2:16:27.44,Default,Reia,0,0,60,,we were live, right? On Nico Nico.
+Dialogue: 0,2:16:27.52,2:16:30.14,Default,Reia,0,0,60,,they probably had a clean shot of Ibuki's hand, right?
+Dialogue: 0,2:16:30.70,2:16:32.16,Default,Reia,0,0,60,,The camera operator must have been surprised, all of a sudden.
+Dialogue: 0,2:16:34.14,2:16:35.06,Default,Member,0,0,60,,Right, right.
+Dialogue: 0,2:16:35.14,2:16:36.82,Default,Reia,0,0,60,,Because it's Ibuki, right?
+Dialogue: 0,2:16:37.00,2:16:38.50,Default,Reia,0,0,60,,Ibuki — oh no, oh no.
+Dialogue: 0,2:16:38.58,2:16:40.82,Default,Reia,0,0,60,,Ibuki's presence of mind is amazing.
+Dialogue: 0,2:16:41.70,2:16:43.74,Default,Reia,0,0,60,,"Whose mic is this?"
+Dialogue: 0,2:16:47.00,2:16:49.96,Default,Reia,0,0,60,,I really wanted to tell this, I just had to.
+Dialogue: 0,2:16:51.15,2:16:53.00,Default,Reia,0,0,60,,The moment I got back,
+Dialogue: 0,2:16:53.08,2:16:56.20,Default,Reia,0,0,60,,I got down on my knees to Ibuki in the dressing room.
+Dialogue: 0,2:16:56.30,2:16:57.71,Default,Sae,0,0,60,,Nobody's at fault, okay?
+Dialogue: 0,2:16:59.02,2:16:59.54,Default,Sae,0,0,60,,It couldn't be helped.
+Dialogue: 0,2:16:59.62,2:17:01.12,Default,Reia,0,0,60,,The pressure from Aki-san and me
+Dialogue: 0,2:17:01.90,2:17:03.02,Default,Sae,0,0,60,,If I had to say,
+Dialogue: 0,2:17:03.35,2:17:03.95,Default,Aki,0,0,60,,the fighting spirit, you know.
+Dialogue: 0,2:17:04.10,2:17:06.28,Default,Aichi,0,0,60,,Good that we could get that out here.
+Dialogue: 0,2:17:06.96,2:17:08.00,Default,Sae,0,0,60,,You wanted to say it, right?
+Dialogue: 0,2:17:08.08,2:17:09.80,Default,Reia,0,0,60,,I'm glad I got to tell it.
+Dialogue: 0,2:17:09.88,2:17:11.04,Default,Aki,0,0,60,,So then,
+Dialogue: 0,2:17:11.12,2:17:13.90,Default,Aki,0,0,60,,we've told lots of Ibuki-like stories, but
+Dialogue: 0,2:17:13.98,2:17:17.16,Default,Aki,0,0,60,,from here, the graduation block truly begins, so
+Dialogue: 0,2:17:17.24,2:17:20.08,Default,Aki,0,0,60,,first, we'd like you all to watch
+Dialogue: 0,2:17:20.16,2:17:23.34,Default,Aki,0,0,60,,the path of Ibuki's career, but
+Dialogue: 0,2:17:23.86,2:17:24.54,Default,Aki,0,0,60,,really,
+Dialogue: 0,2:17:25.18,2:17:27.42,Default,Aki,0,0,60,,there's a tiny Ibuki on the screen, so
+Dialogue: 0,2:17:28.14,2:17:30.52,Default,Aki,0,0,60,,as you think back on all the memories so far,
+Dialogue: 0,2:17:30.60,2:17:31.34,Default,Aki,0,0,60,,please enjoy.
+Dialogue: 0,2:17:31.42,2:17:32.30,Default,Aki,0,0,60,,Here we go.
+Dialogue: 0,2:18:34.20,2:18:36.88,Default,Narration,0,0,60,,If I ever became an idol—
+Dialogue: 0,2:18:36.96,2:18:39.76,Default,Narration,0,0,60,,Yabuki Nako was dancing Warukii, so
+Dialogue: 0,2:18:39.84,2:18:44.10,Default,Narration,0,0,60,,I wanted to do it too, and I chose this song.
+Dialogue: 0,2:19:20.52,2:19:22.28,Default,Narration,0,0,60,,When I point the mic at you,
+Dialogue: 0,2:19:22.36,2:19:23.86,Default,Narration,0,0,60,,please say, 'Ibuki!'
+Dialogue: 0,2:19:26.72,2:19:28.10,Default,Crowd,0,0,60,,Ibu-ibu-ibu-ibu!
+Dialogue: 0,2:19:28.18,2:19:29.92,Default,Crowd,0,0,60,,Ibuki!
+Dialogue: 0,2:21:20.85,2:21:24.65,Default,Narration,0,0,60,,Ishibashi Ibuki: team H
+Dialogue: 0,2:22:10.16,2:22:10.76,Default,Member,0,0,60,,Like classmates.
+Dialogue: 0,2:22:44.70,2:22:49.92,Default,Ibuki,0,0,60,,The time I get to spend with the HKT48 members and all of you makes me so happy, and
+Dialogue: 0,2:22:50.00,2:22:56.04,Default,Ibuki,0,0,60,,I just love being on stage, singing and dancing as an idol.
+Dialogue: 0,2:24:19.64,2:24:22.22,Default,Narration,0,0,60,,Everyone, what do you think?
+Dialogue: 0,2:24:23.48,2:24:24.30,Default,Narration,0,0,60,,The dress!
+Dialogue: 0,2:25:55.94,2:25:58.68,Default,Ibuki,0,0,60,,I was truly, so very happy.
+Dialogue: 0,2:25:59.40,2:26:01.40,Default,Ibuki,0,0,60,,in ordinary, everyday life,
+Dialogue: 0,2:34:44.92,2:34:48.12,Default,Ibuki,0,0,60,,Alright, so Team H performed Dakitsukou ka?,
+Dialogue: 0,2:34:48.26,2:34:52.50,Default,Ibuki,0,0,60,,and the 5th generation performed Kataomoi no Sotsugyoushiki.
+Dialogue: 0,2:34:55.17,2:34:55.76,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:34:56.57,2:35:02.59,Default,Ibuki,0,0,60,,The calls on Dakitsukou ka? were amazing — the calls on the last chorus, I'm greedy, so
+Dialogue: 0,2:35:02.87,2:35:05.91,Default,Ibuki,0,0,60,,you already did so many of them during the Mokugekisha show, but
+Dialogue: 0,2:35:05.99,2:35:11.41,Default,Ibuki,0,0,60,,I still wanted to hear even more Ibuki calls, so I chose this song, and
+Dialogue: 0,2:35:11.49,2:35:14.99,Default,Ibuki,0,0,60,,the choreography is so cute, too, so
+Dialogue: 0,2:35:15.07,2:35:18.19,Default,Ibuki,0,0,60,,I thought it really suits HKT's Team H, and
+Dialogue: 0,2:35:18.27,2:35:21.39,Default,Ibuki,0,0,60,,I wanted to do this song, so we did it as Team H.
+Dialogue: 0,2:35:21.79,2:35:22.38,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:35:23.63,2:35:26.67,Default,Aki,0,0,60,,Eien yori Tsuzuku you ni was wonderful, too.
+Dialogue: 0,2:35:26.75,2:35:29.85,Default,Ibuki,0,0,60,,Yes — I tend to pick songs a lot by the lyrics, so
+Dialogue: 0,2:35:30.51,2:35:33.33,Default,Ibuki,0,0,60,,I went through all the lyrics over and over, and
+Dialogue: 0,2:35:33.95,2:35:38.25,Default,Ibuki,0,0,60,,I wanted to thank everyone together with this song, and
+Dialogue: 0,2:35:38.79,2:35:41.44,Default,Ibuki,0,0,60,,I was allowed to choose all the songs myself.
+Dialogue: 0,2:35:42.19,2:35:43.38,Default,Aki,0,0,60,,It was wonderful, wasn't it?
+Dialogue: 0,2:35:44.06,2:35:45.00,Default,Sae,0,0,60,,It was wonderful.
+Dialogue: 0,2:35:45.08,2:35:45.84,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:35:47.24,2:35:49.26,Default,Ibuki,0,0,60,,So, Team H — thank you.
+Dialogue: 0,2:35:50.84,2:35:51.24,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:35:51.32,2:35:54.64,Default,Aki,0,0,60,,Right, everyone must have things they've been wondering about.
+Dialogue: 0,2:35:54.72,2:35:56.05,Default,Ibuki,0,0,60,,And, the 5th generation!
+Dialogue: 0,2:35:56.13,2:35:57.09,Default,Aichi,0,0,60,,The 5th generation!
+Dialogue: 0,2:36:03.82,2:36:07.78,Default,Member,0,0,60,,and amazingly, thirteen 5th-generation members rushed over,
+Dialogue: 0,2:36:09.24,2:36:09.88,Default,Member,0,0,60,,Yes, thank you.
+Dialogue: 0,2:36:09.96,2:36:15.47,Default,Member,0,0,60,,and, you know, Miyabi — Miyabi unfortunately couldn't be here because of work, but
+Dialogue: 0,2:36:15.55,2:36:18.99,Default,Ibuki,0,0,60,,almost all of them came,
+Dialogue: 0,2:36:19.07,2:36:21.87,Default,Ibuki,0,0,60,,and even I was surprised when I asked,
+Dialogue: 0,2:36:22.37,2:36:23.96,Default,Ibuki,0,0,60,,we got a turnout like this.
+Dialogue: 0,2:36:24.97,2:36:29.95,Default,Ibuki,0,0,60,,And so we did Kataomoi no Sotsugyoushiki
+Dialogue: 0,2:36:30.03,2:36:33.75,Default,Ibuki,0,0,60,,in the same positions we used during the trainee shows.
+Dialogue: 0,2:36:37.37,2:36:37.93,Default,Member,0,0,60,,Amazing.
+Dialogue: 0,2:36:38.01,2:36:41.67,Default,Aichi,0,0,60,,Right at the start, Rino comes on first, but
+Dialogue: 0,2:36:42.05,2:36:43.65,Default,Aichi,0,0,60,,she hasn't grown at all.
+Dialogue: 0,2:36:47.13,2:36:49.23,Default,Rino,0,0,60,,Ibuki-san, Ibuki, what did you think?
+Dialogue: 0,2:36:49.31,2:36:50.25,Default,Rino,0,0,60,,She has grown, right?
+Dialogue: 0,2:36:50.33,2:36:53.26,Default,Ibuki,0,0,60,,But, even the teacher said: "that way of walking is kind of weird!".
+Dialogue: 0,2:36:54.90,2:36:58.08,Default,Ibuki,0,0,60,,I get scolded for the same things as back with the teacher.
+Dialogue: 0,2:36:58.86,2:37:01.06,Default,Rino,0,0,60,,I haven't grown in eight years.
+Dialogue: 0,2:37:01.58,2:37:04.98,Default,Ibuki,0,0,60,,the teacher said: "how many days has it been since you graduated?"
+Dialogue: 0,2:37:06.15,2:37:08.09,Default,Member,0,0,60,,It was just the other day, right?
+Dialogue: 0,2:37:08.82,2:37:10.20,Default,Rino,0,0,60,,There are a lot of unusual members here, right?
+Dialogue: 0,2:37:10.28,2:37:11.96,Default,Aichi,0,0,60,,That's right, rare ones.
+Dialogue: 0,2:37:12.04,2:37:17.84,Default,Member,0,0,60,,Oh, you were in "Rare"?
+Dialogue: 0,2:37:18.54,2:37:19.08,Default,Haru,0,0,60,,I wasn't.
+Dialogue: 0,2:37:19.16,2:37:19.88,Default,Ibuki,0,0,60,,You weren't?
+Dialogue: 0,2:37:22.04,2:37:23.78,Default,Member,0,0,60,,Even Haru-chan turned twenty.
+Dialogue: 0,2:37:23.86,2:37:24.62,Default,Member,0,0,60,,Haru-chan!
+Dialogue: 0,2:37:27.76,2:37:29.66,Default,Aichi,0,0,60,,Haru-chan, say something.
+Dialogue: 0,2:37:29.74,2:37:32.84,Default,Aichi,0,0,60,,Haru-chan may not have a message for Ibuki, but
+Dialogue: 0,2:37:32.92,2:37:34.30,Default,Member,0,0,60,,it's Ibu-Haru.
+Dialogue: 0,2:37:37.36,2:37:38.42,Default,Aichi,0,0,60,,How is it?
+Dialogue: 0,2:37:38.52,2:37:41.86,Default,Haru,0,0,60,,When I took my high school entrance exams,
+Dialogue: 0,2:37:42.50,2:37:45.15,Default,Haru,0,0,60,,when I passed, Ibu-san gave me a present, and
+Dialogue: 0,2:37:46.36,2:37:47.86,Default,Haru,0,0,60,,she cooked for me.
+Dialogue: 0,2:37:50.84,2:37:52.78,Default,Rino,0,0,60,,Haru-chan is treating?
+Dialogue: 0,2:37:53.85,2:37:54.38,Default,Member,0,0,60,,Why? Why?
+Dialogue: 0,2:37:54.46,2:37:56.28,Default,Member,0,0,60,,Why are you telling a weird story?
+Dialogue: 0,2:37:56.36,2:37:56.74,Default,Ibuki,0,0,60,,She's older.
+Dialogue: 0,2:37:58.56,2:37:58.96,Default,Haru,0,0,60,,I'm older?
+Dialogue: 0,2:38:00.00,2:38:01.82,Default,Aichi,0,0,60,,Sana — Sana, you too, a little.
+Dialogue: 0,2:38:05.84,2:38:07.46,Default,Sana,0,0,60,,It's been so long, and
+Dialogue: 0,2:38:08.24,2:38:10.16,Default,Sana,0,0,60,,The day before my graduation show,
+Dialogue: 0,2:38:10.24,2:38:12.98,Default,Sana,0,0,60,,Ibuki called me in tears.
+Dialogue: 0,2:38:15.65,2:38:20.21,Default,Sana,0,0,60,,She was so moved
+Dialogue: 0,2:38:20.29,2:38:22.71,Default,Sana,0,0,60,,that everyone would be in the position of seeing someone off, and
+Dialogue: 0,2:38:22.79,2:38:23.85,Default,Aichi,0,0,60,,How thin her voice is,
+Dialogue: 0,2:38:23.93,2:38:25.61,Default,Aichi,0,0,60,,how thin her voice was.
+Dialogue: 0,2:38:31.89,2:38:36.87,Default,Ibuki,0,0,60,,Before calling everyone, she said she wanted to go to Ibuki's graduation show,
+Dialogue: 0,2:38:37.00,2:38:39.42,Default,Ibuki,0,0,60,,she said she wanted to come see it, and
+Dialogue: 0,2:38:39.85,2:38:42.92,Default,Ibuki,0,0,60,,I was thinking, I'll put you on stage, and
+Dialogue: 0,2:38:48.38,2:38:50.26,Default,Aichi,0,0,60,,Pina and Wakana after a long time, too.
+Dialogue: 0,2:38:50.34,2:38:51.26,Default,Member,0,0,60,,It really is.
+Dialogue: 0,2:38:51.74,2:38:52.56,Default,Aichi,0,0,60,,Kaede, too.
+Dialogue: 0,2:38:56.00,2:38:57.60,Default,Aichi,0,0,60,,They're amazing, those three.
+Dialogue: 0,2:38:58.05,2:39:01.03,Default,Member,0,0,60,,But Ibu and I were together from the 4th generation.
+Dialogue: 0,2:39:01.11,2:39:02.99,Default,Member,0,0,60,,We took it together, so
+Dialogue: 1,2:39:01.12,2:39:01.90,Default,Member,0,0,105,,4th gen.
+Dialogue: 0,2:39:03.07,2:39:04.45,Default,Member,0,0,60,,we started again from there, and
+Dialogue: 0,2:39:04.53,2:39:06.37,Default,Member,0,0,60,,among our generation, we've been together the longest.
+Dialogue: 0,2:39:06.45,2:39:07.16,Default,Ibuki,0,0,60,,The longest.
+Dialogue: 0,2:39:07.85,2:39:12.43,Default,Member,0,0,60,,And, did you see the early Make Noise choreography yesterday?
+Dialogue: 0,2:39:13.51,2:39:16.39,Default,Member,0,0,60,,In that kind of way, to the 5th-gen group LINE
+Dialogue: 0,2:39:16.47,2:39:19.05,Default,Member,0,0,60,,she sent it a few times, and
+Dialogue: 0,2:39:19.13,2:39:20.93,Default,Member,0,0,60,,I've saved it properly.
+Dialogue: 0,2:39:21.01,2:39:26.03,Default,Ibuki,0,0,60,,Pina, looking at my choreography, my dance, you've almost got it memorized.
+Dialogue: 0,2:39:26.11,2:39:27.79,Default,Member,0,0,60,,That's impossible.
+Dialogue: 0,2:39:28.57,2:39:30.33,Default,Member,0,0,60,,The early days were rough, and
+Dialogue: 1,2:39:30.12,2:39:31.10,Default,Member,0,0,105,,I was wrong.
+Dialogue: 0,2:39:32.56,2:39:35.34,Default,Member,0,0,60,,she said just send the chorus, that's enough, and
+Dialogue: 0,2:39:35.42,2:39:40.28,Default,Member,0,0,60,,it was in such an underwear-y state I could barely share it, and
+Dialogue: 0,2:39:41.38,2:39:45.62,Default,Ibuki,0,0,60,,I was going back, and I'd gotten hot, so I was taking more and more off.
+Dialogue: 0,2:39:46.16,2:39:47.24,Default,Member,0,0,60,,You were dancing for us like that.
+Dialogue: 0,2:39:47.70,2:39:50.34,Default,Member,0,0,60,,The belly band was so hot, you had your panties pulled way up, and
+Dialogue: 0,2:39:50.42,2:39:54.13,Default,Aichi,0,0,60,,no, no, that's right, people would say that's a problem, right?
+Dialogue: 0,2:39:54.22,2:39:56.74,Default,Ibuki,0,0,60,,Look at me now, I'm this beautiful, and yet
+Dialogue: 0,2:39:56.90,2:39:58.96,Default,Ibuki,0,0,60,,It's the graduation performance, so she's just spilling it all,
+Dialogue: 0,2:39:59.24,2:40:01.10,Default,Ibuki,0,0,60,,I figure I can say whatever I want.
+Dialogue: 0,2:40:01.29,2:40:02.83,Default,Aichi,0,0,60,,Wakana, too, Wakana, and
+Dialogue: 0,2:40:02.91,2:40:04.03,Default,Member,0,0,60,,but it was a huge help, so
+Dialogue: 0,2:40:04.11,2:40:05.23,Default,Aichi,0,0,60,,yeah, that's right.
+Dialogue: 0,2:40:05.49,2:40:08.31,Default,Aichi,0,0,60,,So, how about it? Wakana, too, Kaede, too.
+Dialogue: 0,2:40:08.39,2:40:09.41,Default,Kaede,0,0,60,,It's been a while, hasn't it?
+Dialogue: 0,2:40:09.49,2:40:11.61,Default,Member,0,0,60,,You seem so grown-up.
+Dialogue: 0,2:40:11.69,2:40:15.93,Default,Kaede,0,0,60,,Really — I got to watch the unit rehearsal, and
+Dialogue: 0,2:40:16.01,2:40:18.51,Default,Kaede,0,0,60,,Ibu-ki was going to the kouhai, like, "this way," and
+Dialogue: 0,2:40:18.59,2:40:20.17,Default,Kaede,0,0,60,,I was like, wow, and
+Dialogue: 0,2:40:20.25,2:40:22.29,Default,Kaede,0,0,60,,before I knew it, she had that senpai air —
+Dialogue: 0,2:40:22.37,2:40:23.21,Default,Aichi,0,0,60,,Senpai air?
+Dialogue: 0,2:40:26.33,2:40:27.93,Default,Ibuki,0,0,60,,How did that happen?
+Dialogue: 0,2:40:28.17,2:40:28.53,Default,Ibuki,0,0,60,,Huh?
+Dialogue: 0,2:40:29.11,2:40:31.15,Default,Rino,0,0,60,,But she really was only about this size, right?
+Dialogue: 0,2:40:31.23,2:40:31.75,Default,Ibuki,0,0,60,,Tiny.
+Dialogue: 0,2:40:32.21,2:40:33.05,Default,Ibuki,0,0,60,,Tiny, tiny.
+Dialogue: 0,2:40:33.13,2:40:34.63,Default,Rino,0,0,60,,She was so little, she really was.
+Dialogue: 0,2:40:34.71,2:40:37.18,Default,Aichi,0,0,60,,Maybe we shouldn't bring Hijiri into this.
+Dialogue: 0,2:40:40.28,2:40:40.92,Default,Member,0,0,60,,Wait, Rimi-kun is still ahead of me.
+Dialogue: 0,2:40:41.00,2:40:42.38,Default,Member,0,0,60,,There's something Hijiri really has to say.
+Dialogue: 0,2:40:44.27,2:40:46.92,Default,Member,0,0,60,,Today, for a graduate, I'm in casual clothes.
+Dialogue: 0,2:40:47.73,2:40:49.93,Default,Member,0,0,60,,I heard it was a graduation ceremony, so
+Dialogue: 0,2:40:50.01,2:40:52.39,Default,Member,0,0,60,,I heard the dress code was school uniforms, and
+Dialogue: 0,2:40:52.47,2:40:56.23,Default,Member,0,0,60,,I thought maybe everyone would be in sailor uniforms, but
+Dialogue: 0,2:40:56.31,2:40:59.15,Default,Member,0,0,60,,I thought there was something I had to do, and
+Dialogue: 0,2:40:59.23,2:41:00.67,Default,Member,0,0,60,,this, a little —
+Dialogue: 0,2:41:04.58,2:41:06.90,Default,Member,0,0,60,,Um, actually, wearing this one, a little —
+Dialogue: 0,2:41:13.75,2:41:15.65,Default,Hijiri,0,0,60,,saying, "These are the only regular clothes I have,"
+Dialogue: 0,2:41:15.96,2:41:17.82,Default,Aichi,0,0,60,,Cheap fabric.
+Dialogue: 0,2:41:19.40,2:41:24.80,Default,Kurina,0,0,60,,In that case, a slightly better fabric... It's paper-thin!
+Dialogue: 0,2:41:25.32,2:41:27.98,Default,Member,0,0,60,,But it is Ibuki's big day, after all, and
+Dialogue: 0,2:41:28.96,2:41:29.38,Default,Aichi,0,0,60,,right?
+Dialogue: 0,2:41:30.08,2:41:33.46,Default,Aichi,0,0,60,,it would stand out a little too much, so
+Dialogue: 0,2:41:34.26,2:41:37.58,Default,Aichi,0,0,60,,Ibuki is the star, so I should drop it.
+Dialogue: 0,2:41:38.68,2:41:41.52,Default,Rino,0,0,60,,I can't believe someone would go this far, but
+Dialogue: 0,2:41:41.60,2:41:44.42,Default,Rino,0,0,60,,the thing is, my song split is really small.
+Dialogue: 0,2:41:47.09,2:41:51.19,Default,Member,0,0,60,,Today, Mercury-sama paid for our flights and
+Dialogue: 0,2:41:51.27,2:41:53.85,Default,Member,0,0,60,,hotels, but
+Dialogue: 0,2:41:53.93,2:41:57.99,Default,Member,0,0,60,,the phrases I sang were like a handkerchief I still haven't returned.
+Dialogue: 0,2:41:59.47,2:42:00.97,Default,Aichi,0,0,60,,Give it back, give it back already.
+Dialogue: 0,2:42:01.05,2:42:02.69,Default,Member,0,0,60,,I'm really sorry.
+Dialogue: 0,2:42:02.77,2:42:05.50,Default,Rino,0,0,60,,Can't you pay it back from now on?
+Dialogue: 0,2:42:05.58,2:42:06.62,Default,Member,0,0,60,,I'm really sorry.
+Dialogue: 0,2:42:07.18,2:42:10.72,Default,Member,0,0,60,,But I'm so glad I could be in Ibuki's cute graduation show.
+Dialogue: 0,2:42:11.50,2:42:12.86,Default,Aichi,0,0,60,,Rimika, that thing,
+Dialogue: 0,2:42:13.76,2:42:16.05,Default,Member,0,0,60,,Rimika also left quite a while ago, and
+Dialogue: 0,2:42:17.22,2:42:18.28,Default,Aichi,0,0,60,,the emotion was too much, and
+Dialogue: 0,2:42:19.76,2:42:22.52,Default,Member,0,0,60,,I'm still here feeling like I'm in HKT, but
+Dialogue: 0,2:42:23.80,2:42:25.66,Default,Member,0,0,60,,she really was like a child,
+Dialogue: 0,2:42:25.74,2:42:26.92,Default,Member,0,0,60,,she was a child, and
+Dialogue: 0,2:42:27.30,2:42:29.50,Default,Member,0,0,60,,we stayed over together, and
+Dialogue: 0,2:42:31.18,2:42:32.40,Default,Member,0,0,60,,she'd wake me up,
+Dialogue: 0,2:42:32.48,2:42:33.66,Default,Member,0,0,60,,no matter how early,
+Dialogue: 0,2:42:34.00,2:42:35.53,Default,Member,0,0,60,,with that smooth skin, and
+Dialogue: 0,2:42:37.00,2:42:39.48,Default,Member,0,0,60,,I saw her bare-faced today, too, and it's really so smooth, and
+Dialogue: 0,2:42:39.56,2:42:41.09,Default,Ibuki,0,0,60,,what are we talking about?
+Dialogue: 0,2:42:41.86,2:42:43.14,Default,Ibuki,0,0,60,,Talking about my bare face?
+Dialogue: 0,2:42:43.22,2:42:45.12,Default,Member,0,0,60,,She really hasn't changed.
+Dialogue: 0,2:42:45.20,2:42:47.04,Default,Member,0,0,60,,I'm grateful she's grown.
+Dialogue: 0,2:42:47.12,2:42:49.36,Default,Member,0,0,60,,But she's really become beautiful.
+Dialogue: 0,2:42:50.48,2:42:51.83,Default,Rino,0,0,60,,Congratulations, truly.
+Dialogue: 0,2:42:52.56,2:42:54.00,Default,Member,0,0,60,,Thanks for inviting us.
+Dialogue: 0,2:42:57.62,2:42:58.46,Default,Ibuki,0,0,60,,I'm happy.
+Dialogue: 0,2:42:59.56,2:43:01.12,Default,Ibuki,0,0,60,,So, that was the 5th generation!
+Dialogue: 0,2:43:01.62,2:43:02.58,Default,Ibuki,0,0,60,,Bye-bye.
+Dialogue: 0,2:43:11.00,2:43:14.76,Default,Ibuki,0,0,60,,So, we had a lot to talk about, but
+Dialogue: 0,2:43:14.84,2:43:18.60,Default,Ibuki,0,0,60,,from here, we want to sing with all our feelings for all of you.
+Dialogue: 0,2:43:19.04,2:43:19.88,Default,Ibuki,0,0,60,,Please listen.
+Dialogue: 0,2:43:20.30,2:43:21.50,Default,Ibuki,0,0,60,,Minna, Daisuki.
+Dialogue: 0,2:46:48.00,2:46:52.32,Default,Ibuki,0,0,60,,For these roughly eight years, getting to meet all of you, receiving so much love, and
+Dialogue: 0,2:46:52.40,2:46:55.84,Default,Ibuki,0,0,60,,being surrounded like this by the members together with all of you fans—
+Dialogue: 0,2:46:55.92,2:46:58.88,Default,Ibuki,0,0,60,,being able to graduate this way is truly such a happiness.
+Dialogue: 0,2:47:02.50,2:47:04.70,Default,Ibuki,0,0,60,,It was truly a dreamlike time.
+Dialogue: 0,2:47:05.40,2:47:07.40,Default,Ibuki,0,0,60,,I love you all!
+Dialogue: 0,2:48:18.96,2:48:24.16,Default,Ibuki,0,0,60,,So, you've just heard NMB48's Minna, Daisuki.
+Dialogue: 0,2:48:25.58,2:48:30.62,Default,Ibuki,0,0,60,,At last, it's time for the speech, but
+Dialogue: 0,2:48:30.70,2:48:34.10,Default,Ibuki,0,0,60,,today, a little...
+Dialogue: 0,2:48:39.12,2:48:43.20,Default,Ibuki,0,0,60,,I always have this paper
+Dialogue: 0,2:48:43.28,2:48:46.84,Default,Ibuki,0,0,60,,when I give a speech, but
+Dialogue: 0,2:48:47.82,2:48:51.20,Default,Ibuki,0,0,60,,I asked my family whether maybe I shouldn't hold a paper today, and
+Dialogue: 0,2:48:51.28,2:48:55.63,Default,Ibuki,0,0,60,,I asked my friends if maybe not holding a paper would mean I've grown, and
+Dialogue: 0,2:48:57.08,2:49:01.32,Default,Ibuki,0,0,60,,they said they might still feel that I've grown even without a paper, so
+Dialogue: 0,2:49:01.99,2:49:04.97,Default,Ibuki,0,0,60,,I thought I might try saying it without holding the paper, but
+Dialogue: 0,2:49:05.05,2:49:07.17,Default,Ibuki,0,0,60,,I still want to keep it in my hands.
+Dialogue: 0,2:49:13.57,2:49:16.80,Default,Ibuki,0,0,60,,And I'll just wipe my tears with a tissue for a second.
+Dialogue: 0,2:49:40.10,2:49:43.10,Default,Ibuki,0,0,60,,Hey, is it okay if I try reading this from the top?
+Dialogue: 0,2:49:45.15,2:49:48.44,Default,Ibuki,0,0,60,,Thank you for coming today, and for watching the stream.
+Dialogue: 0,2:49:54.11,2:49:59.91,Default,Ibuki,0,0,60,,It's been about eight years, so it's hard to know where to start, but today, the paper...
+Dialogue: 0,2:50:00.00,2:50:02.94,Default,Ibuki,0,0,60,,I'll try talking freely, without holding the paper.
+Dialogue: 0,2:50:03.02,2:50:07.20,Default,Ibuki,0,0,60,,...is what I wrote on the paper myself, though.
+Dialogue: 0,2:50:08.02,2:50:08.90,Default,Ibuki,0,0,60,,Alright, so.
+Dialogue: 0,2:50:13.56,2:50:16.44,Default,Ibuki,0,0,60,,Okay, um, from when I joined,
+Dialogue: 0,2:50:16.52,2:50:19.44,Default,Ibuki,0,0,60,,I'd like to look back on these eight years.
+Dialogue: 0,2:50:20.06,2:50:23.96,Default,Ibuki,0,0,60,,I joined HKT48 as a 5th-generation member,
+Dialogue: 0,2:50:24.04,2:50:27.46,Default,Ibuki,0,0,60,,at thirteen, and
+Dialogue: 0,2:50:28.02,2:50:32.10,Default,Ibuki,0,0,60,,actually, I had taken the 4th-generation audition,
+Dialogue: 0,2:50:32.18,2:50:35.38,Default,Ibuki,0,0,60,,I was about ten then, and
+Dialogue: 0,2:50:36.24,2:50:39.88,Default,Ibuki,0,0,60,,at ten I wasn't interested in anything,
+Dialogue: 0,2:50:41.10,2:50:43.96,Default,Ibuki,0,0,60,,I didn't really have anything I liked or was into,
+Dialogue: 0,2:50:44.04,2:50:48.68,Default,Ibuki,0,0,60,,or a favorite character, but
+Dialogue: 0,2:50:48.76,2:50:50.82,Default,Ibuki,0,0,60,,my older sisters loved idols, and
+Dialogue: 0,2:50:50.90,2:50:54.88,Default,Ibuki,0,0,60,,they found the HKT48 4th-generation audition,
+Dialogue: 0,2:50:55.40,2:51:00.05,Default,Ibuki,0,0,60,,and entered me in it without asking, and
+Dialogue: 0,2:51:00.13,2:51:04.05,Default,Ibuki,0,0,60,,at the time they showed me an HKT48 video,
+Dialogue: 0,2:51:04.13,2:51:08.15,Default,Ibuki,0,0,60,,saying I could wear these cute costumes,
+Dialogue: 0,2:51:08.23,2:51:12.19,Default,Ibuki,0,0,60,,and I just thought the costumes were so cute,
+Dialogue: 0,2:51:12.27,2:51:16.07,Default,Ibuki,0,0,60,,and that's how I went to the audition, but
+Dialogue: 0,2:51:16.95,2:51:22.32,Default,Ibuki,0,0,60,,one unfamiliar thing after another kept happening,
+Dialogue: 0,2:51:22.40,2:51:25.66,Default,Ibuki,0,0,60,,and my family scolded me a lot, and
+Dialogue: 0,2:51:25.74,2:51:27.96,Default,Ibuki,0,0,60,,I'd never even had after-school lessons,
+Dialogue: 0,2:51:28.04,2:51:31.22,Default,Ibuki,0,0,60,,and I wasn't used to being scolded, so
+Dialogue: 0,2:51:31.30,2:51:35.88,Default,Ibuki,0,0,60,,I used excuses like the dance teacher was scary,
+Dialogue: 0,2:51:36.50,2:51:41.82,Default,Ibuki,0,0,60,,and I didn't have the grit, and I failed, but
+Dialogue: 0,2:51:41.90,2:51:45.78,Default,Ibuki,0,0,60,,that was the first time I
+Dialogue: 0,2:51:45.86,2:51:49.34,Default,Ibuki,0,0,60,,wanted to work in HKT48.
+Dialogue: 0,2:51:52.54,2:51:55.74,Default,Ibuki,0,0,60,,Until the HKT 5th-generation audition started,
+Dialogue: 0,2:51:56.12,2:51:59.76,Default,Ibuki,0,0,60,,there were auditions for other groups, too, and
+Dialogue: 0,2:52:00.00,2:52:04.50,Default,Ibuki,0,0,60,,my sisters said I should try those as well, but
+Dialogue: 0,2:52:04.58,2:52:10.66,Default,Ibuki,0,0,60,,I kept saying I wasn't interested in anything but HKT, and
+Dialogue: 0,2:52:10.74,2:52:16.54,Default,Ibuki,0,0,60,,I decided I would join HKT, and as a 5th generation,
+Dialogue: 0,2:52:16.62,2:52:21.30,Default,Ibuki,0,0,60,,I was able to join, safely, at thirteen.
+Dialogue: 0,2:52:23.45,2:52:27.23,Default,Ibuki,0,0,60,,I'd never sung or danced before, so
+Dialogue: 0,2:52:28.74,2:52:33.20,Default,Ibuki,0,0,60,,even joining as a trainee, I couldn't do anything, and
+Dialogue: 0,2:52:34.23,2:52:40.65,Default,Ibuki,0,0,60,,but at the trainee shows and at the unveiling, I was trusted with center, and
+Dialogue: 0,2:52:43.46,2:52:44.88,Default,Ibuki,0,0,60,,I was happy, but
+Dialogue: 0,2:52:45.79,2:52:49.63,Default,Ibuki,0,0,60,,I also really wondered, why me? and
+Dialogue: 0,2:52:50.39,2:52:55.03,Default,Ibuki,0,0,60,,I felt a panic, like I had to do this or I'd be in trouble.
+Dialogue: 0,2:52:55.63,2:53:07.13,Default,Ibuki,0,0,60,,And even in the trainee shows, somehow it was like I was the center, and
+Dialogue: 0,2:53:09.78,2:53:15.90,Default,Ibuki,0,0,60,,if I'd been outstandingly good at dancing or singing, then
+Dialogue: 0,2:53:15.98,2:53:17.72,Default,Ibuki,0,0,60,,I could have understood, but
+Dialogue: 0,2:53:17.80,2:53:22.50,Default,Ibuki,0,0,60,,from where I stood, all I could think was, why me?
+Dialogue: 0,2:53:23.64,2:53:25.88,Default,Ibuki,0,0,60,,The first senbatsu announcement
+Dialogue: 0,2:53:26.40,2:53:29.08,Default,Ibuki,0,0,60,,after I joined, when that happened,
+Dialogue: 0,2:53:30.06,2:53:32.50,Default,Ibuki,0,0,60,,I wasn't the one chosen, and
+Dialogue: 0,2:53:32.58,2:53:36.06,Default,Ibuki,0,0,60,,I watched a girl from my generation go in instead, and
+Dialogue: 0,2:53:37.56,2:53:40.22,Default,Ibuki,0,0,60,,at the time I thought, well, of course, and
+Dialogue: 0,2:53:40.30,2:53:42.24,Default,Ibuki,0,0,60,,that's what I felt inside, but
+Dialogue: 0,2:53:43.36,2:53:45.98,Default,Ibuki,0,0,60,,the fans, even for someone like me,
+Dialogue: 0,2:53:47.40,2:53:48.96,Default,Ibuki,0,0,60,,said "do your best next time," and
+Dialogue: 0,2:53:49.04,2:53:52.35,Default,Ibuki,0,0,60,,"you'll definitely make senbatsu," and
+Dialogue: 0,2:53:52.97,2:53:56.09,Default,Ibuki,0,0,60,,I felt then, for the first time, that
+Dialogue: 0,2:53:56.17,2:53:59.45,Default,Ibuki,0,0,60,,everyone was hoping for me, and
+Dialogue: 0,2:54:00.00,2:54:02.86,Default,Ibuki,0,0,60,,the first goal I was able to set in HKT48
+Dialogue: 0,2:54:02.94,2:54:06.94,Default,Ibuki,0,0,60,,was that I wanted to become someone
+Dialogue: 0,2:54:07.02,2:54:10.68,Default,Ibuki,0,0,60,,who could be chosen for senbatsu. That was my first goal.
+Dialogue: 0,2:54:11.63,2:54:17.77,Default,Ibuki,0,0,60,,And the ones who made me feel that way were the fans who supported me and believed in me.
+Dialogue: 0,2:54:18.27,2:54:19.63,Default,Ibuki,0,0,60,,Thank you, truly.
+Dialogue: 0,2:54:25.16,2:54:28.12,Default,Ibuki,0,0,60,,And even after I was chosen for senbatsu,
+Dialogue: 0,2:54:28.81,2:54:32.89,Default,Ibuki,0,0,60,,I was chosen again, consecutively, and
+Dialogue: 0,2:54:33.58,2:54:35.98,Default,Ibuki,0,0,60,,as that went on, my goal became center —
+Dialogue: 0,2:54:36.06,2:54:40.28,Default,Ibuki,0,0,60,,I wanted to become center while I was still in high school, and
+Dialogue: 0,2:54:41.21,2:54:45.13,Default,Ibuki,0,0,60,,I was able to make that come true, too, together with the fans, and
+Dialogue: 0,2:54:45.21,2:54:50.56,Default,Ibuki,0,0,60,,I really think it's all thanks to all of you.
+Dialogue: 0,2:54:51.10,2:54:51.69,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:54:59.63,2:55:06.13,Default,Ibuki,0,0,60,,I've been in HKT for about eight years, and
+Dialogue: 0,2:55:07.09,2:55:10.09,Default,Ibuki,0,0,60,,when I thought about what I might have left undone,
+Dialogue: 0,2:55:10.68,2:55:17.18,Default,Ibuki,0,0,60,,I felt that almost everything I'd set as a goal, I'd been able to achieve, and
+Dialogue: 0,2:55:18.90,2:55:21.14,Default,Ibuki,0,0,60,,that wasn't by my strength alone —
+Dialogue: 0,2:55:21.22,2:55:25.30,Default,Ibuki,0,0,60,,I achieved all of it together with all of you fans, and
+Dialogue: 0,2:55:25.38,2:55:28.08,Default,Ibuki,0,0,60,,I can stand on this stage and feel
+Dialogue: 0,2:55:28.16,2:55:31.82,Default,Ibuki,0,0,60,,that I have nothing left undone.
+Dialogue: 0,2:55:36.26,2:55:39.68,Default,Ibuki,0,0,60,,From when I joined until today, whatever I was
+Dialogue: 0,2:55:39.76,2:55:43.18,Default,Ibuki,0,0,60,,doing, for about eight years,
+Dialogue: 0,2:55:43.78,2:55:48.14,Default,Ibuki,0,0,60,,for eight years, every day, my head was full of
+Dialogue: 0,2:55:48.22,2:55:53.67,Default,Ibuki,0,0,60,,being Ishibashi Ibuki, a member of HKT, and
+Dialogue: 0,2:55:53.75,2:55:56.31,Default,Ibuki,0,0,60,,that was truly happiness, and
+Dialogue: 0,2:55:56.39,2:55:59.92,Default,Ibuki,0,0,60,,just thinking that there would always be people, every single day,
+Dialogue: 0,2:56:00.00,2:56:02.82,Default,Ibuki,0,0,60,,cheering for me and believing in me —
+Dialogue: 0,2:56:03.24,2:56:05.72,Default,Ibuki,0,0,60,,even in these eight years, when I wanted to run away, or
+Dialogue: 0,2:56:05.80,2:56:08.46,Default,Ibuki,0,0,60,,when it felt hard,
+Dialogue: 0,2:56:08.54,2:56:11.68,Default,Ibuki,0,0,60,,your words, and
+Dialogue: 0,2:56:12.12,2:56:15.12,Default,Ibuki,0,0,60,,the confidence that you would always be there,
+Dialogue: 0,2:56:15.20,2:56:17.78,Default,Ibuki,0,0,60,,meant I could be this full of happiness,
+Dialogue: 0,2:56:18.20,2:56:19.79,Default,Ibuki,0,0,60,,with no regrets at all, and
+Dialogue: 0,2:56:20.31,2:56:23.17,Default,Ibuki,0,0,60,,the hard things and the things I hated
+Dialogue: 0,2:56:23.25,2:56:26.29,Default,Ibuki,0,0,60,,I've forgotten them all, enough that
+Dialogue: 0,2:56:27.01,2:56:28.91,Default,Ibuki,0,0,60,,really, thanks to all of you,
+Dialogue: 0,2:56:28.99,2:56:31.79,Default,Ibuki,0,0,60,,my happiness is nothing but happiness.
+Dialogue: 0,2:56:31.87,2:56:32.69,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:56:41.24,2:56:42.92,Default,Ibuki,0,0,60,,And, if I may use this moment,
+Dialogue: 0,2:56:43.00,2:56:45.68,Default,Ibuki,0,0,60,,please let me tell
+Dialogue: 0,2:56:45.76,2:56:47.70,Default,Ibuki,0,0,60,,so many people how grateful I am.
+Dialogue: 0,2:56:48.12,2:56:51.36,Default,Ibuki,0,0,60,,First, the makeup artists and the costume staff.
+Dialogue: 0,2:56:53.57,2:56:56.88,Default,Ibuki,0,0,60,,You're always going, "Ibu-chan, Ibu-chan,"
+Dialogue: 0,2:56:56.96,2:57:00.18,Default,Ibuki,0,0,60,,spoiling me and fussing over me, and
+Dialogue: 0,2:57:02.50,2:57:04.12,Default,Ibuki,0,0,60,,making me look cute, and
+Dialogue: 0,2:57:04.60,2:57:06.24,Default,Ibuki,0,0,60,,no matter how much I act spoiled,
+Dialogue: 0,2:57:06.32,2:57:08.64,Default,Ibuki,0,0,60,,you'd say, "Ibu-chan, put your shoes on," and
+Dialogue: 0,2:57:08.72,2:57:10.50,Default,Ibuki,0,0,60,,I'd go, "oh, I forgot, sorry,"
+Dialogue: 0,2:57:10.58,2:57:12.50,Default,Ibuki,0,0,60,,"sorry," and
+Dialogue: 0,2:57:13.06,2:57:14.78,Default,Ibuki,0,0,60,,even when I called you by name,
+Dialogue: 0,2:57:14.86,2:57:16.94,Default,Ibuki,0,0,60,,you'd still say Ibu-chan, and
+Dialogue: 0,2:57:17.02,2:57:19.22,Default,Ibuki,0,0,60,,spoil me and fuss over me, and
+Dialogue: 0,2:57:19.82,2:57:21.10,Default,Ibuki,0,0,60,,even a sparkly
+Dialogue: 0,2:57:21.18,2:57:21.92,Default,Ibuki,0,0,60,,dress like this —
+Dialogue: 0,2:57:22.00,2:57:25.28,Default,Ibuki,0,0,60,,I told you so many of my wishes, so
+Dialogue: 0,2:57:25.84,2:57:26.94,Default,Ibuki,0,0,60,,you made me such a cute
+Dialogue: 0,2:57:27.02,2:57:28.42,Default,Ibuki,0,0,60,,dress, and
+Dialogue: 0,2:57:28.90,2:57:29.49,Default,Ibuki,0,0,60,,thank you.
+Dialogue: 0,2:57:32.98,2:57:36.33,Default,Ibuki,0,0,60,,You talked with me so much in the dressing room, too, and
+Dialogue: 0,2:57:37.72,2:57:38.72,Default,Ibuki,0,0,60,,to the makeup artists, too —
+Dialogue: 0,2:57:38.80,2:57:41.62,Default,Ibuki,0,0,60,,right before curtain, with only two minutes left, I'd say
+Dialogue: 0,2:57:41.70,2:57:44.90,Default,Ibuki,0,0,60,,"Ibuki wants sparkles right here after all," and
+Dialogue: 0,2:57:44.98,2:57:46.62,Default,Ibuki,0,0,60,,you'd go, "Ibu-chan," and
+Dialogue: 0,2:57:46.70,2:57:50.90,Default,Ibuki,0,0,60,,you'd put them on and praise me so much, and
+Dialogue: 0,2:57:50.98,2:57:54.44,Default,Ibuki,0,0,60,,when something bad happened you'd comfort me, and
+Dialogue: 0,2:57:54.52,2:57:56.20,Default,Ibuki,0,0,60,,you saved me so many times.
+Dialogue: 0,2:57:56.92,2:57:59.90,Default,Ibuki,0,0,60,,The costume staff and the makeup artists are
+Dialogue: 0,2:58:00.00,2:58:01.82,Default,Ibuki,0,0,60,,magicians — that's what I've always thought.
+Dialogue: 0,2:58:01.90,2:58:03.78,Default,Ibuki,0,0,60,,They're probably not even human.
+Dialogue: 0,2:58:05.64,2:58:06.80,Default,Ibuki,0,0,60,,That's why today, too,
+Dialogue: 0,2:58:06.88,2:58:08.82,Default,Ibuki,0,0,60,,I feel especially cute.
+Dialogue: 0,2:58:08.90,2:58:11.12,Default,Ibuki,0,0,60,,I love
+Dialogue: 0,2:58:11.20,2:58:12.24,Default,Ibuki,0,0,60,,all of you.
+Dialogue: 0,2:58:18.26,2:58:19.90,Default,Ibuki,0,0,60,,And the staff and
+Dialogue: 0,2:58:19.98,2:58:21.08,Default,Ibuki,0,0,60,,the managers.
+Dialogue: 0,2:58:22.32,2:58:25.06,Default,Ibuki,0,0,60,,As I went through this work,
+Dialogue: 0,2:58:25.14,2:58:27.20,Default,Ibuki,0,0,60,,when I was worrying, you took it to heart,
+Dialogue: 0,2:58:27.28,2:58:28.94,Default,Ibuki,0,0,60,,thought it through with me,
+Dialogue: 0,2:58:29.02,2:58:31.34,Default,Ibuki,0,0,60,,and supported me so warmly —
+Dialogue: 0,2:58:31.42,2:58:32.10,Default,Ibuki,0,0,60,,thank you.
+Dialogue: 0,2:58:33.42,2:58:35.21,Default,Ibuki,0,0,60,,The staff who've looked after me
+Dialogue: 0,2:58:35.29,2:58:39.21,Default,Ibuki,0,0,60,,since the beginning, I was probably such a child that
+Dialogue: 0,2:58:39.29,2:58:43.11,Default,Ibuki,0,0,60,,it was almost like raising a kid, the way you
+Dialogue: 0,2:58:43.19,2:58:45.03,Default,Ibuki,0,0,60,,taught me all kinds of things, and
+Dialogue: 0,2:58:45.11,2:58:49.07,Default,Ibuki,0,0,60,,even how to greet people, and how to hand over a souvenir,
+Dialogue: 0,2:58:49.15,2:58:52.81,Default,Ibuki,0,0,60,,you taught me in that much detail, about life, too, and
+Dialogue: 0,2:58:52.89,2:58:55.79,Default,Ibuki,0,0,60,,thank you so much for teaching me.
+Dialogue: 0,2:58:56.27,2:58:57.49,Default,Ibuki,0,0,60,,I've grown up.
+Dialogue: 0,2:59:02.65,2:59:04.30,Default,Ibuki,0,0,60,,And everyone in the members.
+Dialogue: 0,2:59:05.05,2:59:08.57,Default,Ibuki,0,0,60,,When we're on stage, singing and dancing together,
+Dialogue: 0,2:59:08.65,2:59:11.63,Default,Ibuki,0,0,60,,of course it's fun and it's happiness, but
+Dialogue: 0,2:59:11.71,2:59:15.85,Default,Ibuki,0,0,60,,when we're talking in the dressing room or in private, too,
+Dialogue: 0,2:59:16.49,2:59:19.69,Default,Ibuki,0,0,60,,because we had that time,
+Dialogue: 0,2:59:20.09,2:59:22.27,Default,Ibuki,0,0,60,,there were so many things we were able to get through, and
+Dialogue: 0,2:59:22.35,2:59:26.11,Default,Ibuki,0,0,60,,I really loved the time I spent with all of you.
+Dialogue: 0,2:59:27.18,2:59:28.96,Default,Ibuki,0,0,60,,I think I was noisy, but
+Dialogue: 0,2:59:29.44,2:59:34.46,Default,Ibuki,0,0,60,,you laughed with me so much, and the time I got to spend with all of you
+Dialogue: 0,2:59:34.54,2:59:39.56,Default,Ibuki,0,0,60,,the time I got to spend — that was my youth.
+Dialogue: 0,2:59:40.32,2:59:40.91,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,2:59:46.44,2:59:48.26,Default,Ibuki,0,0,60,,And everyone in my family.
+Dialogue: 0,2:59:50.66,2:59:56.22,Default,Ibuki,0,0,60,,I joined at thirteen, and in the early days, the Ibuki who couldn't remember,
+Dialogue: 0,2:59:56.38,2:59:58.58,Default,Ibuki,0,0,60,,watching the Ibuki who couldn't remember the dances,
+Dialogue: 0,2:59:58.66,2:59:59.86,Default,Ibuki,0,0,60,,and Jiju —
+Dialogue: 0,3:00:00.00,3:00:04.34,Default,Ibuki,0,0,60,,you really can't dance at all, and yet, somehow, for Ibuki,
+Dialogue: 0,3:00:05.02,3:00:07.20,Default,Ibuki,0,0,60,,you learned it with a teddy bear, and
+Dialogue: 0,3:00:07.68,3:00:12.56,Default,Ibuki,0,0,60,,you still couldn't dance at all, but you learned it and taught me, and
+Dialogue: 0,3:00:13.36,3:00:15.18,Default,Ibuki,0,0,60,,Nene, too,
+Dialogue: 0,3:00:15.88,3:00:20.22,Default,Ibuki,0,0,60,,even though you'd been mad at me every day since the audition,
+Dialogue: 0,3:00:20.30,3:00:24.14,Default,Ibuki,0,0,60,,you stayed with me until dawn until I could dance, and
+Dialogue: 0,3:00:24.22,3:00:28.24,Default,Ibuki,0,0,60,,both of you took so many photos for SNS, and
+Dialogue: 0,3:00:28.32,3:00:30.70,Default,Ibuki,0,0,60,,you'd say, "fans probably won't like this angle," or
+Dialogue: 0,3:00:30.78,3:00:33.42,Default,Ibuki,0,0,60,,"this angle is better for the fans," and
+Dialogue: 0,3:00:33.50,3:00:36.52,Default,Ibuki,0,0,60,,you taught me so much and took so many, and
+Dialogue: 0,3:00:36.94,3:00:37.53,Default,Ibuki,0,0,60,,thank you.
+Dialogue: 0,3:00:44.95,3:00:47.59,Default,Ibuki,0,0,60,,And when I was fighting about the work,
+Dialogue: 0,3:00:47.67,3:00:49.91,Default,Ibuki,0,0,60,,you always took my side, and
+Dialogue: 0,3:00:50.51,3:00:52.99,Default,Ibuki,0,0,60,,you'd say, "Ibuki's doing her best too," and
+Dialogue: 0,3:00:53.07,3:00:55.99,Default,Ibuki,0,0,60,,the moment things started to heat up,
+Dialogue: 0,3:00:56.07,3:00:59.25,Default,Ibuki,0,0,60,,"Ibuki's doing her best, don't talk to her like that,"
+Dialogue: 0,3:00:59.91,3:01:02.73,Default,Ibuki,0,0,60,,Dad, who'd tell me "you're doing your best," and
+Dialogue: 0,3:01:03.47,3:01:06.91,Default,Ibuki,0,0,60,,when Ibuki's work always ran late,
+Dialogue: 0,3:01:06.99,3:01:10.17,Default,Ibuki,0,0,60,,even if you were asleep, you'd always get up, and
+Dialogue: 0,3:01:10.25,3:01:12.23,Default,Ibuki,0,0,60,,come pick me up — thank you.
+Dialogue: 0,3:01:17.97,3:01:20.55,Default,Ibuki,0,0,60,,Mom was really strict, too, and
+Dialogue: 0,3:01:20.63,3:01:23.11,Default,Ibuki,0,0,60,,we fought almost every day, but
+Dialogue: 0,3:01:23.19,3:01:29.05,Default,Ibuki,0,0,60,,you've supported me this far, for Ibuki's sake — thank you.
+Dialogue: 0,3:01:36.05,3:01:38.57,Default,Ibuki,0,0,60,,We argued so much I thought I might
+Dialogue: 0,3:01:38.65,3:01:40.47,Default,Ibuki,0,0,60,,even start to hate it, but
+Dialogue: 0,3:01:41.21,3:01:43.63,Default,Ibuki,0,0,60,,all of you thought about Ibuki,
+Dialogue: 0,3:01:43.71,3:01:46.97,Default,Ibuki,0,0,60,,you lived your lives almost entirely around Ibuki,
+Dialogue: 0,3:01:47.49,3:01:49.73,Default,Ibuki,0,0,60,,you were on my side more than anyone, and
+Dialogue: 0,3:01:49.81,3:01:52.46,Default,Ibuki,0,0,60,,you cheered me on the whole time — thank you.
+Dialogue: 0,3:01:52.81,3:01:55.23,Default,Ibuki,0,0,60,,The occasional times you praised me made me so happy, and
+Dialogue: 0,3:01:55.31,3:01:57.37,Default,Ibuki,0,0,60,,thanks to my family's support,
+Dialogue: 0,3:01:57.45,3:01:59.92,Default,Ibuki,0,0,60,,I was able to keep going for about eight years.
+Dialogue: 0,3:02:00.00,3:02:01.70,Default,Ibuki,0,0,60,,You're a family to be proud of.
+Dialogue: 0,3:02:01.78,3:02:03.49,Default,Ibuki,0,0,60,,Please keep looking after me.
+Dialogue: 0,3:02:10.75,3:02:12.13,Default,Ibuki,0,0,60,,And all of you fans.
+Dialogue: 0,3:02:13.20,3:02:17.24,Default,Ibuki,0,0,60,,Those of you who've supported me since the early days —
+Dialogue: 0,3:02:18.88,3:02:20.66,Default,Ibuki,0,0,60,,idols, I
+Dialogue: 0,3:02:20.74,3:02:24.72,Default,Ibuki,0,0,60,,I didn't know anything about what idols were, so
+Dialogue: 0,3:02:26.06,3:02:29.68,Default,Ibuki,0,0,60,,at just thirteen, bad at both dancing and singing,
+Dialogue: 0,3:02:31.33,3:02:34.39,Default,Ibuki,0,0,60,,you believed in me and cheered for me, and
+Dialogue: 0,3:02:34.47,3:02:36.06,Default,Ibuki,0,0,60,,thank you, really, so much.
+Dialogue: 0,3:02:38.91,3:02:41.13,Default,Ibuki,0,0,60,,And those of you who started liking me more recently —
+Dialogue: 0,3:02:41.21,3:02:43.89,Default,Ibuki,0,0,60,,thank you for finding Ibuki.
+Dialogue: 0,3:02:45.83,3:02:48.31,Default,Ibuki,0,0,60,,I never had someone I looked up to, or
+Dialogue: 0,3:02:48.39,3:02:52.03,Default,Ibuki,0,0,60,,someone I was determined to become, that I
+Dialogue: 0,3:02:52.11,3:02:53.79,Default,Ibuki,0,0,60,,wanted to work toward, so
+Dialogue: 0,3:02:54.31,3:02:56.67,Default,Ibuki,0,0,60,,I just did it the way I felt,
+Dialogue: 0,3:02:57.45,3:03:00.17,Default,Ibuki,0,0,60,,as an idol, but
+Dialogue: 0,3:03:01.43,3:03:03.98,Default,Ibuki,0,0,60,,looking at everyone's faces now, and
+Dialogue: 0,3:03:04.06,3:03:06.24,Default,Ibuki,0,0,60,,looking at all of you,
+Dialogue: 0,3:03:06.92,3:03:08.30,Default,Ibuki,0,0,60,,the things I've worked so hard at,
+Dialogue: 0,3:03:08.38,3:03:12.35,Default,Ibuki,0,0,60,,the things I've done,
+Dialogue: 0,3:03:12.43,3:03:14.23,Default,Ibuki,0,0,60,,I can say with my head high
+Dialogue: 0,3:03:14.31,3:03:15.43,Default,Ibuki,0,0,60,,that none of it
+Dialogue: 0,3:03:15.51,3:03:17.99,Default,Ibuki,0,0,60,,was wrong, I can say it
+Dialogue: 0,3:03:18.07,3:03:20.42,Default,Ibuki,0,0,60,,plainly, thanks to all of you, so much —
+Dialogue: 0,3:03:21.70,3:03:23.60,Default,Ibuki,0,0,60,,thanks to all of you,
+Dialogue: 0,3:03:24.68,3:03:26.00,Default,Ibuki,0,0,60,,none of it was wrong, and
+Dialogue: 0,3:03:26.08,3:03:27.80,Default,Ibuki,0,0,60,,I can feel that I was perfect.
+Dialogue: 0,3:03:27.88,3:03:29.56,Default,Ibuki,0,0,60,,That's how I feel.
+Dialogue: 0,3:03:34.96,3:03:36.80,Default,Ibuki,0,0,60,,For making Ibuki this much of
+Dialogue: 0,3:03:36.88,3:03:38.34,Default,Ibuki,0,0,60,,an idol,
+Dialogue: 0,3:03:38.42,3:03:39.12,Default,Ibuki,0,0,60,,thank you.
+Dialogue: 0,3:03:49.49,3:03:51.53,Default,Ibuki,0,0,60,,At talk events and such, fans
+Dialogue: 0,3:03:51.61,3:03:55.49,Default,Ibuki,0,0,60,,sometimes tell me that if they were reborn,
+Dialogue: 0,3:03:55.57,3:03:59.63,Default,Ibuki,0,0,60,,they'd want to become an idol, and
+Dialogue: 0,3:04:00.00,3:04:06.50,Default,Ibuki,0,0,60,,for my part, if in the next life you all found me again, and
+Dialogue: 0,3:04:07.92,3:04:10.44,Default,Ibuki,0,0,60,,cheered for me like this, and
+Dialogue: 0,3:04:11.08,3:04:14.66,Default,Ibuki,0,0,60,,even people who aren't my fans
+Dialogue: 0,3:04:14.74,3:04:17.88,Default,Ibuki,0,0,60,,praised me this much, and
+Dialogue: 0,3:04:17.96,3:04:20.60,Default,Ibuki,0,0,60,,if I could meet all of you like this,
+Dialogue: 0,3:04:20.68,3:04:24.18,Default,Ibuki,0,0,60,,then I would absolutely want to become an idol again.
+Dialogue: 0,3:04:24.26,3:04:30.76,Default,Ibuki,0,0,60,,So if that time comes, please find me again, and cheer for me.
+Dialogue: 0,3:04:34.74,3:04:37.20,Default,Ibuki,0,0,60,,These eight years, they really
+Dialogue: 0,3:04:38.38,3:04:42.06,Default,Ibuki,0,0,60,,should have felt long, and yet they flew by, and
+Dialogue: 0,3:04:43.34,3:04:45.16,Default,Ibuki,0,0,60,,they were so full of happiness,
+Dialogue: 0,3:04:45.80,3:04:48.88,Default,Ibuki,0,0,60,,a time like a dream.
+Dialogue: 0,3:04:52.72,3:04:57.58,Default,Ibuki,0,0,60,,Thinking that it all ends today makes me lonely, but
+Dialogue: 0,3:04:57.66,3:05:03.46,Default,Ibuki,0,0,60,,Ibuki has properly grown up, so I can do my best on my own now,
+Dialogue: 0,3:05:09.60,3:05:11.92,Default,Ibuki,0,0,60,,I might think I can't, but
+Dialogue: 0,3:05:13.26,3:05:19.49,Default,Ibuki,0,0,60,,all of you gave me so much love and made Ibuki strong, so I think I can.
+Dialogue: 0,3:05:28.34,3:05:32.80,Default,Ibuki,0,0,60,,Every day has been truly happy, and because you all tell me I'm cute,
+Dialogue: 0,3:05:33.32,3:05:38.28,Default,Ibuki,0,0,60,,I feel like I'm getting cuter, every day I think I'm getting cuter, and
+Dialogue: 0,3:05:38.36,3:05:40.14,Default,Ibuki,0,0,60,,am I pretty today?
+Dialogue: 0,3:05:43.60,3:05:45.20,Default,Crowd,0,0,60,,You're beautiful!
+Dialogue: 0,3:05:46.33,3:05:50.25,Default,Ibuki,0,0,60,,Even among Ibuki's fans, depending on the person, if you asked "is she cute?"
+Dialogue: 0,3:05:50.33,3:05:53.93,Default,Ibuki,0,0,60,,some would go "hmm," and some
+Dialogue: 0,3:05:54.01,3:05:57.47,Default,Ibuki,0,0,60,,would say "she's cute," it was about half and half, but
+Dialogue: 0,3:05:58.31,3:05:59.92,Default,Ibuki,0,0,60,,today, everyone, cute —
+Dialogue: 0,3:06:00.00,3:06:00.79,Default,Ibuki,0,0,60,,you're cute, and you're beautiful.
+Dialogue: 0,3:06:06.10,3:06:06.64,Default,Ibuki,0,0,60,,Thank you, I'm happy.
+Dialogue: 0,3:06:10.63,3:06:14.19,Default,Ibuki,0,0,60,,This is something I decided for myself, but
+Dialogue: 0,3:06:14.89,3:06:18.07,Default,Ibuki,0,0,60,,it's really, so lonely, and
+Dialogue: 0,3:06:19.92,3:06:21.78,Default,Ibuki,0,0,60,,it's incredibly lonely, but
+Dialogue: 0,3:06:21.86,3:06:25.66,Default,Ibuki,0,0,60,,if all of you are well and smiling,
+Dialogue: 0,3:06:25.74,3:06:28.10,Default,Ibuki,0,0,60,,then I am happy.
+Dialogue: 0,3:06:30.38,3:06:34.22,Default,Ibuki,0,0,60,,Please keep looking after HKT48, too, from here on.
+Dialogue: 0,3:06:41.40,3:06:43.80,Default,Ibuki,0,0,60,,And what everyone is wondering about —
+Dialogue: 0,3:06:43.88,3:06:45.76,Default,Ibuki,0,0,60,,what comes next, and
+Dialogue: 0,3:06:46.68,3:06:48.39,Default,Ibuki,0,0,60,,I thought about it a lot, and
+Dialogue: 0,3:06:49.06,3:06:50.77,Default,Ibuki,0,0,60,,from the entertainment world,
+Dialogue: 0,3:06:50.90,3:06:51.66,Default,Ibuki,0,0,60,,for now,
+Dialogue: 0,3:06:51.74,3:06:53.66,Default,Ibuki,0,0,60,,I've decided to
+Dialogue: 0,3:06:53.74,3:06:54.50,Default,Ibuki,0,0,60,,take a break.
+Dialogue: 0,3:06:55.24,3:06:57.90,Default,Ibuki,0,0,60,,I want to spend some quiet time, and
+Dialogue: 0,3:06:59.06,3:06:59.58,Default,Ibuki,0,0,60,,again,
+Dialogue: 0,3:07:01.02,3:07:01.98,Default,Ibuki,0,0,60,,at my own pace,
+Dialogue: 0,3:07:02.59,3:07:04.61,Default,Ibuki,0,0,60,,as ordinary Ishibashi Ibuki,
+Dialogue: 0,3:07:06.00,3:07:06.72,Default,Ibuki,0,0,60,,slowly,
+Dialogue: 0,3:07:06.80,3:07:08.39,Default,Ibuki,0,0,60,,that's what I'd like to do.
+Dialogue: 0,3:07:09.79,3:07:10.65,Default,Ibuki,0,0,60,,I'll keep going with my posts,
+Dialogue: 0,3:07:10.73,3:07:12.17,Default,Ibuki,0,0,60,,so
+Dialogue: 0,3:07:13.10,3:07:14.54,Default,Ibuki,0,0,60,,As for my posts, everyone—
+Dialogue: 0,3:07:14.62,3:07:18.60,Default,Ibuki,0,0,60,,today, I'm just an ordinary idol —
+Dialogue: 0,3:07:18.68,3:07:22.46,Default,Ibuki,0,0,60,,not even an HKT idol, just Ishibashi Ibuki, but
+Dialogue: 0,3:07:23.06,3:07:26.74,Default,Ibuki,0,0,60,,I wanted to be able to tell you I'm doing okay, so
+Dialogue: 0,3:07:26.82,3:07:32.96,Default,Ibuki,0,0,60,,if you're curious, I'd be happy if you'd check.
+Dialogue: 0,3:07:37.22,3:07:41.98,Default,Ibuki,0,0,60,,For me, the eight years I spent in HKT48
+Dialogue: 0,3:07:42.06,3:07:45.58,Default,Ibuki,0,0,60,,were truly my youth, and
+Dialogue: 0,3:07:45.93,3:07:49.07,Default,Ibuki,0,0,60,,my whole life.
+Dialogue: 0,3:07:49.15,3:07:53.20,Default,Ibuki,0,0,60,,I was truly happy, and
+Dialogue: 0,3:07:53.49,3:07:57.89,Default,Ibuki,0,0,60,,every day I could think, I'm glad I got to be an idol.
+Dialogue: 0,3:08:00.14,3:08:04.06,Default,Ibuki,0,0,60,,I just love standing on stage, singing and dancing, and
+Dialogue: 0,3:08:04.14,3:08:06.10,Default,Ibuki,0,0,60,,talking with all of you, too, and
+Dialogue: 0,3:08:06.18,3:08:12.68,Default,Ibuki,0,0,60,,being able to meet all of you, being able to see all of you,
+Dialogue: 0,3:08:13.26,3:08:15.92,Default,Ibuki,0,0,60,,I'm so glad I could.
+Dialogue: 0,3:08:23.64,3:08:28.40,Default,Ibuki,0,0,60,,I think I shine the most when I'm being an idol.
+Dialogue: 0,3:08:28.94,3:08:33.89,Default,Ibuki,0,0,60,,For these roughly eight years, thank you so much.
+Dialogue: 0,3:08:54.50,3:08:55.48,Default,Ibuki,0,0,60,,Wait just a moment.
+Dialogue: 0,3:09:05.67,3:09:08.45,Default,Ibuki,0,0,60,,the next song is truly the last one.
+Dialogue: 0,3:09:12.98,3:09:13.86,Default,Ibuki,0,0,60,,It's a small one.
+Dialogue: 0,3:09:13.94,3:09:16.84,Default,Ibuki,0,0,60,,The next song is truly the last one.
+Dialogue: 0,3:09:20.13,3:09:21.33,Default,Ibuki,0,0,60,,Ibuki is lonely, too.
+Dialogue: 0,3:09:21.41,3:09:23.47,Default,Ibuki,0,0,60,,But I want to
+Dialogue: 0,3:09:23.55,3:09:26.41,Default,Ibuki,0,0,60,,end it with a smile.
+Dialogue: 0,3:09:27.23,3:09:28.53,Default,Ibuki,0,0,60,,Now, please listen.
+Dialogue: 0,3:09:29.11,3:09:30.75,Default,Ibuki,0,0,60,,Watashitachi no Reason.
+Dialogue: 0,3:12:40.35,3:12:41.41,Default,Aki,0,0,60,,So then,
+Dialogue: 0,3:12:41.49,3:12:50.19,Default,Aki,0,0,60,,a very, very Ibuki-like way of closing things is a little embarrassing for her, and she's not good at it.
+Dialogue: 0,3:12:50.51,3:12:56.93,Default,Aki,0,0,60,,She's actually the most lonely-hearted of all, and she puts on a brave face and hides it.
+Dialogue: 0,3:12:57.41,3:13:03.57,Default,Aki,0,0,60,,But we've all been watching that wonderful, Ibuki-like figure from the wings the whole time.
+Dialogue: 0,3:13:04.57,3:13:14.47,Default,Aki,0,0,60,,Listening as hard as we could to the words Ibuki was trying so hard to say, crying a little, laughing a little,
+Dialogue: 0,3:13:14.66,3:13:24.46,Default,Aki,0,0,60,,going, "that conjunction just now was a bit off," — and realizing we'll never have that time again makes it so lonely, but
+Dialogue: 0,3:13:24.73,3:13:33.03,Default,Aki,0,0,60,,the things Ibuki has carried, from a place where she didn't know anything,
+Dialogue: 0,3:13:33.16,3:13:37.42,Default,Aki,0,0,60,,are what have made today's HKT48, and
+Dialogue: 0,3:13:37.94,3:13:40.16,Default,Aki,0,0,60,,what Ibuki has left behind,
+Dialogue: 0,3:13:41.36,3:13:43.06,Default,Aki,0,0,60,,even without knowing,
+Dialogue: 0,3:13:43.84,3:13:45.68,Default,Aki,0,0,60,,she did everything earnestly, with all her heart, and
+Dialogue: 0,3:13:45.76,3:13:47.22,Default,Aki,0,0,60,,more than anything,
+Dialogue: 0,3:13:47.80,3:13:50.44,Default,Aki,0,0,60,,the time she spent trial-and-error,
+Dialogue: 0,3:13:50.52,3:13:52.40,Default,Aki,0,0,60,,wanting to make the fans happy,
+Dialogue: 0,3:13:53.63,3:13:56.63,Default,Aki,0,0,60,,is, in the history of HKT48,
+Dialogue: 0,3:13:57.13,3:13:59.11,Default,Aki,0,0,60,,so, so big, and
+Dialogue: 0,3:13:59.19,3:14:01.03,Default,Aki,0,0,60,,something that connects to the future
+Dialogue: 0,3:14:01.11,3:14:03.41,Default,Aki,0,0,60,,is what Ibuki has made, and
+Dialogue: 0,3:14:03.83,3:14:06.65,Default,Aki,0,0,60,,I hope we never forget that.
+Dialogue: 0,3:14:07.83,3:14:10.99,Default,Aki,0,0,60,,And more than anything, all of us, too,
+Dialogue: 0,3:14:11.07,3:14:12.83,Default,Aki,0,0,60,,and all of you fans, too,
+Dialogue: 0,3:14:13.29,3:14:16.95,Default,Aki,0,0,60,,if Ibuki, who lives brightly and in good health,
+Dialogue: 0,3:14:18.82,3:14:21.22,Default,Aki,0,0,60,,can spend her time that way, we'd be happy —
+Dialogue: 0,3:14:21.30,3:14:23.22,Default,Aki,0,0,60,,that's how we feel, too, so
+Dialogue: 0,3:14:24.00,3:14:27.14,Default,Aki,0,0,60,,from here, the things Ibuki has been carrying,
+Dialogue: 0,3:14:27.64,3:14:29.41,Default,Aki,0,0,60,,take them off your shoulders, and
+Dialogue: 0,3:14:29.49,3:14:32.90,Default,Aki,0,0,60,,in a life spent as your heart wishes, the things you meet,
+Dialogue: 0,3:14:33.27,3:14:33.92,Default,Aki,0,0,60,,I hope you walk through life
+Dialogue: 0,3:14:34.00,3:14:35.78,Default,Aki,0,0,60,,excited, and
+Dialogue: 0,3:14:35.86,3:14:37.28,Default,Aki,0,0,60,,warm, with your heart racing,
+Dialogue: 0,3:14:37.36,3:14:38.80,Default,Aki,0,0,60,,cheering, and
+Dialogue: 0,3:14:39.26,3:14:41.26,Default,Aki,0,0,60,,enjoying it.
+Dialogue: 0,3:14:42.36,3:14:45.04,Default,Aki,0,0,60,,Whatever path Ibuki takes from here,
+Dialogue: 0,3:14:45.90,3:14:47.34,Default,Aki,0,0,60,,this many people
+Dialogue: 0,3:14:47.42,3:14:51.06,Default,Aki,0,0,60,,are on your side and cheering for you — don't forget that, and
+Dialogue: 0,3:14:51.14,3:14:53.82,Default,Aki,0,0,60,,please, live happily.
+Dialogue: 0,3:14:54.44,3:14:55.96,Default,Aki,0,0,60,,Congratulations on your graduation.
+Dialogue: 0,3:14:56.04,3:14:56.63,Default,Ibuki,0,0,60,,Thank you.
+Dialogue: 0,3:15:06.54,3:15:07.48,Default,Aki,0,0,60,,Now, Ibuki-chan.
+Dialogue: 0,3:15:08.03,3:15:08.81,Default,Aki,0,0,60,,May we have one last thing?
+Dialogue: 0,3:15:08.89,3:15:09.35,Default,Ibuki,0,0,60,,Yes.
+Dialogue: 0,3:15:10.48,3:15:12.42,Default,Ibuki,0,0,60,,Then let's do the final greeting.
+Dialogue: 0,3:15:15.00,3:15:16.00,Default,Ibuki,0,0,60,,Ready, go!
+Dialogue: 0,3:15:16.30,3:15:19.01,Default,Crowd,0,0,60,,Ibuki-chan, thank you for being the best idol!
+Dialogue: 0,3:15:19.60,3:15:20.70,Default,Ibuki,0,0,60,,Ready, go!
+Dialogue: 0,3:15:21.70,3:15:22.29,Default,Crowd,0,0,60,,Thank you!
+Dialogue: 0,3:15:38.20,3:15:39.89,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:15:51.10,3:15:53.00,Default,Ibuki,0,0,60,,Ah! Wow, Haru-chan! Thank you!
+Dialogue: 0,3:15:55.50,3:15:56.49,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:16:00.30,3:16:01.60,Default,Ibuki,0,0,60,,Wait, this is amazing.
+Dialogue: 0,3:16:02.30,3:16:04.42,Default,Member,0,0,60,,The two of us worked hard to make this.
+Dialogue: 0,3:16:04.50,3:16:04.85,Default,Ibuki,0,0,60,,Oh wow.
+Dialogue: 0,3:16:04.93,3:16:07.12,Default,Ibuki,0,0,60,,It's too cute.
+Dialogue: 0,3:16:07.20,3:16:07.92,Default,Ibuki,0,0,60,,So cute.
+Dialogue: 1,3:16:08.00,3:16:08.42,Default,Ibuki,0,0,130,,It's so cute!
+Dialogue: 0,3:16:08.50,3:16:09.52,Default,Member,0,0,60,,You like this kind of thing, right?
+Dialogue: 0,3:16:09.60,3:16:10.00,Default,Ibuki,0,0,60,,Wait!
+Dialogue: 0,3:16:10.50,3:16:11.30,Default,Ibuki,0,0,60,,Nebou!
+Dialogue: 0,3:16:12.30,3:16:13.10,Default,Ibuki,0,0,60,,Amazing!
+Dialogue: 0,3:16:13.90,3:16:15.70,Default,Ibuki,0,0,60,,It's so cute! Thank you!
+Dialogue: 0,3:16:16.50,3:16:17.20,Default,Ibuki,0,0,60,,Nebou!
+Dialogue: 0,3:16:31.20,3:16:32.90,Default,Ibuki,0,0,60,,Ah, I did not show the back of the dress.
+Dialogue: 0,3:16:42.10,3:16:43.60,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:16:46.00,3:16:47.20,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:16:57.40,3:16:58.50,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:17:06.27,3:17:07.77,Default,Ibuki,0,0,60,,Thank you so much!
+Dialogue: 0,3:17:07.85,3:17:08.20,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:17:10.08,3:17:10.92,Default,Ibuki,0,0,60,,Bye-bye.
+Dialogue: 0,3:17:11.00,3:17:11.70,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:17:14.50,3:17:15.73,Default,Ibuki,0,0,60,,Thank you!
+Dialogue: 0,3:17:33.00,3:17:35.18,Default,Ibuki,0,0,60,,Thank you very much!
+Dialogue: 0,3:17:39.49,3:17:40.57,Default,Ibuki,0,0,60,,That's true, toward this way, and
+Dialogue: 0,3:17:40.65,3:17:42.77,Default,Ibuki,0,0,60,,where am I supposed to go with this?
+Dialogue: 0,3:17:43.53,3:17:44.47,Default,Member,0,0,60,,True.
+Dialogue: 0,3:17:45.10,3:17:46.50,Default,Ibuki,0,0,60,,Is this like a set where we break through a wall?
+Dialogue: 0,3:17:47.60,3:17:48.30,Default,Ibuki,0,0,60,,Got it. Well then.
+Dialogue: 0,3:17:49.90,3:17:52.92,Default,Ibuki,0,0,60,,Oh wow — the time to hand this over is finally here.
+Dialogue: 0,3:17:53.00,3:17:54.22,Default,Ibuki,0,0,60,,Here we go!
+Dialogue: 0,3:17:54.30,3:17:55.50,Default,Ibuki,0,0,60,,Ready, go!
+Dialogue: 0,3:17:55.60,3:17:57.80,Default,Ibuki,0,0,60,,Bye-bye!
+Dialogue: 0,3:18:18.20,3:18:21.08,Default,Ibuki,0,0,60,,For watching over me for eight whole years, and
+Dialogue: 0,3:18:21.16,3:18:22.26,Default,Ibuki,0,0,60,,for cheering for me,
+Dialogue: 0,3:18:22.34,3:18:24.16,Default,Ibuki,0,0,60,,Thank you, all of you, so much.
+Dialogue: 0,3:18:24.52,3:18:26.80,Default,Ibuki,0,0,60,,I'm really glad I
+Dialogue: 0,3:18:26.88,3:18:27.86,Default,Ibuki,0,0,60,,got to become an idol.
+Dialogue: 0,3:18:27.94,3:18:29.02,Default,Ibuki,0,0,60,,I was happy.
+Dialogue: 0,3:18:29.10,3:18:31.04,Default,Ibuki,0,0,60,,Everyone, live a long life, okay?
+Dialogue: 0,3:18:32.50,3:18:33.50,Default,Ibuki,0,0,60,,Thank you, truly!
+Dialogue: 0,3:19:08.42,3:19:11.42,Default,Member,0,0,60,,This brings today's performance to a close.

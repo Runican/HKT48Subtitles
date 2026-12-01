@@ -39,3 +39,7 @@ Also: `q-20261105-kiv-tenshi-261031.md` (261031 Team KIV Tenshi 12:30 at UNITEDL
 Also: `q-20261105-h6-mokugekisha-261031.md` (261031 Team H Mokugekisha 17:00 at UNITEDLAB — the Kurihara Sae graduation-announce show, not the 12:30 Tenshi: official 16-member cast incl. Ishimatsu and Ishibashi, Yoshida not cast; no setlist published; graduation ~spring 2027, date not fixed).
 
 Also: `q-20261112-ibukon-261102.md` (261102 Ishibashi Ibuki Solo Event ~Ibu-con Final~ 18:30 at UNITEDLAB: official title, billed cast is Ibuki only, six unlisted guests match the user's list, fan setlist, no official after-report; 最終回 is the last installment, earlier count unknown).
+
+Also: `q-20261112-h6-ibuki-grad-261103.md` (261103 Team H Mokugekisha 17:00 at UNITEDLAB — Ishibashi Ibuki graduation: official 16-member billed cast matches the user's list with no 休演/代役; 5th-gen guests are unlisted; missing 5th-gen is 長野雅 not 永野宮美; ceremony block from fan recap; official message + X).
+
+Also: `q-20261115-kks5-ramune-250405.md` (250405 7th-gen Ramune no Nomikata 12:30: official 16-member cast matches the user list, no absence note; Tsutsumi is 堤楓夏, nick うかちゃん).

@@ -136,7 +136,7 @@
       "en": "Yuina",
       "en_full": "Ishimatsu Yuina",
       "type": "member",
-      "team": null,
+      "team": "H",
       "reject": [
         "Yuuna",
         "Yuna",
@@ -144,10 +144,10 @@
         "ユウナ",
         "Yui-chan as default for Yuina"
       ],
-      "note": "Ishimatsu Yuina (石松結菜). Spoken ゆいな → EN **Yuina** / Yuina-san / Yuina-chan. ≠ Yamauchi Yuuna (ゆうな). Whisper often emits ゆうな/ゆういな/Yuna — verify per beat; never global-replace. Default ASS nick: Yuina (not Yui-chan unless that nick is actually spoken). Catch: yuina-niko-catch (困り顔/タレ目/いつもニコニコ). Age floats with DOB 2012-01-28.",
+      "note": "Ishimatsu Yuina (石松結菜). Spoken ゆいな → EN **Yuina** / Yuina-san / Yuina-chan. ≠ Yamauchi Yuuna (ゆうな). Whisper often emits ゆうな/ゆういな/Yuna — verify per beat; never global-replace. Default ASS nick: Yuina (not Yui-chan unless that nick is actually spoken). Catch: yuina-niko-catch (困り顔/タレ目/いつもニコニコ). Age floats with DOB 2012-01-28. Official profile index lists her under Team H as of 2026-11.",
       "confidence": "high",
       "locked": true,
-      "updated": "2026-10-07T10:00:00+02:00",
+      "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -340,7 +340,7 @@
       "en": "Reia",
       "en_full": "Yanase Reia",
       "type": "member",
-      "team": null,
+      "team": "H",
       "reject": [
         "Reiya",
         "Reiya-san",
@@ -348,10 +348,10 @@
         "Rea-san",
         "Yanase Rea"
       ],
-      "note": "ASR often れいや→Reiya; lock Reia (Yanase Reia). Reject Reiya / Rea. Catch: reia-princess-catch (清く正しく美しく／令和のレイア姫).",
+      "note": "ASR often れいや→Reiya; lock Reia (Yanase Reia). Reject Reiya / Rea. Catch: reia-princess-catch (清く正しく美しく／令和のレイア姫). Official profile index lists her under Team H as of 2026-11.",
       "confidence": "confirmed",
       "locked": true,
-      "updated": "2026-10-07T10:00:00+02:00",
+      "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -728,8 +728,6 @@
       "type": "member",
       "team": "KIV",
       "reject": [
-        "Aoki Hinako",
-        "青木日菜子",
         "青木ひなた",
         "Aoki Hinata",
         "チーム慶応",
@@ -738,10 +736,10 @@
         "K-1",
         "Team Keio"
       ],
-      "note": "Team KIV (6th). Official nick ひなたん. ASR 青木ひなた ≠ kenkyuusei Aoki Hinako (青木日菜子). Catch: hina-tan-tongue-catch LOCKED. ASR チーム慶応 / K-1 = チームKIV mush. Spoken age/grade floats — do not lock numeral.",
+      "note": "Team KIV (6th). Official nick ひなたん. ASR 青木ひなた is a mush; Aoki Hinako (青木日菜子) is a different, real member — see aoki-hinako; never reject her name when she is the speaker. Catch: hina-tan-tongue-catch LOCKED. ASR チーム慶応 / K-1 = チームKIV mush. Spoken age/grade floats — do not lock numeral.",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-10-07T10:15:00+02:00",
+      "updated": "2026-11-15T12:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -901,14 +899,14 @@
       "en": "Mii-na",
       "en_full": "Nakano Minami",
       "type": "member",
-      "team": "kenkyuusei",
+      "team": "H",
       "reject": [
         "Minami-no-ki"
       ],
-      "note": "Mic gag: crowd answers south / south-facing / southwest — not Minami-no-ki mash. HKT Ramune revival: Wikipedia lists her as the Winning Ball batter (song-winning-ball). Reborn-as-a-baseball-player bits are that song, not a Saka Agari title.",
+      "note": "Mic gag: crowd answers south / south-facing / southwest — not Minami-no-ki mash. HKT Ramune revival: Wikipedia lists her as the Winning Ball batter (song-winning-ball). Reborn-as-a-baseball-player bits are that song, not a Saka Agari title. Official profile index lists her under Team H (no longer kenkyuusei) as of 2026-11.",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-10-07T10:00:00+02:00",
+      "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -926,12 +924,16 @@
       "reject": [
         "7%",
         "final answer as 100%",
-        "final answer as 200%"
+        "final answer as 200%",
+        "長野雅",
+        "みやびーむ",
+        "Miyabi",
+        "永野宮美"
       ],
-      "note": "Official nick ららぱ (profile/128). 出身長崎県 LOCKED. ららパーセント chant: answer is always ららパーセント, never a bare numeric %. Spoken 100%/200% lead-ins are teasers, not the answer — keep them when the ear confirms. See rara-percent-catch.",
+      "note": "Official nick ららぱ (profile/128). 出身長崎県 LOCKED. ららパーセント chant: answer is always ららパーセント, never a bare numeric %. Spoken 100%/200% lead-ins are teasers, not the answer — keep them when the ear confirms. See rara-percent-catch. ≠ 長野雅 (Nagano Miyabi, みやびーむ, ex-KIV 5th gen). Reject typo 永野宮美.",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-10-07T10:00:00+02:00",
+      "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -1185,10 +1187,10 @@
         "Sakamoto Erena",
         "坂本愛玲菜"
       ],
-      "note": "Official nick りのちゃん (Team H, 5th). Catch: rino-sleeping-land-catch = 眠りの国 (reject 森). Prefer Rino/Rino-chan. Bare 坂本 maps to neither Rino nor Erena automatically.",
+      "note": "Official nick りのちゃん (Team H, 5th). Catch: rino-sleeping-land-catch = 眠りの国 (reject 森). Prefer Rino/Rino-chan. Bare 坂本 maps to neither Rino nor Erena automatically. Graduated / last official activity 2026-04-19 (hkt48.jp/news/2026/04/11146); last team H. May appear as a 5th-gen OG guest.",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-10-13T12:30:00+02:00",
+      "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -3452,13 +3454,13 @@
       "type": "member",
       "team": "H",
       "reject": [
-        "on-stage speaker tag in shows after her 2025-03 graduation",
+        "on-stage speaker tag after her 2025-03 graduation, unless a source confirms an OG guest appearance",
         "Fukui Karen for ひじり"
       ],
-      "note": "Ex-HKT48 5th gen (Team H); graduated 2025-03-22 (official/48pedia). Later ひじり mentions by peers are off-stage, not cast — likely this member, but confirm by context/ear; never speaker-tag her in later theater MCs.",
+      "note": "Ex-HKT48 5th gen (Team H); graduated 2025-03-22 (official/48pedia). Later ひじり mentions by peers are usually off-stage — confirm by context/ear. Exception: OG guest appearances confirmed by a source (e.g. the 5th-gen OG guests at Ishibashi Ibuki's 2026-11-03 graduation show, see sources) may be speaker-tagged.",
       "confidence": "provisional",
       "locked": false,
-      "updated": "2026-10-18T18:50:00+02:00",
+      "updated": "2026-12-01T18:40:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -6139,7 +6141,370 @@
       "locked": true,
       "updated": "2026-11-12T22:55:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "nagano-miyabi",
+      "ja": [
+        "長野雅",
+        "みやびーむ",
+        "ミヤビーム",
+        "みやび"
+      ],
+      "en": "Miyabi-mu",
+      "en_full": "Nagano Miyabi",
+      "team": "KIV",
+      "reject": [
+        "永野宮美",
+        "長野らら",
+        "ららぱ",
+        "Rara-pa",
+        "Nagano Rara"
+      ],
+      "note": "Ex-HKT48 5th gen (last team KIV); official nick みやびーむ (48pedia from official profile). Graduated 2023-08-01 (hkt48.jp/news/2023/08/9084). Kanji is 長野雅 (ながの みやび) — reject the typo 永野宮美. ≠ current Team KIV 長野らら (Nagano Rara, ららぱ)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "ogawa-sana",
+      "ja": [
+        "小川紗奈",
+        "さーな",
+        "サーナ"
+      ],
+      "en": "Sa-na",
+      "en_full": "Ogawa Sana",
+      "team": "kenkyuusei",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (left as a kenkyuusei); official nick さーな (48pedia from official profile). Graduation show and last activity 2021-03-22 (hkt48.jp/news/2021/03/7250)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "kamijima-kaede",
+      "ja": [
+        "上島楓",
+        "かえで",
+        "カエデ"
+      ],
+      "en": "Kaede",
+      "en_full": "Kamijima Kaede",
+      "team": "H",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (last team H); official nick かえで (48pedia from official profile). Last official activity 2022-01-09 (hkt48.jp/news/2022/01/7812)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "goto-hinano",
+      "ja": [
+        "後藤陽菜乃",
+        "ぴな",
+        "ピナ"
+      ],
+      "en": "Pina",
+      "en_full": "Goto Hinano",
+      "team": "KIV",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (last team KIV, earlier TII); official nick ぴな (48pedia from official profile). Last official activity 2023-07-09 (hkt48.jp/news/2023/07/9037)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "mizukami-rimika",
+      "ja": [
+        "水上凜巳花",
+        "りみか",
+        "リミカ"
+      ],
+      "en": "Rimika",
+      "en_full": "Mizukami Rimika",
+      "team": "H",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (last team H); official nick りみか (48pedia from official profile). Last official activity 2022-04-03 (hkt48.jp/news/2022/04/7951). Later in idol group フルコース (TWIN PLANET)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "murakami-wakana",
+      "ja": [
+        "村上和叶",
+        "わかにゃん",
+        "ワカニャン",
+        "わかな"
+      ],
+      "en": "Waka-nyan",
+      "en_full": "Murakami Wakana",
+      "team": "KIV",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (last team KIV, earlier H); official nick わかにゃん (48pedia from official profile). Last official activity 2023-03-26 (hkt48.jp/news/2023/03/8773)."
+    },
+    {
+      "type": "member",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "kudo-haruka",
+      "ja": [
+        "工藤陽香",
+        "はるちゃん",
+        "ハルチャン"
+      ],
+      "en": "Haru-chan",
+      "en_full": "Kudo Haruka",
+      "team": "kenkyuusei",
+      "reject": [],
+      "note": "Ex-HKT48 5th gen (left as a kenkyuusei); official nick はるちゃん (48pedia from official profile). Last official activity 2020-10-12 (hkt48.jp/news/2020/10/7016)."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-eien-yori-tsuzuku-you-ni",
+      "ja": [
+        "永遠より続くように"
+      ],
+      "en": "Eien yori Tsuzuku You ni",
+      "en_full": "Eien yori Tsuzuku You ni",
+      "note": "AKB48 song; often used in HKT48 graduation blocks. Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-kataomoi-no-sotsugyoushiki",
+      "ja": [
+        "片思いの卒業式"
+      ],
+      "en": "Kataomoi no Sotsugyoushiki",
+      "en_full": "Kataomoi no Sotsugyoushiki",
+      "note": "AKB48 song (片思い, not 片想い). Often a 5th-gen / generation unit in HKT graduation blocks. Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-dakitsukou-ka",
+      "ja": [
+        "抱きつこうか？",
+        "抱きつこうか"
+      ],
+      "en": "Dakitsukou ka?",
+      "en_full": "Dakitsukou ka?",
+      "note": "AKB48 song. Keep the full title, including the question mark when the official form is used."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-watashitachi-no-reason",
+      "ja": [
+        "私たちのReason"
+      ],
+      "en": "Watashitachi no Reason",
+      "en_full": "Watashitachi no Reason",
+      "note": "AKB48 song (次の足跡 era). Often the closer of an HKT graduation block. Keep Reason in English inside the title."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-ude-wo-kunde",
+      "ja": [
+        "腕を組んで"
+      ],
+      "en": "Ude wo Kunde",
+      "en_full": "Ude wo Kunde",
+      "note": "Team H 6th Stage「目撃者」 unit (standing 3-person number). Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-enjou-rosen",
+      "ja": [
+        "炎上路線"
+      ],
+      "en": "Enjou Rosen",
+      "en_full": "Enjou Rosen",
+      "note": "Team H 6th Stage「目撃者」 unit. Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-itoshisa-no-accel",
+      "ja": [
+        "愛しさのアクセル"
+      ],
+      "en": "Itoshisa no Accel",
+      "en_full": "Itoshisa no Accel",
+      "note": "Team H 6th Stage「目撃者」 unit (often a solo). Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-hoshi-no-mukougawa",
+      "ja": [
+        "☆の向こう側",
+        "星の向こう側"
+      ],
+      "en": "Hoshi no Mukougawa",
+      "en_full": "Hoshi no Mukougawa",
+      "note": "Team H 6th Stage「目撃者」 unit. Official stage title uses the ☆ glyph. Keep the full title in EN."
+    },
+    {
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-12T23:20:00+01:00",
+      "updated_by": "verifier",
+      "id": "song-saboten-to-gold-rush",
+      "ja": [
+        "サボテンとゴールドラッシュ"
+      ],
+      "en": "Saboten to Gold Rush",
+      "en_full": "Saboten to Gold Rush",
+      "note": "Team H 6th Stage「目撃者」 unit. Keep the full title in EN."
+    },
+    {
+      "id": "song-minna-daisuki",
+      "ja": [
+        "みんな、大好き",
+        "みんな大好き"
+      ],
+      "en": "Minna, Daisuki",
+      "en_full": "Minna, Daisuki",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "NMB48 / Yamada Nana solo on 11th single Don't look back! Type-B (2015-03-31). Official typography is みんな、大好き (with the comma). Keep the comma in the JA title; EN Minna, Daisuki. Graduation-themed coupling, not an HKT original.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-13T00:30:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "matsuoka-natsumi",
+      "ja": [
+        "松岡菜摘",
+        "なつ",
+        "なっちゃん",
+        "なつこ"
+      ],
+      "en": "Natsu / Nacchan",
+      "en_full": "Matsuoka Natsumi",
+      "type": "member",
+      "team": "H",
+      "reject": [
+        "田中菜津美",
+        "なつみかん",
+        "渡辺菜月 as default for HKT なっちゃん"
+      ],
+      "note": "Ex-HKT48 1st gen; last team H (former H captain). Official nick なつ (48pedia from official profile); widely called なっちゃん. Last official activity 2022-09-04 (hkt48.jp/news/2022/09/8293). ≠ 田中菜津美 (なつみかん) and ≠ STU48 渡辺菜月 (also なっちゃん). Ibuki named 松岡菜摘 and 矢吹奈子 as admired senpai at debut (ENTAME next).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-13T00:30:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "yabuki-nako",
+      "ja": [
+        "矢吹奈子",
+        "なこ",
+        "なこさん",
+        "ナコ"
+      ],
+      "en": "Nako",
+      "en_full": "Yabuki Nako",
+      "type": "member",
+      "team": "H",
+      "reject": [],
+      "note": "Ex-HKT48; official nick なこ (48pedia). Last official activity 2023-04-01 (hkt48.jp/news/2023/04/8788). Spoken なこさん → Nako-san. Ibuki publicly named her as an admired senpai (ENTAME next).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-13T00:30:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "tsutsumi-fuka",
+      "ja": [
+        "堤楓夏",
+        "うかちゃん",
+        "ウカちゃん",
+        "楓夏"
+      ],
+      "en": "Uka-chan",
+      "en_full": "Tsutsumi Fuka",
+      "type": "member",
+      "team": "kenkyuusei",
+      "reject": [
+        "堤芙佳",
+        "Tsusumi Fuka",
+        "Yuka-chan as this member",
+        "ゆうかちゃん as this member"
+      ],
+      "note": "Ex-HKT48 7th-gen kenkyuusei. Official nick うかちゃん (official profile 125, quoted by BOMB 2024-07 and 48pedia). Kanji 堤楓夏 (つつみ ふうか), not 堤芙佳. ASR うかちゃん → ゆうかちゃん collides with Eura Yuka (ゆうか) on Ramune casts: check who answers. Announced a health hiatus 2024-11-14; on some 2025 Ramune casts.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-11-15T12:20:00+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-11-12T17:20:00+01:00"
+  "updated": "2026-12-01T18:40:00+01:00"
 }
