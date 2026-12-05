@@ -43,3 +43,7 @@ Also: `q-20261112-ibukon-261102.md` (261102 Ishibashi Ibuki Solo Event ~Ibu-con 
 Also: `q-20261112-h6-ibuki-grad-261103.md` (261103 Team H Mokugekisha 17:00 at UNITEDLAB — Ishibashi Ibuki graduation: official 16-member billed cast matches the user's list with no 休演/代役; 5th-gen guests are unlisted; missing 5th-gen is 長野雅 not 永野宮美; ceremony block from fan recap; official message + X).
 
 Also: `q-20261115-kks5-ramune-250405.md` (250405 7th-gen Ramune no Nomikata 12:30: official 16-member cast matches the user list, no absence note; Tsutsumi is 堤楓夏, nick うかちゃん).
+
+Also: `q-20261202-h6-hijiri-grad-250322.md` (250322 Team H Mokugekisha 17:00 — Kawahira Hijiri graduation: official 16-member billed cast matches the user list plus three unbilled trainee 前座 members, Ikuno spelling, Aramaki Misaki as bouquet presenter, Kuriyama Rina in the 5th-gen block (unbilled), graduation block, catch (LOCK), ASR name/pair-nick identities, narration and post-grad lore).
+
+Also: `q-20261203-kks5-kure-bd-250320.md` (250320 KKS5 Ramune no Nomikata 17:00 — Kure Yuna birthday: official 16-member cast matches the user list with Tsutsumi Fuka added; no guests or 前座; Kure-kure call, Amiyun shiritori and Ayane iro stack confirmed; Riria letter and the Nachi script gag; Hinako theater call and Tsutsumi mic call are ear-only).
