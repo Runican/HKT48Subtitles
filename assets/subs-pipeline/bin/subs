@@ -1,0 +1,8 @@
+#!/bin/bash
+# Shared JA->EN idol-show ASS toolkit. See the README.md beside this bin/.
+HERE="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+PY="${SUBS_PYTHON:-}"
+if [ -z "$PY" ]; then
+  if [ -x /workspace/.venv/bin/python3 ]; then PY=/workspace/.venv/bin/python3; else PY=python3; fi
+fi
+PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -m subspipe.cli "$@"

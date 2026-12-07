@@ -1,6 +1,6 @@
 # Pipeline scripts
 
-Public copies of the Japanese→English subtitle pipeline. These are the runnable tools (not just the skill write-up). When your live scripts folder changes, re-publish scrubbed copies here so this folder stays the public mirror.
+Public copies of the Japanese→English subtitle pipeline primitives. The preferred entry point is now the `subs` CLI (see `assets/subs-pipeline/`); these scripts are the tools it calls. When your live scripts folder changes, re-publish scrubbed copies here so this folder stays the public mirror.
 
 No show audio, cue JSON, or ASS intermediates belong in this directory. Scripts take paths on the command line; they do not hardcode a job directory.
 
