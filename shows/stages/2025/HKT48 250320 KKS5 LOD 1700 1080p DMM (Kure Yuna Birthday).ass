@@ -1,0 +1,1136 @@
+﻿[Script Info]
+Title: HKT48 250320 KKS5 LOD 1700 1080p DMM (Kure Yuna Birthday)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:19:05.51,0:19:06.86,Default,Ryuto Ayane,0,0,60,,Good evening, everyone!
+Dialogue: 0,0:19:07.28,0:19:10.63,Default,All,0,0,60,,We're HKT48's 7th-gen trainees!
+Dialogue: 0,0:19:18.94,0:19:22.86,Default,Ryuto Ayane,0,0,60,,HKT48's 7th-gen trainees' Ramune no Nomikata—
+Dialogue: 0,0:19:22.94,0:19:26.42,Default,Ryuto Ayane,0,0,60,,Kure Yuna's birthday show has begun!
+Dialogue: 0,0:19:29.48,0:19:32.66,Default,Ryuto Ayane,0,0,60,,First of all, Kizashi, Koutei no Koinu, Disco Hokenshitsu,
+Dialogue: 0,0:19:32.74,0:19:33.78,Default,Ryuto Ayane,0,0,60,,and Omatase Set list —
+Dialogue: 0,0:19:33.86,0:19:35.70,Default,Ryuto Ayane,0,0,60,,we performed four songs in a row for you.
+Dialogue: 0,0:19:35.78,0:19:37.42,Default,Ryuto Ayane,0,0,60,,Everyone, are you excited?
+Dialogue: 0,0:19:40.84,0:19:43.28,Default,Ryuto Ayane,0,0,60,,Did you wave lots of Kure-chan penlights?
+Dialogue: 0,0:19:46.05,0:19:46.29,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:19:46.37,0:19:49.14,Default,Ryuto Ayane,0,0,60,,Now we'd like to take the commemorative photos.
+Dialogue: 0,0:19:49.41,0:19:49.65,Default,Ishii Ayane,0,0,60,,Okay.
+Dialogue: 0,0:19:49.82,0:19:52.22,Default,All,0,0,60,,Kure-chan!
+Dialogue: 0,0:19:52.23,0:19:53.02,Default,Ryuto Ayane,0,0,60,,Cute!
+Dialogue: 0,0:19:53.12,0:19:53.72,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,0:19:54.58,0:19:55.28,Default,Ishii Ayane,0,0,60,,Cute!
+Dialogue: 0,0:19:55.72,0:19:57.31,Default,Ryuto Ayane,0,0,60,,So, what pose should we do?
+Dialogue: 0,0:19:57.62,0:20:00.26,Default,Kure Yuna,0,0,60,,Of course, first is the Kure-kure pose!
+Dialogue: 0,0:20:01.36,0:20:01.95,Default,Nakano Minami,0,0,60,,All right!
+Dialogue: 0,0:20:12.73,0:20:14.33,Default,Ryuto Ayane,0,0,60,,Okay, for the second one —
+Dialogue: 0,0:20:14.54,0:20:17.14,Default,Kure Yuna,0,0,60,,The second one is the 100-yen-shop pose!
+Dialogue: 0,0:20:18.66,0:20:20.52,Default,Ryuto Ayane,0,0,60,,What kind of pose is that?
+Dialogue: 0,0:20:23.38,0:20:24.58,Default,Yamakawa Maria,0,0,60,,Can't you make a zero with your mic?
+Dialogue: 0,0:20:24.66,0:20:26.22,Default,Matsunaga Yui,0,0,60,,I see.
+Dialogue: 0,0:20:26.66,0:20:27.25,Default,Kure Yuna,0,0,60,,Thank you.
+Dialogue: 0,0:20:28.08,0:20:29.04,Default,Yamakawa Maria,0,0,60,,Thanks.
+Dialogue: 0,0:20:43.99,0:20:45.95,Default,Ryuto Ayane,0,0,60,,What should we do for the last one?
+Dialogue: 0,0:20:46.03,0:20:47.55,Default,Kure Yuna,0,0,60,,The last one is a heart!
+Dialogue: 0,0:20:47.88,0:20:49.88,Default,All,0,0,60,,A heart! Cute!
+Dialogue: 0,0:20:50.45,0:20:52.80,Default,Kure Yuna,0,0,60,,I want us all to make a heart together!
+Dialogue: 0,0:21:02.70,0:21:04.10,Default,All,0,0,60,,Thank you!
+Dialogue: 0,0:21:08.76,0:21:12.20,Default,Ryuto Ayane,0,0,60,,The photos we just took will be sold in the lobby after the show,
+Dialogue: 0,0:21:12.28,0:21:13.86,Default,Ryuto Ayane,0,0,60,,so please stop by as a memento of today.
+Dialogue: 0,0:21:13.94,0:21:15.12,Default,Ryuto Ayane,0,0,60,,Please!
+Dialogue: 0,0:21:15.90,0:21:16.58,Default,All,0,0,60,,Please!
+Dialogue: 0,0:21:24.54,0:21:27.08,Default,Ryuto Ayane,0,0,60,,Now we'd like each of us to introduce ourselves.
+Dialogue: 0,0:21:27.16,0:21:30.90,Default,Ryuto Ayane,0,0,60,,Today's topic is what you'd be happy to find at a 100-yen shop.
+Dialogue: 0,0:21:33.10,0:21:34.70,Default,Ryuto Ayane,0,0,60,,Now then, Rara-pa, please.
+Dialogue: 0,0:21:35.80,0:21:37.86,Default,Nagano Rara,0,0,60,,What's your mood today, in percent?
+Dialogue: 0,0:21:37.98,0:21:39.38,Default,Crowd,0,0,60,,Rara percent!
+Dialogue: 0,0:21:39.96,0:21:41.48,Default,Nagano Rara,0,0,60,,How much love for Rara, in percent?
+Dialogue: 0,0:21:42.14,0:21:42.90,Default,Crowd,0,0,60,,Rara percent!
+Dialogue: 0,0:21:44.96,0:21:46.90,Default,Nagano Rara,0,0,60,,Is Rara's dance 100%?
+Dialogue: 0,0:21:47.10,0:21:47.36,Default,Crowd,0,0,60,,Nope!
+Dialogue: 0,0:21:47.44,0:21:48.22,Default,Nagano Rara,0,0,60,,200%?
+Dialogue: 0,0:21:48.71,0:21:49.13,Default,Crowd,0,0,60,,Nope!
+Dialogue: 0,0:21:49.33,0:21:52.68,Default,Nagano Rara,0,0,60,,Rara percent! Thank you!
+Dialogue: 0,0:21:52.76,0:21:54.92,Default,Nagano Rara,0,0,60,,I'm 14, from Nagasaki —
+Dialogue: 0,0:21:55.00,0:21:56.58,Default,Nagano Rara,0,0,60,,Rara-pa, Nagano Rara.
+Dialogue: 0,0:21:56.66,0:21:58.01,Default,Nagano Rara,0,0,60,,Please take care of me!
+Dialogue: 0,0:22:02.11,0:22:02.70,Default,Nagano Rara,0,0,60,,Thank you!
+Dialogue: 0,0:22:03.67,0:22:06.55,Default,Nagano Rara,0,0,60,,What I'd be happy to find at a 100-yen shop is...
+Dialogue: 0,0:22:06.99,0:22:09.49,Default,Nagano Rara,0,0,60,,100-yen shops have everything, right?
+Dialogue: 0,0:22:10.77,0:22:16.52,Default,Nagano Rara,0,0,60,,So for me, if they had freshly baked bread...
+Dialogue: 0,0:22:17.19,0:22:18.27,Default,Ryuto Ayane,0,0,60,,That's a bakery!
+Dialogue: 0,0:22:18.35,0:22:19.06,Default,Nagano Rara,0,0,60,,That's true.
+Dialogue: 0,0:22:19.67,0:22:23.43,Default,Nagano Rara,0,0,60,,So I thought I'd be happy if they had freshly baked bread.
+Dialogue: 0,0:22:26.05,0:22:27.76,Default,Nagano Rara,0,0,60,,Please take care of us today!
+Dialogue: 0,0:22:31.52,0:22:34.58,Default,Yoshida Mei,0,0,60,,When I point the mic at you, please say 'Mei-mei'!
+Dialogue: 0,0:22:36.92,0:22:39.16,Default,Yoshida Mei,0,0,60,,The one who loves melon — Mei-mei!
+Dialogue: 0,0:22:39.24,0:22:40.92,Default,Yoshida Mei,0,0,60,,The one who loves Kure-chan — Mei-mei!
+Dialogue: 0,0:22:41.00,0:22:42.82,Default,Yoshida Mei,0,0,60,,Bright, with a smile — Mei-mei!
+Dialogue: 0,0:22:42.94,0:22:47.86,Default,Yoshida Mei,0,0,60,,I'm a third-year junior high student, 15, from Yamaguchi — Mei-mei, Yoshida Mei!
+Dialogue: 0,0:22:47.94,0:22:48.76,Default,Yoshida Mei,0,0,60,,Please take care of me!
+Dialogue: 0,0:22:48.84,0:22:50.04,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:22:55.21,0:22:57.85,Default,Yoshida Mei,0,0,60,,For me, at a 100-yen shop,
+Dialogue: 0,0:22:57.93,0:23:00.43,Default,Yoshida Mei,0,0,60,,what I'd love to see sold for 100 yen
+Dialogue: 0,0:23:00.51,0:23:02.43,Default,Yoshida Mei,0,0,60,,is delicious melon.
+Dialogue: 0,0:23:03.29,0:23:04.92,Default,Yoshida Mei,0,0,60,,The reason is, melons are a little
+Dialogue: 0,0:23:05.00,0:23:05.76,Default,Yoshida Mei,0,0,60,,pricey, right?
+Dialogue: 0,0:23:05.84,0:23:07.70,Default,Yoshida Mei,0,0,60,,But if they're at a 100-yen shop,
+Dialogue: 0,0:23:07.78,0:23:09.60,Default,Yoshida Mei,0,0,60,,they'd be about 100 yen, right?
+Dialogue: 0,0:23:10.18,0:23:11.42,Default,Yoshida Mei,0,0,60,,So if delicious melons
+Dialogue: 0,0:23:11.50,0:23:13.62,Default,Yoshida Mei,0,0,60,,were sold for 100 yen,
+Dialogue: 0,0:23:13.70,0:23:15.02,Default,Yoshida Mei,0,0,60,,I thought, why not,
+Dialogue: 0,0:23:15.44,0:23:17.24,Default,Yoshida Mei,0,0,60,,since I could eat them anytime.
+Dialogue: 0,0:23:17.32,0:23:18.60,Default,Yoshida Mei,0,0,60,,I want delicious melons.
+Dialogue: 0,0:23:18.68,0:23:20.40,Default,Yoshida Mei,0,0,60,,Yes, please take care of us today!
+Dialogue: 0,0:23:20.48,0:23:23.06,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:23:23.44,0:23:26.72,Default,Ryuto Ayane,0,0,60,,Yes — when I say 'sparkling eyes and round cheeks'...
+Dialogue: 0,0:23:26.80,0:23:27.98,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:23:29.18,0:23:29.77,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:23:30.00,0:23:31.56,Default,Ryuto Ayane,0,0,60,,In my right cheek is charm,
+Dialogue: 0,0:23:31.64,0:23:33.56,Default,Ryuto Ayane,0,0,60,,and my left cheek is packed with power, chan.
+Dialogue: 0,0:23:33.64,0:23:36.46,Default,Ryuto Ayane,0,0,60,,Today too, I'll deliver power to everyone, chan.
+Dialogue: 0,0:23:37.55,0:23:38.54,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:23:38.63,0:23:40.19,Default,Ryuto Ayane,0,0,60,,7th generation trai —ah, I messed up.
+Dialogue: 0,0:23:41.59,0:23:44.87,Default,Ryuto Ayane,0,0,60,,I'm a second-year junior high student, 14 — Ryuto Ayane.
+Dialogue: 0,0:23:44.95,0:23:46.30,Default,Ryuto Ayane,0,0,60,,Please take care of me!
+Dialogue: 0,0:23:49.65,0:23:51.00,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:23:51.60,0:23:55.30,Default,Ryuto Ayane,0,0,60,,What I'd be happy to find at a 100-yen shop is a robot,
+Dialogue: 0,0:23:55.82,0:23:58.46,Default,Ryuto Ayane,0,0,60,,and a robot at a 100-yen shop is something
+Dialogue: 0,0:23:58.54,0:24:02.06,Default,Ryuto Ayane,0,0,60,,I think will never happen, even in the future, but
+Dialogue: 0,0:24:02.14,0:24:04.48,Default,Ryuto Ayane,0,0,60,,I don't want a normal robot,
+Dialogue: 0,0:24:04.56,0:24:06.74,Default,Ryuto Ayane,0,0,60,,I want a machine-gun-talk robot.
+Dialogue: 0,0:24:07.32,0:24:10.22,Default,Ryuto Ayane,0,0,60,,The reason is, I'm a real machine-gun talker,
+Dialogue: 0,0:24:11.22,0:24:14.70,Default,Ryuto Ayane,0,0,60,,and I think everyone gets pretty tired sometimes when they chat with me.
+Dialogue: 0,0:24:14.78,0:24:15.54,Default,Nakano Minami,0,0,60,,I get it.
+Dialogue: 0,0:24:17.38,0:24:19.32,Default,Tsutsumi Fuka,0,0,60,,I stop listening halfway through.
+Dialogue: 0,0:24:21.86,0:24:22.74,Default,Ryuto Ayane,0,0,60,,Yes, so,
+Dialogue: 0,0:24:24.22,0:24:28.63,Default,Ryuto Ayane,0,0,60,,that makes me kind of sad, so remember that for later in the dressing room.
+Dialogue: 0,0:24:29.18,0:24:29.78,Default,Ryuto Ayane,0,0,60,,So,
+Dialogue: 0,0:24:30.92,0:24:35.32,Default,Ryuto Ayane,0,0,60,,I'd be happy if a 100-yen shop had a chatty, machine-gun-talk robot.
+Dialogue: 0,0:24:35.40,0:24:37.30,Default,Ryuto Ayane,0,0,60,,Yes, please take care of us all day today!
+Dialogue: 0,0:24:37.38,0:24:38.56,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:24:41.64,0:24:44.42,Default,Yamakawa Maria,0,0,60,,Yes, the one you like is — marshmallow, macaron...
+Dialogue: 0,0:24:44.50,0:24:45.80,Default,Crowd,0,0,60,,Mari-tan!
+Dialogue: 0,0:24:46.95,0:24:47.54,Default,Yamakawa Maria,0,0,60,,Thank you!
+Dialogue: 0,0:24:47.99,0:24:51.17,Default,Yamakawa Maria,0,0,60,,I'm Mari-tan, who loves Kure-chan — Yamakawa Maria!
+Dialogue: 0,0:24:51.45,0:24:52.69,Default,Crowd,0,0,60,,Mari-tan!
+Dialogue: 0,0:24:55.96,0:25:00.86,Default,Yamakawa Maria,0,0,60,,Yes, um, what I'd be happy to find at a 100-yen shop is a computer,
+Dialogue: 0,0:25:01.64,0:25:03.98,Default,Yamakawa Maria,0,0,60,,um, I recently started studying English,
+Dialogue: 0,0:25:04.06,0:25:04.94,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:25:06.40,0:25:07.40,Default,Tsurukawa Nachi,0,0,60,,Hello.
+Dialogue: 0,0:25:09.80,0:25:14.00,Default,Yamakawa Maria,0,0,60,,Hello. Hello. Hello.
+Dialogue: 0,0:25:16.54,0:25:18.76,Default,Yamakawa Maria,0,0,60,,Um, really, like,
+Dialogue: 0,0:25:18.92,0:25:24.57,Default,Yamakawa Maria,0,0,60,,'Hello' is spelled H-E-R...-O, right?
+Dialogue: 0,0:25:24.61,0:25:24.95,Default,Yamakawa Maria,0,0,60,,So—
+Dialogue: 0,0:25:25.03,0:25:26.89,Default,Matsumoto Moka,0,0,60,,That's a little dubious, though.
+Dialogue: 0,0:25:26.97,0:25:30.77,Default,Yamakawa Maria,0,0,60,,Yes, um, for me — computers are pretty expensive, right?
+Dialogue: 0,0:25:31.13,0:25:36.01,Default,Yamakawa Maria,0,0,60,,So I thought if I could get one at a 100-yen shop, my English might get better,
+Dialogue: 0,0:25:36.09,0:25:38.68,Default,Yamakawa Maria,0,0,60,,yes, and I want to master English even more.
+Dialogue: 0,0:25:39.23,0:25:41.70,Default,Yamakawa Maria,0,0,60,,Yes, please take care of us all day today!
+Dialogue: 0,0:25:45.98,0:25:46.92,Default,Matsumoto Moka,0,0,60,,Yes — born from a strawberry field...
+Dialogue: 0,0:25:47.00,0:25:48.48,Default,Crowd,0,0,60,,Moka-pi!
+Dialogue: 0,0:25:49.22,0:25:51.42,Default,Matsumoto Moka,0,0,60,,Am I cute like a strawberry blossom today, too?
+Dialogue: 0,0:25:51.50,0:25:52.62,Default,Crowd,0,0,60,,You're cute!
+Dialogue: 0,0:25:53.26,0:25:56.54,Default,Matsumoto Moka,0,0,60,,Thank you! I'm 16, fresh like a strawberry — Matsumoto Moka!
+Dialogue: 0,0:25:56.72,0:25:57.40,Default,Matsumoto Moka,0,0,60,,Please take care of me!
+Dialogue: 0,0:25:57.48,0:25:58.84,Default,Crowd,0,0,60,,Moka-pi!
+Dialogue: 0,0:26:01.64,0:26:02.23,Default,Matsumoto Moka,0,0,60,,Thank you!
+Dialogue: 0,0:26:02.62,0:26:05.86,Default,Matsumoto Moka,0,0,60,,What I'd be happy to find at a 100-yen shop is a phone,
+Dialogue: 0,0:26:07.92,0:26:10.52,Default,Matsumoto Moka,0,0,60,,I take a ton of photos and videos,
+Dialogue: 0,0:26:10.60,0:26:12.88,Default,Matsumoto Moka,0,0,60,,and my storage fills up.
+Dialogue: 0,0:26:13.70,0:26:17.64,Default,Matsumoto Moka,0,0,60,,So the other day I paid a little to get more storage,
+Dialogue: 0,0:26:18.06,0:26:20.20,Default,Matsumoto Moka,0,0,60,,but if a 100-yen shop sold phones,
+Dialogue: 0,0:26:20.28,0:26:23.12,Default,Matsumoto Moka,0,0,60,,I could just buy one easily, right?
+Dialogue: 0,0:26:23.20,0:26:25.52,Default,Matsumoto Moka,0,0,60,,I thought that would really help,
+Dialogue: 0,0:26:25.60,0:26:27.92,Default,Matsumoto Moka,0,0,60,,so I'd be happy if they had phones.
+Dialogue: 0,0:26:28.00,0:26:29.96,Default,Matsumoto Moka,0,0,60,,Please take care of us today!
+Dialogue: 0,0:26:35.32,0:26:37.48,Default,Nakano Minami,0,0,60,,North, south, east, west — your favorite direction is?
+Dialogue: 0,0:26:37.56,0:26:37.92,Default,Crowd,0,0,60,,South!
+Dialogue: 0,0:26:39.22,0:26:40.32,Default,Nakano Minami,0,0,60,,When house hunting?
+Dialogue: 0,0:26:40.40,0:26:41.86,Default,Crowd,0,0,60,,South-facing!
+Dialogue: 0,0:26:42.60,0:26:43.54,Default,Nakano Minami,0,0,60,,When hunting for cuties?
+Dialogue: 0,0:26:43.62,0:26:44.74,Default,Crowd,0,0,60,,Southwest!
+Dialogue: 0,0:26:45.92,0:26:46.51,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,0:26:46.98,0:26:48.28,Default,Nakano Minami,0,0,60,,Hakata's Southern Cross —
+Dialogue: 0,0:26:48.36,0:26:49.64,Default,Nakano Minami,0,0,60,,Mii-na, Nakano Minami!
+Dialogue: 0,0:26:49.72,0:26:50.78,Default,All,0,0,60,,Twinkle!
+Dialogue: 0,0:26:52.59,0:26:53.93,Default,Nakano Minami,0,0,60,,Please take care of me!
+Dialogue: 0,0:26:54.01,0:26:55.03,Default,All,0,0,60,,Nice!
+Dialogue: 0,0:26:58.45,0:26:59.04,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,0:26:59.81,0:27:02.69,Default,Nakano Minami,0,0,60,,What I'd be happy to find at a 100-yen shop is
+Dialogue: 0,0:27:02.77,0:27:04.67,Default,Nakano Minami,0,0,60,,one with a GPS function —
+Dialogue: 0,0:27:05.00,0:27:07.22,Default,Nakano Minami,0,0,60,,a comb? It's a comb.
+Dialogue: 0,0:27:08.16,0:27:10.86,Default,Nakano Minami,0,0,60,,Girls will understand this, but
+Dialogue: 0,0:27:11.30,0:27:13.36,Default,Nakano Minami,0,0,60,,you lose combs all the time, right?
+Dialogue: 0,0:27:13.66,0:27:17.82,Default,Nakano Minami,0,0,60,,So when I think I've lost one,
+Dialogue: 0,0:27:17.90,0:27:19.42,Default,Nakano Minami,0,0,60,,I buy a new one at the 100-yen shop,
+Dialogue: 0,0:27:19.50,0:27:22.78,Default,Nakano Minami,0,0,60,,but then I lose it again — buy, lose, over and over,
+Dialogue: 0,0:27:23.34,0:27:27.32,Default,Nakano Minami,0,0,60,,so I'd love a comb with GPS, but
+Dialogue: 0,0:27:27.40,0:27:30.78,Default,Nakano Minami,0,0,60,,I probably have about five spare combs at home,
+Dialogue: 0,0:27:30.86,0:27:32.68,Default,Nakano Minami,0,0,60,,so I want to give all the spares to Kure-chan.
+Dialogue: 0,0:27:33.96,0:27:35.05,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 1,0:27:34.26,0:27:35.02,Default,Ishii Ayane,0,0,105,,Good for you.
+Dialogue: 0,0:27:35.10,0:27:37.26,Default,Nakano Minami,0,0,60,,I'm glad.
+Dialogue: 0,0:27:37.55,0:27:39.31,Default,Nakano Minami,0,0,60,,Please take care of us today!
+Dialogue: 0,0:27:44.29,0:27:45.69,Default,Eura Yuka,0,0,60,,Yes, always cheerful?
+Dialogue: 0,0:27:45.77,0:27:46.65,Default,Crowd,0,0,60,,Yuka!
+Dialogue: 0,0:27:46.70,0:27:47.40,Default,Eura Yuka,0,0,60,,This is?
+Dialogue: 0,0:27:47.55,0:27:48.35,Default,Crowd,0,0,60,,Floor!
+Dialogue: 0,0:27:48.50,0:27:49.50,Default,Eura Yuka,0,0,60,,I am?
+Dialogue: 0,0:27:49.60,0:27:51.00,Default,Crowd,0,0,60,,Yuka!
+Dialogue: 0,0:27:51.03,0:27:55.03,Default,Eura Yuka,0,0,60,,Thank you! With a smile ball, I want to score a goal in everyone's heart!
+Dialogue: 0,0:27:56.71,0:27:57.58,Default,Eura Yuka,0,0,60,,I'm from Fukuoka,
+Dialogue: 0,0:27:57.66,0:27:59.68,Default,Eura Yuka,0,0,60,,13 years old — Yuka, Eura Yuka!
+Dialogue: 0,0:27:59.76,0:28:00.64,Default,Eura Yuka,0,0,60,,Please take care of me!
+Dialogue: 0,0:28:00.72,0:28:01.66,Default,Crowd,0,0,60,,Yuka!
+Dialogue: 0,0:28:05.41,0:28:06.00,Default,Eura Yuka,0,0,60,,Thank you!
+Dialogue: 0,0:28:06.51,0:28:10.05,Default,Eura Yuka,0,0,60,,What I'd be happy to find at a 100-yen shop is
+Dialogue: 0,0:28:10.13,0:28:11.67,Default,Eura Yuka,0,0,60,,a gacha machine.
+Dialogue: 0,0:28:12.09,0:28:13.85,Default,Eura Yuka,0,0,60,,With a 100-yen gacha —
+Dialogue: 0,0:28:13.93,0:28:18.05,Default,Eura Yuka,0,0,60,,other products have consumption tax, so they're 110 yen, right?
+Dialogue: 0,0:28:18.43,0:28:22.19,Default,Eura Yuka,0,0,60,,But a 100-yen gacha you can spin with a single 100-yen coin.
+Dialogue: 0,0:28:22.91,0:28:27.37,Default,Eura Yuka,0,0,60,,With claw machines there's the fun of whether you win or not, but
+Dialogue: 0,0:28:27.45,0:28:29.57,Default,Eura Yuka,0,0,60,,it's sad when you don't win, right?
+Dialogue: 0,0:28:30.07,0:28:32.91,Default,Eura Yuka,0,0,60,,But with gacha, you always get something.
+Dialogue: 0,0:28:33.57,0:28:37.87,Default,Eura Yuka,0,0,60,,So I'd want to spin gacha if 100-yen shops had them,
+Dialogue: 0,0:28:38.23,0:28:40.29,Default,Eura Yuka,0,0,60,,and I'd love for that to come true.
+Dialogue: 0,0:28:40.79,0:28:42.96,Default,Eura Yuka,0,0,60,,Please take care of us today!
+Dialogue: 0,0:28:47.85,0:28:49.03,Default,Katahira Sara,0,0,60,,If Sara wishes it...
+Dialogue: 0,0:28:49.57,0:28:50.75,Default,Crowd,0,0,60,,To that destination!
+Dialogue: 0,0:28:51.81,0:28:53.54,Default,Katahira Sara,0,0,60,,I'm small, but make sure you find me!
+Dialogue: 0,0:28:53.94,0:28:56.62,Default,Katahira Sara,0,0,60,,I'm from Aichi,
+Dialogue: 0,0:28:56.70,0:28:58.82,Default,Katahira Sara,0,0,60,,starting high school this year,
+Dialogue: 0,0:29:01.07,0:29:02.01,Default,Katahira Sara,0,0,60,,Katahira Sara.
+Dialogue: 0,0:29:02.09,0:29:02.89,Default,Katahira Sara,0,0,60,,Please take care of me!
+Dialogue: 0,0:29:02.97,0:29:03.99,Default,Crowd,0,0,60,,Sara-tan!
+Dialogue: 0,0:29:07.67,0:29:12.61,Default,Katahira Sara,0,0,60,,What I'd be happy to find at a 100-yen shop is yellowtail sashimi,
+Dialogue: 0,0:29:14.15,0:29:18.03,Default,Katahira Sara,0,0,60,,then you could go eat it anywhere, whenever you want, right?
+Dialogue: 0,0:29:18.11,0:29:20.81,Default,Katahira Sara,0,0,60,,And you'd get it for 100 yen — well, 110 yen,
+Dialogue: 0,0:29:21.49,0:29:26.41,Default,Katahira Sara,0,0,60,,so if 100-yen shops had yellowtail, I'd go every day.
+Dialogue: 0,0:29:26.91,0:29:32.05,Default,Katahira Sara,0,0,60,,By the way, I think everyone eats sashimi with soy sauce, but
+Dialogue: 0,0:29:32.13,0:29:33.97,Default,Katahira Sara,0,0,60,,Sara's team ponzu.
+Dialogue: 0,0:29:35.39,0:29:37.55,Default,Katahira Sara,0,0,60,,Please take care of us today!
+Dialogue: 0,0:29:41.84,0:29:45.00,Default,Ijima Riria,0,0,60,,My turn, your turn, everyone's turn is...
+Dialogue: 0,0:29:45.08,0:29:46.46,Default,Crowd,0,0,60,,Rii-ri-taan!
+Dialogue: 0,0:29:47.04,0:29:50.31,Default,Ijima Riria,0,0,60,,From Nagasaki, 13 years old — Rii-ri-taan,
+Dialogue: 0,0:29:50.39,0:29:52.51,Default,Ijima Riria,0,0,60,,Ijima Riria. Please take care of me!
+Dialogue: 0,0:29:52.61,0:29:53.73,Default,Crowd,0,0,60,,Rii-ri-taan!
+Dialogue: 0,0:29:56.50,0:29:57.50,Default,Ijima Riria,0,0,60,,Thank you!
+Dialogue: 0,0:29:58.28,0:30:00.81,Default,Ijima Riria,0,0,60,,What I'd be happy to find at a 100-yen shop
+Dialogue: 0,0:30:01.48,0:30:04.22,Default,Ijima Riria,0,0,60,,is a bit like Mei-mei's, but
+Dialogue: 0,0:30:04.30,0:30:05.70,Default,Ijima Riria,0,0,60,,it's fruit.
+Dialogue: 0,0:30:06.18,0:30:09.64,Default,Ijima Riria,0,0,60,,I especially love Shine Muscat grapes,
+Dialogue: 0,0:30:09.72,0:30:13.74,Default,Ijima Riria,0,0,60,,but there are times when they're out of season, right?
+Dialogue: 0,0:30:13.82,0:30:18.78,Default,Ijima Riria,0,0,60,,So since I could buy them even then,
+Dialogue: 0,0:30:18.86,0:30:20.72,Default,Ijima Riria,0,0,60,,I'd like them to have them.
+Dialogue: 0,0:30:20.80,0:30:23.24,Default,Ijima Riria,0,0,60,,Yes, please look after us today!
+Dialogue: 0,0:30:27.27,0:30:31.71,Default,Tsurukawa Nachi,0,0,60,,From Fukuoka, 14, a bit clumsy but full of smiles —
+Dialogue: 0,0:30:32.25,0:30:32.99,Default,Crowd,0,0,60,,Nacchi!
+Dialogue: 0,0:30:34.28,0:30:34.87,Default,Tsurukawa Nachi,0,0,60,,Thank you!
+Dialogue: 0,0:30:35.26,0:30:37.56,Default,Tsurukawa Nachi,0,0,60,,Nacchi, Tsurukawa Nachi. Please take care of me!
+Dialogue: 0,0:30:37.64,0:30:38.62,Default,Crowd,0,0,60,,Nacchi!
+Dialogue: 0,0:30:41.68,0:30:42.27,Default,Tsurukawa Nachi,0,0,60,,Thank you!
+Dialogue: 0,0:30:43.92,0:30:47.61,Default,Tsurukawa Nachi,0,0,60,,What I'd be happy to find at a 100-yen shop:
+Dialogue: 0,0:30:47.96,0:30:50.18,Default,Tsurukawa Nachi,0,0,60,,right now I sleep with my mom.
+Dialogue: 0,0:30:50.48,0:30:55.18,Default,Tsurukawa Nachi,0,0,60,,I'm about to start my third year of junior high,
+Dialogue: 0,0:30:55.76,0:30:58.40,Default,Tsurukawa Nachi,0,0,60,,so I'd like my own room.
+Dialogue: 0,0:30:58.48,0:31:01.96,Default,Tsurukawa Nachi,0,0,60,,And in your own room, you sleep, right?
+Dialogue: 0,0:31:02.04,0:31:02.96,Default,Ishikawa Amiyu,0,0,60,,You do sleep.
+Dialogue: 0,0:31:03.82,0:31:04.92,Default,Tsurukawa Nachi,0,0,60,,So at the 100-yen shop,
+Dialogue: 0,0:31:05.00,0:31:07.53,Default,Tsurukawa Nachi,0,0,60,,I thought it'd be nice if there was a bed —
+Dialogue: 0,0:31:08.02,0:31:10.66,Default,Tsurukawa Nachi,0,0,60,,a 100-yen bed would be nice.
+Dialogue: 0,0:31:11.94,0:31:13.23,Default,Katahira Sara,0,0,60,,That sounds delicious.
+Dialogue: 0,0:31:14.16,0:31:15.69,Default,Tsutsumi Fuka,0,0,60,,That sounds easy to break.
+Dialogue: 0,0:31:17.68,0:31:20.60,Default,Tsurukawa Nachi,0,0,60,,It might break easily, but as long as I can sleep on it.
+Dialogue: 0,0:31:20.68,0:31:22.62,Default,Tsurukawa Nachi,0,0,60,,Please take care of us today!
+Dialogue: 0,0:31:25.35,0:31:28.13,Default,Ishikawa Amiyu,0,0,60,,Shiritori, here we go!
+Dialogue: 0,0:31:31.00,0:31:32.16,Default,Ishikawa Amiyu,0,0,60,,Little devil!
+Dialogue: 0,0:31:32.24,0:31:33.60,Default,Crowd,0,0,60,,Magokoro!
+Dialogue: 0,0:31:33.70,0:31:35.28,Default,Ishikawa Amiyu,0,0,60,,Long hair!
+Dialogue: 0,0:31:35.36,0:31:36.56,Default,Ishikawa Amiyu,0,0,60,,Ready —
+Dialogue: 0,0:31:36.64,0:31:38.50,Default,Crowd,0,0,60,,Amiyun.
+Dialogue: 0,0:31:39.20,0:31:40.98,Default,Ishikawa Amiyu,0,0,60,,Fukuoka's lucky girl is —
+Dialogue: 0,0:31:41.50,0:31:42.70,Default,Crowd,0,0,60,,It's Amiyun!
+Dialogue: 0,0:31:43.96,0:31:44.55,Default,Ishikawa Amiyu,0,0,60,,Thank you!
+Dialogue: 0,0:31:44.74,0:31:48.23,Default,Ishikawa Amiyu,0,0,60,,I'm 13, from Fukuoka — Amiyun, Ishikawa Amiyu.
+Dialogue: 0,0:31:48.31,0:31:49.66,Default,Ishikawa Amiyu,0,0,60,,Please take care of me!
+Dialogue: 0,0:31:55.09,0:31:55.68,Default,Ishikawa Amiyu,0,0,60,,Thank you!
+Dialogue: 0,0:31:55.99,0:31:58.27,Default,Ishikawa Amiyu,0,0,60,,What I'd be happy to find at a 100-yen shop
+Dialogue: 0,0:31:58.35,0:31:59.77,Default,Ishikawa Amiyu,0,0,60,,is a house.
+Dialogue: 0,0:32:01.27,0:32:02.35,Default,Ishikawa Amiyu,0,0,60,,Like, if you
+Dialogue: 0,0:32:02.43,0:32:04.69,Default,Ishikawa Amiyu,0,0,60,,owned two houses,
+Dialogue: 0,0:32:04.77,0:32:05.75,Default,Ishikawa Amiyu,0,0,60,,that'd be cool, right?
+Dialogue: 0,0:32:05.83,0:32:08.73,Default,Ishikawa Amiyu,0,0,60,,Like, 'I've got two house keys.'
+Dialogue: 0,0:32:08.81,0:32:09.41,Default,Ishikawa Amiyu,0,0,60,,Like that.
+Dialogue: 0,0:32:10.31,0:32:12.27,Default,Ishikawa Amiyu,0,0,60,,It's kind of cool, so if I could buy one for 100 yen,
+Dialogue: 0,0:32:12.35,0:32:14.23,Default,Ishikawa Amiyu,0,0,60,,I'd be really happy, and
+Dialogue: 0,0:32:14.31,0:32:16.49,Default,Ishikawa Amiyu,0,0,60,,for tag or hide-and-seek —
+Dialogue: 0,0:32:17.17,0:32:18.71,Default,Ishikawa Amiyu,0,0,60,,'this house is the hide-and-seek house' —
+Dialogue: 0,0:32:18.79,0:32:20.77,Default,Ishikawa Amiyu,0,0,60,,I could do things like that, so I'd be happy.
+Dialogue: 0,0:32:20.85,0:32:22.85,Default,Ishikawa Amiyu,0,0,60,,Yes, please take care of us today!
+Dialogue: 0,0:32:23.03,0:32:24.11,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:32:29.25,0:32:32.75,Default,Aoki Hinako,0,0,60,,When I say 'your' —
+Dialogue: 0,0:32:33.99,0:32:35.21,Default,Matsunaga Yui,0,0,60,,When I say 'you' —
+Dialogue: 0,0:32:35.29,0:32:36.63,Default,Aoki Hinako,0,0,60,,When I say 'your' —
+Dialogue: 0,0:32:36.71,0:32:38.94,Default,Aoki Hinako,0,0,60,,you answer 'eyes' and 'heart.' Please!
+Dialogue: 0,0:32:39.09,0:32:39.41,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:32:40.32,0:32:41.58,Default,Aoki Hinako,0,0,60,,Here we go, everyone!
+Dialogue: 0,0:32:42.94,0:32:43.74,Default,Aoki Hinako,0,0,60,,In your —
+Dialogue: 0,0:32:43.82,0:32:44.94,Default,Crowd,0,0,60,,— eyes!
+Dialogue: 0,0:32:45.32,0:32:45.96,Default,Aoki Hinako,0,0,60,,In your —
+Dialogue: 0,0:32:46.10,0:32:47.10,Default,Crowd,0,0,60,,— heart!
+Dialogue: 0,0:32:47.28,0:32:49.07,Default,Aoki Hinako,0,0,60,,Hina is always by your side!
+Dialogue: 0,0:32:50.47,0:32:52.97,Default,Aoki Hinako,0,0,60,,From Chiba, 16 — Aoki Hinako.
+Dialogue: 0,0:32:53.05,0:32:54.29,Default,Aoki Hinako,0,0,60,,Please take care of me!
+Dialogue: 0,0:32:54.37,0:32:54.79,Default,Crowd,0,0,60,,Hinako!
+Dialogue: 0,0:32:58.97,0:33:04.69,Default,Aoki Hinako,0,0,60,,Thank you! What I'd be happy to find at a 100-yen shop is one that Yuna and I love:
+Dialogue: 0,0:33:05.00,0:33:07.65,Default,Aoki Hinako,0,0,60,,a plushie cushion that costs about 5,000 yen.
+Dialogue: 0,0:33:08.12,0:33:09.42,Default,Aoki Hinako,0,0,60,,Like Mei-mei said,
+Dialogue: 0,0:33:09.50,0:33:12.44,Default,Aoki Hinako,0,0,60,,being at a 100-yen shop means it's 100 yen, right?
+Dialogue: 0,0:33:12.98,0:33:14.80,Default,Aoki Hinako,0,0,60,,So for Yuna, 5,000 yen's worth —
+Dialogue: 0,0:33:14.88,0:33:19.18,Default,Aoki Hinako,0,0,60,,I want to give her 50 of those 100-yen cushions.
+Dialogue: 0,0:33:19.82,0:33:21.53,Default,Aoki Hinako,0,0,60,,Please take care of us today!
+Dialogue: 0,0:33:25.73,0:33:27.47,Default,Tsutsumi Fuka,0,0,60,,When I point the mic at you,
+Dialogue: 0,0:33:27.55,0:33:29.73,Default,Tsutsumi Fuka,0,0,60,,please shout 'Uka!' with all your might!
+Dialogue: 0,0:33:29.81,0:33:30.27,Default,Tsutsumi Fuka,0,0,60,,Here goes.
+Dialogue: 0,0:33:30.35,0:33:31.15,Default,Tsutsumi Fuka,0,0,60,,Fuku —
+Dialogue: 0,0:33:31.23,0:33:31.87,Default,Tsutsumi Fuka,0,0,60,,Oka —
+Dialogue: 0,0:33:31.95,0:33:33.37,Default,Crowd,0,0,60,,Uka!
+Dialogue: 0,0:33:34.58,0:33:36.98,Default,Tsutsumi Fuka,0,0,60,,Thank you! I'm 18, from Fukuoka —
+Dialogue: 0,0:33:37.06,0:33:38.50,Default,Tsutsumi Fuka,0,0,60,,Uka-chan, Tsutsumi Fuka.
+Dialogue: 0,0:33:38.58,0:33:39.93,Default,Tsutsumi Fuka,0,0,60,,Please take care of me!
+Dialogue: 0,0:33:44.22,0:33:46.32,Default,Tsutsumi Fuka,0,0,60,,What I'd want a 100-yen shop to have
+Dialogue: 0,0:33:46.40,0:33:48.08,Default,Tsutsumi Fuka,0,0,60,,is a defrosting plate.
+Dialogue: 0,0:33:50.42,0:33:54.22,Default,Tsutsumi Fuka,0,0,60,,It's a thing that lets you defrost frozen food right away.
+Dialogue: 0,0:33:54.30,0:34:00.68,Default,Tsutsumi Fuka,0,0,60,,Lately — well, you freeze things, right?
+Dialogue: 0,0:34:00.76,0:34:03.40,Default,Tsutsumi Fuka,0,0,60,,You know how you freeze everything that's left over?
+Dialogue: 0,0:34:03.48,0:34:04.46,Default,Tsutsumi Fuka,0,0,60,,Like meat and fish.
+Dialogue: 0,0:34:04.54,0:34:06.84,Default,Tsutsumi Fuka,0,0,60,,Granted, unlike Ryuto Ayane,
+Dialogue: 0,0:34:06.92,0:34:09.20,Default,Tsutsumi Fuka,0,0,60,,I don't freeze miso soup, but
+Dialogue: 0,0:34:09.28,0:34:14.78,Default,Tsutsumi Fuka,0,0,60,,meat, fish, sometimes vegetables — I freeze it all.
+Dialogue: 0,0:34:14.86,0:34:16.52,Default,Tsutsumi Fuka,0,0,60,,You freeze leftovers, right?
+Dialogue: 0,0:34:17.96,0:34:19.78,Default,Tsutsumi Fuka,0,0,60,,And when I feel like cooking,
+Dialogue: 0,0:34:19.86,0:34:26.14,Default,Tsutsumi Fuka,0,0,60,,while I wait for things to defrost, the urge to cook fades.
+Dialogue: 0,0:34:26.22,0:34:30.74,Default,Tsutsumi Fuka,0,0,60,,So I want to buy about three cheap 100-yen defrosting plates
+Dialogue: 0,0:34:30.82,0:34:33.84,Default,Tsutsumi Fuka,0,0,60,,and defrost everything at once,
+Dialogue: 0,0:34:34.38,0:34:36.40,Default,Tsutsumi Fuka,0,0,60,,so, all you 100-yen shop people,
+Dialogue: 0,0:34:38.28,0:34:40.88,Default,Tsutsumi Fuka,0,0,60,,and all you management people — please stock them.
+Dialogue: 0,0:34:40.96,0:34:42.50,Default,Tsutsumi Fuka,0,0,60,,I'll go buy them all up.
+Dialogue: 0,0:34:42.88,0:34:44.70,Default,Tsutsumi Fuka,0,0,60,,Please take care of us today!
+Dialogue: 0,0:34:49.79,0:34:54.03,Default,Kure Yuna,0,0,60,,From Fukuoka, 13 — the 100-yen-shop lover, Yuu-chan, a.k.a.
+Dialogue: 0,0:34:54.11,0:34:55.31,Default,Kure Yuna,0,0,60,,Kure-kure-kure-kure...
+Dialogue: 0,0:34:55.39,0:34:57.09,Default,Crowd,0,0,60,,Kure Yuna!
+Dialogue: 0,0:34:58.91,0:35:01.01,Default,Kure Yuna,0,0,60,,I'll give you love — looking for people to oshi me!
+Dialogue: 0,0:35:03.33,0:35:04.43,Default,Crowd,0,0,60,,Ready —
+Dialogue: 0,0:35:08.04,0:35:08.69,Default,Matsunaga Yui,0,0,60,,Ready?
+Dialogue: 0,0:35:08.87,0:35:11.84,Default,Tsutsumi Fuka,0,0,60,,Ready? Please take care of us?
+Dialogue: 0,0:35:12.29,0:35:14.31,Default,Kure Yuna,0,0,60,,Please take care of me!
+Dialogue: 0,0:35:16.81,0:35:18.32,Default,Multiple,0,0,60,,Cute!
+Dialogue: 0,0:35:18.60,0:35:19.40,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,0:35:21.10,0:35:22.64,Default,Tsutsumi Fuka,0,0,60,,Everyone says they're backing Yuu-chan!
+Dialogue: 0,0:35:22.72,0:35:23.40,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,0:35:24.00,0:35:24.90,Default,Ishii Ayane,0,0,60,,Cute!
+Dialogue: 0,0:35:26.00,0:35:27.12,Default,Kure Yuna,0,0,60,,Wow, thank you so much!
+Dialogue: 0,0:35:27.20,0:35:29.60,Default,Tsutsumi Fuka,0,0,60,,The way she shows her joy is cute too.
+Dialogue: 0,0:35:30.00,0:35:31.14,Default,Kure Yuna,0,0,60,,Cute.
+Dialogue: 0,0:35:32.18,0:35:33.76,Default,Kure Yuna,0,0,60,,Thank you very much!
+Dialogue: 0,0:35:33.76,0:35:35.00,Default,Ishii Ayane,0,0,60,,I'm so glad for you!
+Dialogue: 0,0:35:37.87,0:35:39.37,Default,Kure Yuna,0,0,60,,I... the miniature —
+Dialogue: 0,0:35:39.38,0:35:39.72,Default,Kure Yuna,0,0,60,,Oh.
+Dialogue: 0,0:35:42.64,0:35:45.64,Default,Kure Yuna,0,0,60,,At a 100-yen shop,
+Dialogue: 0,0:35:45.72,0:35:46.38,Default,Kure Yuna,0,0,60,,the thing I'd want
+Dialogue: 0,0:35:46.46,0:35:47.94,Default,Kure Yuna,0,0,60,,already exists, but
+Dialogue: 0,0:35:48.02,0:35:51.04,Default,Kure Yuna,0,0,60,,I'd decorate my room with it in miniature
+Dialogue: 0,0:35:51.12,0:35:53.06,Default,Kure Yuna,0,0,60,,and gaze at it all day —
+Dialogue: 0,0:35:53.76,0:35:55.11,Default,Kure Yuna,0,0,60,,I'd want to gaze at it.
+Dialogue: 0,0:35:55.86,0:35:58.13,Default,Kure Yuna,0,0,60,,Please take care of us today!
+Dialogue: 0,0:36:02.31,0:36:04.20,Default,Matsunaga Yui,0,0,60,,The bread Yui loves is?
+Dialogue: 0,0:36:04.64,0:36:06.60,Default,Crowd,0,0,60,,Mentaiko French bread!
+Dialogue: 0,0:36:06.98,0:36:08.89,Default,Matsunaga Yui,0,0,60,,The bread that loves everyone is?
+Dialogue: 0,0:36:09.05,0:36:10.51,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:36:10.59,0:36:13.47,Default,Matsunaga Yui,0,0,60,,I'm 15, from Fukuoka —
+Dialogue: 0,0:36:13.55,0:36:15.07,Default,Matsunaga Yui,0,0,60,,Matsunaga Yui. Please take care of me!
+Dialogue: 0,0:36:15.15,0:36:16.75,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:36:21.53,0:36:22.17,Default,Matsunaga Yui,0,0,60,,For me,
+Dialogue: 0,0:36:22.25,0:36:24.15,Default,Matsunaga Yui,0,0,60,,what I'd be happy to find at a 100-yen shop
+Dialogue: 0,0:36:24.23,0:36:25.75,Default,Matsunaga Yui,0,0,60,,already exists now, but
+Dialogue: 0,0:36:27.31,0:36:28.47,Default,Matsunaga Yui,0,0,60,,as an idol,
+Dialogue: 0,0:36:28.55,0:36:30.57,Default,Matsunaga Yui,0,0,60,,this might be a weird thing to say, but
+Dialogue: 0,0:36:30.65,0:36:33.33,Default,Matsunaga Yui,0,0,60,,I'm the type whose socks rip right away.
+Dialogue: 0,0:36:35.07,0:36:38.35,Default,Matsunaga Yui,0,0,60,,When I'm walking and think, 'Huh, my soles feel cold,'
+Dialogue: 0,0:36:38.43,0:36:40.81,Default,Matsunaga Yui,0,0,60,,there's a pretty big hole in them.
+Dialogue: 0,0:36:40.89,0:36:46.51,Default,Matsunaga Yui,0,0,60,,So rip-proof socks at a 100-yen shop
+Dialogue: 0,0:36:46.59,0:36:47.75,Default,Matsunaga Yui,0,0,60,,would make me happy.
+Dialogue: 0,0:36:47.83,0:36:49.43,Default,Matsunaga Yui,0,0,60,,Please take care of us today!
+Dialogue: 0,0:36:54.01,0:36:55.13,Default,Ishii Ayane,0,0,60,,Here I go!
+Dialogue: 0,0:36:55.21,0:36:56.90,Default,Ishii Ayane,0,0,60,,This tone is —
+Dialogue: 0,0:36:56.98,0:36:58.24,Default,Crowd,0,0,60,,Ayane's color!
+Dialogue: 0,0:36:58.40,0:37:00.78,Default,Ishii Ayane,0,0,60,,Your heart, too —
+Dialogue: 0,0:37:00.86,0:37:01.90,Default,Crowd,0,0,60,,Ayane's color!
+Dialogue: 0,0:37:02.50,0:37:04.73,Default,Ishii Ayane,0,0,60,,Yes, Kure-chan's mom,
+Dialogue: 0,0:37:05.14,0:37:09.17,Default,Ishii Ayane,0,0,60,,eighteen, Ishii Ayane. Please take care of me!
+Dialogue: 0,0:37:13.42,0:37:15.59,Default,Matsunaga Yui,0,0,60,,You didn't look convinced by that.
+Dialogue: 0,0:37:16.03,0:37:20.01,Default,Ishii Ayane,0,0,60,,No, I meant to say, 'I'm in the mindset of Kure-chan's mom,'
+Dialogue: 0,0:37:20.09,0:37:22.80,Default,Ishii Ayane,0,0,60,,but I cut it way too short: 'Kure-chan's mom.'
+Dialogue: 0,0:37:23.23,0:37:24.85,Default,Tsutsumi Fuka,0,0,60,,It made no sense.
+Dialogue: 0,0:37:25.45,0:37:26.81,Default,Ishii Ayane,0,0,60,,I totally lied.
+Dialogue: 0,0:37:28.01,0:37:30.77,Default,Ishii Ayane,0,0,60,,What I want to get at a 100-yen shop is
+Dialogue: 0,0:37:30.85,0:37:34.65,Default,Ishii Ayane,0,0,60,,a smartphone, like Matsumoto Moka said.
+Dialogue: 0,0:37:35.59,0:37:37.29,Default,Ishii Ayane,0,0,60,,I recently changed phones,
+Dialogue: 0,0:37:37.71,0:37:40.31,Default,Ishii Ayane,0,0,60,,and now I pay for it myself, you know.
+Dialogue: 0,0:37:41.43,0:37:41.97,Default,Tsutsumi Fuka,0,0,60,,Impressive.
+Dialogue: 0,0:37:42.05,0:37:43.21,Default,Ishii Ayane,0,0,60,,Impressive, right?
+Dialogue: 0,0:37:43.29,0:37:45.43,Default,Ishii Ayane,0,0,60,,I got my own credit card,
+Dialogue: 0,0:37:45.51,0:37:46.85,Default,Ishii Ayane,0,0,60,,and I pay my phone bill myself.
+Dialogue: 0,0:37:46.93,0:37:47.87,Default,Ishii Ayane,0,0,60,,That's right.
+Dialogue: 0,0:37:49.05,0:37:51.41,Default,Matsunaga Yui,0,0,60,,But your mom came along with you to buy a smartphone, didn't she?
+Dialogue: 0,0:37:51.49,0:37:52.87,Default,Ishii Ayane,0,0,60,,What? Isn't that fine?
+Dialogue: 0,0:37:53.59,0:37:55.31,Default,Tsutsumi Fuka,0,0,60,,What do you mean, 'isn't that fine'?
+Dialogue: 0,0:37:55.39,0:37:57.51,Default,Ishii Ayane,0,0,60,,Like, the device cost, too,
+Dialogue: 0,0:37:58.25,0:37:59.15,Default,Ishii Ayane,0,0,60,,the data costs,
+Dialogue: 0,0:38:00.87,0:38:01.79,Default,Ishii Ayane,0,0,60,,transport costs —
+Dialogue: 0,0:38:01.87,0:38:02.87,Default,Tsutsumi Fuka,0,0,60,,transport costs
+Dialogue: 0,0:38:03.53,0:38:04.37,Default,Ishii Ayane,0,0,60,,communication devi—
+Dialogue: 0,0:38:04.45,0:38:10.03,Default,Ishii Ayane,0,0,60,,I have to cover the phone bill myself too, so
+Dialogue: 0,0:38:10.97,0:38:13.91,Default,Ishii Ayane,0,0,60,,to save at least on the device cost,
+Dialogue: 0,0:38:13.99,0:38:16.25,Default,Ishii Ayane,0,0,60,,if 100-yen shops would sell them,
+Dialogue: 0,0:38:16.73,0:38:20.25,Default,Ishii Ayane,0,0,60,,I'd love to go buy one — so I humbly believe from the bottom of my heart,
+Dialogue: 0,0:38:20.33,0:38:22.79,Default,Ishii Ayane,0,0,60,,so I ask for your continued patronage!
+Dialogue: 0,0:38:23.35,0:38:25.13,Default,Ishii Ayane,0,0,60,,Please take care of us today!
+Dialogue: 0,0:38:25.67,0:38:27.01,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:38:29.89,0:38:34.05,Default,Ishii Ayane,0,0,60,,HKT48 7th-gen trainees, the Ramune no Nomikata show —
+Dialogue: 0,0:38:34.13,0:38:36.07,Default,Ishii Ayane,0,0,60,,Kure Yuna's birthday celebration!
+Dialogue: 0,0:38:39.26,0:38:41.44,Default,Ishii Ayane,0,0,60,,Everyone, are you ready to get hyped?
+Dialogue: 0,0:38:43.96,0:38:44.55,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:38:45.20,0:38:47.44,Default,Ishii Ayane,0,0,60,,From here, various units will appear!
+Dialogue: 0,0:38:48.02,0:38:49.30,Default,Ishii Ayane,0,0,60,,Here's the next unit!
+Dialogue: 0,0:38:49.38,0:38:49.84,Default,Ishii Ayane,0,0,60,,Go!
+Dialogue: 0,0:59:35.86,0:59:37.84,Default,Ishii Ayane,0,0,60,,Cross, Finland Miracle,
+Dialogue: 0,0:59:37.92,0:59:40.08,Default,Ishii Ayane,0,0,60,,Manazashi Sayonara, Usotsuki na Dachou,
+Dialogue: 0,0:59:40.16,0:59:41.08,Default,Ishii Ayane,0,0,60,,and Nice to meet you!
+Dialogue: 0,0:59:41.16,0:59:43.54,Default,Ishii Ayane,0,0,60,,— we performed those five songs in a row for you.
+Dialogue: 0,0:59:43.62,0:59:45.15,Default,Ishii Ayane,0,0,60,,Everyone, are you excited?
+Dialogue: 0,0:59:47.94,0:59:48.53,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:59:49.04,0:59:52.12,Default,Ishii Ayane,0,0,60,,The four of us will do this MC, but
+Dialogue: 0,0:59:52.20,0:59:53.14,Default,Ishii Ayane,0,0,60,,it's Kure-chan's
+Dialogue: 0,0:59:53.58,0:59:54.88,Default,Ishii Ayane,0,0,60,,birthday show!
+Dialogue: 0,0:59:59.56,1:00:02.50,Default,Ishii Ayane,0,0,60,,Kure-chan since before the first song even started,
+Dialogue: 0,1:00:02.58,1:00:04.12,Default,Ishii Ayane,0,0,60,,she's been nervous the whole time.
+Dialogue: 0,1:00:04.20,1:00:05.22,Default,Kure Yuna,0,0,60,,I was nervous.
+Dialogue: 0,1:00:05.70,1:00:07.76,Default,Ishii Ayane,0,0,60,,But now that we've finished the units,
+Dialogue: 0,1:00:07.84,1:00:09.02,Default,Ishii Ayane,0,0,60,,how are your nerves?
+Dialogue: 0,1:00:09.20,1:00:10.82,Default,Kure Yuna,0,0,60,,Yeah, they've totally melted away.
+Dialogue: 0,1:00:10.90,1:00:11.68,Default,Multiple,0,0,60,,Melted!
+Dialogue: 0,1:00:11.76,1:00:12.46,Default,Tsutsumi Fuka,0,0,60,,Oh, good!
+Dialogue: 0,1:00:12.78,1:00:14.56,Default,Ishii Ayane,0,0,60,,Right — congratulations, really.
+Dialogue: 0,1:00:14.94,1:00:15.58,Default,Aoki Hinako,0,0,60,,Congratulations!
+Dialogue: 0,1:00:15.70,1:00:16.94,Default,Ishii Ayane,0,0,60,,Congratulations!
+Dialogue: 0,1:00:17.92,1:00:19.60,Default,Tsutsumi Fuka,0,0,60,,My nerves melted too!
+Dialogue: 0,1:00:19.78,1:00:20.22,Default,Ishii Ayane,0,0,60,,Huh?
+Dialogue: 0,1:00:20.50,1:00:20.94,Default,Aoki Hinako,0,0,60,,What?
+Dialogue: 0,1:00:21.22,1:00:22.02,Default,Tsutsumi Fuka,0,0,60,,Yeah, um,
+Dialogue: 0,1:00:22.10,1:00:24.98,Default,Tsutsumi Fuka,0,0,60,,Actually, a birthday show — to compete? Compete?
+Dialogue: 0,1:00:25.06,1:00:25.66,Default,Aoki Hinako,0,0,60,,Compete?
+Dialogue: 0,1:00:25.92,1:00:26.20,Default,Tsutsumi Fuka,0,0,60,,Compete?
+Dialogue: 0,1:00:26.28,1:00:26.92,Default,Tsutsumi Fuka,0,0,60,,Appear?
+Dialogue: 0,1:00:27.32,1:00:27.68,Default,Aoki Hinako,0,0,60,,Perform?
+Dialogue: 0,1:00:27.76,1:00:28.10,Default,Tsutsumi Fuka,0,0,60,,Perform.
+Dialogue: 0,1:00:28.18,1:00:30.78,Default,Tsutsumi Fuka,0,0,60,,it's my first time performing in one, so...
+Dialogue: 0,1:00:30.86,1:00:31.54,Default,Multiple,0,0,60,,That's right!
+Dialogue: 0,1:00:31.62,1:00:33.32,Default,Ishii Ayane,0,0,60,,Fuka's also a first-timer!
+Dialogue: 0,1:00:33.40,1:00:34.48,Default,Aoki Hinako,0,0,60,,Your first time!
+Dialogue: 0,1:00:34.56,1:00:35.68,Default,Tsutsumi Fuka,0,0,60,,Yeah, I'm so happy.
+Dialogue: 0,1:00:35.90,1:00:38.43,Default,Tsutsumi Fuka,0,0,60,,For me, excitement beat out the nerves, but
+Dialogue: 0,1:00:39.10,1:00:40.63,Default,Tsutsumi Fuka,0,0,60,,my nerves have melted too.
+Dialogue: 0,1:00:41.42,1:00:43.30,Default,Tsutsumi Fuka,0,0,60,,There's still plenty of excitement left.
+Dialogue: 0,1:00:43.38,1:00:45.50,Default,Ishii Ayane,0,0,60,,The important part is still to come.
+Dialogue: 0,1:00:46.00,1:00:50.10,Default,Tsutsumi Fuka,0,0,60,,Since today's your birthday show, there's one thing I want to ask Kure-chan.
+Dialogue: 0,1:00:50.18,1:00:53.46,Default,Tsutsumi Fuka,0,0,60,,I thought about asking, but figured I didn't really need to,
+Dialogue: 0,1:00:53.54,1:00:55.36,Default,Tsutsumi Fuka,0,0,60,,so I never asked until now, but
+Dialogue: 0,1:00:55.98,1:00:58.86,Default,Tsutsumi Fuka,0,0,60,,this is a good opportunity, so I thought I'd ask.
+Dialogue: 0,1:00:59.42,1:01:01.83,Default,Tsutsumi Fuka,0,0,60,,Of the 7th gen, who do you like the most?
+Dialogue: 0,1:01:04.40,1:01:05.80,Default,Tsutsumi Fuka,0,0,60,,Who do you like the most?
+Dialogue: 0,1:01:05.88,1:01:07.24,Default,Aoki Hinako,0,0,60,,Appeal time! Appeal time!
+Dialogue: 0,1:01:07.32,1:01:09.30,Default,Tsutsumi Fuka,0,0,60,,Right, right — appeal time!
+Dialogue: 0,1:01:09.38,1:01:10.50,Default,Ishii Ayane,0,0,60,,Do we even need an appeal time?
+Dialogue: 0,1:01:10.58,1:01:11.80,Default,Tsutsumi Fuka,0,0,60,,We don't, we don't!
+Dialogue: 0,1:01:13.18,1:01:16.00,Default,Ishii Ayane,0,0,60,,I'll pay your phone bill every month!
+Dialogue: 0,1:01:16.86,1:01:18.15,Default,Aoki Hinako,0,0,60,,That's strong, strong!
+Dialogue: 0,1:01:19.26,1:01:20.08,Default,Aoki Hinako,0,0,60,,You'll pay it?
+Dialogue: 0,1:01:21.00,1:01:21.94,Default,Tsutsumi Fuka,0,0,60,,Miniatures, you know —
+Dialogue: 0,1:01:22.02,1:01:23.00,Default,Tsutsumi Fuka,0,0,60,,I'll give you lots!
+Dialogue: 0,1:01:23.08,1:01:25.74,Default,Aoki Hinako,0,0,60,,Yuna, it's 50 lizards!
+Dialogue: 0,1:01:25.82,1:01:27.88,Default,Ishii Ayane,0,0,60,,Yuna, you don't need those, do you?
+Dialogue: 0,1:01:28.00,1:01:32.14,Default,Tsutsumi Fuka,0,0,60,,You want lizards? Did you like them?
+Dialogue: 0,1:01:33.60,1:01:34.54,Default,Tsutsumi Fuka,0,0,60,,That's news to me.
+Dialogue: 0,1:01:34.62,1:01:35.44,Default,Tsutsumi Fuka,0,0,60,,Lizards?
+Dialogue: 0,1:01:35.86,1:01:37.32,Default,Aoki Hinako,0,0,60,,Lizard plushies.
+Dialogue: 0,1:01:37.64,1:01:40.68,Default,Tsutsumi Fuka,0,0,60,,Imagine having 50 lizard plushies?
+Dialogue: 0,1:01:40.78,1:01:41.54,Default,Tsutsumi Fuka,0,0,60,,How about it?
+Dialogue: 0,1:01:43.22,1:01:45.40,Default,Ishii Ayane,0,0,60,,It's quality over quantity, you know.
+Dialogue: 0,1:01:47.06,1:01:50.00,Default,Aoki Hinako,0,0,60,,I kind of felt like I lost.
+Dialogue: 0,1:01:50.08,1:01:50.76,Default,Ishii Ayane,0,0,60,,You're right.
+Dialogue: 0,1:01:51.24,1:01:52.04,Default,Ishii Ayane,0,0,60,,Okay, so—
+Dialogue: 0,1:01:52.30,1:01:55.60,Default,Ishii Ayane,0,0,60,,Huh? Ah, here... anywhere but here is fine too.
+Dialogue: 1,1:01:52.52,1:01:53.50,Default,Tsutsumi Fuka,0,0,105,,It doesn't have to be here —
+Dialogue: 0,1:01:56.54,1:01:58.04,Default,Kure Yuna,0,0,60,,I like everyone, but
+Dialogue: 0,1:01:58.12,1:02:01.80,Default,Kure Yuna,0,0,60,,since she always invites me to do self-practice and stuff...
+Dialogue: 0,1:02:05.90,1:02:07.22,Default,Aoki Hinako,0,0,60,,Yay!
+Dialogue: 0,1:02:09.50,1:02:10.70,Default,Aoki Hinako,0,0,60,,Thank you!
+Dialogue: 0,1:02:12.32,1:02:14.04,Default,Aoki Hinako,0,0,60,,I got the Kure No. 1 title!
+Dialogue: 0,1:02:15.35,1:02:18.03,Default,Tsutsumi Fuka,0,0,60,,I'm jealous of that title.
+Dialogue: 0,1:02:18.11,1:02:19.39,Default,Tsutsumi Fuka,0,0,60,,I want that title.
+Dialogue: 0,1:02:19.47,1:02:20.43,Default,Ishii Ayane,0,0,60,,Award it!
+Dialogue: 0,1:02:21.11,1:02:21.51,Default,Aoki Hinako,0,0,60,,Please!
+Dialogue: 0,1:02:21.59,1:02:23.27,Default,Aoki Hinako,0,0,60,,The award...
+Dialogue: 0,1:02:27.08,1:02:28.07,Default,Aoki Hinako,0,0,60,,Thank you!
+Dialogue: 0,1:02:28.69,1:02:29.42,Default,Ishii Ayane,0,0,60,,She looks happy.
+Dialogue: 0,1:02:29.50,1:02:30.38,Default,Aoki Hinako,0,0,60,,I'm happy!
+Dialogue: 0,1:02:31.30,1:02:31.82,Default,Ishii Ayane,0,0,60,,Lucky.
+Dialogue: 0,1:02:33.40,1:02:35.08,Default,Aoki Hinako,0,0,60,,Give her a little kure, too!
+Dialogue: 0,1:02:35.16,1:02:36.18,Default,Aoki Hinako,0,0,60,,A little kure.
+Dialogue: 0,1:02:36.26,1:02:36.88,Default,Tsutsumi Fuka,0,0,60,,Thank you!
+Dialogue: 0,1:02:37.58,1:02:38.66,Default,Tsutsumi Fuka,0,0,60,,I got a little kure!
+Dialogue: 0,1:02:38.74,1:02:39.15,Default,Ishii Ayane,0,0,60,,Thanks.
+Dialogue: 0,1:02:43.56,1:02:46.52,Default,Ishii Ayane,0,0,60,,Kure-chan always tells everyone, 'I love you all,'
+Dialogue: 0,1:02:46.60,1:02:48.42,Default,Ishii Ayane,0,0,60,,so she's a DD (loves everyone).
+Dialogue: 0,1:02:49.26,1:02:50.79,Default,Aoki Hinako,0,0,60,,Wait, it's only me, right?
+Dialogue: 0,1:02:54.34,1:02:56.54,Default,Ishii Ayane,0,0,60,,She's still a pure kid, you know.
+Dialogue: 0,1:02:57.48,1:02:58.88,Default,Ishii Ayane,0,0,60,,She's still a pure kid,
+Dialogue: 0,1:02:59.38,1:03:02.52,Default,Ishii Ayane,0,0,60,,so I'd like to keep raising her to grow up healthy.
+Dialogue: 0,1:03:02.60,1:03:04.48,Default,Ishii Ayane,0,0,60,,I'm like her mom.
+Dialogue: 0,1:03:06.08,1:03:08.12,Default,Ishii Ayane,0,0,60,,Since I said 'mom' in my self-intro,
+Dialogue: 0,1:03:08.20,1:03:10.60,Default,Ishii Ayane,0,0,60,,I'll keep fulfilling my role as her mom.
+Dialogue: 0,1:03:11.14,1:03:11.55,Default,Kure Yuna,0,0,60,,Please!
+Dialogue: 0,1:03:12.26,1:03:12.67,Default,Ishii Ayane,0,0,60,,Thanks.
+Dialogue: 0,1:03:15.56,1:03:18.80,Default,Ishii Ayane,0,0,60,,So, let's keep the excitement going in the second half!
+Dialogue: 0,1:03:20.66,1:03:24.42,Default,Ishii Ayane,0,0,60,,HKT48 7th-gen trainees, the Ramune no Nomikata show —
+Dialogue: 0,1:03:24.50,1:03:25.94,Default,Ishii Ayane,0,0,60,,It's Kure Yuna's birthday show!
+Dialogue: 0,1:03:26.02,1:03:28.78,Default,Ishii Ayane,0,0,60,,Everyone, can you do even more Kure-kure calls?
+Dialogue: 0,1:03:29.12,1:03:31.40,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,1:03:31.90,1:03:33.86,Default,Ishii Ayane,0,0,60,,Can you send Kure-chan your love?
+Dialogue: 0,1:03:34.30,1:03:35.68,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,1:03:36.46,1:03:37.05,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,1:03:37.60,1:03:39.76,Default,Ishii Ayane,0,0,60,,Let's head on into the second half.
+Dialogue: 0,1:03:40.40,1:03:41.60,Default,Ishii Ayane,0,0,60,,Here's the next song!
+Dialogue: 0,1:03:41.68,1:03:42.10,Default,Ishii Ayane,0,0,60,,Go!
+Dialogue: 0,1:15:32.03,1:15:34.37,Default,Nagano Rara,0,0,60,,Kodoku na Ballerina, Ima Kimi to Irareru Koto,
+Dialogue: 0,1:15:34.45,1:15:37.45,Default,Nagano Rara,0,0,60,,and Winning Ball — we performed three songs in a row for you,
+Dialogue: 0,1:15:37.53,1:15:39.01,Default,Nagano Rara,0,0,60,,everyone, how was it?
+Dialogue: 0,1:15:41.70,1:15:42.78,Default,Nagano Rara,0,0,60,,Thank you!
+Dialogue: 0,1:15:42.86,1:15:47.90,Default,Nagano Rara,0,0,60,,Here, the topic — oh, here, to Kure-chan — oh, sorry, my bad.
+Dialogue: 0,1:15:48.10,1:15:51.51,Default,Nagano Rara,0,0,60,,Here, we'll talk about the things we love about Kure-chan.
+Dialogue: 0,1:15:51.66,1:15:53.42,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,1:15:53.57,1:15:55.25,Default,Matsumoto Moka,0,0,60,,Um, can I say one thing?
+Dialogue: 0,1:15:55.45,1:15:59.47,Default,Matsumoto Moka,0,0,60,,Kure-chan's ball went up and never came down, right?
+Dialogue: 0,1:16:00.05,1:16:03.70,Default,Tsutsumi Fuka,0,0,60,,Did someone get it? It hasn't come down? Is it still up there?
+Dialogue: 0,1:16:03.97,1:16:05.55,Default,Matsunaga Yui,0,0,60,,During rehearsal, it pretty much —
+Dialogue: 0,1:16:07.53,1:16:10.27,Default,Yamakawa Maria,0,0,60,,during rehearsal it fell right here, though.
+Dialogue: 0,1:16:10.69,1:16:11.73,Default,Matsunaga Yui,0,0,60,,Amazing — that's a home run, right?
+Dialogue: 0,1:16:11.81,1:16:12.28,Default,Katahira Sara,0,0,60,,Amazing.
+Dialogue: 0,1:16:17.74,1:16:19.21,Default,Tsutsumi Fuka,0,0,60,,It's kind of sad, though.
+Dialogue: 0,1:16:19.42,1:16:19.96,Default,Matsumoto Moka,0,0,60,,Right?
+Dialogue: 0,1:16:21.02,1:16:23.37,Default,Matsunaga Yui,0,0,60,,Be careful it doesn't fall on your head.
+Dialogue: 0,1:16:24.32,1:16:26.44,Default,Nagano Rara,0,0,60,,Well then, let's pray it comes down.
+Dialogue: 0,1:16:26.96,1:16:27.96,Default,Tsutsumi Fuka,0,0,60,,Please be careful.
+Dialogue: 0,1:16:28.04,1:16:29.27,Default,Nagano Rara,0,0,60,,All right, everyone —
+Dialogue: 0,1:16:30.50,1:16:31.32,Default,Multiple,0,0,60,,Yes, yes, yes!
+Dialogue: 0,1:16:34.34,1:16:35.60,Default,Aoki Hinako,0,0,60,,Thank you!
+Dialogue: 0,1:16:35.68,1:16:39.24,Default,Aoki Hinako,0,0,60,,What I love about Yuna is —
+Dialogue: 0,1:16:39.90,1:16:42.82,Default,Aoki Hinako,0,0,60,,Yuna has three voices.
+Dialogue: 0,1:16:42.90,1:16:44.72,Default,Aoki Hinako,0,0,60,,Isn't that cool?
+Dialogue: 1,1:16:44.57,1:16:45.37,Default,Matsumoto Moka,0,0,105,,So cool!
+Dialogue: 0,1:16:44.82,1:16:46.73,Default,Aoki Hinako,0,0,60,,Come on, do it for us — I'd like you to —
+Dialogue: 0,1:16:46.73,1:16:47.53,Default,Matsumoto Moka,0,0,60,,Oh, can she?
+Dialogue: 0,1:16:47.53,1:16:48.98,Default,Aoki Hinako,0,0,60,,Yeah, she can, she can... she should.
+Dialogue: 0,1:16:49.48,1:16:50.92,Default,Katahira Sara,0,0,60,,She's supposed to be able to — so go on!
+Dialogue: 1,1:16:50.19,1:16:51.09,Default,Tsutsumi Fuka,0,0,105,,Can you?
+Dialogue: 0,1:16:51.04,1:16:51.84,Default,Yamakawa Maria,0,0,60,,Oh, I wanna hear it!
+Dialogue: 1,1:16:51.44,1:16:52.04,Default,Aoki Hinako,0,0,105,,Yeah, I wanna hear it, right?
+Dialogue: 0,1:16:52.10,1:16:55.16,Default,Aoki Hinako,0,0,60,,So first, the cute voice, please.
+Dialogue: 0,1:16:55.24,1:16:56.99,Default,Aoki Hinako,0,0,60,,Here goes:
+Dialogue: 0,1:16:56.99,1:16:58.40,Default,Kure Yuna,0,0,60,,'Hello, I'm Kure.'
+Dialogue: 0,1:16:58.67,1:16:59.52,Default,Multiple,0,0,60,,Cute!
+Dialogue: 0,1:16:59.60,1:17:01.46,Default,Crowd,0,0,60,,Cute!
+Dialogue: 0,1:17:01.60,1:17:04.00,Default,Katahira Sara,0,0,60,,That's what people call a 'cute voice', right?
+Dialogue: 0,1:17:04.25,1:17:06.41,Default,Aoki Hinako,0,0,60,,Her face — her face is super cute too.
+Dialogue: 0,1:17:08.39,1:17:11.19,Default,Aoki Hinako,0,0,60,,Now here comes the gap —
+Dialogue: 0,1:17:11.71,1:17:14.76,Default,Aoki Hinako,0,0,60,,next, the grown-up voice, go ahead.
+Dialogue: 0,1:17:14.76,1:17:16.15,Default,Kure Yuna,0,0,60,,'Hello, I'm Kure.'
+Dialogue: 0,1:17:18.00,1:17:18.38,Default,Matsumoto Moka,0,0,60,,Amazing!
+Dialogue: 0,1:17:18.46,1:17:19.72,Default,Tsutsumi Fuka,0,0,60,,It's not Kure-chan!
+Dialogue: 0,1:17:19.94,1:17:21.96,Default,Katahira Sara,0,0,60,,Doesn't that sound like Siri?
+Dialogue: 0,1:17:22.22,1:17:23.10,Default,Multiple,0,0,60,,Siri!
+Dialogue: 0,1:17:23.76,1:17:25.00,Default,Katahira Sara,0,0,60,,Cute!
+Dialogue: 0,1:17:25.50,1:17:27.26,Default,Tsutsumi Fuka,0,0,60,,That wasn't the Kure-chan I know.
+Dialogue: 0,1:17:27.34,1:17:27.69,Default,Katahira Sara,0,0,60,,Right?
+Dialogue: 0,1:17:28.36,1:17:29.08,Default,Tsutsumi Fuka,0,0,60,,And the last one.
+Dialogue: 0,1:17:29.16,1:17:29.70,Default,Matsumoto Moka,0,0,60,,The last one.
+Dialogue: 0,1:17:29.78,1:17:30.00,Default,Aoki Hinako,0,0,60,,Three—
+Dialogue: 0,1:17:30.08,1:17:30.66,Default,Aoki Hinako,0,0,60,,Last-th—
+Dialogue: 0,1:17:30.74,1:17:31.44,Default,Aoki Hinako,0,0,60,,The third one.
+Dialogue: 0,1:17:31.52,1:17:32.34,Default,Aoki Hinako,0,0,60,,I messed up.
+Dialogue: 0,1:17:33.60,1:17:35.36,Default,Aoki Hinako,0,0,60,,A handsome-guy voice.
+Dialogue: 0,1:17:35.84,1:17:36.78,Default,Katahira Sara,0,0,60,,A hot voice?
+Dialogue: 0,1:17:36.86,1:17:37.42,Default,Aoki Hinako,0,0,60,,It's a hot voice.
+Dialogue: 0,1:17:37.50,1:17:37.92,Default,Katahira Sara,0,0,60,,A hot voice?!
+Dialogue: 0,1:17:38.00,1:17:38.70,Default,Aoki Hinako,0,0,60,,Cool.
+Dialogue: 0,1:17:39.60,1:17:40.66,Default,Kure Yuna,0,0,60,,'Hello, I'm Kure.'
+Dialogue: 0,1:17:40.74,1:17:41.62,Default,Multiple,0,0,60,,Ohh!
+Dialogue: 0,1:17:42.20,1:17:42.96,Default,Matsumoto Moka,0,0,60,,Wow!
+Dialogue: 0,1:17:43.04,1:17:44.16,Default,Katahira Sara,0,0,60,,Way too handsome!
+Dialogue: 0,1:17:44.24,1:17:44.46,Default,Aoki Hinako,0,0,60,,So cool.
+Dialogue: 0,1:17:44.54,1:17:46.60,Default,Matsumoto Moka,0,0,60,,Is that really Kure-chan?
+Dialogue: 0,1:17:46.68,1:17:47.44,Default,Kure Yuna,0,0,60,,It's Kure-chan.
+Dialogue: 0,1:17:47.52,1:17:48.26,Default,Nagano Rara,0,0,60,,Isn't it, like —
+Dialogue: 0,1:17:48.34,1:17:49.02,Default,Nagano Rara,0,0,60,,you know,
+Dialogue: 0,1:17:49.10,1:17:49.60,Default,Nagano Rara,0,0,60,,someone in the back
+Dialogue: 0,1:17:49.68,1:17:50.54,Default,Nagano Rara,0,0,60,,pulling the strings?
+Dialogue: 0,1:17:50.62,1:17:51.44,Default,Matsumoto Moka,0,0,60,,Nobody's pulling strings.
+Dialogue: 0,1:17:51.52,1:17:53.32,Default,Tsutsumi Fuka,0,0,60,,Is someone there? Someone?
+Dialogue: 0,1:17:54.18,1:17:54.65,Default,Matsumoto Moka,0,0,60,,Amazing.
+Dialogue: 0,1:17:55.00,1:17:57.28,Default,Matsumoto Moka,0,0,60,,What is that? Did you practice it or something?
+Dialogue: 0,1:17:57.36,1:17:57.64,Default,Kure Yuna,0,0,60,,No, I didn't.
+Dialogue: 0,1:17:57.72,1:17:58.64,Default,Matsumoto Moka,0,0,60,,You didn't?
+Dialogue: 0,1:17:58.78,1:18:00.64,Default,Tsutsumi Fuka,0,0,60,,How did that come about?
+Dialogue: 0,1:18:00.72,1:18:01.48,Default,Kure Yuna,0,0,60,,I wonder why?
+Dialogue: 0,1:18:04.85,1:18:07.17,Default,Yamakawa Maria,0,0,60,,Like, how did you notice your talent?
+Dialogue: 0,1:18:07.59,1:18:08.41,Default,Aoki Hinako,0,0,60,,Good question.
+Dialogue: 0,1:18:09.41,1:18:10.47,Default,Kure Yuna,0,0,60,,I wonder why?
+Dialogue: 0,1:18:14.12,1:18:15.19,Default,Matsunaga Yui,0,0,60,,Like, you know how it is —
+Dialogue: 0,1:18:15.80,1:18:17.50,Default,Matsunaga Yui,0,0,60,,at a kindergarten recital —
+Dialogue: 0,1:18:18.24,1:18:19.94,Default,Matsumoto Moka,0,0,60,,This level is way higher!
+Dialogue: 0,1:18:21.40,1:18:24.22,Default,Tsutsumi Fuka,0,0,60,,So it's like, you tried it and it just came out?
+Dialogue: 0,1:18:24.34,1:18:24.98,Default,Multiple,0,0,60,,Amazing, amazing.
+Dialogue: 0,1:18:25.06,1:18:28.56,Default,Matsumoto Moka,0,0,60,,True, when Kure-chan sings, she's totally —
+Dialogue: 0,1:18:28.64,1:18:30.78,Default,Matsumoto Moka,0,0,60,,different from the usual Kure-chan.
+Dialogue: 0,1:18:33.44,1:18:34.32,Default,Kure Yuna,0,0,60,,True.
+Dialogue: 0,1:18:35.70,1:18:38.20,Default,Matsumoto Moka,0,0,60,,She's always so fluffy and soft, you know,
+Dialogue: 0,1:18:39.40,1:18:40.72,Default,Matsumoto Moka,0,0,60,,that's what I always say, so —
+Dialogue: 0,1:18:40.80,1:18:42.06,Default,Matsumoto Moka,0,0,60,,The gap!
+Dialogue: 0,1:18:42.34,1:18:43.24,Default,Aoki Hinako,0,0,60,,Yeah, she's slow-paced, isn't she?
+Dialogue: 0,1:18:43.32,1:18:44.20,Default,Aoki Hinako,0,0,60,,And she's cute.
+Dialogue: 0,1:18:44.62,1:18:46.48,Default,Matsunaga Yui,0,0,60,,Maria, your real voice slips out sometimes too, right?
+Dialogue: 0,1:18:46.56,1:18:47.16,Default,Multiple,0,0,60,,Huh?
+Dialogue: 0,1:18:48.46,1:18:48.82,Default,Yamakawa Maria,0,0,60,,Huh?
+Dialogue: 0,1:18:49.70,1:18:50.28,Default,Katahira Sara,0,0,60,,True.
+Dialogue: 0,1:18:51.16,1:18:52.84,Default,Aoki Hinako,0,0,60,,I want to hear your voices!
+Dialogue: 1,1:18:52.54,1:18:53.44,Default,Nagano Rara,0,0,105,,What?
+Dialogue: 0,1:18:55.27,1:18:56.07,Default,Matsumoto Moka,0,0,60,,Maria...
+Dialogue: 0,1:18:56.15,1:18:58.13,Default,Matsumoto Moka,0,0,60,,...how many voices do you have, Maria, by the way?
+Dialogue: 0,1:18:58.21,1:18:58.91,Default,Yamakawa Maria,0,0,60,,My voices?
+Dialogue: 0,1:18:58.99,1:19:01.05,Default,Yamakawa Maria,0,0,60,,Isn't this the only voice I've got?
+Dialogue: 0,1:19:02.31,1:19:04.53,Default,Yamakawa Maria,0,0,60,,I think I just haven't discovered my talent yet, though.
+Dialogue: 0,1:19:04.61,1:19:06.75,Default,Yamakawa Maria,0,0,60,,Then go discover a talent for us.
+Dialogue: 0,1:19:06.83,1:19:08.05,Default,Matsunaga Yui,0,0,60,,Let's not poke at that too much.
+Dialogue: 0,1:19:08.13,1:19:09.39,Default,Matsunaga Yui,0,0,60,,Not too much, yeah.
+Dialogue: 0,1:19:10.23,1:19:10.79,Default,Nagano Rara,0,0,60,,True.
+Dialogue: 0,1:19:10.87,1:19:12.03,Default,Nagano Rara,0,0,60,,So, this topic — let's say
+Dialogue: 0,1:19:12.11,1:19:13.55,Default,Nagano Rara,0,0,60,,only Kure-chan is amazing.
+Dialogue: 0,1:19:13.63,1:19:14.59,Default,Multiple,0,0,60,,That's right.
+Dialogue: 0,1:19:14.67,1:19:15.95,Default,Nagano Rara,0,0,60,,Who wants to go next?
+Dialogue: 0,1:19:16.03,1:19:16.21,Default,Multiple,0,0,60,,Me!
+Dialogue: 0,1:19:17.32,1:19:18.16,Default,Nagano Rara,0,0,60,,Yui-pan.
+Dialogue: 0,1:19:19.96,1:19:22.42,Default,Matsunaga Yui,0,0,60,,Yes — mine's a gap thing too, but
+Dialogue: 0,1:19:22.50,1:19:25.28,Default,Matsunaga Yui,0,0,60,,what Kure-chan was doing to Riria —
+Dialogue: 0,1:19:25.36,1:19:25.92,Default,Matsunaga Yui,0,0,60,,it was pretty, like —
+Dialogue: 0,1:19:26.00,1:19:28.30,Default,Matsunaga Yui,0,0,60,,I kind of wanted to try it once.
+Dialogue: 0,1:19:28.38,1:19:29.82,Default,Matsunaga Yui,0,0,60,,Pretend to be Riria.
+Dialogue: 0,1:19:30.88,1:19:32.06,Default,Matsunaga Yui,0,0,60,,You can just freeze.
+Dialogue: 0,1:19:32.86,1:19:34.44,Default,Matsunaga Yui,0,0,60,,I'm Kure-chan, okay?
+Dialogue: 0,1:19:39.28,1:19:39.92,Default,Matsunaga Yui,0,0,60,,Yes, this is it.
+Dialogue: 0,1:19:40.00,1:19:40.88,Default,Katahira Sara,0,0,60,,What's going to happen?
+Dialogue: 0,1:19:41.06,1:19:43.06,Default,Multiple,0,0,60,,What were you doing?
+Dialogue: 0,1:19:43.84,1:19:44.66,Default,Matsunaga Yui,0,0,60,,There's one more.
+Dialogue: 0,1:19:44.74,1:19:46.46,Default,Katahira Sara,0,0,60,,What should I do?
+Dialogue: 0,1:19:46.54,1:19:47.24,Default,Matsunaga Yui,0,0,60,,This one.
+Dialogue: 0,1:19:48.38,1:19:49.09,Default,Multiple,0,0,60,,A wall slam!
+Dialogue: 0,1:19:50.06,1:19:52.96,Default,Matsunaga Yui,0,0,60,,Kure-chan was doing this, right in front of me.
+Dialogue: 0,1:19:53.04,1:19:54.52,Default,Tsutsumi Fuka,0,0,60,,Right in front of you!?
+Dialogue: 0,1:19:54.60,1:20:00.00,Default,Matsunaga Yui,0,0,60,,I have this image of her as pretty grown-up, so
+Dialogue: 0,1:20:00.48,1:20:04.03,Default,Matsunaga Yui,0,0,60,,I thought a kid like that doing this is quite the gap,
+Dialogue: 0,1:20:04.11,1:20:05.70,Default,Matsunaga Yui,0,0,60,,and I kind of fell for her.
+Dialogue: 0,1:20:06.13,1:20:08.19,Default,Katahira Sara,0,0,60,,What did you think when you saw it?
+Dialogue: 0,1:20:08.83,1:20:12.73,Default,Matsunaga Yui,0,0,60,,There were three of us, so I didn't know how I should feel being there.
+Dialogue: 0,1:20:12.81,1:20:14.15,Default,Tsutsumi Fuka,0,0,60,,True, true.
+Dialogue: 0,1:20:16.29,1:20:18.09,Default,Nagano Rara,0,0,60,,So you couldn't get into that space.
+Dialogue: 0,1:20:18.17,1:20:20.29,Default,Matsunaga Yui,0,0,60,,Right — I'd been overtaken a little.
+Dialogue: 0,1:20:21.25,1:20:23.07,Default,Kure Yuna,0,0,60,,So I tried to reach out to her.
+Dialogue: 0,1:20:24.05,1:20:25.27,Default,Tsutsumi Fuka,0,0,60,,Oh, that's what it was.
+Dialogue: 0,1:20:25.35,1:20:28.53,Default,Yamakawa Maria,0,0,60,,What she does is cute, but her actions are cool, huh?
+Dialogue: 0,1:20:29.54,1:20:31.00,Default,Nagano Rara,0,0,60,,But she didn't message me on LINE.
+Dialogue: 0,1:20:32.10,1:20:33.32,Default,Nagano Rara,0,0,60,,She didn't message me on LINE.
+Dialogue: 0,1:20:33.99,1:20:35.49,Default,Matsumoto Moka,0,0,60,,You want it too, Rara?
+Dialogue: 0,1:20:36.47,1:20:37.47,Default,Kure Yuna,0,0,60,,Then I'll definitely do it.
+Dialogue: 0,1:20:38.25,1:20:39.35,Default,Tsutsumi Fuka,0,0,60,,Good for you, Rara.
+Dialogue: 0,1:20:39.43,1:20:40.25,Default,Matsumoto Moka,0,0,60,,Good for you.
+Dialogue: 0,1:20:43.75,1:20:44.59,Default,Nagano Rara,0,0,60,,Cute.
+Dialogue: 0,1:20:45.96,1:20:46.60,Default,Yamakawa Maria,0,0,60,,What about me?
+Dialogue: 0,1:20:46.68,1:20:49.40,Default,Nagano Rara,0,0,60,,Ah, then, uh, ah, ah…
+Dialogue: 0,1:20:49.40,1:20:50.86,Default,Matsunaga Yui,0,0,60,,She's in a bind, so—
+Dialogue: 0,1:20:50.94,1:20:52.52,Default,Nagano Rara,0,0,60,,can we end the first half here? Already?
+Dialogue: 0,1:20:52.60,1:20:55.38,Default,Nagano Rara,0,0,60,,Okay, next is the second half.
+Dialogue: 0,1:20:56.14,1:20:56.76,Default,Nagano Rara,0,0,60,,Go ahead!
+Dialogue: 0,1:21:04.34,1:21:07.18,Default,Ryuto Ayane,0,0,60,,For the second half, we'd like to talk with this group of members.
+Dialogue: 0,1:21:08.00,1:21:08.50,Default,All,0,0,60,,Yeah!
+Dialogue: 0,1:21:10.90,1:21:13.38,Default,Ryuto Ayane,0,0,60,,First, there's something I want to talk about.
+Dialogue: 0,1:21:13.46,1:21:17.28,Default,Ryuto Ayane,0,0,60,,It's a heart-fluttering story about Kure-chan.
+Dialogue: 0,1:21:18.24,1:21:21.94,Default,Ryuto Ayane,0,0,60,,Ever since our debut, she's always called me 'Ryuto-chan.'
+Dialogue: 0,1:21:22.46,1:21:24.90,Default,Ryuto Ayane,0,0,60,,And I thought 'Ryuto-chan' was a bit meh,
+Dialogue: 0,1:21:25.38,1:21:28.20,Default,Ryuto Ayane,0,0,60,,and from Kure-chan, I'd rather be called by just my name,
+Dialogue: 0,1:21:28.28,1:21:30.04,Default,Ryuto Ayane,0,0,60,,so I told her, 'Call me Ayane.'
+Dialogue: 0,1:21:30.12,1:21:33.92,Default,Ryuto Ayane,0,0,60,,And at first it was kind of like 'A-Ayane...'
+Dialogue: 0,1:21:34.00,1:21:36.76,Default,Ryuto Ayane,0,0,60,,Then one day Kure-chan sent me a LINE:
+Dialogue: 0,1:21:37.96,1:21:40.34,Default,Ryuto Ayane,0,0,60,,'Can I post this photo?'
+Dialogue: 0,1:21:40.72,1:21:44.32,Default,Ryuto Ayane,0,0,60,,And that time it said, 'Ayane-chan, can I post this photo?'
+Dialogue: 0,1:21:44.78,1:21:47.26,Default,Ryuto Ayane,0,0,60,,So I thought 'sure' and went to reply,
+Dialogue: 0,1:21:47.34,1:21:52.70,Default,Ryuto Ayane,0,0,60,,but she unsent it, and I wondered why, and then it got sent again, and when I looked,
+Dialogue: 0,1:21:52.78,1:21:55.13,Default,Ryuto Ayane,0,0,60,,it said, 'Ayane, can I post this photo?'
+Dialogue: 0,1:21:55.80,1:21:56.74,Default,Ryuto Ayane,0,0,60,,Isn't that cute?
+Dialogue: 0,1:21:57.26,1:22:01.24,Default,Ryuto Ayane,0,0,60,,Because I told her to call me Ayane — saying she 'keeps it' sounds a bit much, but
+Dialogue: 0,1:22:01.32,1:22:03.38,Default,Ryuto Ayane,0,0,60,,she always calls me Ayane.
+Dialogue: 0,1:22:04.46,1:22:06.74,Default,Nakano Minami,0,0,60,,Does she still call you Ayane face to face?
+Dialogue: 0,1:22:06.82,1:22:08.44,Default,Ryuto Ayane,0,0,60,,Hmm, she does, but
+Dialogue: 0,1:22:10.64,1:22:13.53,Default,Ryuto Ayane,0,0,60,,sometimes she goes: 'Ayane-ch...Ayane'
+Dialogue: 0,1:22:17.53,1:22:19.77,Default,Ishii Ayane,0,0,60,,She still calls me 'Ishii Ayane-chan.'
+Dialogue: 0,1:22:20.57,1:22:21.57,Default,Ryuto Ayane,0,0,60,,Eh? Your full name!?
+Dialogue: 0,1:22:21.65,1:22:23.17,Default,Ishii Ayane,0,0,60,,If she says 'Ayane' —
+Dialogue: 0,1:22:24.32,1:22:25.72,Default,Ishikawa Amiyu,0,0,60,,Because both of us would respond.
+Dialogue: 0,1:22:25.93,1:22:27.55,Default,Ishii Ayane,0,0,60,,everyone calls me Ishii, right?
+Dialogue: 0,1:22:27.63,1:22:30.77,Default,Ishii Ayane,0,0,60,,But if Kure-chan called me Ishii,
+Dialogue: 0,1:22:30.85,1:22:32.23,Default,Ishii Ayane,0,0,60,,everyone would probably go 'Huh?', right?
+Dialogue: 0,1:22:32.31,1:22:32.89,Default,Nakano Minami,0,0,60,,It'd be surprising, right?
+Dialogue: 0,1:22:32.97,1:22:35.85,Default,Ishii Ayane,0,0,60,,So, splitting the difference: 'Ishii Ayane-chan.'
+Dialogue: 0,1:22:37.03,1:22:39.49,Default,Ishii Ayane,0,0,60,,So lately I've been thinking of making her call me 'Mom.'
+Dialogue: 0,1:22:39.57,1:22:40.63,Default,Ishikawa Amiyu,0,0,60,,No, no.
+Dialogue: 0,1:22:40.71,1:22:41.15,Default,Ishii Ayane,0,0,60,,No?
+Dialogue: 0,1:22:41.73,1:22:43.77,Default,Ryuto Ayane,0,0,60,,No, huh? It's still too early, right?
+Dialogue: 0,1:22:43.85,1:22:44.45,Default,Ryuto Ayane,0,0,60,,What about Mei-chan?
+Dialogue: 0,1:22:44.53,1:22:45.51,Default,Ryuto Ayane,0,0,60,,Mei-chan?
+Dialogue: 0,1:22:46.81,1:22:50.71,Default,Yoshida Mei,0,0,60,,There are lots of things I love about Kure-chan, but
+Dialogue: 0,1:22:50.79,1:22:54.83,Default,Yoshida Mei,0,0,60,,among them, her gap is the most adorable thing,
+Dialogue: 0,1:22:56.21,1:22:57.45,Default,Yoshida Mei,0,0,60,,her singing and her singing voice —
+Dialogue: 0,1:22:57.53,1:23:00.45,Default,Yoshida Mei,0,0,60,,a little kid like that
+Dialogue: 0,1:23:00.90,1:23:01.80,Default,Nakano Minami,0,0,60,,She's such a little kid, isn't she?
+Dialogue: 0,1:23:01.97,1:23:04.36,Default,Ishii Ayane,0,0,60,,It's an angel's voice, isn't it?
+Dialogue: 0,1:23:04.36,1:23:06.93,Default,Yoshida Mei,0,0,60,,putting out an angelic voice is amazing, I think,
+Dialogue: 0,1:23:07.01,1:23:08.85,Default,Yoshida Mei,0,0,60,,and she's also really grown-up —
+Dialogue: 0,1:23:08.93,1:23:12.45,Default,Yoshida Mei,0,0,60,,her way of thinking is so mature, it's amazing, but
+Dialogue: 0,1:23:12.53,1:23:15.05,Default,Yoshida Mei,0,0,60,,there's one character she loves,
+Dialogue: 0,1:23:16.15,1:23:16.92,Default,Yoshida Mei,0,0,60,,before that —
+Dialogue: 0,1:23:18.00,1:23:22.41,Default,Yoshida Mei,0,0,60,,in front of that character, she goes 'so cute' and she's super cute,
+Dialogue: 0,1:23:22.55,1:23:26.45,Default,Yoshida Mei,0,0,60,,and I think she has that first-year-junior-high side too.
+Dialogue: 0,1:23:26.83,1:23:32.13,Default,Ryuto Ayane,0,0,60,,Like, the other day I noticed Kure-chan rummaging around alone, facing backward,
+Dialogue: 0,1:23:32.29,1:23:34.01,Default,Ryuto Ayane,0,0,60,,and when I asked, 'Kure-chan, what are you doing?'
+Dialogue: 0,1:23:34.09,1:23:37.44,Default,Ryuto Ayane,0,0,60,,she was taking pictures of this tiny plushie on her hand.
+Dialogue: 0,1:23:38.23,1:23:42.61,Default,Ryuto Ayane,0,0,60,,And she'd look at it like this, going 'hmm,' taking shot after shot,
+Dialogue: 0,1:23:42.69,1:23:45.81,Default,Ryuto Ayane,0,0,60,,and she takes some with herself too, but if those are about two,
+Dialogue: 0,1:23:45.89,1:23:48.69,Default,Ryuto Ayane,0,0,60,,Kure-chan takes more than ten of just the character.
+Dialogue: 0,1:23:48.77,1:23:50.37,Default,Ryuto Ayane,0,0,60,,Isn't she good at it? So cute, right?
+Dialogue: 0,1:23:50.45,1:23:52.17,Default,Nakano Minami,0,0,60,,Huh? Isn't Amiyun the same age?
+Dialogue: 0,1:23:52.47,1:23:53.33,Default,Ishikawa Amiyu,0,0,60,,Amiyu's the same age.
+Dialogue: 0,1:23:53.41,1:23:54.35,Default,Eura Yuka,0,0,60,,Me too, me too.
+Dialogue: 0,1:23:54.43,1:23:55.01,Default,Yoshida Mei,0,0,60,,Rii-ritan, too.
+Dialogue: 0,1:23:55.09,1:23:55.69,Default,Ishikawa Amiyu,0,0,60,,Riria's the same age too.
+Dialogue: 0,1:23:55.76,1:23:57.06,Default,Ishii Ayane,0,0,60,,Me too!
+Dialogue: 1,1:23:56.51,1:23:57.61,Default,Ishikawa Amiyu,0,0,105,,Wrong!
+Dialogue: 0,1:23:57.29,1:23:58.07,Default,Nakano Minami,0,0,60,,You're not, right?
+Dialogue: 0,1:23:58.15,1:23:59.63,Default,Ishii Ayane,0,0,60,,I was wrong.
+Dialogue: 0,1:23:59.71,1:24:00.45,Default,Ishii Ayane,0,0,60,,Wrong.
+Dialogue: 0,1:24:00.53,1:24:01.71,Default,Ishikawa Amiyu,0,0,60,,I think you said it on reflex.
+Dialogue: 0,1:24:01.79,1:24:03.95,Default,Ishii Ayane,0,0,60,,On reflex — I said it on reflex too.
+Dialogue: 0,1:24:04.03,1:24:04.99,Default,Tsurukawa Nachi,0,0,60,,Pretty different.
+Dialogue: 0,1:24:05.07,1:24:06.51,Default,Ishii Ayane,0,0,60,,Pretty different?
+Dialogue: 0,1:24:06.89,1:24:07.89,Default,Ryuto Ayane,0,0,60,,Pretty different.
+Dialogue: 0,1:24:08.19,1:24:10.72,Default,Nakano Minami,0,0,60,,Isn't it that thing — like, '12 years old'?
+Dialogue: 0,1:24:10.95,1:24:13.53,Default,Ishii Ayane,0,0,60,,Officially — 'officially 12' —
+Dialogue: 0,1:24:13.61,1:24:17.15,Default,Ishii Ayane,0,0,60,,I had it written in my X profile for a while,
+Dialogue: 0,1:24:17.23,1:24:20.23,Default,Ishii Ayane,0,0,60,,and people actually wrote me up as 'officially 12.'
+Dialogue: 0,1:24:22.11,1:24:25.93,Default,Ishii Ayane,0,0,60,,So the youngest of the 7th gen is technically Kure-chan, but
+Dialogue: 0,1:24:26.79,1:24:29.13,Default,Ishii Ayane,0,0,60,,if you think about it the other way, it's Ishii.
+Dialogue: 0,1:24:29.21,1:24:32.47,Default,Ryuto Ayane,0,0,60,,But Ishii as the youngest is a bit of a stretch, right?
+Dialogue: 0,1:24:32.55,1:24:33.61,Default,Nakano Minami,0,0,60,,That's a bit much!
+Dialogue: 0,1:24:33.69,1:24:35.40,Default,Ishii Ayane,0,0,60,,What's that supposed to mean?
+Dialogue: 0,1:24:35.53,1:24:37.01,Default,Ishii Ayane,0,0,60,,I pay my phone bill properly, so —
+Dialogue: 0,1:24:37.09,1:24:38.74,Default,Multiple,0,0,60,,So you mean you're grown-up.
+Dialogue: 0,1:24:39.45,1:24:40.09,Default,Ishii Ayane,0,0,60,,Conversely, yeah.
+Dialogue: 0,1:24:40.17,1:24:42.95,Default,Ryuto Ayane,0,0,60,,Kure-chan's mental age is higher.
+Dialogue: 0,1:24:43.03,1:24:44.67,Default,Nakano Minami,0,0,60,,That's right, definitely.
+Dialogue: 0,1:24:44.75,1:24:48.17,Default,Ishii Ayane,0,0,60,,Please don't applaud for 'things we love about Kure-chan'!
+Dialogue: 0,1:24:50.30,1:24:53.60,Default,Nakano Minami,0,0,60,,There was something today where I thought Kure-chan was really kind, too.
+Dialogue: 0,1:24:53.68,1:24:56.88,Default,Nakano Minami,0,0,60,,Since today's her birthday show, Kure-chan brought in treats for everyone.
+Dialogue: 0,1:24:56.96,1:24:59.90,Default,Nakano Minami,0,0,60,,And the treats were rusks.
+Dialogue: 0,1:24:59.98,1:25:05.60,Default,Nakano Minami,0,0,60,,She bought a whole box of rusks and brought them in, but
+Dialogue: 0,1:25:05.68,1:25:08.12,Default,Nakano Minami,0,0,60,,it was like, 'Please take up to two each.'
+Dialogue: 0,1:25:08.20,1:25:11.44,Default,Nakano Minami,0,0,60,,Up to two, and what I thought was really kind was —
+Dialogue: 0,1:25:11.78,1:25:16.76,Default,Nakano Minami,0,0,60,,a lip case? She even brought lipstick cases as gifts.
+Dialogue: 0,1:25:18.00,1:25:19.82,Default,Nakano Minami,0,0,60,,Ishii, would you do that? Ishii?
+Dialogue: 0,1:25:19.90,1:25:20.38,Default,Ishii Ayane,0,0,60,,Why?
+Dialogue: 0,1:25:20.94,1:25:23.66,Default,Ishii Ayane,0,0,60,,I've become the character who doesn't bring treats.
+Dialogue: 0,1:25:23.74,1:25:25.46,Default,Ishii Ayane,0,0,60,,I bring them properly!
+Dialogue: 0,1:25:25.94,1:25:29.30,Default,Ishii Ayane,0,0,60,,I brought some even though I wasn't in Kurumi-san's birthday show.
+Dialogue: 0,1:25:29.38,1:25:30.42,Default,Nakano Minami,0,0,60,,That's right.
+Dialogue: 0,1:25:30.84,1:25:32.88,Default,Ryuto Ayane,0,0,60,,But today, Yuka —
+Dialogue: 0,1:25:32.96,1:25:36.46,Default,Ryuto Ayane,0,0,60,,like, it was as if it were Yuka's own birthday show —
+Dialogue: 0,1:25:36.54,1:25:38.46,Default,Ryuto Ayane,0,0,60,,she had loads of homemade sweets and stuff.
+Dialogue: 0,1:25:38.54,1:25:42.60,Default,Ishii Ayane,0,0,60,,Your mom made them, right?
+Dialogue: 0,1:25:42.68,1:25:46.10,Default,Eura Yuka,0,0,60,,No, really, this time Rara and I —
+Dialogue: 0,1:25:46.18,1:25:47.14,Default,Multiple,0,0,60,,'This time'?
+Dialogue: 0,1:25:47.22,1:25:48.38,Default,Nakano Minami,0,0,60,,Wait a sec.
+Dialogue: 0,1:25:49.06,1:25:51.10,Default,Nakano Minami,0,0,60,,What about at our birthday shows?
+Dialogue: 0,1:25:51.42,1:25:52.90,Default,Nakano Minami,0,0,60,,At our birthday shows?
+Dialogue: 0,1:25:53.16,1:25:54.58,Default,Eura Yuka,0,0,60,,My mom kind of —
+Dialogue: 0,1:25:54.66,1:25:57.65,Default,Ishii Ayane,0,0,60,,your mom packed them, right?
+Dialogue: 0,1:25:58.71,1:26:00.13,Default,Eura Yuka,0,0,60,,I really did pack them myself,
+Dialogue: 0,1:26:00.21,1:26:03.74,Default,Eura Yuka,0,0,60,,and Rara and I were cooking together the whole time —
+Dialogue: 0,1:26:03.89,1:26:06.25,Default,Eura Yuka,0,0,60,,and they turned out really delicious.
+Dialogue: 0,1:26:06.33,1:26:07.47,Default,Yoshida Mei,0,0,60,,They turned out delicious.
+Dialogue: 0,1:26:07.55,1:26:08.83,Default,Multiple,0,0,60,,They turned out delicious.
+Dialogue: 0,1:26:08.91,1:26:10.23,Default,Ishii Ayane,0,0,60,,Lovely.
+Dialogue: 0,1:26:10.31,1:26:10.90,Default,Yoshida Mei,0,0,60,,Thank you!
+Dialogue: 0,1:26:12.69,1:26:14.59,Default,Ryuto Ayane,0,0,60,,But you know, what Ayane thinks is —
+Dialogue: 0,1:26:14.67,1:26:20.07,Default,Ryuto Ayane,0,0,60,,you know how Kure-chan and Rii-ritan are close, the two of them?
+Dialogue: 0,1:26:20.25,1:26:21.93,Default,Ryuto Ayane,0,0,60,,They're close, right? Rii-ritan and Kure-chan.
+Dialogue: 0,1:26:22.01,1:26:26.91,Default,Ryuto Ayane,0,0,60,,And when Rii-ritan and Kure-chan are talking side by side,
+Dialogue: 0,1:26:26.99,1:26:28.87,Default,Ryuto Ayane,0,0,60,,I could just watch them forever.
+Dialogue: 0,1:26:29.07,1:26:30.87,Default,Ryuto Ayane,0,0,60,,That space — you know?
+Dialogue: 0,1:26:30.95,1:26:33.13,Default,Ryuto Ayane,0,0,60,,It's like there are unicorns flying around.
+Dialogue: 0,1:26:33.21,1:26:34.11,Default,Ishikawa Amiyu,0,0,60,,Unicorns!
+Dialogue: 0,1:26:34.67,1:26:36.14,Default,Nakano Minami,0,0,60,,That's a high bar — cute.
+Dialogue: 0,1:26:36.41,1:26:40.03,Default,Ryuto Ayane,0,0,60,,So, like, Amiyu's really energetic too, which is great, right?
+Dialogue: 0,1:26:40.11,1:26:41.51,Default,Ryuto Ayane,0,0,60,,And Amiyu's —
+Dialogue: 0,1:26:44.86,1:26:45.36,Default,Nakano Minami,0,0,60,,And Amiyu?
+Dialogue: 0,1:26:45.44,1:26:48.64,Default,Ryuto Ayane,0,0,60,,Amiyun's energetic, so her voice is really loud — in a good way, right?
+Dialogue: 0,1:26:48.72,1:26:49.82,Default,Nakano Minami,0,0,60,,In a good way?
+Dialogue: 0,1:26:50.60,1:26:53.68,Default,Ryuto Ayane,0,0,60,,Kure-chan — you know, um, get it?
+Dialogue: 0,1:26:53.96,1:26:56.30,Default,Ryuto Ayane,0,0,60,,Videos — when she posts videos on X,
+Dialogue: 0,1:26:56.38,1:26:58.22,Default,Ryuto Ayane,0,0,60,,'Thank you as always for your continued support.'
+Dialogue: 0,1:26:59.60,1:27:00.84,Default,Ryuto Ayane,0,0,60,,That's it, so, I —
+Dialogue: 0,1:27:00.92,1:27:04.69,Default,Ryuto Ayane,0,0,60,,I think between Amiyun and Kure-chan, Kure-chan's more grown-up.
+Dialogue: 0,1:27:05.24,1:27:06.58,Default,Ishikawa Amiyu,0,0,60,,No, no, listen to me!
+Dialogue: 0,1:27:06.66,1:27:10.56,Default,Ishikawa Amiyu,0,0,60,,I, I write 'good evening' in Korean on X,
+Dialogue: 0,1:27:10.64,1:27:13.80,Default,Ishikawa Amiyu,0,0,60,,and I even add the reading in brackets so everyone can read it easily,
+Dialogue: 0,1:27:13.88,1:27:16.88,Default,Ishikawa Amiyu,0,0,60,,and when I post in the daytime, I properly write 'good afternoon'!
+Dialogue: 0,1:27:16.96,1:27:17.92,Default,Nakano Minami,0,0,60,,You're getting closer, getting closer.
+Dialogue: 0,1:27:18.00,1:27:19.70,Default,Ishii Ayane,0,0,60,,What are you even doing that for?
+Dialogue: 0,1:27:19.78,1:27:21.43,Default,Ishikawa Amiyu,0,0,60,,No, I thought it'd be funny.
+Dialogue: 0,1:27:23.12,1:27:24.12,Default,Ishii Ayane,0,0,60,,That's the kind of thing —
+Dialogue: 0,1:27:24.20,1:27:26.28,Default,Ishii Ayane,0,0,60,,Kure-chan's still far more grown-up.
+Dialogue: 0,1:27:26.36,1:27:27.74,Default,Nakano Minami,0,0,60,,Even Ishii can't say that, though.
+Dialogue: 0,1:27:27.82,1:27:28.10,Default,Ishii Ayane,0,0,60,,Why?
+Dialogue: 0,1:27:29.78,1:27:32.26,Default,Ryuto Ayane,0,0,60,,We got to tell lots of Kure-chan stories,
+Dialogue: 0,1:27:32.34,1:27:32.94,Default,Ryuto Ayane,0,0,60,,and Kure-chan, you know —
+Dialogue: 0,1:27:33.02,1:27:35.30,Default,Ryuto Ayane,0,0,60,,on the note that she's more grown-up than us,
+Dialogue: 0,1:27:35.38,1:27:37.62,Default,Ryuto Ayane,0,0,60,,we'd like to move on to the next song.
+Dialogue: 0,1:27:37.80,1:27:40.36,Default,Ryuto Ayane,0,0,60,,The gratitude and feelings we rarely get to express,
+Dialogue: 0,1:27:40.44,1:27:42.62,Default,Ryuto Ayane,0,0,60,,we'd like to convey to you all with the next song.
+Dialogue: 0,1:27:42.70,1:27:43.54,Default,Ryuto Ayane,0,0,60,,Now please listen:
+Dialogue: 0,1:27:43.62,1:27:44.38,Default,Ryuto Ayane,0,0,60,,Akushu no Ai.
+Dialogue: 0,1:33:34.84,1:33:38.44,Default,Member,0,0,60,,Kure Yuna Birthday Celebration, 2025.03.20
+Dialogue: 0,1:33:40.49,1:33:46.49,Default,Member,0,0,60,,Today is the birthday celebration of Kure Yuna-chan, famous for loving 100-yen shops, who turned 13 on February 13.
+Dialogue: 0,1:33:47.00,1:33:51.20,Default,Member,0,0,60,,At 12, Yuu-chan joined HKT48 as a new 7th-generation member!
+Dialogue: 0,1:33:52.26,1:33:58.16,Default,Member,0,0,60,,From her debut concert, to "Kocchi Muite Kure" at the culture festival concert, to the senior members' graduation concerts, she had a whirlwind of busy days.
+Dialogue: 0,1:34:00.01,1:34:04.11,Default,Member,0,0,60,,In the theater, the "Ramune no Nomikata" stage began as the trainees' stage.
+Dialogue: 0,1:34:05.52,1:34:10.12,Default,Member,0,0,60,,Singing is her strong point, and she let us hear her beautiful voice at concerts and theater events too.
+Dialogue: 0,1:34:11.27,1:34:16.17,Default,Member,0,0,60,,On her SHOWROOM karaoke streams, she also answered fans' requests and sang a cappella for us.
+Dialogue: 0,1:34:17.28,1:34:21.28,Default,Member,0,0,60,,Yuu-chan's idol career has only just begun.
+Dialogue: 0,1:34:22.29,1:34:29.39,Default,Member,0,0,60,,First comes her appearance in the "Saka Agari" stage. Hoping she'll one day perform "Mushi no Ballad", all of us fans will keep cheering on Kure Yuna-chan with everything we've got.
+Dialogue: 0,1:34:32.29,1:34:37.89,Default,Member,0,0,60,,And for today's encore, please call "Yuu-chan!"
+Dialogue: 0,1:34:38.29,1:34:43.19,Default,Member,0,0,60,,Alright, let's go, encore! Yuu-chan! Yuu-chan! Yuu-chan!
+Dialogue: 0,1:37:18.04,1:37:20.10,Default,Ryuto Ayane,0,0,60,,Thank you for the encore, everyone!
+Dialogue: 0,1:37:20.36,1:37:23.32,Default,Ryuto Ayane,0,0,60,,Will you cheer on Kure-chan a lot?
+Dialogue: 0,1:44:57.70,1:45:01.00,Default,Yamakawa Maria,0,0,60,,Thank you for the encore! Thank you!
+Dialogue: 0,1:45:08.78,1:45:13.04,Default,Yamakawa Maria,0,0,60,,Bowling Ganbou and 16iro no Yume Crayon — we performed two songs in a row for you,
+Dialogue: 0,1:45:13.12,1:45:14.48,Default,Yamakawa Maria,0,0,60,,everyone, how was it?
+Dialogue: 0,1:45:17.69,1:45:19.99,Default,Yamakawa Maria,0,0,60,,Did you do lots of Yuu-chan calls?
+Dialogue: 0,1:45:22.37,1:45:23.11,Default,Yamakawa Maria,0,0,60,,Kure-kure!
+Dialogue: 0,1:45:24.83,1:45:25.95,Default,Yamakawa Maria,0,0,60,,Yes, so then,
+Dialogue: 0,1:45:26.03,1:45:30.98,Default,Yamakawa Maria,0,0,60,,here we'd like to ask today's star, Kure-chan, how she feels.
+Dialogue: 0,1:45:31.06,1:45:31.80,Default,Kure Yuna,0,0,60,,Yes.
+Dialogue: 0,1:45:34.96,1:45:37.72,Default,Kure Yuna,0,0,60,,Thank you as always for your continued support.
+Dialogue: 0,1:45:41.29,1:45:45.83,Default,Kure Yuna,0,0,60,,Thank you for coming to my birthday show today.
+Dialogue: 0,1:45:51.28,1:45:55.78,Default,Kure Yuna,0,0,60,,At first I had feelings of nerves, worry, and excitement, but
+Dialogue: 0,1:45:55.86,1:46:02.06,Default,Kure Yuna,0,0,60,,my nerves were taken away by the 7th-gen members and all of you fans,
+Dialogue: 0,1:46:02.14,1:46:05.64,Default,Kure Yuna,0,0,60,,and it became a really memorable day.
+Dialogue: 0,1:46:06.46,1:46:10.46,Default,Kure Yuna,0,0,60,,Having a birthday show celebrated by this many
+Dialogue: 0,1:46:10.54,1:46:13.68,Default,Kure Yuna,0,0,60,,people was a first for me, so
+Dialogue: 0,1:46:13.76,1:46:16.30,Default,Kure Yuna,0,0,60,,it became a really wonderful day.
+Dialogue: 0,1:46:16.38,1:46:17.57,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,1:46:23.06,1:46:26.40,Default,Yamakawa Maria,0,0,60,,Kure-chan is really mature, but
+Dialogue: 0,1:46:26.88,1:46:28.28,Default,Yamakawa Maria,0,0,60,,she's the youngest, but
+Dialogue: 0,1:46:29.66,1:46:33.00,Default,Yamakawa Maria,0,0,60,,she's so grown-up you'd think she's the most mature of the 7th gen,
+Dialogue: 0,1:46:33.08,1:46:37.06,Default,Yamakawa Maria,0,0,60,,but among the 7th gen she's also adorable,
+Dialogue: 0,1:46:37.64,1:46:40.93,Default,Yamakawa Maria,0,0,60,,and she brings us comfort every day — thank you so much.
+Dialogue: 0,1:46:41.06,1:46:41.65,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,1:46:46.85,1:46:49.15,Default,Yamakawa Maria,0,0,60,,Now, the song that's also the title of this show —
+Dialogue: 0,1:46:49.23,1:46:51.41,Default,Yamakawa Maria,0,0,60,,please listen to it as our last song.
+Dialogue: 0,1:46:51.44,1:46:52.64,Default,Tsurukawa Nachi,0,0,60,,Wait a minute!
+Dialogue: 0,1:46:55.16,1:46:57.52,Default,Tsurukawa Nachi,0,0,60,,Do you know what day it is?
+Dialogue: 0,1:47:00.45,1:47:01.22,Default,Tsurukawa Nachi,0,0,60,,That's right.
+Dialogue: 0,1:47:02.71,1:47:05.87,Default,Tsurukawa Nachi,0,0,60,,She celebrated her birthday on February 13 —
+Dialogue: 0,1:47:05.95,1:47:08.95,Default,Tsurukawa Nachi,0,0,60,,it's Kure-kure-kure-kure Yuna-chan's birthday show!
+Dialogue: 0,1:47:13.29,1:47:14.12,Default,Tsurukawa Nachi,0,0,60,,Kure Yuna-chan —
+Dialogue: 0,1:47:14.20,1:47:16.20,Default,All,0,0,60,,Happy birthday!
+Dialogue: 0,1:47:58.13,1:47:59.57,Default,Tsurukawa Nachi,0,0,60,,Now, everyone, please sing!
+Dialogue: 0,1:47:59.65,1:48:00.85,Default,Tsurukawa Nachi,0,0,60,,Ready—
+Dialogue: 0,1:48:00.93,1:48:03.93,Default,Crowd,0,0,60,,♪ Happy birthday to you,
+Dialogue: 0,1:48:04.01,1:48:07.25,Default,Crowd,0,0,60,,♪ Happy birthday to you,
+Dialogue: 0,1:48:07.33,1:48:13.92,Default,Crowd,0,0,60,,♪ Happy birthday dear Kure-chan ♪
+Dialogue: 0,1:48:14.00,1:48:18.40,Default,Crowd,0,0,60,,♪ Happy birthday to you ♪
+Dialogue: 0,1:48:39.40,1:48:40.24,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,1:48:40.30,1:48:42.16,Default,Multiple,0,0,60,,Cute.
+Dialogue: 0,1:48:43.35,1:48:44.25,Default,Tsurukawa Nachi,0,0,60,,Yes, excuse me.
+Dialogue: 0,1:48:44.30,1:48:44.98,Default,Multiple,0,0,60,,Huh?
+Dialogue: 0,1:48:46.90,1:48:49.74,Default,Tsurukawa Nachi,0,0,60,,Kure-chan, happy birthday, really.
+Dialogue: 0,1:48:49.82,1:48:51.82,Default,Tsurukawa Nachi,0,0,60,,How does it feel to be 13?
+Dialogue: 0,1:48:52.40,1:48:56.46,Default,Kure Yuna,0,0,60,,I don't really feel it yet, being 13, but
+Dialogue: 0,1:48:56.54,1:49:00.52,Default,Kure Yuna,0,0,60,,I think I'll keep growing more.
+Dialogue: 0,1:49:02.66,1:49:05.31,Default,Tsurukawa Nachi,0,0,60,,What were you doing the moment you turned 13?
+Dialogue: 0,1:49:05.40,1:49:09.92,Default,Kure Yuna,0,0,60,,The moment I turned 13 — my mom and I share a birthday, so I —
+Dialogue: 0,1:49:14.50,1:49:17.60,Default,Kure Yuna,0,0,60,,— I gave her a letter.
+Dialogue: 0,1:49:19.40,1:49:20.46,Default,Tsurukawa Nachi,0,0,60,,That's a miracle.
+Dialogue: 0,1:49:25.48,1:49:29.77,Default,Tsurukawa Nachi,0,0,60,,Since we have the chance today, let's go ahead and take photos like this.
+Dialogue: 0,1:49:33.53,1:49:35.41,Default,Matsumoto Moka,0,0,60,,Be careful not to drop it!
+Dialogue: 0,1:49:36.03,1:49:37.70,Default,Nakano Minami,0,0,60,,Yuu-chan!
+Dialogue: 0,1:49:37.70,1:49:38.57,Default,Ishii Ayane,0,0,60,,Drop it down for us!
+Dialogue: 0,1:49:40.09,1:49:43.04,Default,Multiple,0,0,60,,Aw, too bad! Nice, though!
+Dialogue: 0,1:49:43.12,1:49:47.17,Default,Multiple,0,0,60,,That's no good — the worst, the worst!
+Dialogue: 0,1:49:48.00,1:49:49.04,Default,Ishikawa Amiyu,0,0,60,,We're kind of all in one row, huh.
+Dialogue: 0,1:49:49.12,1:49:51.18,Default,Matsumoto Moka,0,0,60,,So, shall we make it three rows?
+Dialogue: 0,1:49:51.26,1:49:52.38,Default,Ishikawa Amiyu,0,0,60,,Then I'll go next to you.
+Dialogue: 0,1:49:52.46,1:49:54.78,Default,Matsumoto Moka,0,0,60,,Here you go.
+Dialogue: 0,1:50:03.03,1:50:04.58,Default,Kure Yuna,0,0,60,,Okay, facing the cake,
+Dialogue: 0,1:50:04.86,1:50:06.15,Default,Kure Yuna,0,0,60,,sparkly faces, please!
+Dialogue: 0,1:50:06.98,1:50:08.30,Default,Ryuto Ayane,0,0,60,,Back row, scoot back!
+Dialogue: 0,1:50:08.38,1:50:09.94,Default,Matsunaga Yui,0,0,60,,Back, back!
+Dialogue: 0,1:50:12.80,1:50:14.00,Default,Ishikawa Amiyu,0,0,60,,Okay!
+Dialogue: 0,1:50:14.10,1:50:18.00,Default,Tsutsumi Fuka,0,0,60,,'Back' and 'behind' are the same thing!
+Dialogue: 0,1:50:27.47,1:50:29.52,Default,Kure Yuna,0,0,60,,Now, the Kure-kure pose!
+Dialogue: 0,1:50:29.67,1:50:31.39,Default,Matsumoto Moka,0,0,60,,Nice.
+Dialogue: 0,1:50:39.70,1:50:40.50,Default,Multiple,0,0,60,,Thank you!
+Dialogue: 0,1:50:42.33,1:50:43.83,Default,Kure Yuna,0,0,60,,The 7th-gen pose...
+Dialogue: 0,1:50:45.69,1:50:46.28,Default,Tsutsumi Fuka,0,0,60,,Thank you!
+Dialogue: 0,1:50:53.10,1:50:54.00,Default,Multiple,0,0,60,,Thank you!
+Dialogue: 0,1:51:00.48,1:51:01.56,Default,Tsurukawa Nachi,0,0,60,,These photos
+Dialogue: 0,1:51:01.64,1:51:03.52,Default,Tsurukawa Nachi,0,0,60,,will be sold in the theater lobby
+Dialogue: 0,1:51:03.60,1:51:04.42,Default,Tsurukawa Nachi,0,0,60,,after the show, so
+Dialogue: 0,1:51:04.50,1:51:06.68,Default,Tsurukawa Nachi,0,0,60,,please stop by as a memento of today.
+Dialogue: 0,1:51:12.79,1:51:13.75,Default,Tsurukawa Nachi,0,0,60,,And what's more,
+Dialogue: 0,1:51:13.83,1:51:16.29,Default,Tsurukawa Nachi,0,0,60,,today we've been entrusted with a letter from a certain someone.
+Dialogue: 0,1:51:16.37,1:51:17.71,Default,Tsurukawa Nachi,0,0,60,,Riria, please.
+Dialogue: 0,1:51:32.16,1:51:32.92,Default,Ijima Riria,0,0,60,,I'll read it.
+Dialogue: 0,1:51:36.60,1:51:37.14,Default,Ijima Riria,0,0,60,,To Yuna:
+Dialogue: 0,1:51:37.22,1:51:40.32,Default,Ijima Riria,0,0,60,,Once again, happy 13th birthday.
+Dialogue: 0,1:51:40.40,1:51:42.46,Default,Ijima Riria,0,0,60,,Yuna, I've known you just a little
+Dialogue: 0,1:51:42.54,1:51:43.80,Default,Ijima Riria,0,0,60,,since the auditions,
+Dialogue: 0,1:51:43.88,1:51:46.41,Default,Ijima Riria,0,0,60,,and we used to exchange glances, didn't we?
+Dialogue: 0,1:51:47.07,1:51:47.92,Default,Ijima Riria,0,0,60,,During the debut —
+Dialogue: 0,1:51:48.00,1:51:49.86,Default,Ijima Riria,0,0,60,,during the lessons before our debut,
+Dialogue: 0,1:51:49.94,1:51:52.28,Default,Ijima Riria,0,0,60,,the four of us — you, Hina, Nachi, and me —
+Dialogue: 0,1:51:52.36,1:51:54.34,Default,Ijima Riria,0,0,60,,would eat while talking about all sorts of things,
+Dialogue: 0,1:51:54.42,1:51:56.18,Default,Ijima Riria,0,0,60,,and that was almost every day.
+Dialogue: 0,1:51:57.02,1:51:58.94,Default,Ijima Riria,0,0,60,,I remember it really well now.
+Dialogue: 0,1:51:59.02,1:52:00.92,Default,Ijima Riria,0,0,60,,When I look at photos from back then,
+Dialogue: 0,1:52:01.00,1:52:03.53,Default,Ijima Riria,0,0,60,,it feels like so long ago — it's nostalgic.
+Dialogue: 0,1:52:04.14,1:52:07.40,Default,Ijima Riria,0,0,60,,Yuna, you're really good at singing,
+Dialogue: 0,1:52:07.48,1:52:09.50,Default,Ijima Riria,0,0,60,,and you can speak English, so
+Dialogue: 0,1:52:09.58,1:52:13.50,Default,Ijima Riria,0,0,60,,ever since I first heard you sing a Western song,
+Dialogue: 0,1:52:13.58,1:52:16.42,Default,Ijima Riria,0,0,60,,I got goosebumps and was so surprised.
+Dialogue: 0,1:52:17.37,1:52:19.75,Default,Ijima Riria,0,0,60,,I didn't have any friends like that, so
+Dialogue: 0,1:52:19.83,1:52:22.36,Default,Ijima Riria,0,0,60,,I thought, 'People like that really exist!'
+Dialogue: 0,1:52:27.23,1:52:29.11,Default,Ijima Riria,0,0,60,,We bought matching clothes,
+Dialogue: 0,1:52:29.19,1:52:31.15,Default,Ijima Riria,0,0,60,,went to the claw machines together,
+Dialogue: 0,1:52:31.23,1:52:32.79,Default,Ijima Riria,0,0,60,,and the Opanchu Usagi pouch —
+Dialogue: 0,1:52:32.87,1:52:34.51,Default,Ijima Riria,0,0,60,,we both said we wanted one,
+Dialogue: 0,1:52:34.59,1:52:36.33,Default,Ijima Riria,0,0,60,,and I happened to win one,
+Dialogue: 0,1:52:36.41,1:52:39.37,Default,Ijima Riria,0,0,60,,and since you always gave me the ones you won,
+Dialogue: 0,1:52:40.23,1:52:41.75,Default,Ijima Riria,0,0,60,,I gave it to you in return,
+Dialogue: 0,1:52:41.83,1:52:43.93,Default,Ijima Riria,0,0,60,,and then another day you won one again,
+Dialogue: 0,1:52:44.01,1:52:46.01,Default,Ijima Riria,0,0,60,,so we ended up trading, didn't we?
+Dialogue: 0,1:52:48.22,1:52:50.06,Default,Ijima Riria,0,0,60,,That's another good memory.
+Dialogue: 0,1:52:51.40,1:52:55.00,Default,Ijima Riria,0,0,60,,At sleepovers we'd eat together too,
+Dialogue: 0,1:52:55.08,1:52:58.84,Default,Ijima Riria,0,0,60,,and there's something Riria
+Dialogue: 0,1:52:59.39,1:53:01.80,Default,Ijima Riria,0,0,60,,has never been able to forget.
+Dialogue: 0,1:53:04.10,1:53:08.40,Default,Ijima Riria,0,0,60,,That time, we were eating soba together,
+Dialogue: 0,1:53:12.44,1:53:15.26,Default,Ijima Riria,0,0,60,,it was after lessons, and you were wearing white pants,
+Dialogue: 0,1:53:15.34,1:53:17.32,Default,Ijima Riria,0,0,60,,and you spilled the soba broth!
+Dialogue: 0,1:53:22.87,1:53:26.33,Default,Ijima Riria,0,0,60,,I panicked so much, but I remember we laughed together.
+Dialogue: 0,1:53:27.71,1:53:30.93,Default,Ijima Riria,0,0,60,,We took purikura and bought matching clothes,
+Dialogue: 0,1:53:31.01,1:53:33.39,Default,Ijima Riria,0,0,60,,had lots of silly conversations,
+Dialogue: 0,1:53:33.89,1:53:36.59,Default,Ijima Riria,0,0,60,,and the time I spent with you went by so fast,
+Dialogue: 0,1:53:36.67,1:53:38.47,Default,Ijima Riria,0,0,60,,but it was so full.
+Dialogue: 0,1:53:40.09,1:53:43.31,Default,Ijima Riria,0,0,60,,Let's take on all sorts of challenges at 13, too.
+Dialogue: 0,1:53:43.39,1:53:45.47,Default,Ijima Riria,0,0,60,,I love you. From Riria.
+Dialogue: 0,1:53:46.94,1:53:47.53,Default,Kure Yuna,0,0,60,,Thank you.
+Dialogue: 0,1:54:02.12,1:54:05.00,Default,Tsurukawa Nachi,0,0,60,,Yes, so that was a letter from Riria herself, but
+Dialogue: 0,1:54:06.80,1:54:07.92,Default,Tsurukawa Nachi,0,0,60,,Kure, what's wrong?
+Dialogue: 0,1:54:17.40,1:54:18.72,Default,Tsurukawa Nachi,0,0,60,,Kure, how was it?
+Dialogue: 0,1:54:29.80,1:54:32.50,Default,Kure Yuna,0,0,60,,I was really happy. Thank you!
+Dialogue: 0,1:54:34.20,1:54:35.30,Default,Kure Yuna,0,0,60,,Thank you.
+Dialogue: 0,1:54:37.74,1:54:42.34,Default,Tsurukawa Nachi,0,0,60,,Now, please give a message to the fans who held this birthday show for you.
+Dialogue: 0,1:54:43.04,1:54:47.09,Default,Kure Yuna,0,0,60,,Before that, the ball up there
+Dialogue: 0,1:54:47.26,1:54:51.04,Default,Kure Yuna,0,0,60,,got stuck, so
+Dialogue: 0,1:54:51.12,1:54:55.31,Default,Kure Yuna,0,0,60,,please let me throw the ball one more time.
+Dialogue: 0,1:54:55.39,1:54:57.16,Default,Ishikawa Amiyu,0,0,60,,This is your chance, everyone!
+Dialogue: 0,1:55:02.89,1:55:05.05,Default,Kure Yuna,0,0,60,,Do you want a ball from me?
+Dialogue: 0,1:55:12.38,1:55:15.48,Default,Multiple,0,0,60,,Go for it, go for it!
+Dialogue: 0,1:55:16.53,1:55:17.93,Default,Ryuto Ayane,0,0,60,,Let's count down, everyone — 3, 2, 1.
+Dialogue: 0,1:55:17.93,1:55:18.79,Default,Nakano Minami,0,0,60,,Yeah, that's true.
+Dialogue: 0,1:55:18.81,1:55:19.31,Default,Ryuto Ayane,0,0,60,,Ready—
+Dialogue: 0,1:55:19.39,1:55:25.19,Default,All,0,0,60,,Ready — 3, 2, 1... go!
+Dialogue: 0,1:55:25.70,1:55:27.20,Default,Tsutsumi Fuka,0,0,60,,Who is it? Who is it?
+Dialogue: 0,1:55:28.12,1:55:29.24,Default,Multiple,0,0,60,,Congratulations!
+Dialogue: 0,1:55:31.00,1:55:32.46,Default,Nakano Minami,0,0,60,,Cute.
+Dialogue: 0,1:55:32.54,1:55:34.42,Default,Tsurukawa Nachi,0,0,60,,Congratulations!
+Dialogue: 0,1:55:35.10,1:55:35.69,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,1:55:38.15,1:55:40.71,Default,Tsurukawa Nachi,0,0,60,,Now, please give your message to the fans.
+Dialogue: 0,1:55:48.11,1:55:48.91,Default,Kure Yuna,0,0,60,,I'll read it.
+Dialogue: 0,1:55:50.35,1:55:54.77,Default,Kure Yuna,0,0,60,,Thank you so much for holding such a wonderful birthday show for me today.
+Dialogue: 0,1:56:01.04,1:56:05.00,Default,Kure Yuna,0,0,60,,The reason I auditioned for HKT48 was that
+Dialogue: 0,1:56:05.08,1:56:08.76,Default,Kure Yuna,0,0,60,,when my family recommended it and showed me videos,
+Dialogue: 0,1:56:08.84,1:56:11.96,Default,Kure Yuna,0,0,60,,each and every one of them was shining and sparkling.
+Dialogue: 0,1:56:12.50,1:56:16.38,Default,Kure Yuna,0,0,60,,And when I saw 6th-gen Ikuno Rina-san at an idol festival
+Dialogue: 0,1:56:16.46,1:56:21.62,Default,Kure Yuna,0,0,60,,pulling off acrobatics, my heart burned.
+Dialogue: 0,1:56:22.34,1:56:24.74,Default,Kure Yuna,0,0,60,,I can't do acrobatics, but
+Dialogue: 0,1:56:24.82,1:56:29.11,Default,Kure Yuna,0,0,60,,I thought it'd be nice if I could be involved with singing, which I love.
+Dialogue: 0,1:56:31.44,1:56:34.84,Default,Kure Yuna,0,0,60,,Putting my feelings into words
+Dialogue: 0,1:56:34.92,1:56:37.02,Default,Kure Yuna,0,0,60,,and standing in front of people are hard for me,
+Dialogue: 0,1:56:37.10,1:56:40.06,Default,Kure Yuna,0,0,60,,and I'm the kind of person who hides behind someone, but
+Dialogue: 0,1:56:40.14,1:56:43.26,Default,Kure Yuna,0,0,60,,I wanted to use this chance to change myself.
+Dialogue: 0,1:56:43.72,1:56:47.26,Default,Kure Yuna,0,0,60,,At the audition, I had almost no experience singing or dancing,
+Dialogue: 0,1:56:47.34,1:56:49.64,Default,Kure Yuna,0,0,60,,and I couldn't keep up with everyone, but
+Dialogue: 0,1:56:49.72,1:56:54.04,Default,Kure Yuna,0,0,60,,I didn't want to give up — I took it wanting to become
+Dialogue: 0,1:56:54.12,1:56:56.26,Default,Kure Yuna,0,0,60,,a member of HKT48.
+Dialogue: 0,1:56:56.84,1:57:00.84,Default,Kure Yuna,0,0,60,,But at the results announcement, my name wasn't called.
+Dialogue: 0,1:57:01.34,1:57:04.62,Default,Kure Yuna,0,0,60,,While I was getting ready to go home,
+Dialogue: 0,1:57:04.70,1:57:07.46,Default,Kure Yuna,0,0,60,,they called out to me, and I passed.
+Dialogue: 0,1:57:10.09,1:57:14.79,Default,Kure Yuna,0,0,60,,I can't do anything, but so that one day you'll be glad you chose me,
+Dialogue: 0,1:57:14.87,1:57:17.21,Default,Kure Yuna,0,0,60,,I've worked hard, clumsy as I am.
+Dialogue: 0,1:57:20.36,1:57:23.30,Default,Kure Yuna,0,0,60,,And to the fans: thank you, always.
+Dialogue: 0,1:57:24.02,1:57:26.84,Default,Kure Yuna,0,0,60,,The reason I can be active like this
+Dialogue: 0,1:57:26.92,1:57:29.34,Default,Kure Yuna,0,0,60,,is because you fans are here.
+Dialogue: 0,1:57:29.42,1:57:34.26,Default,Kure Yuna,0,0,60,,Even when I'm troubled, your words give me energy.
+Dialogue: 0,1:57:35.22,1:57:39.54,Default,Kure Yuna,0,0,60,,And the letters you send me are my treasures.
+Dialogue: 0,1:57:40.12,1:57:45.16,Default,Kure Yuna,0,0,60,,Every time I reread them, over and over, they give me courage.
+Dialogue: 0,1:57:45.24,1:57:47.68,Default,Kure Yuna,0,0,60,,In chats and emails, too,
+Dialogue: 0,1:57:48.00,1:57:49.76,Default,Kure Yuna,0,0,60,,thank you for always replying.
+Dialogue: 0,1:57:50.52,1:57:54.62,Default,Kure Yuna,0,0,60,,Every time I feel the feelings packed into them, my heart fills up.
+Dialogue: 0,1:57:55.20,1:57:57.58,Default,Kure Yuna,0,0,60,,The cheers I get at shows and events,
+Dialogue: 0,1:57:57.68,1:58:02.18,Default,Kure Yuna,0,0,60,,each uchiwa fan and penlight, are a huge strength to me.
+Dialogue: 0,1:58:05.48,1:58:07.26,Default,Kure Yuna,0,0,60,,Even when I'm troubled,
+Dialogue: 0,1:58:07.34,1:58:12.38,Default,Kure Yuna,0,0,60,,when I see your words and smiles, I truly think I'll try harder.
+Dialogue: 0,1:58:12.74,1:58:19.16,Default,Kure Yuna,0,0,60,,Sometimes encouraged, sometimes pushed forward — I felt again how much you mean to me.
+Dialogue: 0,1:58:19.96,1:58:23.84,Default,Kure Yuna,0,0,60,,At the high-touch events, I had a really fun time.
+Dialogue: 0,1:58:24.52,1:58:30.28,Default,Kure Yuna,0,0,60,,I was so happy to talk with you directly, and you gave me lots of energy.
+Dialogue: 0,1:58:30.94,1:58:34.78,Default,Kure Yuna,0,0,60,,So that I can repay you plenty, I'll grow more
+Dialogue: 0,1:58:34.86,1:58:38.48,Default,Kure Yuna,0,0,60,,and I want to become someone who can deliver smiles to you.
+Dialogue: 0,1:58:38.94,1:58:43.32,Default,Kure Yuna,0,0,60,,I'll give it my all, so you'll be glad you supported me.
+Dialogue: 0,1:58:43.40,1:58:47.60,Default,Kure Yuna,0,0,60,,I'd be happy if we can keep making wonderful memories together.
+Dialogue: 0,1:58:47.68,1:58:49.44,Default,Kure Yuna,0,0,60,,Please continue to support me.
+Dialogue: 0,1:58:55.93,1:58:57.49,Default,Kure Yuna,0,0,60,,And to all the members:
+Dialogue: 0,1:58:57.57,1:59:01.39,Default,Kure Yuna,0,0,60,,ever since I passed the audition, I've been shy,
+Dialogue: 0,1:59:01.47,1:59:04.71,Default,Kure Yuna,0,0,60,,and I could hardly start conversations myself.
+Dialogue: 0,1:59:05.31,1:59:08.43,Default,Kure Yuna,0,0,60,,Even so, everyone kindly talked to me,
+Dialogue: 0,1:59:08.51,1:59:11.93,Default,Kure Yuna,0,0,60,,invited me to hang out, invited me to self-practice,
+Dialogue: 0,1:59:12.01,1:59:16.61,Default,Kure Yuna,0,0,60,,and as we spent more time together, I became able to talk a lot.
+Dialogue: 0,1:59:17.17,1:59:22.89,Default,Kure Yuna,0,0,60,,The time I spend with everyone through shows, lessons, and activities is truly precious
+Dialogue: 0,1:59:22.97,1:59:24.31,Default,Kure Yuna,0,0,60,,and irreplaceable.
+Dialogue: 0,1:59:24.89,1:59:26.65,Default,Kure Yuna,0,0,60,,When I was troubled or anxious,
+Dialogue: 0,1:59:26.73,1:59:29.13,Default,Kure Yuna,0,0,60,,the members by my side
+Dialogue: 0,1:59:29.21,1:59:30.62,Default,Kure Yuna,0,0,60,,helped me so many times.
+Dialogue: 0,1:59:31.19,1:59:34.35,Default,Kure Yuna,0,0,60,,My dream used to be my dream alone, but
+Dialogue: 0,1:59:34.43,1:59:36.47,Default,Kure Yuna,0,0,60,,now it's turned into everyone's dream,
+Dialogue: 0,1:59:36.55,1:59:39.27,Default,Kure Yuna,0,0,60,,and being able to chase the same dream
+Dialogue: 0,1:59:39.87,1:59:42.31,Default,Kure Yuna,0,0,60,,fills me with happiness and joy.
+Dialogue: 0,1:59:42.69,1:59:44.61,Default,Kure Yuna,0,0,60,,We're friends, but also rivals —
+Dialogue: 0,1:59:44.69,1:59:47.04,Default,Kure Yuna,0,0,60,,comrades. What wonderful people you are.
+Dialogue: 0,1:59:48.43,1:59:53.25,Default,Kure Yuna,0,0,60,,I'll keep causing you trouble, but please take care of me for a long time to come.
+Dialogue: 0,1:59:56.21,2:00:01.65,Default,Kure Yuna,0,0,60,,And to my family: first, thank you so much for always being by my side and supporting me.
+Dialogue: 0,2:00:02.17,2:00:07.17,Default,Kure Yuna,0,0,60,,I can chase my dream like this because I have my family.
+Dialogue: 0,2:00:07.77,2:00:14.05,Default,Kure Yuna,0,0,60,,Ever since you recommended it — when I decided to audition, and after I started —
+Dialogue: 0,2:00:14.13,2:00:20.29,Default,Kure Yuna,0,0,60,,you always watched over me warmly and supported me no matter what. I'm truly grateful.
+Dialogue: 0,2:00:20.87,2:00:23.91,Default,Kure Yuna,0,0,60,,Sometimes I get troubled or down,
+Dialogue: 0,2:00:23.99,2:00:25.73,Default,Kure Yuna,0,0,60,,and when you ask, 'Those times too?'
+Dialogue: 0,2:00:25.81,2:00:28.27,Default,Kure Yuna,0,0,60,,I always answer, 'Yep, yep,' but
+Dialogue: 0,2:00:28.73,2:00:32.05,Default,Kure Yuna,0,0,60,,sorry for sometimes answering, 'Nope, nope.'
+Dialogue: 0,2:00:33.17,2:00:35.59,Default,Kure Yuna,0,0,60,,But until I answer 'Yep, yep,'
+Dialogue: 0,2:00:35.67,2:00:38.96,Default,Kure Yuna,0,0,60,,thank you for asking 'Those times too?' again and again.
+Dialogue: 0,2:00:39.31,2:00:42.37,Default,Kure Yuna,0,0,60,,When I come home, there's the same warmth as always,
+Dialogue: 0,2:00:42.65,2:00:46.03,Default,Kure Yuna,0,0,60,,and our casual chats and smiles have saved me many times.
+Dialogue: 0,2:00:46.47,2:00:50.23,Default,Kure Yuna,0,0,60,,Even when you're busy, you look out for me
+Dialogue: 0,2:00:50.31,2:00:52.03,Default,Kure Yuna,0,0,60,,and make delicious meals,
+Dialogue: 0,2:00:52.11,2:00:54.91,Default,Kure Yuna,0,0,60,,and you support me, unchanging, no matter what —
+Dialogue: 0,2:00:54.99,2:00:58.05,Default,Kure Yuna,0,0,60,,I'm grateful every day for how much that means.
+Dialogue: 0,2:00:58.51,2:01:01.45,Default,Kure Yuna,0,0,60,,You've poured so much love into me since I was little,
+Dialogue: 0,2:01:01.53,2:01:05.23,Default,Kure Yuna,0,0,60,,and my family, who still supports me just the same,
+Dialogue: 0,2:01:05.31,2:01:07.89,Default,Kure Yuna,0,0,60,,is my greatest support.
+Dialogue: 0,2:01:08.35,2:01:11.51,Default,Kure Yuna,0,0,60,,From now on, I'll grow more and make my dream come true,
+Dialogue: 0,2:01:11.59,2:01:14.53,Default,Kure Yuna,0,0,60,,and I'll work hard so I can repay you even a little.
+Dialogue: 0,2:01:14.61,2:01:17.47,Default,Kure Yuna,0,0,60,,I'd be happy if you keep watching over me.
+Dialogue: 0,2:01:17.55,2:01:19.13,Default,Kure Yuna,0,0,60,,Thank you very much.
+Dialogue: 0,2:01:27.99,2:01:29.29,Default,Tsurukawa Nachi,0,0,60,,Let's keep working together from now on,
+Dialogue: 0,2:01:29.40,2:01:30.36,Default,Kure Yuna,0,0,60,,Same here!
+Dialogue: 0,2:01:34.39,2:01:38.05,Default,Tsurukawa Nachi,0,0,60,,Now then, let's all celebrate Kure-chan's birthday once more!
+Dialogue: 0,2:01:38.13,2:01:39.75,Default,Tsurukawa Nachi,0,0,60,,Kure-chan, happy
+Dialogue: 0,2:01:40.25,2:01:41.59,Default,All,0,0,60,,birthday!
+Dialogue: 0,2:01:44.50,2:01:45.80,Default,Kure Yuna,0,0,60,,Thank you!
+Dialogue: 0,2:01:49.55,2:01:54.19,Default,Tsurukawa Nachi,0,0,60,,Mari-tan, please introduce the last song.
+Dialogue: 0,2:02:04.48,2:02:05.30,Default,Nakano Minami,0,0,60,,That was cute.
+Dialogue: 0,2:02:07.86,2:02:09.27,Default,Member,0,0,60,,It makes me want to cry.
+Dialogue: 0,2:02:14.78,2:02:17.26,Default,Yamakawa Maria,0,0,60,,Now, the song that's also the title of this show —
+Dialogue: 0,2:02:17.34,2:02:19.24,Default,Yamakawa Maria,0,0,60,,please listen to it as our last song:
+Dialogue: 0,2:02:19.32,2:02:20.52,Default,Yamakawa Maria,0,0,60,,Ramune no Nomikata.
+Dialogue: 0,2:06:53.78,2:06:56.10,Default,Ryuto Ayane,0,0,60,,Thank you very much for coming today.
+Dialogue: 0,2:06:57.46,2:06:58.64,Default,All,0,0,60,,Thank you very much!
+Dialogue: 0,2:07:07.46,2:07:12.06,Default,Ryuto Ayane,0,0,60,,Now, with gratitude, we'll see you all off.
+Dialogue: 0,2:07:12.14,2:07:15.04,Default,Ryuto Ayane,0,0,60,,Please wait where you are until staff guide you.
+Dialogue: 0,2:07:15.50,2:07:17.44,Default,Ryuto Ayane,0,0,60,,Now, let's do our final greeting.
+Dialogue: 0,2:07:20.00,2:07:21.40,Default,Ryuto Ayane,0,0,60,,Ready —
+Dialogue: 0,2:10:56.76,2:10:59.30,Default,Kure Yuna,0,0,60,,Thank you so much for today!
+Dialogue: 0,2:11:06.74,2:11:08.58,Default,Kure Yuna,0,0,60,,Kure-kure-kure-kure-kure-kure...
+Dialogue: 0,2:11:08.66,2:11:09.94,Default,Kure Yuna,0,0,60,,Kure Yuna!
+Dialogue: 0,2:11:12.54,2:11:14.90,Default,Kure Yuna,0,0,60,,Please keep taking care of me from now on!
+Dialogue: 0,2:11:18.55,2:11:20.20,Default,Kure Yuna,0,0,60,,Thank you very much!
+Dialogue: 0,2:11:21.10,2:11:22.54,Default,Kure Yuna,0,0,60,,Thank you very much!
+Dialogue: 0,2:11:23.94,2:11:25.42,Default,Kure Yuna,0,0,60,,Thank you very much!
+Dialogue: 0,2:11:26.80,2:11:28.60,Default,Kure Yuna,0,0,60,,Thank you very much!
+Dialogue: 0,2:11:41.52,2:11:45.30,Default,Kure Yuna,0,0,60,,Thank you so much for coming to my birthday show today.
+Dialogue: 0,2:11:49.00,2:11:49.94,Default,All,0,0,60,,Congratulations!
+Dialogue: 0,2:11:51.34,2:11:51.93,Default,Kure Yuna,0,0,60,,Thank you.
+Dialogue: 0,2:11:52.06,2:11:53.72,Default,Ishii Ayane,0,0,60,,How old did you turn?
+Dialogue: 0,2:11:53.84,2:11:55.04,Default,Kure Yuna,0,0,60,,I turned 13.
+Dialogue: 0,2:11:57.00,2:11:57.98,Default,Ishikawa Amiyu,0,0,60,,So young!
+Dialogue: 0,2:12:00.90,2:12:01.61,Default,Ryuto Ayane,0,0,60,,Cute.
+Dialogue: 0,2:12:01.62,2:12:02.28,Default,Ishii Ayane,0,0,60,,So, how was your birthday show?
+Dialogue: 0,2:12:02.76,2:12:05.92,Default,Kure Yuna,0,0,60,,It became a really wonderful, memorable birthday show.
+Dialogue: 0,2:12:06.00,2:12:06.53,Default,Tsurukawa Nachi,0,0,60,,I'm glad.
+Dialogue: 0,2:12:07.70,2:12:09.36,Default,Ishii Ayane,0,0,60,,Her mom must be happy too.
+Dialogue: 0,2:12:12.10,2:12:15.00,Default,Nakano Minami,0,0,60,,Then I'm an old lady—
+Dialogue: 0,2:12:15.74,2:12:17.04,Default,Ryuto Ayane,0,0,60,,I'm the old lady!
+Dialogue: 0,2:12:20.18,2:12:21.24,Default,Nakano Minami,0,0,60,,That was fun, huh.
+Dialogue: 0,2:12:22.60,2:12:27.58,Default,Ishii Ayane,0,0,60,,All of us 7th gen want to watch Kure-chan grow up, closely.
+Dialogue: 0,2:12:28.70,2:12:30.50,Default,Tsurukawa Nachi,0,0,60,,I think Nachi did great today.
+Dialogue: 0,2:12:30.58,2:12:33.17,Default,Tsurukawa Nachi,0,0,60,,Because I did pretty well, yeah.
+Dialogue: 0,2:12:35.20,2:12:37.38,Default,Tsurukawa Nachi,0,0,60,,Right at the good part —
+Dialogue: 0,2:12:37.46,2:12:38.40,Default,Tsurukawa Nachi,0,0,60,,Wait a minute!
+Dialogue: 0,2:12:41.40,2:12:43.18,Default,Ishii Ayane,0,0,60,,That 'what's wrong?' earlier was a bit much.
+Dialogue: 0,2:12:46.32,2:12:47.28,Default,Tsurukawa Nachi,0,0,60,,No, no!
+Dialogue: 0,2:12:47.40,2:12:48.16,Default,Nagano Rara,0,0,60,,What's wrong, Kure?
+Dialogue: 0,2:12:48.45,2:12:51.67,Default,Tsurukawa Nachi,0,0,60,,It said, 'Nachi, how was it?'
+Dialogue: 0,2:12:51.75,2:12:53.49,Default,Tsurukawa Nachi,0,0,60,,It said 'Nachi,' but —
+Dialogue: 0,2:12:53.57,2:12:54.53,Default,Tsurukawa Nachi,0,0,60,,Huh? Huh?
+Dialogue: 0,2:12:56.90,2:12:58.78,Default,Tsurukawa Nachi,0,0,60,,Yeah, I was a little thrown off.
+Dialogue: 0,2:13:01.96,2:13:04.74,Default,Nakano Minami,0,0,60,,There's another Ramune no Nomikata show coming up, so
+Dialogue: 0,2:13:04.82,2:13:06.86,Default,Nakano Minami,0,0,60,,Kure-chan, please close it out.
+Dialogue: 0,2:13:07.34,2:13:10.27,Default,Kure Yuna,0,0,60,,Thank you so much for today.
+Dialogue: 0,2:13:11.01,2:13:14.48,Default,Kure Yuna,0,0,60,,Please support us at the next Ramune no Nomikata show, too.
+Dialogue: 0,2:13:15.43,2:13:16.07,Default,All,0,0,60,,Please!
+Dialogue: 0,2:13:20.58,2:13:21.42,Default,Tsurukawa Nachi,0,0,60,,Kure-kure!
