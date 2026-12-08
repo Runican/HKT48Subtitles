@@ -223,12 +223,14 @@
         "Sayasi",
         "Sayaashi",
         "さやしさん",
-        "鞘師さん"
+        "鞘師さん",
+        "栗原沙耶",
+        "沙耶ちゃん when さえちゃん spoken"
       ],
-      "note": "Kurihara Sae (さえ). Whisper often writes さあやさん for さえさん. ≠ Morisaki Saaya. Lock from ear; Sae-san / Sae-chan as spoken. Whisper trap: Sayashi/鞘師さん ← さえさん; EN **Sae-san** when さえさん spoken. Sae≠Saaya. Team H on mobile profile/46 (3rd gen). No long theater catch stack — intros are often name-line only. Graduation announced 2026-10-31 at the Team H 目撃者 show (hkt48.jp/news/2026/10/11365); activity ends ~spring 2027, exact date TBD. Pair name さえミリー = Sae + Yamashita Emiri (see saemiri-duo); ASR 'Sayumiri'. Speaker hint 250322: she called herself an 'auntie fan' of りのえる / ひじちー and told the album story.",
+      "note": "Kurihara Sae (さえ). Whisper often writes さあやさん for さえさん. ≠ Morisaki Saaya. Lock from ear; Sae-san / Sae-chan as spoken. Whisper trap: Sayashi/鞘師さん ← さえさん; EN **Sae-san** when さえさん spoken. Sae≠Saaya. Team H on mobile profile/46 (3rd gen). No long theater catch stack — intros are often name-line only. Graduation announced 2026-10-31 at the Team H 目撃者 show (hkt48.jp/news/2026/10/11365); activity ends ~spring 2027, exact date TBD. Pair name さえミリー = Sae + Yamashita Emiri (see saemiri-duo); ASR 'Sayumiri'. Speaker hint 250322: she called herself an 'auntie fan' of りのえる / ひじちー and told the album story. ASR 栗原沙耶 / 沙耶ちゃんこと is 紗英 / さえちゃん; no long theater catch stack is published.",
       "confidence": "high",
       "locked": true,
-      "updated": "2026-12-02T19:30:00+01:00",
+      "updated": "2026-12-07T16:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -801,6 +803,7 @@
         "いじまりりあ",
         "りーりたん",
         "リーリタン",
+        "リリタン",
         "リリアターン"
       ],
       "en": "Rii-ritan",
@@ -811,12 +814,15 @@
         "飯島莉玲亜",
         "飯島リリア",
         "Rii-ritan-turn as official nick",
-        "Riri-chan as a separate nick"
+        "Riri-chan as a separate nick",
+        "江島莉玲亜",
+        "江島リリア",
+        "江島"
       ],
-      "note": "Official nick りーりたん (profile/121). Theater catch call リリアターン is separate from official nick. 出身長崎県. Gen 7th. Peers say りりあ / りーりたん; ASR りりちゃん = same person.",
+      "note": "Official 猪島莉玲亜 / RIRIA IJIMA / nick りーりたん (profile/121). 出身長崎県. Gen 7th. Theater intro is the ターン stack (see riria-turn-call): crowd answers りーりたん / りーりたーん, not a separate Riria-turn. リリタン is a shortened heard form of the official nick, not a second nick. Peers say りりあ / りーりたん; ASR りりちゃん = same person. Reject 飯島 / 江島 (ASR 江島リリア).",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-12-03T13:10:00+01:00",
+      "updated": "2026-12-07T16:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -907,12 +913,14 @@
       "type": "member",
       "team": "H",
       "reject": [
-        "Minami-no-ki"
+        "Minami-no-ki",
+        "美奈美",
+        "中野美奈美"
       ],
-      "note": "Mic gag: crowd answers south / south-facing / southwest — not Minami-no-ki mash. HKT Ramune revival: Wikipedia lists her as the Winning Ball batter (song-winning-ball). Reborn-as-a-baseball-player bits are that song, not a Saka Agari title. Official profile index lists her under Team H (no longer kenkyuusei) as of 2026-11.",
+      "note": "Mic gag: crowd answers south / south-facing / southwest — not Minami-no-ki mash. HKT Ramune revival: Wikipedia lists her as the Winning Ball batter (song-winning-ball). Reborn-as-a-baseball-player bits are that song, not a Saka Agari title. Official profile index lists her under Team H (no longer kenkyuusei) as of 2026-11. Official 中野南実 / nick みーな (profile/127). Reject ASR 中野美奈美.",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-11-12T23:20:00+01:00",
+      "updated": "2026-12-07T16:20:00+01:00",
       "updated_by": "verifier"
     },
     {
@@ -2499,18 +2507,25 @@
         "今日という一日を",
         "永遠の一日に",
         "変えてみせるけん",
-        "ざわちゃんこと"
+        "ざわちゃんこと",
+        "ふー",
+        "フー"
       ],
       "en": "warm-smile lead — turn today into an eternal day",
       "en_full": "Izawa Miyu honwaka catch",
       "type": "catchphrase",
       "team": "KIV",
-      "reject": [],
-      "note": "48times 2022/06: ほんわかスマイル担当! 今日という一日を、永遠の一日に、変えてみせるけん〜! Official message also ほんわかスマイル全開. Nick ざわちゃん.",
+      "reject": [
+        "Fu! (as the fuu beat)",
+        "please say it fast! (as the fuu beat)",
+        "wave (as the fuu beat)"
+      ],
+      "note": "48times 2022/06: ほんわかスマイル担当! 今日という一日を、永遠の一日に、変えてみせるけん〜! Official message also ほんわかスマイル全開. Nick ざわちゃん. Call-and-response \"fuu\" beat: user-chosen house render is `please go \"fuu!\"` (250318 form), used consistently across shows; reject earlier renders \"Fu!\", \"please say it fast!\", \"wave\".",
       "confidence": "locked",
       "locked": true,
-      "updated": "2026-10-07T10:00:00+02:00",
-      "updated_by": "verifier"
+      "updated": "2026-12-08T21:00:00+01:00",
+      "updated_by": "verifier",
+      "fuu_beat_en": "please go \"fuu!\""
     },
     {
       "id": "reia-princess-catch",
@@ -6853,5 +6868,5 @@
       "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-03T13:10:00+01:00"
+  "updated": "2026-12-08T21:00:00+01:00"
 }
