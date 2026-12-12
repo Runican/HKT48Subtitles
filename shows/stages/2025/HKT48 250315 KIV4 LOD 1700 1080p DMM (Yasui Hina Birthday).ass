@@ -1,0 +1,1377 @@
+﻿[Script Info]
+Title: HKT48 250315 KIV4 LOD 1700 1080p DMM (Yasui Hina Birthday)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:08:41.28,0:08:43.58,Default,Yasui Hina,0,0,60,,Hi, I'm in charge today — Yasui Hina!
+Dialogue: 0,0:08:45.08,0:08:47.08,Default,Yasui Hina,0,0,60,,From radio name Yaya-chan —
+Dialogue: 0,0:08:47.43,0:08:49.83,Default,Yasui Hina,0,0,60,,Your first birthday show since being promoted to Team KIV!
+Dialogue: 0,0:08:50.50,0:08:52.82,Default,Yasui Hina,0,0,60,,We've been looking forward to it too!
+Dialogue: 0,0:08:52.90,0:08:56.19,Default,Yasui Hina,0,0,60,,Let's make today a wonderful day!
+Dialogue: 0,0:08:56.53,0:08:57.18,Default,Yasui Hina,0,0,60,,I love you! Hina loves you too!
+Dialogue: 0,0:09:27.42,0:09:30.18,Default,Morisaki Saaya,0,0,60,,Everyone, together with Hina-tan — let's make a wave, please!
+Dialogue: 0,0:09:30.26,0:09:30.98,Default,Morisaki Saaya,0,0,60,,Ready, go!
+Dialogue: 0,0:17:48.49,0:17:50.61,Default,Jitoe Nene,0,0,60,,Good evening, everyone! We're HKT48
+Dialogue: 0,0:17:50.69,0:17:52.83,Default,All,0,0,60,,Team KIV!
+Dialogue: 0,0:17:58.87,0:18:01.67,Default,Jitoe Nene,0,0,60,,Team KIV's "Koko ni Datte Tenshi wa Iru" show has begun!
+Dialogue: 0,0:18:01.75,0:18:04.75,Default,Jitoe Nene,0,0,60,,First up: "Aoi Tsuki ga Miteru Kara," "Radio Name,"
+Dialogue: 0,0:18:04.83,0:18:07.83,Default,Jitoe Nene,0,0,60,,"Koko ni Datte Tenshi wa Iru," and "Cattleya no Hana wo Miru Tabi ni Omoidasu" —
+Dialogue: 0,0:18:07.91,0:18:09.45,Default,Jitoe Nene,0,0,60,,you've heard four songs in a row.
+Dialogue: 0,0:18:09.53,0:18:11.06,Default,Jitoe Nene,0,0,60,,Everyone, are you excited?
+Dialogue: 0,0:18:14.14,0:18:16.70,Default,Jitoe Nene,0,0,60,,Today is Hina-tan's birthday show!
+Dialogue: 0,0:18:23.46,0:18:24.30,Default,Jitoe Nene,0,0,60,,How old are you?
+Dialogue: 0,0:18:24.38,0:18:25.38,Default,Yasui Hina,0,0,60,,I'm 14!
+Dialogue: 0,0:18:25.46,0:18:26.28,Default,Jitoe Nene,0,0,60,,She's 14!
+Dialogue: 0,0:18:27.88,0:18:28.76,Default,Jitoe Nene,0,0,60,,Amazing!
+Dialogue: 0,0:18:28.84,0:18:31.10,Default,Jitoe Nene,0,0,60,,Everyone, let's properly celebrate her turning 14!
+Dialogue: 0,0:18:31.18,0:18:32.16,Default,Jitoe Nene,0,0,60,,Let's do this!
+Dialogue: 0,0:18:32.24,0:18:34.06,Default,Jitoe Nene,0,0,60,,Now then, let's take the photo!
+Dialogue: 0,0:18:39.12,0:18:41.12,Default,Akiyoshi Yuka,0,0,60,,What do you learn at school at 14?
+Dialogue: 0,0:18:41.95,0:18:42.89,Default,Sakamoto Erena,0,0,60,,Good question.
+Dialogue: 0,0:18:43.25,0:18:43.90,Default,Akiyoshi Yuka,0,0,60,,Arithmetic?
+Dialogue: 0,0:18:44.97,0:18:46.01,Default,Yasui Hina,0,0,60,,It's math.
+Dialogue: 0,0:18:46.09,0:18:47.33,Default,Kuriyama Rina,0,0,60,,Already math, huh.
+Dialogue: 0,0:18:47.41,0:18:49.17,Default,Member,0,0,60,,Junior high, huh.
+Dialogue: 0,0:18:54.31,0:18:55.19,Default,Ihara Hanna,0,0,60,,What'll you do?
+Dialogue: 0,0:18:56.25,0:18:58.59,Default,Yasui Hina,0,0,60,,I want to do a unicorn pose!
+Dialogue: 0,0:19:00.70,0:19:01.49,Default,Sakamoto Erena,0,0,60,,Two?
+Dialogue: 0,0:19:03.14,0:19:04.28,Default,Imamura Maria,0,0,60,,A horn and wings, she says.
+Dialogue: 0,0:19:04.36,0:19:05.08,Default,Multiple,0,0,60,,Wings?
+Dialogue: 0,0:19:17.48,0:19:19.24,Default,Yasui Hina,0,0,60,,There's a pose I want to do...
+Dialogue: 0,0:19:20.99,0:19:23.46,Default,Yasui Hina,0,0,60,,Peace sign with my left hand,
+Dialogue: 0,0:19:23.54,0:19:25.48,Default,Yasui Hina,0,0,60,,and with my right hand—
+Dialogue: 0,0:19:27.11,0:19:27.93,Default,Sakamoto Erena,0,0,60,,What pose is it?
+Dialogue: 0,0:19:28.01,0:19:29.05,Default,Yasui Hina,0,0,60,,The Hawks—
+Dialogue: 0,0:19:33.90,0:19:35.72,Default,Akiyoshi Yuka,0,0,60,,The front row's reaction is way too good!
+Dialogue: 0,0:19:36.60,0:19:37.93,Default,Akiyoshi Yuka,0,0,60,,The Hawks pose?
+Dialogue: 0,0:19:38.00,0:19:39.44,Default,Yasui Hina,0,0,60,,I want to do the Hawk pose!
+Dialogue: 0,0:19:45.76,0:19:46.70,Default,Kuriyama Rina,0,0,60,,One more, maybe?
+Dialogue: 0,0:19:48.04,0:19:49.44,Default,Yasui Hina,0,0,60,,Then I want to do a heart!
+Dialogue: 0,0:19:49.52,0:19:50.16,Default,Ihara Hanna,0,0,60,,A heart!
+Dialogue: 0,0:20:03.54,0:20:06.50,Default,Jitoe Nene,0,0,60,,The photos we just took will be sold in the lobby after the show,
+Dialogue: 0,0:20:06.58,0:20:07.46,Default,Jitoe Nene,0,0,60,,so please stop by!
+Dialogue: 0,0:20:07.54,0:20:08.44,Default,Jitoe Nene,0,0,60,,Thank you!
+Dialogue: 0,0:20:09.04,0:20:09.76,Default,All,0,0,60,,Thank you!
+Dialogue: 0,0:20:15.76,0:20:17.72,Default,Jitoe Nene,0,0,60,,Now, let us introduce ourselves one by one.
+Dialogue: 0,0:20:17.80,0:20:22.78,Default,Jitoe Nene,0,0,60,,Today's theme: the cheapest ("yasui") thing I bought recently!
+Dialogue: 0,0:20:23.42,0:20:25.71,Default,Jitoe Nene,0,0,60,,Okay, starting with Rinka-chan, please.
+Dialogue: 0,0:20:25.90,0:20:28.70,Default,Ouchi Rinka,0,0,60,,Okay! When I say "rin-rin," please say "Rinka!"
+Dialogue: 0,0:20:28.78,0:20:29.78,Default,Ouchi Rinka,0,0,60,,Okay!
+Dialogue: 0,0:20:29.86,0:20:31.08,Default,Ouchi Rinka,0,0,60,,Rin-rin—
+Dialogue: 0,0:20:31.16,0:20:32.00,Default,Crowd,0,0,60,,Rinka!
+Dialogue: 0,0:20:32.08,0:20:37.54,Default,Ouchi Rinka,0,0,60,,Little by little, step by step, with a bright smile and lots of energy, I'll win you all over!
+Dialogue: 0,0:20:37.62,0:20:40.02,Default,Ouchi Rinka,0,0,60,,My charm point is my big, sparkly eyes!
+Dialogue: 0,0:20:40.10,0:20:43.74,Default,Ouchi Rinka,0,0,60,,From Hyogo, 2nd year of high school, 17 — I'm Ouchi Rinka!
+Dialogue: 0,0:20:43.82,0:20:44.56,Default,Crowd,0,0,60,,Rinka!
+Dialogue: 0,0:20:48.19,0:20:48.78,Default,Ouchi Rinka,0,0,60,,Thank you!
+Dialogue: 0,0:20:49.93,0:20:56.19,Default,Ouchi Rinka,0,0,60,,The cheap thing I bought recently is a 3-yen plastic bag,
+Dialogue: 0,0:20:57.73,0:21:03.27,Default,Ouchi Rinka,0,0,60,,but these days the environment, the SDGs thing, is important, right?
+Dialogue: 0,0:21:03.35,0:21:05.95,Default,Ouchi Rinka,0,0,60,,So, little by little, step by step,
+Dialogue: 0,0:21:09.13,0:21:12.25,Default,Ouchi Rinka,0,0,60,,I want to take care of things like that and protect the Earth.
+Dialogue: 0,0:21:12.33,0:21:14.33,Default,Ouchi Rinka,0,0,60,,Today I'll celebrate Hina-tan a lot!
+Dialogue: 0,0:21:14.41,0:21:15.76,Default,Ouchi Rinka,0,0,60,,Please take care of me!
+Dialogue: 0,0:21:20.26,0:21:22.74,Default,Kuriyama Rina,0,0,60,,Okay! When you think Oita — hot springs, shiitake, pears, and kabosu! From Oita,
+Dialogue: 0,0:21:22.82,0:21:24.30,Default,Kuriyama Rina,0,0,60,,I'm Kuriyama Rina, 24!
+Dialogue: 0,0:21:28.00,0:21:28.91,Default,Kuriyama Rina,0,0,60,,Thank you!
+Dialogue: 0,0:21:29.46,0:21:33.18,Default,Kuriyama Rina,0,0,60,,It's not something I bought myself, but
+Dialogue: 0,0:21:33.64,0:21:35.50,Default,Kuriyama Rina,0,0,60,,what I think was worth more than its price was
+Dialogue: 0,0:21:35.58,0:21:37.88,Default,Kuriyama Rina,0,0,60,,earlier, during the Cattleya song,
+Dialogue: 0,0:21:38.00,0:21:40.28,Default,Kuriyama Rina,0,0,60,,there's that lyric that goes "kira kira kira," right?
+Dialogue: 0,0:21:40.36,0:21:42.32,Default,Kuriyama Rina,0,0,60,,At that moment I'm over around there,
+Dialogue: 0,0:21:42.40,0:21:45.42,Default,Kuriyama Rina,0,0,60,,and I did the sparkly thing together with a fan in the front row,
+Dialogue: 0,0:21:45.50,0:21:46.60,Default,Kuriyama Rina,0,0,60,,so that fan probably,
+Dialogue: 0,0:21:46.68,0:21:48.27,Default,Kuriyama Rina,0,0,60,,for today's ticket price...
+Dialogue: 0,0:21:48.70,0:21:50.88,Default,Kuriyama Rina,0,0,60,,getting to sparkle like that with me—
+Dialogue: 0,0:21:51.62,0:21:52.10,Default,Sakamoto Erena,0,0,60,,Makes sense.
+Dialogue: 0,0:21:52.18,0:21:52.80,Default,Jitoe Nene,0,0,60,,Confident, huh!
+Dialogue: 0,0:21:52.88,0:21:55.34,Default,Kuriyama Rina,0,0,60,,it was quite a bargain, or rather,
+Dialogue: 0,0:21:55.80,0:21:57.12,Default,Kuriyama Rina,0,0,60,,I think it was one of those,
+Dialogue: 0,0:21:57.20,0:21:59.98,Default,Kuriyama Rina,0,0,60,,so I hope they pay double on the way home!
+Dialogue: 0,0:22:00.62,0:22:01.66,Default,Kuriyama Rina,0,0,60,,Please take care of me!
+Dialogue: 0,0:22:01.74,0:22:02.82,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:22:04.87,0:22:06.71,Default,Jitoe Nene,0,0,60,,Okay! From Miyazaki, Team KIV's
+Dialogue: 0,0:22:06.79,0:22:07.45,Default,Jitoe Nene,0,0,60,,Jitoe Nene!
+Dialogue: 0,0:22:07.53,0:22:08.39,Default,Crowd,0,0,60,,Nene-chan!
+Dialogue: 0,0:22:10.83,0:22:11.42,Default,Jitoe Nene,0,0,60,,Thank you!
+Dialogue: 0,0:22:12.19,0:22:13.29,Default,Jitoe Nene,0,0,60,,Mine is...
+Dialogue: 0,0:22:13.73,0:22:14.38,Default,Jitoe Nene,0,0,60,,Recently...
+Dialogue: 0,0:22:16.19,0:22:18.72,Default,Jitoe Nene,0,0,60,,there's a gummy called Ninja Gummy "Armor,"
+Dialogue: 0,0:22:18.89,0:22:20.99,Default,Jitoe Nene,0,0,60,,and I'd been hooked on it for ages.
+Dialogue: 0,0:22:21.07,0:22:22.81,Default,Jitoe Nene,0,0,60,,It was a limited edition,
+Dialogue: 0,0:22:22.89,0:22:24.87,Default,Jitoe Nene,0,0,60,,and a week after it came out
+Dialogue: 0,0:22:24.95,0:22:26.11,Default,Jitoe Nene,0,0,60,,it wasn't sold anywhere,
+Dialogue: 0,0:22:26.19,0:22:28.65,Default,Jitoe Nene,0,0,60,,so I kept complaining about it on social media,
+Dialogue: 0,0:22:28.73,0:22:30.69,Default,Jitoe Nene,0,0,60,,like, "I want it, but I can't eat it!"
+Dialogue: 0,0:22:30.77,0:22:31.97,Default,Jitoe Nene,0,0,60,,Then one day,
+Dialogue: 0,0:22:32.05,0:22:34.91,Default,Jitoe Nene,0,0,60,,when I looked in my locker here at the theater,
+Dialogue: 0,0:22:34.99,0:22:37.01,Default,Jitoe Nene,0,0,60,,that "Armor" that shouldn't exist anymore
+Dialogue: 0,0:22:37.09,0:22:38.49,Default,Jitoe Nene,0,0,60,,was in my locker,
+Dialogue: 0,0:22:38.57,0:22:40.53,Default,Jitoe Nene,0,0,60,,with a letter attached:
+Dialogue: 0,0:22:40.73,0:22:45.87,Default,Jitoe Nene,0,0,60,,Aoki Hinako-chan wrote, "You helped me out the other day,
+Dialogue: 0,0:22:46.01,0:22:48.57,Default,Jitoe Nene,0,0,60,,so I hoped I could help you somehow" —
+Dialogue: 0,0:22:48.83,0:22:51.21,Default,Jitoe Nene,0,0,60,,the Grateful Crane had paid me back!
+Dialogue: 0,0:22:52.07,0:22:53.49,Default,Kuriyama Rina,0,0,60,,The Grateful Aoki!
+Dialogue: 0,0:22:53.57,0:22:55.35,Default,Jitoe Nene,0,0,60,,The Grateful Aoki came,
+Dialogue: 0,0:22:55.63,0:23:01.89,Default,Jitoe Nene,0,0,60,,and when Shibui gets hold of rare snacks, she gives them to me right away,
+Dialogue: 0,0:23:02.31,0:23:06.27,Default,Jitoe Nene,0,0,60,,and Karen got meal vouchers for Jojoen
+Dialogue: 0,0:23:06.35,0:23:08.97,Default,Jitoe Nene,0,0,60,,and said she'd take me to Jojoen,
+Dialogue: 0,0:23:09.05,0:23:13.11,Default,Jitoe Nene,0,0,60,,so I figured if I do people favors, I get to eat tasty food for free,
+Dialogue: 0,0:23:13.27,0:23:15.61,Default,Jitoe Nene,0,0,60,,so from now on I'm going to do favors left and right!
+Dialogue: 0,0:23:15.69,0:23:17.67,Default,Jitoe Nene,0,0,60,,Please take care of me all day today!
+Dialogue: 0,0:23:17.75,0:23:18.77,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:23:21.06,0:23:24.12,Default,Takemoto Kurumi,0,0,60,,Okay! I want to wrap Hina-tan's heart up as Kuru-mi!
+Dialogue: 0,0:23:24.95,0:23:26.81,Default,Takemoto Kurumi,0,0,60,,Thank you! I'm Kuru-tan, Takemoto Kurumi!
+Dialogue: 0,0:23:26.89,0:23:27.87,Default,Crowd,0,0,60,,Kuru-tan!
+Dialogue: 0,0:23:31.10,0:23:31.69,Default,Takemoto Kurumi,0,0,60,,Thank you!
+Dialogue: 0,0:23:32.06,0:23:34.74,Default,Takemoto Kurumi,0,0,60,,The cheap thing I bought recently is
+Dialogue: 0,0:23:34.82,0:23:36.30,Default,Takemoto Kurumi,0,0,60,,my oshimen's—
+Dialogue: 0,0:23:38.02,0:23:40.32,Default,Takemoto Kurumi,0,0,60,,um, that thing that stands up, what's it called?
+Dialogue: 0,0:23:40.40,0:23:41.40,Default,Multiple,0,0,60,,An acrylic stand!
+Dialogue: 0,0:23:42.04,0:23:43.34,Default,Takemoto Kurumi,0,0,60,,Yes, that. But really,
+Dialogue: 0,0:23:43.92,0:23:45.66,Default,Takemoto Kurumi,0,0,60,,if you donate money, for free
+Dialogue: 0,0:23:45.74,0:23:47.78,Default,Takemoto Kurumi,0,0,60,,you get your oshimen's acrylic stand —
+Dialogue: 0,0:23:47.86,0:23:50.34,Default,Takemoto Kurumi,0,0,60,,that setup makes me so happy,
+Dialogue: 0,0:23:50.42,0:23:51.32,Default,Takemoto Kurumi,0,0,60,,I think,
+Dialogue: 0,0:23:51.40,0:23:54.38,Default,Takemoto Kurumi,0,0,60,,so from now on, I'd love for you all to donate too,
+Dialogue: 0,0:23:54.46,0:23:55.52,Default,Takemoto Kurumi,0,0,60,,and get my
+Dialogue: 0,0:23:55.60,0:23:58.18,Default,Takemoto Kurumi,0,0,60,,acrylic stand for free — that kind of setup
+Dialogue: 0,0:23:58.26,0:23:59.66,Default,Takemoto Kurumi,0,0,60,,is what I'd like to make happen, but
+Dialogue: 0,0:23:59.74,0:24:00.90,Default,Takemoto Kurumi,0,0,60,,I just found out right now,
+Dialogue: 0,0:24:00.98,0:24:02.33,Default,Takemoto Kurumi,0,0,60,,something about Jojoen,
+Dialogue: 0,0:24:02.48,0:24:03.64,Default,Takemoto Kurumi,0,0,60,,Karenren and—
+Dialogue: 0,0:24:03.72,0:24:06.14,Default,Takemoto Kurumi,0,0,60,,Kurumi-nee and Nene-nee, together,
+Dialogue: 0,0:24:06.22,0:24:08.92,Default,Takemoto Kurumi,0,0,60,,we said the three of us would go, but apparently they went without me!
+Dialogue: 0,0:24:09.00,0:24:10.66,Default,Jitoe Nene,0,0,60,,We didn't go, we didn't! We haven't gone yet!
+Dialogue: 0,0:24:10.74,0:24:11.80,Default,Jitoe Nene,0,0,60,,Don't worry.
+Dialogue: 0,0:24:13.48,0:24:14.84,Default,Jitoe Nene,0,0,60,,You jumped the gun!
+Dialogue: 0,0:24:15.50,0:24:17.76,Default,Takemoto Kurumi,0,0,60,,Then, this, um,
+Dialogue: 0,0:24:17.84,0:24:20.90,Default,Takemoto Kurumi,0,0,60,,I think I'll, like, go for it.
+Dialogue: 0,0:24:20.98,0:24:23.58,Default,Takemoto Kurumi,0,0,60,,Let's celebrate together today! Please take care of me!
+Dialogue: 0,0:24:23.66,0:24:25.10,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:24:27.27,0:24:30.92,Default,Ihara Hanna,0,0,60,,Okay! When I point the mic at you, please say "hanchaka-chan!"
+Dialogue: 0,0:24:31.33,0:24:31.97,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:24:32.39,0:24:34.97,Default,Ihara Hanna,0,0,60,,The love that bonds us all together— (Hanna = "bond" + "love")
+Dialogue: 0,0:24:35.05,0:24:36.15,Default,Crowd,0,0,60,,Hanchaka-chan!
+Dialogue: 0,0:24:37.62,0:24:38.50,Default,Ihara Hanna,0,0,60,,Okay, received!
+Dialogue: 0,0:24:38.62,0:24:41.20,Default,Ihara Hanna,0,0,60,,From Oita, 2nd year of junior high, 14,
+Dialogue: 0,0:24:41.28,0:24:43.02,Default,Ihara Hanna,0,0,60,,I'm Ihara Hanna, a bit of a scatterbrain!
+Dialogue: 0,0:24:43.10,0:24:45.46,Default,Ihara Hanna,0,0,60,,Please call me Han-chan! Please take care of me!
+Dialogue: 0,0:24:45.54,0:24:46.26,Default,Crowd,0,0,60,,Han-chan!
+Dialogue: 0,0:24:49.08,0:24:50.32,Default,Ihara Hanna,0,0,60,,Thank you! Thank you!
+Dialogue: 0,0:24:51.22,0:24:56.10,Default,Ihara Hanna,0,0,60,,The cheap thing I bought recently is marshmallows.
+Dialogue: 0,0:24:56.28,0:24:58.72,Default,Ihara Hanna,0,0,60,,I've been super into marshmallows lately,
+Dialogue: 0,0:24:58.96,0:25:02.94,Default,Ihara Hanna,0,0,60,,and it was 88 yen for two bags!
+Dialogue: 0,0:25:03.12,0:25:07.66,Default,Ihara Hanna,0,0,60,,So it was super cheap, and I thought, "This is great!" and bought ten of the two-packs.
+Dialogue: 0,0:25:07.74,0:25:09.22,Default,Ihara Hanna,0,0,60,,Please take care of me!
+Dialogue: 0,0:25:15.83,0:25:16.95,Default,Oba Risaki,0,0,60,,When I point the mic at you,
+Dialogue: 0,0:25:17.03,0:25:18.21,Default,Oba Risaki,0,0,60,,please say "Risaki!"
+Dialogue: 0,0:25:20.05,0:25:21.80,Default,Oba Risaki,0,0,60,,...till night, with Risaki
+Dialogue: 0,0:25:21.88,0:25:23.04,Default,Oba Risaki,0,0,60,,I want to fill it up!
+Dialogue: 0,0:25:23.12,0:25:24.16,Default,Oba Risaki,0,0,60,,Good morning!
+Dialogue: 0,0:25:25.54,0:25:26.17,Default,Oba Risaki,0,0,60,,Good night!
+Dialogue: 0,0:25:27.84,0:25:29.64,Default,Oba Risaki,0,0,60,,I caught everyone's heart!
+Dialogue: 0,0:25:29.69,0:25:30.99,Default,Crowd,0,0,60,,Caught!
+Dialogue: 0,0:25:31.07,0:25:33.67,Default,Oba Risaki,0,0,60,,Thank you! I'm Oba Risaki, 19!
+Dialogue: 0,0:25:33.68,0:25:34.36,Default,Crowd,0,0,60,,Risaki!
+Dialogue: 0,0:25:38.18,0:25:38.77,Default,Oba Risaki,0,0,60,,Thank you!
+Dialogue: 0,0:25:39.52,0:25:42.28,Default,Oba Risaki,0,0,60,,Mine is about getting off cheap:
+Dialogue: 0,0:25:43.08,0:25:45.00,Default,Oba Risaki,0,0,60,,my little brother had a birthday recently,
+Dialogue: 0,0:25:45.08,0:25:47.28,Default,Oba Risaki,0,0,60,,and I was wondering what to give him,
+Dialogue: 0,0:25:47.36,0:25:50.56,Default,Oba Risaki,0,0,60,,and he'd been saying for ages that he wanted a hair straightener,
+Dialogue: 0,0:25:50.64,0:25:53.62,Default,Oba Risaki,0,0,60,,so I wondered whether I should buy him one,
+Dialogue: 0,0:25:53.70,0:25:56.86,Default,Oba Risaki,0,0,60,,but there was a straightener at home I wasn't using anymore,
+Dialogue: 0,0:25:56.94,0:25:59.47,Default,Oba Risaki,0,0,60,,so I wiped it clean so it looked brand new,
+Dialogue: 0,0:25:59.66,0:26:02.92,Default,Oba Risaki,0,0,60,,and when I gave it to him, he was thrilled it was new,
+Dialogue: 0,0:26:03.00,0:26:05.98,Default,Oba Risaki,0,0,60,,but I told him, "Sorry, it's actually used,"
+Dialogue: 0,0:26:06.06,0:26:08.80,Default,Oba Risaki,0,0,60,,so from now on I want to spoil my brother a lot.
+Dialogue: 0,0:26:08.88,0:26:10.60,Default,Oba Risaki,0,0,60,,I'll do my best all day today!
+Dialogue: 0,0:26:10.68,0:26:12.03,Default,Oba Risaki,0,0,60,,Please take care of me!
+Dialogue: 0,0:26:15.64,0:26:19.16,Default,Sakamoto Erena,0,0,60,,I'm HKT48 Team KIV's Ere-tan, Sakamoto Erena!
+Dialogue: 0,0:26:19.24,0:26:20.06,Default,Crowd,0,0,60,,Ere-tan!
+Dialogue: 0,0:26:23.00,0:26:23.59,Default,Sakamoto Erena,0,0,60,,Thank you!
+Dialogue: 0,0:26:24.50,0:26:27.54,Default,Sakamoto Erena,0,0,60,,Sorry, mine is a really practical story:
+Dialogue: 0,0:26:27.62,0:26:32.62,Default,Sakamoto Erena,0,0,60,,it's the Letter Pack I bought to send in my tax return.
+Dialogue: 0,0:26:32.70,0:26:35.04,Default,Sakamoto Erena,0,0,60,,The deadline's pretty close now, right?
+Dialogue: 0,0:26:35.12,0:26:36.94,Default,Sakamoto Erena,0,0,60,,I did half of it myself
+Dialogue: 0,0:26:37.02,0:26:38.80,Default,Sakamoto Erena,0,0,60,,and I'm asking my tax accountant to do the rest,
+Dialogue: 0,0:26:38.88,0:26:40.18,Default,Sakamoto Erena,0,0,60,,but it was cutting it really close,
+Dialogue: 0,0:26:40.26,0:26:43.46,Default,Sakamoto Erena,0,0,60,,so I dropped it in the postbox feeling super sorry about it.
+Dialogue: 0,0:26:43.54,0:26:45.08,Default,Sakamoto Erena,0,0,60,,Next year I want to become bigger
+Dialogue: 0,0:26:45.16,0:26:47.02,Default,Sakamoto Erena,0,0,60,,and work hard enough that I can leave it all to my tax accountant!
+Dialogue: 0,0:26:47.10,0:26:48.16,Default,Sakamoto Erena,0,0,60,,That's my goal.
+Dialogue: 0,0:26:48.80,0:26:50.15,Default,Sakamoto Erena,0,0,60,,Please take care of me!
+Dialogue: 0,0:26:53.16,0:26:54.80,Default,Yasui Hina,0,0,60,,Born on February 9, Meat Day!
+Dialogue: 0,0:26:54.88,0:26:55.36,Default,Yasui Hina,0,0,60,,Beef tongue—
+Dialogue: 0,0:26:55.44,0:26:56.56,Default,Yasui Hina,0,0,60,,Pork tongue—
+Dialogue: 0,0:26:56.64,0:26:57.70,Default,Crowd,0,0,60,,Hina-tan!
+Dialogue: 0,0:26:59.04,0:27:00.04,Default,Yasui Hina,0,0,60,,My charm point is
+Dialogue: 0,0:27:00.12,0:27:00.84,Default,Yasui Hina,0,0,60,,being bright and energetic!
+Dialogue: 0,0:27:00.92,0:27:01.54,Default,Yasui Hina,0,0,60,,I love meat!
+Dialogue: 0,0:27:01.62,0:27:02.36,Default,Yasui Hina,0,0,60,,From Fukuoka,
+Dialogue: 0,0:27:02.44,0:27:05.86,Default,Yasui Hina,0,0,60,,2nd year of junior high,
+Dialogue: 0,0:27:05.94,0:27:06.88,Default,Yasui Hina,0,0,60,,14,
+Dialogue: 0,0:27:07.38,0:27:08.78,Default,Yasui Hina,0,0,60,,Team KIV's Yasui Hina!
+Dialogue: 0,0:27:08.86,0:27:09.88,Default,Crowd,0,0,60,,Hina-tan!
+Dialogue: 0,0:27:17.48,0:27:18.88,Default,Imamura Maria,0,0,60,,A unicorn! It's a unicorn!
+Dialogue: 0,0:27:18.96,0:27:20.38,Default,Yasui Hina,0,0,60,,It's a unicorn!
+Dialogue: 0,0:27:20.88,0:27:21.47,Default,Yasui Hina,0,0,60,,Thank you!
+Dialogue: 0,0:27:22.11,0:27:22.89,Default,Yasui Hina,0,0,60,,Sorry!
+Dialogue: 0,0:27:22.97,0:27:23.53,Default,Yasui Hina,0,0,60,,Ah I didn't mean it that way!
+Dialogue: 0,0:27:23.61,0:27:24.89,Default,Yasui Hina,0,0,60,,I messed up.
+Dialogue: 1,0:27:24.66,0:27:25.56,Default,Imamura Maria,0,0,105,,Isn't that lovely?
+Dialogue: 0,0:27:24.97,0:27:30.23,Default,Yasui Hina,0,0,60,,My recent cheap purchase is
+Dialogue: 0,0:27:30.71,0:27:32.01,Default,Yasui Hina,0,0,60,,a gacha capsule toy,
+Dialogue: 0,0:27:32.09,0:27:33.65,Default,Yasui Hina,0,0,60,,and not just any gacha —
+Dialogue: 0,0:27:33.73,0:27:36.45,Default,Yasui Hina,0,0,60,,it's a Hawks gacha.
+Dialogue: 0,0:27:38.27,0:27:41.45,Default,Yasui Hina,0,0,60,,Hawks ones, unlike normal gacha,
+Dialogue: 0,0:27:41.53,0:27:43.17,Default,Yasui Hina,0,0,60,,are 500 yen — super expensive!
+Dialogue: 0,0:27:43.25,0:27:45.33,Default,Yasui Hina,0,0,60,,But lately, that—
+Dialogue: 0,0:27:47.30,0:27:49.12,Default,Yasui Hina,0,0,60,,Like, lately, that
+Dialogue: 0,0:27:49.20,0:27:52.64,Default,Yasui Hina,0,0,60,,feels like the cheapest thing I've bought, I think.
+Dialogue: 0,0:27:52.72,0:27:55.00,Default,Yasui Hina,0,0,60,,Today, at PayPay Dome next door,
+Dialogue: 0,0:27:55.08,0:27:58.96,Default,Yasui Hina,0,0,60,,it's pitcher Wada's retirement game, so I'm really
+Dialogue: 0,0:27:59.04,0:28:00.00,Default,Yasui Hina,0,0,60,,filled with sadness,
+Dialogue: 0,0:28:00.08,0:28:03.06,Default,Yasui Hina,0,0,60,,but at my birthday show I want to give it my all with a big smile!
+Dialogue: 0,0:28:03.14,0:28:05.02,Default,Yasui Hina,0,0,60,,Please support me all day today!
+Dialogue: 0,0:28:09.19,0:28:13.21,Default,Imamura Maria,0,0,60,,Okay! From Gunma, 21, Team KIV's Imamura Maria!
+Dialogue: 0,0:28:17.06,0:28:17.65,Default,Imamura Maria,0,0,60,,Thank you!
+Dialogue: 0,0:28:19.26,0:28:21.74,Default,Imamura Maria,0,0,60,,Mine isn't a cheap purchase, but
+Dialogue: 0,0:28:21.82,0:28:27.44,Default,Imamura Maria,0,0,60,,I won the gold prize in the prize draw we did in the dressing room,
+Dialogue: 0,0:28:27.52,0:28:31.70,Default,Imamura Maria,0,0,60,,and now a PR video of me is airing on a big screen in Kumamoto,
+Dialogue: 0,0:28:31.78,0:28:37.18,Default,Imamura Maria,0,0,60,,If I'd asked to do that myself, it would surely cost a fortune, right?
+Dialogue: 0,0:28:37.26,0:28:40.92,Default,Imamura Maria,0,0,60,,But thanks to the gold prize, I'm on a big screen in Kumamoto for free right now,
+Dialogue: 0,0:28:41.00,0:28:44.14,Default,Imamura Maria,0,0,60,,and the Kumamoto girls are on it too, so please go all the way to Kumamoto to see it!
+Dialogue: 0,0:28:44.22,0:28:46.46,Default,Imamura Maria,0,0,60,,Looking forward to today with you all!
+Dialogue: 0,0:28:50.78,0:28:53.46,Default,Eguchi Kokoha,0,0,60,,Everyone, please look for Hina-tan!
+Dialogue: 0,0:28:54.36,0:28:55.42,Default,All,0,0,60,,Where are you?
+Dialogue: 0,0:28:56.80,0:28:58.20,Default,Yasui Hina,0,0,60,,I'm right here!
+Dialogue: 0,0:29:01.24,0:29:02.90,Default,Eguchi Kokoha,0,0,60,,Thank you! I'll always be waiting right here,
+Dialogue: 0,0:29:02.98,0:29:04.34,Default,Eguchi Kokoha,0,0,60,,so come see me at Hina-tan's place!
+Dialogue: 0,0:29:04.42,0:29:08.26,Default,Eguchi Kokoha,0,0,60,,From Nagasaki, 2nd year of high school, 17, I'm Koko-chan, Eguchi Kokoha!
+Dialogue: 0,0:29:08.34,0:29:09.60,Default,Crowd,0,0,60,,Koko-chan!
+Dialogue: 0,0:29:11.84,0:29:12.08,Default,Eguchi Kokoha,0,0,60,,Thank you!
+Dialogue: 0,0:29:12.16,0:29:15.54,Default,Eguchi Kokoha,0,0,60,,Thank you! What I got cheap
+Dialogue: 0,0:29:15.92,0:29:17.48,Default,Eguchi Kokoha,0,0,60,,is something I stole...
+Dialogue: 0,0:29:17.98,0:29:18.74,Default,Imamura Maria,0,0,60,,Is it okay to say that?
+Dialogue: 0,0:29:19.52,0:29:22.26,Default,Eguchi Kokoha,0,0,60,,I stole the fans' hearts!
+Dialogue: 0,0:29:23.66,0:29:25.60,Default,Eguchi Kokoha,0,0,60,,But when I said that in the dressing room,
+Dialogue: 0,0:29:25.68,0:29:27.94,Default,Eguchi Kokoha,0,0,60,,Maria-san said, "The fans' hearts...
+Dialogue: 0,0:29:28.02,0:29:29.26,Default,Eguchi Kokoha,0,0,60,,are cheap, you mean?"
+Dialogue: 0,0:29:30.30,0:29:30.65,Default,Multiple,0,0,60,,True.
+Dialogue: 0,0:29:30.73,0:29:32.06,Default,Eguchi Kokoha,0,0,60,,It does come out like that, but
+Dialogue: 0,0:29:32.14,0:29:32.88,Default,Eguchi Kokoha,0,0,60,,that's not true at all!
+Dialogue: 0,0:29:32.96,0:29:34.76,Default,Eguchi Kokoha,0,0,60,,But today is Hina-tan's birthday show,
+Dialogue: 0,0:29:34.84,0:29:37.66,Default,Eguchi Kokoha,0,0,60,,so I'll do my best to win over Hina-tan's heart.
+Dialogue: 0,0:29:38.00,0:29:39.20,Default,Eguchi Kokoha,0,0,60,,Please take care of me, every single day!
+Dialogue: 0,0:29:39.28,0:29:40.28,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:29:44.35,0:29:45.63,Default,Fukui Karen,0,0,60,,When you say angel-like little devil—
+Dialogue: 0,0:29:46.11,0:29:47.21,Default,All,0,0,60,,Karen-ren!
+Dialogue: 0,0:29:48.10,0:29:50.04,Default,Fukui Karen,0,0,60,,I wanna be your angel!
+Dialogue: 0,0:29:51.12,0:29:51.84,Default,Fukui Karen,0,0,60,,Thank you!
+Dialogue: 0,0:29:52.20,0:29:55.88,Default,Fukui Karen,0,0,60,,From Nagasaki, 3rd year of high school, 18, I'm Karen-ren, Fukui Karen!
+Dialogue: 0,0:29:55.96,0:29:56.56,Default,Crowd,0,0,60,,Karen!
+Dialogue: 0,0:29:59.76,0:30:01.05,Default,Fukui Karen,0,0,60,,Thank you!
+Dialogue: 0,0:30:01.15,0:30:03.65,Default,Fukui Karen,0,0,60,,Um, just recently,
+Dialogue: 0,0:30:04.38,0:30:06.78,Default,Fukui Karen,0,0,60,,just recently, at a UFO catcher,
+Dialogue: 0,0:30:06.86,0:30:09.64,Default,Fukui Karen,0,0,60,,I won a cute leopard-print drawstring pouch.
+Dialogue: 0,0:30:09.72,0:30:13.06,Default,Fukui Karen,0,0,60,,At first I put in my own 100 yen,
+Dialogue: 0,0:30:13.14,0:30:14.56,Default,Fukui Karen,0,0,60,,and I couldn't get it.
+Dialogue: 0,0:30:14.64,0:30:18.60,Default,Fukui Karen,0,0,60,,Then my grandpa and my mom got really into it,
+Dialogue: 0,0:30:18.68,0:30:21.46,Default,Fukui Karen,0,0,60,,kept putting in 100 yen after 100 yen and won it for me,
+Dialogue: 0,0:30:21.54,0:30:25.50,Default,Fukui Karen,0,0,60,,so it counts as me getting it for 100 yen — a cheap buy, I thought!
+Dialogue: 0,0:30:25.58,0:30:27.30,Default,Fukui Karen,0,0,60,,Please take care of me today!
+Dialogue: 0,0:30:32.50,0:30:35.38,Default,Tachibana Kokoro,0,0,60,,When I point the mic at you, please say "Kokoro!"
+Dialogue: 0,0:30:35.62,0:30:35.94,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:30:37.16,0:30:38.81,Default,Tachibana Kokoro,0,0,60,,Always in everyone's hearts—
+Dialogue: 0,0:30:39.16,0:30:40.18,Default,Crowd,0,0,60,,Kokoro!
+Dialogue: 0,0:30:40.54,0:30:43.12,Default,Tachibana Kokoro,0,0,60,,With this smile, energy into everyone's hearts—
+Dialogue: 0,0:30:43.20,0:30:43.84,Default,Crowd,0,0,60,,charge!
+Dialogue: 0,0:30:44.26,0:30:45.24,Default,Tachibana Kokoro,0,0,60,,I'll deliver lots of smiles!
+Dialogue: 0,0:30:45.32,0:30:47.42,Default,Tachibana Kokoro,0,0,60,,3rd year of junior high, 15,
+Dialogue: 0,0:30:47.50,0:30:49.32,Default,Tachibana Kokoro,0,0,60,,I'm Koko-ppe, Tachibana Kokoro!
+Dialogue: 0,0:30:52.44,0:30:53.53,Default,Tachibana Kokoro,0,0,60,,Thank you!
+Dialogue: 0,0:30:54.03,0:30:56.61,Default,Tachibana Kokoro,0,0,60,,The cheap thing I bought recently:
+Dialogue: 0,0:30:56.69,0:31:00.09,Default,Tachibana Kokoro,0,0,60,,I had my junior high graduation ceremony the other day,
+Dialogue: 0,0:31:00.17,0:31:03.03,Default,Tachibana Kokoro,0,0,60,,and I thought I might cry that day,
+Dialogue: 0,0:31:04.97,0:31:07.79,Default,Tachibana Kokoro,0,0,60,,so I recently bought a cute handkerchief,
+Dialogue: 0,0:31:08.21,0:31:12.13,Default,Tachibana Kokoro,0,0,60,,so I could use it when everyone saw me crying —
+Dialogue: 0,0:31:12.21,0:31:16.12,Default,Tachibana Kokoro,0,0,60,,I bought a cute handkerchief.
+Dialogue: 0,0:31:16.20,0:31:18.26,Default,Tachibana Kokoro,0,0,60,,Please take care of me again today!
+Dialogue: 0,0:31:22.33,0:31:24.67,Default,Izawa Miyu,0,0,60,,When I point the mic at you, please go "fuu!"
+Dialogue: 0,0:31:24.75,0:31:25.35,Default,Izawa Miyu,0,0,60,,Please!
+Dialogue: 0,0:31:26.25,0:31:26.57,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:31:27.74,0:31:29.04,Default,Izawa Miyu,0,0,60,,In charge of warm smiles!
+Dialogue: 0,0:31:29.12,0:31:30.74,Default,Izawa Miyu,0,0,60,,For Hina-tan, today
+Dialogue: 0,0:31:30.82,0:31:32.72,Default,Izawa Miyu,0,0,60,,I'll turn into an eternal day!
+Dialogue: 0,0:31:34.30,0:31:34.89,Default,Izawa Miyu,0,0,60,,Thank you!
+Dialogue: 0,0:31:35.36,0:31:37.84,Default,Izawa Miyu,0,0,60,,From Fukuoka, born in summer, 18,
+Dialogue: 0,0:31:38.00,0:31:39.64,Default,Izawa Miyu,0,0,60,,I'm Izawa Miyu. Please take care of me!
+Dialogue: 0,0:31:39.72,0:31:40.68,Default,Crowd,0,0,60,,Miyu-chan!
+Dialogue: 0,0:31:44.88,0:31:45.47,Default,Izawa Miyu,0,0,60,,Thank you!
+Dialogue: 0,0:31:46.20,0:31:49.40,Default,Izawa Miyu,0,0,60,,Okay, it's less a cheap thing I bought recently
+Dialogue: 0,0:31:49.48,0:31:52.76,Default,Izawa Miyu,0,0,60,,and more a cheap thing I really want you all to buy:
+Dialogue: 0,0:31:52.98,0:31:56.84,Default,Izawa Miyu,0,0,60,,these buns on my head today —
+Dialogue: 0,0:31:56.98,0:32:01.78,Default,Izawa Miyu,0,0,60,,I'm thinking of selling them as a set of two for just 29 yen!
+Dialogue: 0,0:32:01.88,0:32:03.28,Default,Izawa Miyu,0,0,60,,Will you buy them?
+Dialogue: 0,0:32:05.47,0:32:06.06,Default,Izawa Miyu,0,0,60,,Thank you!
+Dialogue: 0,0:32:06.63,0:32:09.61,Default,Izawa Miyu,0,0,60,,Then please contact Mercury Inc.!
+Dialogue: 0,0:32:10.57,0:32:13.10,Default,Izawa Miyu,0,0,60,,Okay, please take care of me all day today!
+Dialogue: 0,0:32:16.21,0:32:19.68,Default,Akiyoshi Yuka,0,0,60,,When I say "I want to be," please say "want to be!" Please!
+Dialogue: 0,0:32:21.93,0:32:22.97,Default,Akiyoshi Yuka,0,0,60,,You're loud!
+Dialogue: 0,0:32:23.93,0:32:26.11,Default,Akiyoshi Yuka,0,0,60,,The middle section really is amazing.
+Dialogue: 0,0:32:26.77,0:32:29.59,Default,Akiyoshi Yuka,0,0,60,,I want to be a gentle flower blooming in Hakata!
+Dialogue: 0,0:32:32.49,0:32:33.08,Default,Akiyoshi Yuka,0,0,60,,Thank you!
+Dialogue: 0,0:32:33.30,0:32:36.22,Default,Akiyoshi Yuka,0,0,60,,I love acting and guitar — I'm Yuka-chan, Akiyoshi Yuka!
+Dialogue: 0,0:32:36.30,0:32:37.12,Default,Crowd,0,0,60,,Yuka-chan!
+Dialogue: 0,0:32:40.50,0:32:41.09,Default,Akiyoshi Yuka,0,0,60,,Thank you!
+Dialogue: 0,0:32:41.98,0:32:44.80,Default,Akiyoshi Yuka,0,0,60,,My recent cheap purchase:
+Dialogue: 0,0:32:44.88,0:32:48.18,Default,Akiyoshi Yuka,0,0,60,,I did a 500-yen shop at a convenience store.
+Dialogue: 0,0:32:49.00,0:32:54.24,Default,Akiyoshi Yuka,0,0,60,,Isn't it hard to know how much is left on a QUO Card?
+Dialogue: 0,0:32:54.32,0:32:59.08,Default,Akiyoshi Yuka,0,0,60,,I was talking about that with a friend, and she said she does it all on a calculator,
+Dialogue: 0,0:32:59.16,0:33:03.98,Default,Akiyoshi Yuka,0,0,60,,so I thought I'd try a calculator too while shopping,
+Dialogue: 0,0:33:04.72,0:33:06.66,Default,Akiyoshi Yuka,0,0,60,,and I got to about 488 yen.
+Dialogue: 0,0:33:06.74,0:33:10.80,Default,Akiyoshi Yuka,0,0,60,,And I went "Oh!" — there were salami sticks by the register,
+Dialogue: 0,0:33:11.30,0:33:13.02,Default,Akiyoshi Yuka,0,0,60,,and they were about 12 yen.
+Dialogue: 0,0:33:14.22,0:33:17.00,Default,Akiyoshi Yuka,0,0,60,,Thanks to the salami sticks, it came to exactly 500 yen,
+Dialogue: 0,0:33:17.08,0:33:20.20,Default,Akiyoshi Yuka,0,0,60,,and the cashier was like, "That's exact!"
+Dialogue: 0,0:33:21.72,0:33:23.40,Default,Akiyoshi Yuka,0,0,60,,and I went, "Huh? Exact, is it?"
+Dialogue: 0,0:33:23.48,0:33:26.22,Default,Akiyoshi Yuka,0,0,60,,I played it like that.
+Dialogue: 0,0:33:26.62,0:33:28.76,Default,Akiyoshi Yuka,0,0,60,,Salami sticks mean meat,
+Dialogue: 0,0:33:28.84,0:33:30.50,Default,Akiyoshi Yuka,0,0,60,,and meat means Hina-tan,
+Dialogue: 0,0:33:31.88,0:33:35.70,Default,Akiyoshi Yuka,0,0,60,,so today I'll give it my all, full of energy, with salami-stick power!
+Dialogue: 0,0:33:35.78,0:33:37.13,Default,Akiyoshi Yuka,0,0,60,,Please take care of me!
+Dialogue: 0,0:33:41.02,0:33:46.61,Default,Tanaka Iori,0,0,60,,Birthday is August 31 — Vegetable Day! What I love is cucumber! From Kumamoto, I'm Tanaka Iori!
+Dialogue: 0,0:33:50.08,0:33:52.07,Default,Tanaka Iori,0,0,60,,Thank you!
+Dialogue: 1,0:33:52.01,0:33:55.41,Default,Tanaka Iori,0,0,105,,The cheap thing I bought recently is pocket tissues.
+Dialogue: 0,0:33:55.49,0:33:58.15,Default,Tanaka Iori,0,0,60,,I think plenty of you are in the same boat,
+Dialogue: 0,0:33:58.23,0:34:02.11,Default,Tanaka Iori,0,0,60,,but I've got full-blown hay fever, with symptoms everywhere,
+Dialogue: 0,0:34:02.19,0:34:04.83,Default,Tanaka Iori,0,0,60,,and before I know it, my nose is running like crazy,
+Dialogue: 0,0:34:04.91,0:34:08.55,Default,Tanaka Iori,0,0,60,,so before I know it, the tissues I had are all gone.
+Dialogue: 0,0:34:08.63,0:34:11.77,Default,Tanaka Iori,0,0,60,,I think some of you are suffering from hay fever today too, but
+Dialogue: 0,0:34:11.85,0:34:17.13,Default,Tanaka Iori,0,0,60,,let's celebrate Hina-tan and send lots of pollen flying!
+Dialogue: 0,0:34:17.21,0:34:19.21,Default,Tanaka Iori,0,0,60,,Okay, please take care of me all day today!
+Dialogue: 0,0:34:19.29,0:34:20.73,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:34:25.05,0:34:27.27,Default,Morisaki Saaya,0,0,60,,Okay, everyone, please clap along and do the call with me!
+Dialogue: 0,0:34:27.35,0:34:28.61,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:34:29.29,0:34:31.49,Default,Morisaki Saaya,0,0,60,,Ready, go! — Okay!
+Dialogue: 0,0:34:33.38,0:34:35.38,Default,Morisaki Saaya,0,0,60,,Looking sharp today —
+Dialogue: 1,0:34:35.13,0:34:37.13,Default,Morisaki Saaya,0,0,105,,Coloring your mind —
+Dialogue: 0,0:34:36.89,0:34:38.89,Default,Morisaki Saaya,0,0,60,,Hina-tan, happy birthday!
+Dialogue: 0,0:34:40.99,0:34:42.06,Default,Morisaki Saaya,0,0,60,,Thank you!
+Dialogue: 0,0:34:42.07,0:34:45.87,Default,Morisaki Saaya,0,0,60,,From Kumamoto, 20, Team KIV's Morisaki Saaya!
+Dialogue: 0,0:34:45.95,0:34:46.73,Default,Crowd,0,0,60,,Saa-chan!
+Dialogue: 0,0:34:51.41,0:34:52.35,Default,Morisaki Saaya,0,0,60,,Thank you!
+Dialogue: 0,0:34:52.56,0:34:58.96,Default,Morisaki Saaya,0,0,60,,Mine is a story about getting a ticket for free.
+Dialogue: 0,0:34:59.04,0:35:04.22,Default,Morisaki Saaya,0,0,60,,The other day I went to a certain famous ramen shop for the first time.
+Dialogue: 0,0:35:04.30,0:35:06.52,Default,Morisaki Saaya,0,0,60,,I went to a place called Ichiran —
+Dialogue: 0,0:35:06.60,0:35:07.72,Default,Multiple,0,0,60,,Super famous!
+Dialogue: 0,0:35:09.30,0:35:12.68,Default,Morisaki Saaya,0,0,60,,It was my first time; I went with my mom — with Mummy —
+Dialogue: 0,0:35:12.76,0:35:15.38,Default,Morisaki Saaya,0,0,60,,and, get this, in front of us in line—
+Dialogue: 0,0:35:15.46,0:35:19.40,Default,Morisaki Saaya,0,0,60,,a man who was lined up in front of the ticket machine
+Dialogue: 0,0:35:19.98,0:35:24.90,Default,Morisaki Saaya,0,0,60,,said, "Girls, it's on me!" and treated us.
+Dialogue: 0,0:35:24.98,0:35:29.06,Default,Morisaki Saaya,0,0,60,,But I was with Mummy, right? And he said "girls,"
+Dialogue: 0,0:35:29.14,0:35:34.44,Default,Morisaki Saaya,0,0,60,,so I thought, he thinks Mummy's my friend,
+Dialogue: 0,0:35:34.52,0:35:37.20,Default,Morisaki Saaya,0,0,60,,and to those men,
+Dialogue: 0,0:35:38.00,0:35:39.50,Default,Morisaki Saaya,0,0,60,,when I introduced her — "This is my mummy" —
+Dialogue: 0,0:35:39.58,0:35:41.66,Default,Morisaki Saaya,0,0,60,,they went all stiff,
+Dialogue: 0,0:35:42.76,0:35:43.12,Default,Morisaki Saaya,0,0,60,,Um...
+Dialogue: 0,0:35:44.06,0:35:45.80,Default,Morisaki Saaya,0,0,60,,Having a young-looking mom
+Dialogue: 0,0:35:45.88,0:35:48.04,Default,Morisaki Saaya,0,0,60,,is a good thing, I thought.
+Dialogue: 0,0:35:48.12,0:35:50.94,Default,Morisaki Saaya,0,0,60,,Today, let's celebrate Hina-tan a lot!
+Dialogue: 0,0:35:51.02,0:35:52.68,Default,Morisaki Saaya,0,0,60,,Please support me today!
+Dialogue: 0,0:35:53.38,0:35:54.94,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:35:57.85,0:35:59.61,Default,Akiyoshi Yuka,0,0,60,,Thank you! Team KIV's
+Dialogue: 0,0:35:59.69,0:36:02.61,Default,Akiyoshi Yuka,0,0,60,,"Koko ni Datte Tenshi wa Iru" show, brought to you by the members above!
+Dialogue: 0,0:36:02.69,0:36:04.35,Default,Akiyoshi Yuka,0,0,60,,Hina-tan's birthday T-shirt
+Dialogue: 0,0:36:04.43,0:36:06.39,Default,Akiyoshi Yuka,0,0,60,,says "Class 2-9"!
+Dialogue: 0,0:36:06.47,0:36:07.21,Default,Akiyoshi Yuka,0,0,60,,So cute!
+Dialogue: 0,0:36:07.29,0:36:10.07,Default,Akiyoshi Yuka,0,0,60,,Everyone, can you shout loud?
+Dialogue: 0,0:36:14.38,0:36:15.74,Default,Akiyoshi Yuka,0,0,60,,Everyone in Class 2-9!
+Dialogue: 0,0:36:18.79,0:36:20.19,Default,Akiyoshi Yuka,0,0,60,,Can you be loud?
+Dialogue: 0,0:36:24.53,0:36:25.12,Default,Akiyoshi Yuka,0,0,60,,Thank you!
+Dialogue: 0,0:36:25.45,0:36:28.15,Default,Akiyoshi Yuka,0,0,60,,Now, from here on, a variety of units take the stage!
+Dialogue: 0,0:36:28.23,0:36:29.67,Default,Akiyoshi Yuka,0,0,60,,Full of energy till the very end—
+Dialogue: 0,0:36:29.75,0:36:30.51,Default,Akiyoshi Yuka,0,0,60,,let's do our best!
+Dialogue: 0,0:36:30.60,0:36:32.50,Default,Akiyoshi Yuka,0,0,60,,Starting with this unit! Please!
+Dialogue: 0,0:41:29.36,0:41:30.22,Default,Jitoe Nene,0,0,60,,Thank you!
+Dialogue: 0,0:41:34.14,0:41:36.20,Default,Jitoe Nene,0,0,60,,Next up is this song.
+Dialogue: 0,0:41:36.28,0:41:36.93,Default,Jitoe Nene,0,0,60,,Here it is!
+Dialogue: 0,0:46:09.86,0:46:14.18,Default,Ihara Hanna,0,0,60,,A birthday message for 14-year-old Hina-tan: Hina-tan, happy birthday!
+Dialogue: 0,0:46:14.26,0:46:20.38,Default,Ihara Hanna,0,0,60,,Hina-tan, on your 14th birthday— Hina-tan is... what was it?
+Dialogue: 0,0:59:02.90,0:59:06.20,Default,Ihara Hanna,0,0,60,,Thank you! "Yume no Dead Body," "Nando mo Nerae!," "ONEW no Uwabaki,"
+Dialogue: 0,0:59:06.28,0:59:11.24,Default,Ihara Hanna,0,0,60,,"Kono Sekai ga Yuki no Naka ni Umoreru Mae ni," and "Zipper" — you've heard five songs in a row.
+Dialogue: 0,0:59:11.32,0:59:12.85,Default,Ihara Hanna,0,0,60,,Everyone, are you excited?
+Dialogue: 0,0:59:15.56,0:59:16.55,Default,Ihara Hanna,0,0,60,,Thank you!
+Dialogue: 0,0:59:16.83,0:59:20.01,Default,Ihara Hanna,0,0,60,,And here we have today's star, Hina-tan. How is it?
+Dialogue: 0,0:59:23.83,0:59:26.74,Default,Yasui Hina,0,0,60,,I'm not nervous anymore.
+Dialogue: 0,0:59:28.42,0:59:30.30,Default,Yasui Hina,0,0,60,,Only this one made me nervous...
+Dialogue: 0,0:59:31.33,0:59:33.51,Default,Ouchi Rinka,0,0,60,,But your ears look nervous,
+Dialogue: 0,0:59:33.59,0:59:35.71,Default,Ouchi Rinka,0,0,60,,your ears are red, so you look nervous.
+Dialogue: 0,0:59:35.79,0:59:36.56,Default,Ouchi Rinka,0,0,60,,Are you okay?
+Dialogue: 0,0:59:37.03,0:59:38.09,Default,Yasui Hina,0,0,60,,Isn't that nerves?
+Dialogue: 0,0:59:38.17,0:59:39.23,Default,Ihara Hanna,0,0,60,,They're super red!
+Dialogue: 0,0:59:40.37,0:59:43.79,Default,Yasui Hina,0,0,60,,My ears always get called out on this in this MC, huh.
+Dialogue: 0,0:59:44.85,0:59:46.39,Default,Yasui Hina,0,0,60,,I think it's because I just danced.
+Dialogue: 0,0:59:46.47,0:59:47.79,Default,Ihara Hanna,0,0,60,,Ah, so that's why.
+Dialogue: 1,0:59:47.25,0:59:48.15,Default,Ouchi Rinka,0,0,105,,In the unit, huh?
+Dialogue: 0,0:59:48.40,0:59:49.40,Default,Ihara Hanna,0,0,60,,Cute!
+Dialogue: 0,0:59:49.87,0:59:50.46,Default,Yasui Hina,0,0,60,,Thank you!
+Dialogue: 0,0:59:53.14,0:59:53.73,Default,Yasui Hina,0,0,60,,Thank you!
+Dialogue: 0,0:59:54.32,0:59:56.64,Default,Yasui Hina,0,0,60,,When I did a SHOWROOM stream, fans were like,
+Dialogue: 0,0:59:56.72,0:59:58.18,Default,Yasui Hina,0,0,60,,"It's ONEW for sure, right?"
+Dialogue: 0,0:59:58.26,0:59:59.28,Default,Oba Risaki,0,0,60,,So they knew!
+Dialogue: 0,0:59:59.36,1:00:00.74,Default,Yasui Hina,0,0,60,,they said things like that.
+Dialogue: 0,1:00:00.82,1:00:05.48,Default,Yasui Hina,0,0,60,,I was always singing it, you know — the ONEW song, even at home.
+Dialogue: 0,1:00:05.80,1:00:09.80,Default,Yasui Hina,0,0,60,,So I was worried the whole time I'd blurt it out on SHOWROOM. I was bound to slip up.
+Dialogue: 0,1:00:09.88,1:00:15.16,Default,Yasui Hina,0,0,60,,Like, what do I do? But even if I said it, maybe the fans would keep it secret.
+Dialogue: 0,1:00:15.28,1:00:16.70,Default,Yasui Hina,0,0,60,,I didn't say it! I didn't, but...
+Dialogue: 0,1:00:16.78,1:00:19.90,Default,Multiple,0,0,60,,You didn't, but even if you had, they're kind, so.
+Dialogue: 0,1:00:20.00,1:00:21.20,Default,Yasui Hina,0,0,60,,I thought they'd keep it a secret.
+Dialogue: 0,1:00:21.28,1:00:26.90,Default,Yasui Hina,0,0,60,,But actually, it had been decided that I'd do ONEW,
+Dialogue: 0,1:00:27.36,1:00:31.82,Default,Yasui Hina,0,0,60,,and Maria-san, or Ere-chan, or Kuru-chan, or Eguchi, or Han-chan—
+Dialogue: 0,1:00:31.90,1:00:32.66,Default,Ouchi Rinka,0,0,60,,That's a lot!
+Dialogue: 0,1:00:32.88,1:00:33.60,Default,Ihara Hanna,0,0,60,,That's right.
+Dialogue: 0,1:00:33.68,1:00:34.33,Default,Oba Risaki,0,0,60,,And Risaki—
+Dialogue: 0,1:00:35.38,1:00:36.36,Default,Ouchi Rinka,0,0,60,,Risaki isn't in it.
+Dialogue: 0,1:00:36.44,1:00:37.30,Default,Yasui Hina,0,0,60,,Sorry.
+Dialogue: 0,1:00:37.78,1:00:38.34,Default,Oba Risaki,0,0,60,,That's wrong.
+Dialogue: 0,1:00:38.42,1:00:39.38,Default,Ihara Hanna,0,0,60,,Sorry, um—
+Dialogue: 0,1:00:39.46,1:00:40.08,Default,Oba Risaki,0,0,60,,Sorry about that.
+Dialogue: 0,1:00:40.16,1:00:41.56,Default,Yasui Hina,0,0,60,,Like, you know—
+Dialogue: 0,1:00:42.60,1:00:43.18,Default,Ouchi Rinka,0,0,60,,You were torn, huh.
+Dialogue: 0,1:00:43.26,1:00:43.54,Default,Oba Risaki,0,0,60,,Torn.
+Dialogue: 0,1:00:43.62,1:00:44.54,Default,Yasui Hina,0,0,60,,Yeah, I was torn, but
+Dialogue: 0,1:00:44.62,1:00:47.36,Default,Yasui Hina,0,0,60,,in the end I went with Maria-san and Ere-chan,
+Dialogue: 0,1:00:48.12,1:00:50.46,Default,Yasui Hina,0,0,60,,and I feel like Han-chan's going to hold a grudge.
+Dialogue: 0,1:00:51.64,1:00:52.60,Default,Ihara Hanna,0,0,60,,That's right.
+Dialogue: 0,1:00:52.68,1:00:54.84,Default,Ihara Hanna,0,0,60,,I don't know if it's a grudge, but
+Dialogue: 0,1:00:55.00,1:01:01.24,Default,Ihara Hanna,0,0,60,,I messed up — at the end of "Nando mo Nerae!" just now, we throw the dice, right?
+Dialogue: 0,1:01:01.32,1:01:04.58,Default,Ihara Hanna,0,0,60,,And it was the 14th-birthday message,
+Dialogue: 0,1:01:05.54,1:01:11.54,Default,Ihara Hanna,0,0,60,,and since it was a birthday message for Hina-tan, I wanted to say happy birthday like a rap.
+Dialogue: 0,1:01:11.62,1:01:15.96,Default,Ihara Hanna,0,0,60,,But I forgot it and blanked — I kind of messed up.
+Dialogue: 0,1:01:16.04,1:01:17.68,Default,Ouchi Rinka,0,0,60,,Then once more — do it once more!
+Dialogue: 0,1:01:17.76,1:01:19.72,Default,Ihara Hanna,0,0,60,,I'd like to.
+Dialogue: 0,1:01:20.66,1:01:21.94,Default,Ouchi Rinka,0,0,60,,Then, facing Hina-tan—
+Dialogue: 0,1:01:22.02,1:01:22.40,Default,Oba Risaki,0,0,60,,Right.
+Dialogue: 0,1:01:22.48,1:01:23.40,Default,Ihara Hanna,0,0,60,,Just a bit—
+Dialogue: 0,1:01:26.16,1:01:26.87,Default,Ihara Hanna,0,0,60,,What was it?
+Dialogue: 0,1:01:27.80,1:01:29.27,Default,Ouchi Rinka,0,0,60,,You've already forgotten!
+Dialogue: 0,1:01:29.74,1:01:30.52,Default,Ihara Hanna,0,0,60,,It's fine, here I go!
+Dialogue: 0,1:01:30.60,1:01:36.08,Default,Ihara Hanna,0,0,60,,Hina-tan, on your birthday you ate beef tongue and made it the best birthday ever!
+Dialogue: 0,1:01:36.16,1:01:37.14,Default,Ihara Hanna,0,0,60,,she says, but—
+Dialogue: 0,1:01:37.96,1:01:39.96,Default,Yasui Hina,0,0,60,,Wait, what did you say at the end?
+Dialogue: 0,1:01:40.94,1:01:42.18,Default,Ihara Hanna,0,0,60,,That's what I wanted to say,
+Dialogue: 0,1:01:42.26,1:01:43.22,Default,Ouchi Rinka,0,0,60,,because you're rhyming on "tan."
+Dialogue: 0,1:01:43.30,1:01:45.18,Default,Ihara Hanna,0,0,60,,That's what I wanted to say,
+Dialogue: 0,1:01:45.26,1:01:46.78,Default,Ihara Hanna,0,0,60,,but I kind of messed up.
+Dialogue: 0,1:01:47.86,1:01:48.56,Default,Ihara Hanna,0,0,60,,How was it?
+Dialogue: 0,1:01:51.79,1:01:52.43,Default,Ihara Hanna,0,0,60,,Kind of meh.
+Dialogue: 0,1:01:52.51,1:01:53.21,Default,Yasui Hina,0,0,60,,It's funny.
+Dialogue: 0,1:01:54.99,1:01:56.18,Default,Oba Risaki,0,0,60,,You say that like it's not funny.
+Dialogue: 0,1:01:56.26,1:01:56.76,Default,Ouchi Rinka,0,0,60,,Good.
+Dialogue: 0,1:01:57.96,1:02:00.20,Default,Yasui Hina,0,0,60,,I didn't know if I'd go on, either,
+Dialogue: 0,1:02:00.28,1:02:01.80,Default,Yasui Hina,0,0,60,,so I was listening from over there, and
+Dialogue: 0,1:02:01.88,1:02:03.12,Default,Yasui Hina,0,0,60,,"What are you doing?"
+Dialogue: 0,1:02:05.18,1:02:06.27,Default,Yasui Hina,0,0,60,,"What are you doing?!"
+Dialogue: 0,1:02:06.35,1:02:09.07,Default,Yasui Hina,0,0,60,,Even earlier, before coming out for the MC,
+Dialogue: 0,1:02:09.15,1:02:10.23,Default,Yasui Hina,0,0,60,,"What are you doing?"
+Dialogue: 0,1:02:10.31,1:02:12.43,Default,Ihara Hanna,0,0,60,,I was saying it while doing it, but—
+Dialogue: 0,1:02:12.59,1:02:14.07,Default,Yasui Hina,0,0,60,,But really, I
+Dialogue: 0,1:02:14.15,1:02:15.81,Default,Yasui Hina,0,0,60,,have no choice but to forgive this,
+Dialogue: 0,1:02:15.89,1:02:17.95,Default,Yasui Hina,0,0,60,,because I didn't pick her for ONEW.
+Dialogue: 0,1:02:18.19,1:02:18.87,Default,Yasui Hina,0,0,60,,I'm really sorry.
+Dialogue: 0,1:02:18.95,1:02:19.37,Default,Ouchi Rinka,0,0,60,,True.
+Dialogue: 0,1:02:19.87,1:02:21.52,Default,Ouchi Rinka,0,0,60,,Then it's a cheer song, huh.
+Dialogue: 0,1:02:23.07,1:02:25.95,Default,Yasui Hina,0,0,60,,We couldn't do one together, at a show like this.
+Dialogue: 0,1:02:26.13,1:02:31.11,Default,Yasui Hina,0,0,60,,So ever since it was decided, I'd been telling Han-chan we'd definitely be in one together this year.
+Dialogue: 0,1:02:31.19,1:02:32.71,Default,Yasui Hina,0,0,60,,I even told her first!
+Dialogue: 0,1:02:33.31,1:02:34.63,Default,Ihara Hanna,0,0,60,,Yes, just listen to this.
+Dialogue: 0,1:02:34.71,1:02:39.27,Default,Ihara Hanna,0,0,60,,I got a message saying, "You're doing ONEW, right?"
+Dialogue: 0,1:02:39.53,1:02:39.85,Default,Ihara Hanna,0,0,60,,And
+Dialogue: 0,1:02:39.95,1:02:43.79,Default,Ihara Hanna,0,0,60,,the members would be the Imamura Children, so Maria-san,
+Dialogue: 0,1:02:43.87,1:02:47.17,Default,Ihara Hanna,0,0,60,,me and Hina-tan were planned to do it, she said —
+Dialogue: 0,1:02:47.25,1:02:49.45,Default,Ihara Hanna,0,0,60,,I'd gotten that LINE way in advance.
+Dialogue: 0,1:02:49.81,1:02:53.05,Default,Ihara Hanna,0,0,60,,I thought I'd be picked and was really looking forward to it,
+Dialogue: 0,1:02:53.13,1:02:54.92,Default,Ihara Hanna,0,0,60,,but when it actually came in the group chat,
+Dialogue: 0,1:02:55.00,1:02:57.06,Default,Ihara Hanna,0,0,60,,the members were totally different!
+Dialogue: 0,1:02:58.75,1:03:00.68,Default,Yasui Hina,0,0,60,,That really was the plan.
+Dialogue: 0,1:03:00.76,1:03:05.80,Default,Yasui Hina,0,0,60,,Originally, I really meant to go with Maria-san, Han-chan and me,
+Dialogue: 0,1:03:06.72,1:03:09.96,Default,Yasui Hina,0,0,60,,but that was before Ere-chan's graduation announcement.
+Dialogue: 0,1:03:10.78,1:03:11.96,Default,Yasui Hina,0,0,60,,We wouldn't get to do it together, right?
+Dialogue: 0,1:03:12.04,1:03:15.12,Default,Yasui Hina,0,0,60,,So I thought, with Han-chan I can do it anytime,
+Dialogue: 0,1:03:17.68,1:03:19.09,Default,Ihara Hanna,0,0,60,,No, you don't know that!
+Dialogue: 0,1:03:19.50,1:03:22.72,Default,Yasui Hina,0,0,60,,We're the same gen, see — with a senior, it'd feel a bit bad, right?
+Dialogue: 0,1:03:22.80,1:03:25.10,Default,Yasui Hina,0,0,60,,But since we're the same gen, I thought, oh well.
+Dialogue: 0,1:03:25.18,1:03:26.04,Default,Ihara Hanna,0,0,60,,Oh well!
+Dialogue: 0,1:03:26.48,1:03:27.52,Default,Ihara Hanna,0,0,60,,"We can do it anytime"...
+Dialogue: 0,1:03:27.60,1:03:29.98,Default,Ouchi Rinka,0,0,60,,Hina-tan, Hina-tan, better not say any more.
+Dialogue: 0,1:03:30.06,1:03:31.58,Default,Ouchi Rinka,0,0,60,,Better not say any more.
+Dialogue: 0,1:03:31.66,1:03:32.58,Default,Yasui Hina,0,0,60,,Sorry!
+Dialogue: 0,1:03:33.50,1:03:36.12,Default,Oba Risaki,0,0,60,,But you know, Hina-tan did something amazing today:
+Dialogue: 0,1:03:36.20,1:03:39.08,Default,Oba Risaki,0,0,60,,she decided everyone's hairstyles.
+Dialogue: 0,1:03:39.16,1:03:39.92,Default,Multiple,0,0,60,,That's right.
+Dialogue: 0,1:03:40.16,1:03:44.78,Default,Oba Risaki,0,0,60,,And she even thought it through, like Risaki for "Nando mo" and so on,
+Dialogue: 0,1:03:44.86,1:03:47.48,Default,Oba Risaki,0,0,60,,all the way down to the units.
+Dialogue: 0,1:03:47.56,1:03:49.22,Default,Yasui Hina,0,0,60,,Yeah, like for "Zipper,"
+Dialogue: 0,1:03:49.30,1:03:50.56,Default,Yasui Hina,0,0,60,,Saa-chan's wearing her hair down now,
+Dialogue: 0,1:03:50.64,1:03:54.62,Default,Yasui Hina,0,0,60,,but I thought she might not like it up for "Zipper,"
+Dialogue: 0,1:03:54.70,1:03:58.42,Default,Yasui Hina,0,0,60,,so I thought about the units and hairstyles until 1 a.m.
+Dialogue: 0,1:03:59.56,1:04:00.82,Default,Morisaki Saaya,0,0,60,,Ne~na~ ne~na~
+Dialogue: 0,1:04:03.10,1:04:08.12,Default,Yasui Hina,0,0,60,,It's my first birthday show in Team KIV, which I love, and I got a bit too excited.
+Dialogue: 0,1:04:08.20,1:04:09.56,Default,Yasui Hina,0,0,60,,Actually, it was meant to be with my same-gens, but...
+Dialogue: 0,1:04:09.64,1:04:10.48,Default,Oba Risaki,0,0,60,,That's nice.
+Dialogue: 0,1:04:11.04,1:04:11.98,Default,Yasui Hina,0,0,60,,So nice.
+Dialogue: 0,1:04:12.06,1:04:13.32,Default,Multiple,0,0,60,,So nice.
+Dialogue: 0,1:04:13.40,1:04:17.31,Default,Ihara Hanna,0,0,60,,Okay then, let's keep the excitement going!
+Dialogue: 0,1:04:17.79,1:04:20.09,Default,Ihara Hanna,0,0,60,,Team KIV's "Koko ni Datte Tenshi wa Iru" show —
+Dialogue: 0,1:04:20.17,1:04:22.33,Default,Ihara Hanna,0,0,60,,Yasui Hina-chan's birthday show continues!
+Dialogue: 0,1:04:22.41,1:04:25.25,Default,Ihara Hanna,0,0,60,,Everyone, are you ready to get even more excited?
+Dialogue: 0,1:04:28.13,1:04:28.72,Default,Ihara Hanna,0,0,60,,Thank you!
+Dialogue: 0,1:04:28.80,1:04:30.56,Default,Ihara Hanna,0,0,60,,Next, starting with this song.
+Dialogue: 0,1:04:30.64,1:04:31.29,Default,Ihara Hanna,0,0,60,,Here it is!
+Dialogue: 0,1:17:06.53,1:17:09.19,Default,Imamura Maria,0,0,60,,"Hajimete no Hoshi," "100-nen Saki demo," "Ribbon nante Niawanai" —
+Dialogue: 0,1:17:09.27,1:17:11.15,Default,Imamura Maria,0,0,60,,you've heard three songs in a row.
+Dialogue: 0,1:17:11.23,1:17:13.13,Default,Imamura Maria,0,0,60,,Hina-tan, how is it so far?
+Dialogue: 0,1:17:18.92,1:17:22.10,Default,Yasui Hina,0,0,60,,I'm really not nervous right now.
+Dialogue: 0,1:17:22.18,1:17:24.48,Default,Yasui Hina,0,0,60,,What was I going to say?
+Dialogue: 0,1:17:25.08,1:17:28.92,Default,Yasui Hina,0,0,60,,This is my first
+Dialogue: 0,1:17:29.00,1:17:32.24,Default,Yasui Hina,0,0,60,,birthday show in Team KIV since being promoted,
+Dialogue: 0,1:17:33.38,1:17:34.68,Default,Yasui Hina,0,0,60,,how do I put it,
+Dialogue: 0,1:17:37.70,1:17:41.09,Default,Yasui Hina,0,0,60,,it's really fun!
+Dialogue: 0,1:17:41.17,1:17:42.05,Default,Multiple,0,0,60,,Good.
+Dialogue: 0,1:17:43.49,1:17:46.63,Default,Yasui Hina,0,0,60,,I don't know how many songs are left from here,
+Dialogue: 0,1:17:46.71,1:17:49.23,Default,Yasui Hina,0,0,60,,but I want to enjoy it even more.
+Dialogue: 0,1:17:49.31,1:17:50.49,Default,Yasui Hina,0,0,60,,Thank you for today.
+Dialogue: 0,1:17:55.18,1:17:58.12,Default,Imamura Maria,0,0,60,,So, for now, next is the last song.
+Dialogue: 0,1:18:02.00,1:18:02.59,Default,Imamura Maria,0,0,60,,Thank you!
+Dialogue: 0,1:18:03.12,1:18:04.22,Default,Imamura Maria,0,0,60,,Then please listen:
+Dialogue: 0,1:18:04.30,1:18:05.83,Default,Imamura Maria,0,0,60,,"Degas and the Ballerina."
+Dialogue: 0,1:23:42.41,1:23:43.85,Default,Crowd,0,0,60,,Good evening, everyone.
+Dialogue: 0,1:23:47.43,1:23:53.63,Default,Crowd,0,0,60,,This is the birthday show for her turning 14.
+Dialogue: 0,1:24:01.28,1:24:03.48,Default,Crowd,0,0,60,,Hina-tan started dancing at age 2,
+Dialogue: 0,1:24:03.86,1:24:06.68,Default,Crowd,0,0,60,,and took part in the parade at Hakata Dontaku,
+Dialogue: 0,1:24:06.76,1:24:09.52,Default,Crowd,0,0,60,,so she apparently danced hard from a young age.
+Dialogue: 0,1:24:10.95,1:24:12.91,Default,Crowd,0,0,60,,Her talent then blossomed,
+Dialogue: 0,1:24:12.99,1:24:17.65,Default,Crowd,0,0,60,,and when she started nursery school, she was in the top-level elementary-school class,
+Dialogue: 0,1:24:17.73,1:24:19.79,Default,Crowd,0,0,60,,dancing with the older girls.
+Dialogue: 0,1:24:22.09,1:24:26.11,Default,Crowd,0,0,60,,She joined that class as the youngest ever at the time,
+Dialogue: 0,1:24:26.19,1:24:29.47,Default,Crowd,0,0,60,,and that record apparently still hasn't been broken.
+Dialogue: 0,1:24:32.12,1:24:33.76,Default,Crowd,0,0,60,,Come to think of it, her same-gen Han-chan says
+Dialogue: 0,1:24:33.84,1:24:35.02,Default,Crowd,0,0,60,,that at the audition,
+Dialogue: 0,1:24:35.10,1:24:38.28,Default,Crowd,0,0,60,,Hina-tan's dancing was at such a high level
+Dialogue: 0,1:24:38.36,1:24:40.30,Default,Crowd,0,0,60,,that she drew a lot of attention.
+Dialogue: 0,1:24:41.91,1:24:44.31,Default,Crowd,0,0,60,,Besides dance, Hina-tan has a knack for planning,
+Dialogue: 0,1:24:44.39,1:24:46.99,Default,Crowd,0,0,60,,and on SHOWROOM she's shown us
+Dialogue: 0,1:24:47.07,1:24:48.81,Default,Crowd,0,0,60,,lots of fun projects.
+Dialogue: 0,1:24:52.16,1:24:53.64,Default,Crowd,0,0,60,,Today is her first birthday show
+Dialogue: 0,1:24:53.72,1:24:55.58,Default,Crowd,0,0,60,,since her promotion.
+Dialogue: 0,1:24:56.38,1:24:58.56,Default,Crowd,0,0,60,,Surrounded by wonderful seniors and same-gens,
+Dialogue: 0,1:24:58.64,1:25:00.58,Default,Crowd,0,0,60,,she's very nervous, but...
+Dialogue: 0,1:25:12.38,1:25:15.82,Default,Crowd,0,0,60,,Who will be the member reading the letter? How exciting.
+Dialogue: 0,1:25:18.05,1:25:22.09,Default,Crowd,0,0,60,,The first time, it was Ikuno-chan, and they both cried, moved;
+Dialogue: 0,1:25:23.14,1:25:27.28,Default,Crowd,0,0,60,,the second time, Reia-chan, with a warm, lovely message.
+Dialogue: 0,1:25:28.15,1:25:30.49,Default,Crowd,0,0,60,,So, who will it be this time? How exciting.
+Dialogue: 0,1:25:33.74,1:25:35.94,Default,Crowd,0,0,60,,Hina-tan, who has grown so much over this past year,
+Dialogue: 0,1:25:36.68,1:25:38.74,Default,Crowd,0,0,60,,In summer, she appeared at Summer Station,
+Dialogue: 0,1:25:38.82,1:25:43.24,Default,Crowd,0,0,60,,played bowling and ping-pong ball games with viral Yuina-chan,
+Dialogue: 0,1:25:44.13,1:25:47.43,Default,Crowd,0,0,60,,got to sniff a costume Tashima Meru-san had worn,
+Dialogue: 0,1:25:50.14,1:25:56.42,Default,Crowd,0,0,60,,and on New Year's Eve performed "Watashi no Ichiban Kawaii Tokoro" —
+Dialogue: 0,1:25:56.50,1:25:58.91,Default,Crowd,0,0,60,,she got to have all kinds of experiences.
+Dialogue: 0,1:26:00.50,1:26:05.15,Default,Crowd,0,0,60,,And going back and forth between the Sakamoto Children and the Imamura Children
+Dialogue: 0,1:26:06.46,1:26:07.74,Default,Crowd,0,0,60,,was Hina-tan, but
+Dialogue: 0,1:26:08.26,1:26:11.79,Default,Crowd,0,0,60,,please get your seniors to treat you to lots of shabu-shabu.
+Dialogue: 0,1:26:15.15,1:26:18.15,Default,Crowd,0,0,60,,Now, at one show, Reia-chan said this:
+Dialogue: 0,1:26:19.75,1:26:22.09,Default,Crowd,0,0,60,,"Hina-tan really understands how people feel,
+Dialogue: 0,1:26:22.17,1:26:24.77,Default,Crowd,0,0,60,,and her encouragement has lifted me many times,
+Dialogue: 0,1:26:24.85,1:26:28.77,Default,Crowd,0,0,60,,and I love her bright, energetic side."
+Dialogue: 0,1:26:33.06,1:26:37.32,Default,Crowd,0,0,60,,I'm the same — I love Hina-tan and her bright smile so much.
+Dialogue: 0,1:26:38.16,1:26:41.34,Default,Crowd,0,0,60,,I want to keep supporting Hina-san from now on.
+Dialogue: 0,1:26:48.54,1:26:52.25,Default,Crowd,0,0,60,,We'll keep supporting Yasui Hina-san with everything we've got,
+Dialogue: 0,1:26:52.34,1:26:56.14,Default,Crowd,0,0,60,,so please continue to look after Yasui Hina-san!
+Dialogue: 0,1:27:02.90,1:27:06.30,Default,Crowd,0,0,60,,Today's encore will be a Hina-tan call!
+Dialogue: 0,1:27:08.14,1:27:10.72,Default,Crowd,0,0,60,,Alright, let's go for the encore!
+Dialogue: 0,1:27:13.70,1:27:17.70,Default,Crowd,0,0,60,,Hi-na-tan! Hi-na-tan!
+Dialogue: 0,1:28:48.03,1:28:51.35,Default,Jitoe Nene,0,0,60,,Everyone, today, "beef tongue, pork tongue," please!
+Dialogue: 0,1:28:51.85,1:28:52.87,Default,Jitoe Nene,0,0,60,,Ready, go!
+Dialogue: 0,1:28:52.95,1:28:55.34,Default,All,0,0,60,,Beef tongue, pork tongue!
+Dialogue: 0,1:29:05.64,1:29:07.64,Default,Yasui Hina,0,0,60,,I love meat!
+Dialogue: 0,1:33:27.39,1:33:29.49,Default,Tachibana Kokoro,0,0,60,,You've heard "Jounetsu Highway."
+Dialogue: 0,1:33:29.57,1:33:31.57,Default,Tachibana Kokoro,0,0,60,,Thank you for the calls, everyone!
+Dialogue: 0,1:33:32.17,1:33:32.76,Default,All,0,0,60,,Thank you!
+Dialogue: 0,1:33:40.56,1:33:43.52,Default,Tachibana Kokoro,0,0,60,,And here we have today's star, Hina-tan,
+Dialogue: 0,1:33:44.52,1:33:46.20,Default,Tachibana Kokoro,0,0,60,,so how is it now, Hina-tan?
+Dialogue: 0,1:33:47.84,1:33:53.76,Default,Yasui Hina,0,0,60,,I, um, shouted for the first time!
+Dialogue: 0,1:33:54.46,1:33:55.36,Default,Sakamoto Erena,0,0,60,,The intro?
+Dialogue: 0,1:33:56.30,1:33:57.00,Default,Yasui Hina,0,0,60,,Mmm, what was it?
+Dialogue: 1,1:33:56.30,1:33:57.28,Default,Akiyoshi Yuka,0,0,105,,"I love meat"?
+Dialogue: 0,1:33:57.40,1:34:00.16,Default,Yasui Hina,0,0,60,,I shouted "I love meat!", but
+Dialogue: 0,1:34:00.74,1:34:04.22,Default,Yasui Hina,0,0,60,,even though people say I'm so loud,
+Dialogue: 0,1:34:04.30,1:34:05.90,Default,Yasui Hina,0,0,60,,I can't do a loud voice
+Dialogue: 0,1:34:05.98,1:34:07.51,Default,Yasui Hina,0,0,60,,when I'm actually told to.
+Dialogue: 0,1:34:07.96,1:34:09.31,Default,Yasui Hina,0,0,60,,So it was really, like,
+Dialogue: 0,1:34:09.50,1:34:10.90,Default,Yasui Hina,0,0,60,,it came out like "eee,"
+Dialogue: 0,1:34:10.98,1:34:12.26,Default,Sakamoto Erena,0,0,60,,Puberty, huh.
+Dialogue: 0,1:34:13.62,1:34:14.34,Default,Akiyoshi Yuka,0,0,60,,Is that it?
+Dialogue: 0,1:34:14.74,1:34:16.34,Default,Sakamoto Erena,0,0,60,,Puberty, huh.
+Dialogue: 0,1:34:18.20,1:34:19.84,Default,Ouchi Rinka,0,0,60,,But in the dressing room she's always—
+Dialogue: 0,1:34:19.92,1:34:21.58,Default,Ouchi Rinka,0,0,60,,pretty loud, right?
+Dialogue: 0,1:34:21.66,1:34:22.86,Default,Jitoe Nene,0,0,60,,With Ere-tan-san especially,
+Dialogue: 0,1:34:22.94,1:34:23.92,Default,Jitoe Nene,0,0,60,,she talks the whole time.
+Dialogue: 0,1:34:24.00,1:34:25.64,Default,Sakamoto Erena,0,0,60,,She's super loud, though.
+Dialogue: 0,1:34:26.48,1:34:29.82,Default,Yasui Hina,0,0,60,,No, no, I'm on the quiet side!
+Dialogue: 0,1:34:29.90,1:34:31.82,Default,Sakamoto Erena,0,0,60,,You know, you're not nervous at all only when you talk to me.
+Dialogue: 0,1:34:31.90,1:34:32.90,Default,Jitoe Nene,0,0,60,,True.
+Dialogue: 0,1:34:32.98,1:34:36.96,Default,Sakamoto Erena,0,0,60,,Be a little more nervous around me, would you?
+Dialogue: 0,1:34:37.04,1:34:39.02,Default,Akiyoshi Yuka,0,0,60,,She probably sees you as a friend, not a senior.
+Dialogue: 0,1:34:39.10,1:34:42.14,Default,Yasui Hina,0,0,60,,No, no, I'm super nervous — right now it's like, what do I do?
+Dialogue: 0,1:34:42.22,1:34:43.28,Default,Sakamoto Erena,0,0,60,,Sounds like a lie.
+Dialogue: 0,1:34:43.96,1:34:45.56,Default,Sakamoto Erena,0,0,60,,Sounds like a lie — a sudden skit.
+Dialogue: 0,1:34:45.64,1:34:46.70,Default,Akiyoshi Yuka,0,0,60,,Suddenly?
+Dialogue: 0,1:34:46.78,1:34:50.70,Default,Takemoto Kurumi,0,0,60,,Ere-chan, Hina-tan and beef tongue, was it?
+Dialogue: 0,1:34:50.78,1:34:56.86,Default,Takemoto Kurumi,0,0,60,,The day after we went to the tonkatsu place, I went out to eat with Rina and her,
+Dialogue: 0,1:34:56.94,1:35:00.30,Default,Takemoto Kurumi,0,0,60,,and she kept saying, "I'm nervous, I'm nervous,"
+Dialogue: 0,1:35:00.38,1:35:03.38,Default,Takemoto Kurumi,0,0,60,,so I said, "What about yesterday?" and she said, "I wasn't nervous at all."
+Dialogue: 0,1:35:03.46,1:35:04.64,Default,Multiple,0,0,60,,Whoa, that's harsh!
+Dialogue: 0,1:35:04.80,1:35:05.52,Default,Sakamoto Erena,0,0,60,,Harsh!
+Dialogue: 0,1:35:05.86,1:35:06.89,Default,Takemoto Kurumi,0,0,60,,True.
+Dialogue: 0,1:35:07.15,1:35:08.55,Default,Sakamoto Erena,0,0,60,,You're not taking me seriously!
+Dialogue: 0,1:35:08.63,1:35:09.33,Default,Tachibana Kokoro,0,0,60,,Harsh.
+Dialogue: 0,1:35:09.61,1:35:10.53,Default,Yasui Hina,0,0,60,,That's not it!
+Dialogue: 0,1:35:10.63,1:35:13.41,Default,Yasui Hina,0,0,60,,Um, Ere-chan, a long time ago — well, not that long ago,
+Dialogue: 0,1:35:13.49,1:35:16.17,Default,Yasui Hina,0,0,60,,but we've been talking a lot since two years ago, right?
+Dialogue: 0,1:35:16.25,1:35:17.90,Default,Yasui Hina,0,0,60,,Sorry for being so detailed.
+Dialogue: 0,1:35:18.39,1:35:19.03,Default,Sakamoto Erena,0,0,60,,Two years ago?
+Dialogue: 0,1:35:19.11,1:35:21.19,Default,Yasui Hina,0,0,60,,Like, like at a concert rehearsal—
+Dialogue: 0,1:35:21.20,1:35:22.20,Default,Sakamoto Erena,0,0,60,,Ah, the day we first talked.
+Dialogue: 0,1:35:22.28,1:35:25.94,Default,Yasui Hina,0,0,60,,Yes, the first day we talked was pretty long ago, like two years ago, so
+Dialogue: 0,1:35:26.02,1:35:28.54,Default,Yasui Hina,0,0,60,,I stopped being nervous at all and talk too much.
+Dialogue: 0,1:35:28.62,1:35:30.36,Default,Sakamoto Erena,0,0,60,,Ah, I see — our friendship history is—
+Dialogue: 0,1:35:30.44,1:35:32.14,Default,Yasui Hina,0,0,60,,But I am nervous!
+Dialogue: 0,1:35:34.02,1:35:36.10,Default,Jitoe Nene,0,0,60,,No, that's how someone who isn't taking you seriously talks.
+Dialogue: 0,1:35:36.18,1:35:36.70,Default,Jitoe Nene,0,0,60,,It is.
+Dialogue: 0,1:35:37.96,1:35:40.72,Default,Akiyoshi Yuka,0,0,60,,She used to adore you, calling herself EreChil,
+Dialogue: 0,1:35:40.80,1:35:42.92,Default,Akiyoshi Yuka,0,0,60,,but lately she calls herself one of the Imamura Children.
+Dialogue: 0,1:35:43.66,1:35:44.95,Default,Takemoto Kurumi,0,0,60,,I knew you'd say that.
+Dialogue: 0,1:35:45.82,1:35:49.28,Default,Jitoe Nene,0,0,60,,And, like, she's juggling the two of them,
+Dialogue: 0,1:35:51.06,1:35:52.14,Default,Sakamoto Erena,0,0,60,,Which is it?
+Dialogue: 0,1:35:53.38,1:35:56.76,Default,Akiyoshi Yuka,0,0,60,,Wearing two hats — or two pairs of indoor shoes!
+Dialogue: 0,1:35:58.14,1:35:59.16,Default,Sakamoto Erena,0,0,60,,Nice one.
+Dialogue: 0,1:36:00.46,1:36:05.50,Default,Jitoe Nene,0,0,60,,Before "Dead Body," I couldn't get over Class 2-9 and kept laughing.
+Dialogue: 0,1:36:06.28,1:36:07.32,Default,Akiyoshi Yuka,0,0,60,,They were lively.
+Dialogue: 0,1:36:07.40,1:36:09.86,Default,Jitoe Nene,0,0,60,,The Class 2-9 uncles, right?
+Dialogue: 0,1:36:11.28,1:36:12.40,Default,Akiyoshi Yuka,0,0,60,,They were super full of energy.
+Dialogue: 0,1:36:12.48,1:36:15.91,Default,Yasui Hina,0,0,60,,That's why I had an embarrassing T-shirt made!
+Dialogue: 0,1:36:16.51,1:36:21.45,Default,Yasui Hina,0,0,60,,and then, unexpectedly, lots of people said it's a bit embarrassing and they don't want to wear it.
+Dialogue: 0,1:36:21.53,1:36:22.11,Default,Jitoe Nene,0,0,60,,Really?
+Dialogue: 0,1:36:23.61,1:36:26.85,Default,Yasui Hina,0,0,60,,So there are people here who bought one, but they're not wearing it.
+Dialogue: 0,1:36:26.93,1:36:27.58,Default,Jitoe Nene,0,0,60,,Oh, really?
+Dialogue: 0,1:36:28.03,1:36:31.21,Default,Akiyoshi Yuka,0,0,60,,The people wearing it are grinning like crazy, though.
+Dialogue: 0,1:36:31.45,1:36:32.49,Default,Akiyoshi Yuka,0,0,60,,They look happy, though.
+Dialogue: 0,1:36:32.57,1:36:34.35,Default,Jitoe Nene,0,0,60,,They've got that "I wore it!" look on their faces.
+Dialogue: 0,1:36:34.43,1:36:35.19,Default,Yasui Hina,0,0,60,,I'm glad.
+Dialogue: 0,1:36:35.27,1:36:37.07,Default,Tachibana Kokoro,0,0,60,,It really does stand out.
+Dialogue: 0,1:36:37.10,1:36:39.61,Default,Takemoto Kurumi,0,0,60,,It stands out, it stands out.
+Dialogue: 0,1:36:39.78,1:36:42.41,Default,Jitoe Nene,0,0,60,,I mean, even if you actually thought of this,
+Dialogue: 0,1:36:42.49,1:36:43.95,Default,Jitoe Nene,0,0,60,,you wouldn't have the nerve, right?
+Dialogue: 0,1:36:44.03,1:36:46.99,Default,Jitoe Nene,0,0,60,,This is really something only a 14-year-old can pull off.
+Dialogue: 0,1:36:47.07,1:36:49.41,Default,Akiyoshi Yuka,0,0,60,,Actually, I didn't know you could make the collar red.
+Dialogue: 0,1:36:49.49,1:36:51.17,Default,Jitoe Nene,0,0,60,,I thought so too, I thought so too.
+Dialogue: 0,1:36:51.25,1:36:53.43,Default,Yasui Hina,0,0,60,,It seems that's new this time.
+Dialogue: 0,1:36:53.51,1:36:55.10,Default,Takemoto Kurumi,0,0,60,,It's from this fiscal year.
+Dialogue: 0,1:36:55.89,1:36:57.25,Default,Sakamoto Erena,0,0,60,,The design changed, huh.
+Dialogue: 0,1:36:57.33,1:36:58.37,Default,Yasui Hina,0,0,60,,The moment I saw it—
+Dialogue: 0,1:36:58.45,1:36:59.49,Default,Jitoe Nene,0,0,60,,That's your first impression?
+Dialogue: 0,1:36:59.57,1:37:00.65,Default,Yasui Hina,0,0,60,,That's right.
+Dialogue: 0,1:37:01.47,1:37:02.63,Default,Akiyoshi Yuka,0,0,60,,Smart way to use it.
+Dialogue: 0,1:37:02.71,1:37:03.48,Default,Yasui Hina,0,0,60,,That's right.
+Dialogue: 0,1:37:04.35,1:37:07.41,Default,Jitoe Nene,0,0,60,,So, those of you hiding yours, come wear it proudly!
+Dialogue: 0,1:37:08.91,1:37:09.91,Default,Yasui Hina,0,0,60,,Please come over!
+Dialogue: 0,1:37:09.99,1:37:10.75,Default,Jitoe Nene,0,0,60,,Come over!
+Dialogue: 0,1:37:10.83,1:37:11.63,Default,Ouchi Rinka,0,0,60,,"Come over"!
+Dialogue: 0,1:37:12.19,1:37:12.63,Default,Tachibana Kokoro,0,0,60,,That's right.
+Dialogue: 0,1:37:12.71,1:37:14.09,Default,Tachibana Kokoro,0,0,60,,Okay, so,
+Dialogue: 0,1:37:14.17,1:37:18.53,Default,Tachibana Kokoro,0,0,60,,let's keep getting to know Hina-tan lots from now on!
+Dialogue: 0,1:37:18.61,1:37:19.92,Default,Tachibana Kokoro,0,0,60,,So, next—
+Dialogue: 0,1:37:20.00,1:37:22.08,Default,Tachibana Kokoro,0,0,60,,the second-half group. Here they are!
+Dialogue: 0,1:37:22.16,1:37:23.40,Default,All,0,0,60,,Yay!
+Dialogue: 0,1:37:28.81,1:37:32.05,Default,Oba Risaki,0,0,60,,The second-half group will talk with these members,
+Dialogue: 0,1:37:32.13,1:37:33.95,Default,Oba Risaki,0,0,60,,starting with Zawa-chan.
+Dialogue: 0,1:37:34.43,1:37:36.99,Default,Izawa Miyu,0,0,60,,Okay! My story is about Hina-tan.
+Dialogue: 0,1:37:37.07,1:37:40.05,Default,Izawa Miyu,0,0,60,,Hina-tan is super bright and energetic, and on top of that,
+Dialogue: 0,1:37:40.13,1:37:44.55,Default,Izawa Miyu,0,0,60,,I have this image of her pulling off wildly unexpected things.
+Dialogue: 0,1:37:44.63,1:37:44.98,Default,Izawa Miyu,0,0,60,,True.
+Dialogue: 0,1:37:45.06,1:37:47.43,Default,Izawa Miyu,0,0,60,,At last year's birthday show,
+Dialogue: 0,1:37:47.51,1:37:51.89,Default,Izawa Miyu,0,0,60,,there was a unicorn on the flower stand Hina-tan got from fans.
+Dialogue: 0,1:37:51.97,1:37:53.91,Default,Izawa Miyu,0,0,60,,A pretty big unicorn,
+Dialogue: 0,1:37:54.45,1:37:56.43,Default,Izawa Miyu,0,0,60,,and I was thinking what a lovely unicorn it was.
+Dialogue: 0,1:37:56.51,1:37:59.45,Default,Izawa Miyu,0,0,60,,After the show, we were having our review meeting.
+Dialogue: 0,1:37:59.67,1:38:01.85,Default,Izawa Miyu,0,0,60,,Hina-tan was the star, so she was taking photos,
+Dialogue: 0,1:38:01.93,1:38:03.85,Default,Izawa Miyu,0,0,60,,and while the rest of us were in the review meeting,
+Dialogue: 0,1:38:03.93,1:38:06.85,Default,Izawa Miyu,0,0,60,,I thought I could hear humming coming from the hallway,
+Dialogue: 0,1:38:06.93,1:38:08.69,Default,Izawa Miyu,0,0,60,,and as I waited, the curtain flew open,
+Dialogue: 0,1:38:08.77,1:38:11.35,Default,Izawa Miyu,0,0,60,,and there was Hina-tan, hugging the big unicorn like this,
+Dialogue: 0,1:38:11.43,1:38:12.83,Default,Izawa Miyu,0,0,60,,sneaking in,
+Dialogue: 0,1:38:13.45,1:38:15.11,Default,Izawa Miyu,0,0,60,,and it was so funny.
+Dialogue: 0,1:38:15.45,1:38:17.39,Default,Oba Risaki,0,0,60,,That's where the incident starts.
+Dialogue: 0,1:38:17.71,1:38:20.67,Default,Oba Risaki,0,0,60,,The incident: since it was such a big unicorn,
+Dialogue: 0,1:38:21.17,1:38:24.39,Default,Oba Risaki,0,0,60,,I ended up going home in the same car as Hina-tan,
+Dialogue: 0,1:38:24.47,1:38:28.65,Default,Oba Risaki,0,0,60,,but there was a problem — the balloon wouldn't fit in the car.
+Dialogue: 0,1:38:29.47,1:38:32.43,Default,Oba Risaki,0,0,60,,So we really spent about 30 minutes figuring it out,
+Dialogue: 0,1:38:32.51,1:38:33.97,Default,Oba Risaki,0,0,60,,how to take it home.
+Dialogue: 0,1:38:34.05,1:38:37.71,Default,Oba Risaki,0,0,60,,And then we decided to deflate it once and take it home,
+Dialogue: 0,1:38:38.27,1:38:41.33,Default,Oba Risaki,0,0,60,,and I waited until it was deflated to take it home.
+Dialogue: 0,1:38:41.41,1:38:44.11,Default,Oba Risaki,0,0,60,,And I was thinking how cute Hina-tan was,
+Dialogue: 0,1:38:44.19,1:38:47.89,Default,Oba Risaki,0,0,60,,so the 30 minutes of waiting felt like three seconds.
+Dialogue: 0,1:38:48.53,1:38:49.05,Default,Ihara Hanna,0,0,60,,Short!
+Dialogue: 0,1:38:49.13,1:38:50.47,Default,Kuriyama Rina,0,0,60,,You're so kind.
+Dialogue: 0,1:38:51.27,1:38:55.59,Default,Eguchi Kokoha,0,0,60,,Today's makeup artist remembered that incident too,
+Dialogue: 0,1:38:55.67,1:38:58.01,Default,Eguchi Kokoha,0,0,60,,and was saying how nostalgic Hina-tan's story was.
+Dialogue: 0,1:38:58.09,1:38:59.05,Default,Ihara Hanna,0,0,60,,It's nostalgic!
+Dialogue: 0,1:38:59.13,1:39:00.79,Default,Oba Risaki,0,0,60,,A year ago, that's wild.
+Dialogue: 0,1:39:01.79,1:39:03.56,Default,Oba Risaki,0,0,60,,I wonder what today's will be.
+Dialogue: 0,1:39:03.93,1:39:05.39,Default,Kuriyama Rina,0,0,60,,Will there be unicorns?
+Dialogue: 0,1:39:06.43,1:39:07.37,Default,Takemoto Kurumi,0,0,60,,What kind, I wonder.
+Dialogue: 0,1:39:07.45,1:39:08.68,Default,Tanaka Iori,0,0,60,,A big balloon, maybe?
+Dialogue: 0,1:39:10.17,1:39:11.99,Default,Ihara Hanna,0,0,60,,I've got something too.
+Dialogue: 0,1:39:12.61,1:39:15.95,Default,Ihara Hanna,0,0,60,,Hina-tan and I get along really well,
+Dialogue: 0,1:39:16.37,1:39:18.75,Default,Ihara Hanna,0,0,60,,and Hina-tan says she loves me,
+Dialogue: 0,1:39:18.83,1:39:19.89,Default,Ihara Hanna,0,0,60,,"I love Han-chan,"
+Dialogue: 0,1:39:20.00,1:39:20.96,Default,Eguchi Kokoha,0,0,60,,I have the image she always says that.
+Dialogue: 0,1:39:21.04,1:39:21.48,Default,Ihara Hanna,0,0,60,,she tells me, but
+Dialogue: 0,1:39:21.56,1:39:24.98,Default,Ihara Hanna,0,0,60,,what I overheard in the dressing room was
+Dialogue: 0,1:39:25.38,1:39:29.02,Default,Ihara Hanna,0,0,60,,Koko-chan and Hina-tan doing their makeup side by side,
+Dialogue: 0,1:39:29.10,1:39:30.92,Default,Ihara Hanna,0,0,60,,and she was saying "I love Eguchi."
+Dialogue: 0,1:39:31.00,1:39:32.62,Default,Ihara Hanna,0,0,60,,So I was like, which is it?!
+Dialogue: 0,1:39:32.70,1:39:33.56,Default,Oba Risaki,0,0,60,,True.
+Dialogue: 0,1:39:33.64,1:39:36.08,Default,Eguchi Kokoha,0,0,60,,I kind of have the image she says "I love you" to everyone.
+Dialogue: 0,1:39:36.16,1:39:39.22,Default,Eguchi Kokoha,0,0,60,,But I've got an incident too.
+Dialogue: 0,1:39:40.06,1:39:41.36,Default,Eguchi Kokoha,0,0,60,,Is it about the units?
+Dialogue: 0,1:39:41.64,1:39:43.68,Default,Eguchi Kokoha,0,0,60,,About a month ago, Hina-tan told me,
+Dialogue: 0,1:39:43.76,1:39:48.56,Default,Eguchi Kokoha,0,0,60,,"Eguchi, Han-chan and I are doing ONEW, right?"
+Dialogue: 0,1:39:48.64,1:39:49.28,Default,Multiple,0,0,60,,Huh?
+Dialogue: 0,1:39:50.20,1:39:50.52,Default,Multiple,0,0,60,,What?
+Dialogue: 0,1:39:52.90,1:39:55.00,Default,Eguchi Kokoha,0,0,60,,I thought I had ONEW,
+Dialogue: 0,1:39:55.56,1:39:57.34,Default,Eguchi Kokoha,0,0,60,,and I waited all excited,
+Dialogue: 0,1:39:57.42,1:40:00.34,Default,Eguchi Kokoha,0,0,60,,but when the lineup sheet came, it was totally different.
+Dialogue: 0,1:40:00.42,1:40:02.84,Default,Eguchi Kokoha,0,0,60,,You were a bit down, huh.
+Dialogue: 0,1:40:03.34,1:40:05.04,Default,Kuriyama Rina,0,0,60,,She says that to seniors too, so
+Dialogue: 0,1:40:05.12,1:40:06.08,Default,Kuriyama Rina,0,0,60,,I think it was last year,
+Dialogue: 0,1:40:06.16,1:40:07.90,Default,Kuriyama Rina,0,0,60,,when I was in her birthday show, maybe,
+Dialogue: 0,1:40:07.98,1:40:09.02,Default,Kuriyama Rina,0,0,60,,around then,
+Dialogue: 0,1:40:09.54,1:40:12.54,Default,Kuriyama Rina,0,0,60,,she told me, "Let's do it someday too, Kurina-san."
+Dialogue: 0,1:40:12.64,1:40:13.82,Default,Tanaka Iori,0,0,60,,And you still haven't done it—
+Dialogue: 0,1:40:13.90,1:40:16.18,Default,Kuriyama Rina,0,0,60,,As for me, it's never decided.
+Dialogue: 0,1:40:17.04,1:40:18.16,Default,Eguchi Kokoha,0,0,60,,No, no, there's still time,
+Dialogue: 0,1:40:18.24,1:40:19.62,Default,Eguchi Kokoha,0,0,60,,I think there's next year and so on.
+Dialogue: 0,1:40:19.70,1:40:20.40,Default,Multiple,0,0,60,,True.
+Dialogue: 0,1:40:20.48,1:40:22.04,Default,Kuriyama Rina,0,0,60,,You're really comforting me.
+Dialogue: 0,1:40:22.92,1:40:24.52,Default,Kuriyama Rina,0,0,60,,You two got dumped too, you know.
+Dialogue: 0,1:40:25.80,1:40:28.74,Default,Morisaki Saaya,0,0,60,,But for me, not words —
+Dialogue: 0,1:40:28.82,1:40:30.64,Default,Morisaki Saaya,0,0,60,,in "Hajimete no Hoshi,"
+Dialogue: 0,1:40:30.72,1:40:32.40,Default,Morisaki Saaya,0,0,60,,while some of the members are dancing,
+Dialogue: 0,1:40:32.48,1:40:35.04,Default,Morisaki Saaya,0,0,60,,the next members wait backstage.
+Dialogue: 0,1:40:35.12,1:40:36.46,Default,Morisaki Saaya,0,0,60,,At that moment, I was
+Dialogue: 0,1:40:36.54,1:40:38.68,Default,Morisaki Saaya,0,0,60,,waiting, thinking my turn was coming,
+Dialogue: 0,1:40:38.76,1:40:40.76,Default,Morisaki Saaya,0,0,60,,and someone hugged me from behind,
+Dialogue: 0,1:40:41.04,1:40:42.30,Default,Morisaki Saaya,0,0,60,,I thought "Eh!" and I turned around —
+Dialogue: 0,1:40:42.38,1:40:43.44,Default,Morisaki Saaya,0,0,60,,it was Hina-tan.
+Dialogue: 0,1:40:44.52,1:40:46.66,Default,Eguchi Kokoha,0,0,60,,She says she loves everyone!
+Dialogue: 0,1:40:46.74,1:40:49.54,Default,Morisaki Saaya,0,0,60,,No, not words — actions are what matter.
+Dialogue: 0,1:40:50.14,1:40:50.70,Default,Morisaki Saaya,0,0,60,,Right.
+Dialogue: 0,1:40:51.41,1:40:53.61,Default,Morisaki Saaya,0,0,60,,Right.
+Dialogue: 1,1:40:52.86,1:40:53.94,Default,Morisaki Saaya,0,0,105,,Right, Hina-tan?
+Dialogue: 0,1:40:58.69,1:40:59.23,Default,Izawa Miyu,0,0,60,,She's a kid.
+Dialogue: 0,1:40:59.31,1:41:00.41,Default,Eguchi Kokoha,0,0,60,,Because she's 14.
+Dialogue: 0,1:41:00.49,1:41:01.32,Default,Oba Risaki,0,0,60,,True, but, well...
+Dialogue: 0,1:41:01.32,1:41:02.92,Default,Oba Risaki,0,0,60,,She's cute, isn't she?
+Dialogue: 0,1:41:02.92,1:41:06.49,Default,Oba Risaki,0,0,60,,But she's got a pretty dependable side too, you know.
+Dialogue: 0,1:41:06.91,1:41:08.45,Default,Oba Risaki,0,0,60,,She's really dependable.
+Dialogue: 0,1:41:09.71,1:41:11.85,Default,Kuriyama Rina,0,0,60,,No specific episode?
+Dialogue: 0,1:41:11.99,1:41:15.53,Default,Oba Risaki,0,0,60,,A specific episode: the other day I wasn't feeling well,
+Dialogue: 0,1:41:15.61,1:41:18.37,Default,Oba Risaki,0,0,60,,so I left a singing part to Hina-tan.
+Dialogue: 0,1:41:18.71,1:41:19.77,Default,Oba Risaki,0,0,60,,Hina-tan was like,
+Dialogue: 0,1:41:20.00,1:41:21.72,Default,Oba Risaki,0,0,60,,"It's fine, leave it to me!"
+Dialogue: 0,1:41:21.80,1:41:24.12,Default,Oba Risaki,0,0,60,,and "I'm glad I could help earlier!"
+Dialogue: 0,1:41:24.20,1:41:24.88,Default,Multiple,0,0,60,,So cool!
+Dialogue: 0,1:41:24.96,1:41:27.10,Default,Oba Risaki,0,0,60,,So cool. Hina-tan, thank you.
+Dialogue: 0,1:41:29.65,1:41:31.25,Default,Kuriyama Rina,0,0,60,,It's not bye-bye, you know!
+Dialogue: 0,1:41:31.35,1:41:31.90,Default,Oba Risaki,0,0,60,,That's right.
+Dialogue: 0,1:41:31.90,1:41:32.57,Default,Kuriyama Rina,0,0,60,,There's more after this, you know.
+Dialogue: 0,1:41:32.65,1:41:33.53,Default,Eguchi Kokoha,0,0,60,,There's more next.
+Dialogue: 0,1:41:33.61,1:41:35.49,Default,Oba Risaki,0,0,60,,Wildly unexpected.
+Dialogue: 0,1:41:35.57,1:41:38.83,Default,Multiple,0,0,60,,Wildly unexpected Hina-tan.
+Dialogue: 0,1:41:38.91,1:41:41.51,Default,Oba Risaki,0,0,60,,We still don't know what'll happen,
+Dialogue: 0,1:41:41.59,1:41:44.11,Default,Oba Risaki,0,0,60,,so we'd be happy if you all watched over her warmly.
+Dialogue: 0,1:41:44.19,1:41:45.91,Default,Oba Risaki,0,0,60,,Next is this song.
+Dialogue: 0,1:41:45.99,1:41:46.64,Default,Oba Risaki,0,0,60,,Here it is!
+Dialogue: 0,1:49:58.94,1:50:03.66,Default,Jitoe Nene,0,0,60,,"Sukoshi Nigai Jinsei Sodan" and "Fumo no Tochi wo Mankai ni..." — you've heard them back to back.
+Dialogue: 0,1:50:03.74,1:50:05.45,Default,Jitoe Nene,0,0,60,,Everyone, are you having fun?
+Dialogue: 0,1:50:07.76,1:50:09.14,Default,Jitoe Nene,0,0,60,,Thank you!
+Dialogue: 0,1:50:09.22,1:50:13.12,Default,Jitoe Nene,0,0,60,,Fun times fly by, and the next one really is the last song.
+Dialogue: 0,1:50:15.37,1:50:17.67,Default,Takemoto Kurumi,0,0,60,,Wait!
+Dialogue: 0,1:50:19.40,1:50:21.40,Default,Takemoto Kurumi,0,0,60,,You know what day today is, right?
+Dialogue: 0,1:50:21.62,1:50:22.32,Default,Takemoto Kurumi,0,0,60,,That's right.
+Dialogue: 0,1:50:22.40,1:50:26.66,Default,Takemoto Kurumi,0,0,60,,It's the birthday show for Hina-tan, who turned 14 on February 9!
+Dialogue: 0,1:50:29.83,1:50:31.53,Default,Takemoto Kurumi,0,0,60,,Hina-tan, happy...
+Dialogue: 0,1:50:32.03,1:50:33.15,Default,All,0,0,60,,...birthday!
+Dialogue: 0,1:51:11.96,1:51:12.50,Default,Takemoto Kurumi,0,0,60,,Okay, and so,
+Dialogue: 0,1:51:12.58,1:51:15.74,Default,Takemoto Kurumi,0,0,60,,let's all sing "Happy Birthday" together!
+Dialogue: 0,1:51:15.82,1:51:17.10,Default,Takemoto Kurumi,0,0,60,,Ready, go!
+Dialogue: 0,1:51:17.18,1:51:20.38,Default,All,0,0,60,,Happy birthday to you,
+Dialogue: 0,1:51:20.92,1:51:23.52,Default,All,0,0,60,,happy birthday to you,
+Dialogue: 0,1:51:24.04,1:51:26.66,Default,All,0,0,60,,happy birthday, dear Hina-tan,
+Dialogue: 0,1:51:40.58,1:51:41.70,Default,Sakamoto Erena,0,0,60,,As hard as you can!
+Dialogue: 0,1:51:50.00,1:51:51.32,Default,Takemoto Kurumi,0,0,60,,It's okay, read it slowly.
+Dialogue: 0,1:51:51.40,1:51:53.46,Default,Imamura Maria,0,0,60,,It's okay, let's read it properly.
+Dialogue: 0,1:51:53.98,1:51:54.57,Default,Takemoto Kurumi,0,0,60,,It's okay.
+Dialogue: 0,1:52:01.66,1:52:06.16,Default,Takemoto Kurumi,0,0,60,,Hina-tan, happy birthday, really!
+Dialogue: 1,1:52:05.62,1:52:06.67,Default,Yasui Hina,0,0,105,,Thank you!
+Dialogue: 0,1:52:06.75,1:52:07.93,Default,Takemoto Kurumi,0,0,60,,How does it feel to be 14?
+Dialogue: 0,1:52:08.14,1:52:12.44,Default,Yasui Hina,0,0,60,,Being 14, nothing big has changed, but
+Dialogue: 0,1:52:13.90,1:52:16.78,Default,Yasui Hina,0,0,60,,since turning 14,
+Dialogue: 0,1:52:17.38,1:52:20.94,Default,Yasui Hina,0,0,60,,I've been thinking I'll work hard at trying
+Dialogue: 0,1:52:21.02,1:52:24.60,Default,Yasui Hina,0,0,60,,not to cause the people around me trouble.
+Dialogue: 0,1:52:24.68,1:52:25.54,Default,Takemoto Kurumi,0,0,60,,So grown-up.
+Dialogue: 0,1:52:26.36,1:52:29.92,Default,Takemoto Kurumi,0,0,60,,That's early, waking up to that at 14.
+Dialogue: 0,1:52:30.70,1:52:33.46,Default,Takemoto Kurumi,0,0,60,,Then, aiming for Hina-tan's grown-up-ification from here on,
+Dialogue: 0,1:52:33.54,1:52:36.13,Default,Takemoto Kurumi,0,0,60,,since we have the chance, let's take photos!
+Dialogue: 0,1:52:36.96,1:52:40.59,Default,Takemoto Kurumi,0,0,60,,Careful with the cake.
+Dialogue: 0,1:52:42.52,1:52:43.68,Default,Morisaki Saaya,0,0,60,,Don't eat it!
+Dialogue: 1,1:52:43.12,1:52:44.02,Default,Yasui Hina,0,0,105,,It's heavy, huh.
+Dialogue: 0,1:52:44.25,1:52:45.30,Default,Morisaki Saaya,0,0,60,,Oh, it's heavy, huh.
+Dialogue: 0,1:52:50.57,1:52:52.57,Default,Kuriyama Rina,0,0,60,,Han-chan, you've been chosen!
+Dialogue: 0,1:52:53.84,1:52:55.28,Default,Takemoto Kurumi,0,0,60,,Then the ONEW members—
+Dialogue: 0,1:52:56.96,1:52:59.30,Default,Kuriyama Rina,0,0,60,,And the members left out of ONEW, come on too!
+Dialogue: 0,1:53:03.16,1:53:03.72,Default,Imamura Maria,0,0,60,,Excuse me!
+Dialogue: 0,1:53:05.91,1:53:06.85,Default,Imamura Maria,0,0,60,,Sorry, kind of.
+Dialogue: 0,1:53:13.12,1:53:14.16,Default,Eguchi Kokoha,0,0,60,,What do you want to do?
+Dialogue: 0,1:53:14.24,1:53:15.50,Default,Yasui Hina,0,0,60,,What should I do...
+Dialogue: 0,1:53:18.91,1:53:20.38,Default,Yasui Hina,0,0,60,,14!
+Dialogue: 0,1:53:30.78,1:53:33.18,Default,Yasui Hina,0,0,60,,"eating meat", please!
+Dialogue: 0,1:53:45.86,1:53:46.70,Default,Akiyoshi Yuka,0,0,60,,Pork tongue?
+Dialogue: 0,1:54:00.03,1:54:00.67,Default,Multiple,0,0,60,,Thank you!
+Dialogue: 0,1:54:04.38,1:54:04.97,Default,Takemoto Kurumi,0,0,60,,Thank you!
+Dialogue: 0,1:54:05.22,1:54:08.28,Default,Takemoto Kurumi,0,0,60,,This photo will be sold in the lobby after the show,
+Dialogue: 0,1:54:08.36,1:54:10.10,Default,Takemoto Kurumi,0,0,60,,so please stop by as a memento of today!
+Dialogue: 0,1:54:10.18,1:54:11.44,Default,Takemoto Kurumi,0,0,60,,Thank you!
+Dialogue: 0,1:54:12.22,1:54:13.02,Default,All,0,0,60,,Thank you!
+Dialogue: 0,1:54:18.78,1:54:23.78,Default,Takemoto Kurumi,0,0,60,,From here, we've specially prepared a Hina-tan project,
+Dialogue: 0,1:54:24.27,1:54:24.92,Default,Tanaka Iori,0,0,60,,Unyo~
+Dialogue: 0,1:54:25.00,1:54:26.34,Default,Takemoto Kurumi,0,0,60,,so let's do it!
+Dialogue: 0,1:54:27.31,1:54:30.95,Default,Takemoto Kurumi,0,0,60,,Hina-tan Quiz: who can take first place?!
+Dialogue: 0,1:54:34.08,1:54:34.90,Default,Jitoe Nene,0,0,60,,What is it, what is it?
+Dialogue: 0,1:54:34.98,1:54:40.80,Default,Takemoto Kurumi,0,0,60,,Okay! Yasui Hina-chan has been in Team KIV about 8 months since her promotion,
+Dialogue: 0,1:54:40.88,1:54:46.42,Default,Takemoto Kurumi,0,0,60,,and this is a game to check how well the members know Hina-tan, who loves Team KIV.
+Dialogue: 0,1:54:46.50,1:54:52.22,Default,Takemoto Kurumi,0,0,60,,Hina-tan will give everyone four questions about herself,
+Dialogue: 0,1:54:52.30,1:54:56.38,Default,Takemoto Kurumi,0,0,60,,and members, write your answer on the whiteboard within 29 seconds
+Dialogue: 0,1:54:56.46,1:54:58.94,Default,Takemoto Kurumi,0,0,60,,and reveal them all at once.
+Dialogue: 0,1:54:59.02,1:55:00.08,Default,Jitoe Nene,0,0,60,,Oddly precise!
+Dialogue: 0,1:55:02.08,1:55:04.20,Default,Kuriyama Rina,0,0,60,,Is there anything for first place?
+Dialogue: 0,1:55:04.28,1:55:04.94,Default,Jitoe Nene,0,0,60,,Beef tongue?
+Dialogue: 0,1:55:05.02,1:55:05.78,Default,Kuriyama Rina,0,0,60,,Beef tongue?
+Dialogue: 0,1:55:06.40,1:55:08.78,Default,Takemoto Kurumi,0,0,60,,What do you think? Star of the show.
+Dialogue: 0,1:55:09.58,1:55:11.82,Default,Akiyoshi Yuka,0,0,60,,Then how about the winner treats Hina-tan?
+Dialogue: 0,1:55:11.90,1:55:13.12,Default,Yasui Hina,0,0,60,,Yay!
+Dialogue: 0,1:55:13.49,1:55:14.21,Default,Jitoe Nene,0,0,60,,Makes sense.
+Dialogue: 0,1:55:15.29,1:55:16.19,Default,Sakamoto Erena,0,0,60,,Ah, I see.
+Dialogue: 0,1:55:17.84,1:55:19.52,Default,Takemoto Kurumi,0,0,60,,Everyone's motivation...
+Dialogue: 0,1:55:21.88,1:55:27.08,Default,Takemoto Kurumi,0,0,60,,But if nobody gets any right, I think Hina-tan won't be able to eat meat anymore.
+Dialogue: 0,1:55:29.09,1:55:30.15,Default,Yasui Hina,0,0,60,,Please!
+Dialogue: 0,1:55:30.15,1:55:33.08,Default,Takemoto Kurumi,0,0,60,,Please everyone! Hina's future
+Dialogue: 0,1:55:33.16,1:55:38.02,Default,Takemoto Kurumi,0,0,60,,eating life is on the line, so aim for a perfect score and do your best!
+Dialogue: 0,1:55:38.68,1:55:43.64,Default,Takemoto Kurumi,0,0,60,,Okay, within 29 seconds, everyone. Here's question 1!
+Dialogue: 0,1:55:47.98,1:55:49.30,Default,Yasui Hina,0,0,60,,Question 1:
+Dialogue: 0,1:55:50.05,1:55:54.83,Default,Yasui Hina,0,0,60,,How many times did I go to watch the Hawks in 2024?
+Dialogue: 0,1:55:57.53,1:55:58.52,Default,Kuriyama Rina,0,0,60,,Yes! I heard this in the dressing room!
+Dialogue: 0,1:56:01.81,1:56:03.73,Default,Akiyoshi Yuka,0,0,60,,One step closer to yakiniku!
+Dialogue: 0,1:56:04.63,1:56:05.79,Default,Morisaki Saaya,0,0,60,,Congrats!
+Dialogue: 0,1:56:06.61,1:56:08.15,Default,Yasui Hina,0,0,60,,Kurina-san!
+Dialogue: 0,1:56:09.40,1:56:12.06,Default,Takemoto Kurumi,0,0,60,,Okay, that's 15 seconds already — 10 seconds left!
+Dialogue: 0,1:56:12.14,1:56:14.50,Default,Takemoto Kurumi,0,0,60,,Can you all write it?
+Dialogue: 0,1:56:14.58,1:56:16.50,Default,Takemoto Kurumi,0,0,60,,18, 19, 20,
+Dialogue: 0,1:56:16.58,1:56:16.93,Default,Takemoto Kurumi,0,0,60,,20,
+Dialogue: 0,1:56:17.01,1:56:17.34,Default,Takemoto Kurumi,0,0,60,,1,
+Dialogue: 0,1:56:18.02,1:56:18.38,Default,Takemoto Kurumi,0,0,60,,4,
+Dialogue: 0,1:56:18.46,1:56:19.20,Default,Takemoto Kurumi,0,0,60,,3,
+Dialogue: 0,1:56:19.68,1:56:20.04,Default,Takemoto Kurumi,0,0,60,,2,
+Dialogue: 0,1:56:20.12,1:56:20.84,Default,Takemoto Kurumi,0,0,60,,1!
+Dialogue: 0,1:56:20.92,1:56:22.46,Default,Takemoto Kurumi,0,0,60,,Time's up!
+Dialogue: 0,1:56:22.59,1:56:23.79,Default,Takemoto Kurumi,0,0,60,,Oh, it was 29 seconds — I got it wrong,
+Dialogue: 0,1:56:23.87,1:56:24.45,Default,Takemoto Kurumi,0,0,60,,it was 25 seconds.
+Dialogue: 0,1:56:24.53,1:56:25.15,Default,Takemoto Kurumi,0,0,60,,Time's up.
+Dialogue: 0,1:56:25.23,1:56:25.67,Default,Jitoe Nene,0,0,60,,Hey!
+Dialogue: 0,1:56:26.21,1:56:27.77,Default,Jitoe Nene,0,0,60,,Get it together!
+Dialogue: 0,1:56:29.41,1:56:30.95,Default,Kuriyama Rina,0,0,60,,I did think it felt short.
+Dialogue: 1,1:56:30.29,1:56:30.84,Default,Tachibana Kokoro,0,0,105,,Sorry, sorry!
+Dialogue: 0,1:56:32.02,1:56:33.19,Default,Takemoto Kurumi,0,0,60,,So, has everyone written theirs?
+Dialogue: 0,1:56:33.47,1:56:34.38,Default,Multiple,0,0,60,,Okay!
+Dialogue: 0,1:56:34.46,1:56:36.51,Default,Takemoto Kurumi,0,0,60,,then reveal them all at once!
+Dialogue: 0,1:56:36.59,1:56:37.61,Default,Takemoto Kurumi,0,0,60,,Ready, go!
+Dialogue: 0,1:56:37.69,1:56:38.23,Default,Takemoto Kurumi,0,0,60,,Boom!
+Dialogue: 0,1:56:38.31,1:56:38.73,Default,Izawa Miyu,0,0,60,,Ta-da!
+Dialogue: 0,1:56:39.37,1:56:40.57,Default,Akiyoshi Yuka,0,0,60,,29 times.
+Dialogue: 0,1:56:41.75,1:56:43.39,Default,Kuriyama Rina,0,0,60,,Oh, wait, I got it wrong!
+Dialogue: 0,1:56:43.47,1:56:44.63,Default,Kuriyama Rina,0,0,60,,I thought it was this year.
+Dialogue: 0,1:56:44.71,1:56:47.59,Default,Yasui Hina,0,0,60,,I said 2024 — it's 2025 now.
+Dialogue: 0,1:56:49.37,1:56:51.15,Default,Yasui Hina,0,0,60,,I said 2024.
+Dialogue: 0,1:56:51.23,1:56:52.67,Default,Takemoto Kurumi,0,0,60,,That's this year.
+Dialogue: 0,1:56:53.19,1:56:54.25,Default,Eguchi Kokoha,0,0,60,,She's so mad!
+Dialogue: 0,1:56:54.33,1:56:55.99,Default,Kuriyama Rina,0,0,60,,What is this? I'm not taking you out to eat anymore!
+Dialogue: 0,1:56:56.07,1:56:57.85,Default,Yasui Hina,0,0,60,,I'm sorry!
+Dialogue: 0,1:56:57.93,1:57:00.67,Default,Takemoto Kurumi,0,0,60,,So, is anyone here correct?
+Dialogue: 0,1:57:00.85,1:57:01.77,Default,Takemoto Kurumi,0,0,60,,Even just one?
+Dialogue: 0,1:57:01.85,1:57:02.73,Default,Yasui Hina,0,0,60,,Nobody, huh.
+Dialogue: 0,1:57:02.81,1:57:05.17,Default,Yasui Hina,0,0,60,,Some people were close.
+Dialogue: 0,1:57:05.25,1:57:07.39,Default,Takemoto Kurumi,0,0,60,,Then the answer, please.
+Dialogue: 0,1:57:07.47,1:57:09.69,Default,Yasui Hina,0,0,60,,The answer is 11 times.
+Dialogue: 0,1:57:09.77,1:57:10.59,Default,Tanaka Iori,0,0,60,,Close!
+Dialogue: 0,1:57:10.67,1:57:11.63,Default,Multiple,0,0,60,,So close!
+Dialogue: 0,1:57:11.71,1:57:14.11,Default,Yasui Hina,0,0,60,,Some people were super close.
+Dialogue: 0,1:57:14.19,1:57:15.07,Default,Imamura Maria,0,0,60,,That was close!
+Dialogue: 0,1:57:18.29,1:57:21.09,Default,Takemoto Kurumi,0,0,60,,The most dangerous! That's the most dangerous!
+Dialogue: 0,1:57:24.40,1:57:27.54,Default,Takemoto Kurumi,0,0,60,,So, Hina-tan can't eat kalbi anymore.
+Dialogue: 0,1:57:29.50,1:57:31.10,Default,Jitoe Nene,0,0,60,,Right, so we go one kind at a time.
+Dialogue: 0,1:57:33.31,1:57:34.93,Default,Takemoto Kurumi,0,0,60,,Shall we go to question 2?
+Dialogue: 0,1:57:35.01,1:57:38.01,Default,Takemoto Kurumi,0,0,60,,Okay, everyone, please erase your boards.
+Dialogue: 0,1:57:38.09,1:57:40.68,Default,Akiyoshi Yuka,0,0,60,,She's the star, but the price is steep, huh.
+Dialogue: 0,1:57:41.92,1:57:44.30,Default,Takemoto Kurumi,0,0,60,,Then, question 2, please!
+Dialogue: 0,1:57:45.57,1:57:47.01,Default,Yasui Hina,0,0,60,,I— meat—
+Dialogue: 0,1:57:47.09,1:57:49.13,Default,Yasui Hina,0,0,60,,I love meat, but
+Dialogue: 0,1:57:49.21,1:57:49.89,Default,Yasui Hina,0,0,60,,me—
+Dialogue: 0,1:57:50.21,1:57:54.55,Default,Yasui Hina,0,0,60,,besides meat, name three foods I love as much as meat.
+Dialogue: 0,1:57:55.05,1:57:55.73,Default,Multiple,0,0,60,,Three?
+Dialogue: 0,1:57:57.12,1:58:00.06,Default,Takemoto Kurumi,0,0,60,,You have to come up with three, that's a lot.
+Dialogue: 0,1:58:00.14,1:58:01.26,Default,Sakamoto Erena,0,0,60,,Food? Food?
+Dialogue: 0,1:58:01.38,1:58:02.22,Default,Yasui Hina,0,0,60,,Food.
+Dialogue: 0,1:58:03.42,1:58:05.22,Default,Takemoto Kurumi,0,0,60,,Any hints?
+Dialogue: 0,1:58:05.30,1:58:06.02,Default,Yasui Hina,0,0,60,,Hmm...
+Dialogue: 0,1:58:11.88,1:58:14.66,Default,Jitoe Nene,0,0,60,,Hina-tan, if we don't answer this properly — it's Hina-tan on the line!
+Dialogue: 0,1:58:14.74,1:58:16.06,Default,Jitoe Nene,0,0,60,,Meat's on the line!
+Dialogue: 0,1:58:16.14,1:58:17.42,Default,Takemoto Kurumi,0,0,60,,By the way, 8 seconds left.
+Dialogue: 0,1:58:17.50,1:58:18.68,Default,Yasui Hina,0,0,60,,One is a tomato dish—
+Dialogue: 0,1:58:18.76,1:58:19.44,Default,Yasui Hina,0,0,60,,Wrong, just kidding!
+Dialogue: 0,1:58:19.52,1:58:21.42,Default,Yasui Hina,0,0,60,,One is an egg dish,
+Dialogue: 0,1:58:21.50,1:58:22.82,Default,Yasui Hina,0,0,60,,the second is a fruit,
+Dialogue: 0,1:58:22.90,1:58:24.56,Default,Yasui Hina,0,0,60,,and the third is potatoes.
+Dialogue: 0,1:58:24.64,1:58:25.86,Default,Takemoto Kurumi,0,0,60,,That's the end!
+Dialogue: 0,1:58:28.04,1:58:29.42,Default,Takemoto Kurumi,0,0,60,,Everyone, time's up!
+Dialogue: 0,1:58:29.50,1:58:31.40,Default,Takemoto Kurumi,0,0,60,,We're past 29 seconds, so
+Dialogue: 0,1:58:31.96,1:58:33.16,Default,Takemoto Kurumi,0,0,60,,did you write it?
+Dialogue: 0,1:58:33.24,1:58:34.88,Default,Takemoto Kurumi,0,0,60,,Write them all together.
+Dialogue: 0,1:58:36.16,1:58:36.82,Default,Takemoto Kurumi,0,0,60,,I wonder.
+Dialogue: 0,1:58:36.90,1:58:38.36,Default,Takemoto Kurumi,0,0,60,,Can you do it?
+Dialogue: 0,1:58:39.84,1:58:41.26,Default,Takemoto Kurumi,0,0,60,,Can you, I wonder?
+Dialogue: 0,1:58:43.94,1:58:44.58,Default,Takemoto Kurumi,0,0,60,,What was it?
+Dialogue: 0,1:58:44.66,1:58:46.34,Default,Takemoto Kurumi,0,0,60,,What and what was it?
+Dialogue: 0,1:58:46.42,1:58:47.20,Default,Kuriyama Rina,0,0,60,,An egg dish,
+Dialogue: 0,1:58:47.28,1:58:48.58,Default,Multiple,0,0,60,,a fruit,
+Dialogue: 0,1:58:48.66,1:58:50.00,Default,Multiple,0,0,60,,potatoes.
+Dialogue: 0,1:58:50.18,1:58:53.20,Default,Kuriyama Rina,0,0,60,,For the potatoes, isn't "potatoes" the answer?
+Dialogue: 0,1:58:53.28,1:58:56.06,Default,Takemoto Kurumi,0,0,60,,Then, shall we reveal them all at once?
+Dialogue: 0,1:58:56.14,1:58:56.43,Default,Multiple,0,0,60,,Okay.
+Dialogue: 0,1:58:56.74,1:58:58.36,Default,Takemoto Kurumi,0,0,60,,Ready, go — ta-da!
+Dialogue: 0,1:58:59.91,1:59:00.65,Default,Takemoto Kurumi,0,0,60,,Ooh!
+Dialogue: 0,1:59:02.26,1:59:05.14,Default,Takemoto Kurumi,0,0,60,,How is it? Anything that looks right?
+Dialogue: 0,1:59:06.74,1:59:08.85,Default,Yasui Hina,0,0,60,,Maria-san, close!
+Dialogue: 0,1:59:09.31,1:59:09.95,Default,Imamura Maria,0,0,60,,Phew!
+Dialogue: 0,1:59:16.10,1:59:18.05,Default,Yasui Hina,0,0,60,,Kyuuri-san was also close.
+Dialogue: 0,1:59:18.18,1:59:21.04,Default,Jitoe Nene,0,0,60,,Nobody perfect? Nobody who answered them all?
+Dialogue: 0,1:59:21.24,1:59:23.80,Default,Kuriyama Rina,0,0,60,,So, the answers are:
+Dialogue: 0,1:59:23.98,1:59:28.88,Default,Yasui Hina,0,0,60,,omurice — my mom's omurice.
+Dialogue: 0,1:59:28.96,1:59:29.60,Default,Akiyoshi Yuka,0,0,60,,Ehhh?!
+Dialogue: 0,1:59:29.98,1:59:31.38,Default,Takemoto Kurumi,0,0,60,,Just omurice is ok.
+Dialogue: 0,1:59:32.06,1:59:34.40,Default,Yasui Hina,0,0,60,,And the fruit is figs.
+Dialogue: 0,1:59:36.02,1:59:36.80,Default,Takemoto Kurumi,0,0,60,,Oh, how grown-up.
+Dialogue: 0,1:59:37.60,1:59:39.44,Default,Yasui Hina,0,0,60,,And the potato one is "potato."
+Dialogue: 0,1:59:41.28,1:59:42.86,Default,Kuriyama Rina,0,0,60,,Huh, didn't you just put it in English?
+Dialogue: 0,1:59:44.16,1:59:45.36,Default,Yasui Hina,0,0,60,,Huh, is that right?
+Dialogue: 0,1:59:45.44,1:59:45.73,Default,Takemoto Kurumi,0,0,60,,True.
+Dialogue: 0,1:59:46.24,1:59:48.88,Default,Yasui Hina,0,0,60,,Is jagaimo "potato" in English?
+Dialogue: 0,1:59:48.96,1:59:49.38,Default,Multiple,0,0,60,,It is!
+Dialogue: 0,1:59:50.50,1:59:52.24,Default,Yasui Hina,0,0,60,,I thought everyone called it "jagaa."
+Dialogue: 0,1:59:52.32,1:59:53.20,Default,Multiple,0,0,60,,"Jagaa"?
+Dialogue: 0,1:59:54.22,1:59:54.98,Default,Multiple,0,0,60,,Why?
+Dialogue: 0,1:59:55.08,1:59:55.98,Default,Takemoto Kurumi,0,0,60,,"Jagaa"?
+Dialogue: 0,1:59:56.10,1:59:56.78,Default,Tanaka Iori,0,0,60,,Thrilled!
+Dialogue: 0,1:59:57.18,1:59:57.88,Default,Sakamoto Erena,0,0,60,,"Jagaa."
+Dialogue: 0,1:59:57.96,1:59:59.43,Default,Takemoto Kurumi,0,0,60,,Where did that come from?
+Dialogue: 0,2:00:00.18,2:00:02.70,Default,Takemoto Kurumi,0,0,60,,Okay, so — no perfect score.
+Dialogue: 0,2:00:03.14,2:00:03.44,Default,Takemoto Kurumi,0,0,60,,So,
+Dialogue: 0,2:00:03.52,2:00:05.84,Default,Kuriyama Rina,0,0,60,,then what can't she eat? Three more.
+Dialogue: 0,2:00:05.92,2:00:08.20,Default,Takemoto Kurumi,0,0,60,,Um, well, just now Hina-tan
+Dialogue: 0,2:00:09.26,2:00:09.80,Default,Multiple,0,0,60,,Kalbi—
+Dialogue: 0,2:00:09.88,2:00:12.02,Default,Takemoto Kurumi,0,0,60,,lost kalbi, so
+Dialogue: 0,2:00:12.10,2:00:14.36,Default,Takemoto Kurumi,0,0,60,,what do you like next? After tongue.
+Dialogue: 0,2:00:14.44,2:00:15.20,Default,Jitoe Nene,0,0,60,,Harsh!
+Dialogue: 0,2:00:16.34,2:00:17.34,Default,Kuriyama Rina,0,0,60,,She's scary.
+Dialogue: 0,2:00:17.42,2:00:18.24,Default,Yasui Hina,0,0,60,,Harami.
+Dialogue: 0,2:00:18.32,2:00:19.56,Default,Takemoto Kurumi,0,0,60,,She can't eat harami.
+Dialogue: 0,2:00:20.32,2:00:22.52,Default,Takemoto Kurumi,0,0,60,,Sorry, everyone, she can't eat it anymore.
+Dialogue: 0,2:00:22.60,2:00:24.36,Default,Jitoe Nene,0,0,60,,Next time it'll just be beef tongue and pork tongue!
+Dialogue: 0,2:00:24.44,2:00:25.42,Default,Takemoto Kurumi,0,0,60,,This is bad!
+Dialogue: 0,2:00:25.50,2:00:29.04,Default,Takemoto Kurumi,0,0,60,,Then, shall we do question 3? Everyone, please erase.
+Dialogue: 0,2:00:29.50,2:00:31.24,Default,Yasui Hina,0,0,60,,This one is totally impossible, I bet.
+Dialogue: 0,2:00:31.32,2:00:32.06,Default,Takemoto Kurumi,0,0,60,,Okay, go ahead.
+Dialogue: 0,2:00:32.14,2:00:33.08,Default,Yasui Hina,0,0,60,,Okay, here goes.
+Dialogue: 0,2:00:33.16,2:00:37.92,Default,Yasui Hina,0,0,60,,How many stuffed toys are there at my house?
+Dialogue: 1,2:00:37.60,2:00:38.34,Default,Akiyoshi Yuka,0,0,105,,Hard!
+Dialogue: 0,2:00:39.50,2:00:41.46,Default,Kuriyama Rina,0,0,60,,Is it a lot or a few?
+Dialogue: 0,2:00:41.54,2:00:43.80,Default,Yasui Hina,0,0,60,,Compared to other people, a lot, I think.
+Dialogue: 0,2:00:43.88,2:00:45.52,Default,Akiyoshi Yuka,0,0,60,,Where are they in your room?
+Dialogue: 0,2:00:45.60,2:00:46.90,Default,Yasui Hina,0,0,60,,All on my bed.
+Dialogue: 0,2:00:48.26,2:00:49.72,Default,Morisaki Saaya,0,0,60,,Do they fit on the bed?
+Dialogue: 0,2:00:49.80,2:00:53.75,Default,Takemoto Kurumi,0,0,60,,Hmm, how big could they be?
+Dialogue: 0,2:00:58.51,2:01:00.01,Default,Yasui Hina,0,0,60,,But basically, they're all big.
+Dialogue: 0,2:01:01.16,2:01:03.56,Default,Takemoto Kurumi,0,0,60,,So that narrows it down quite a bit, but
+Dialogue: 0,2:01:04.14,2:01:07.50,Default,Takemoto Kurumi,0,0,60,,and so — 25, 26, 27, 28,
+Dialogue: 0,2:01:08.24,2:01:09.20,Default,Takemoto Kurumi,0,0,60,,And that's time!
+Dialogue: 0,2:01:09.28,2:01:11.14,Default,Takemoto Kurumi,0,0,60,,Everyone, did you write it?
+Dialogue: 0,2:01:12.96,2:01:15.46,Default,Takemoto Kurumi,0,0,60,,Then let's all hold them up at once.
+Dialogue: 0,2:01:15.54,2:01:16.60,Default,Takemoto Kurumi,0,0,60,,Ready, go!
+Dialogue: 0,2:01:19.00,2:01:21.04,Default,Takemoto Kurumi,0,0,60,,Pretty scattered, huh.
+Dialogue: 0,2:01:21.42,2:01:22.88,Default,Yasui Hina,0,0,60,,Nobody.
+Dialogue: 0,2:01:25.28,2:01:26.60,Default,Ihara Hanna,0,0,60,,Like, there are 100 — there are 100 of them!
+Dialogue: 0,2:01:26.68,2:01:27.35,Default,Takemoto Kurumi,0,0,60,,Uh, 100!
+Dialogue: 0,2:01:27.35,2:01:28.30,Default,Yasui Hina,0,0,60,,No way!
+Dialogue: 1,2:01:27.85,2:01:29.85,Default,Oba Risaki,0,0,105,,No way... huh? Ah, no, that's not it.
+Dialogue: 0,2:01:28.58,2:01:32.00,Default,Kuriyama Rina,0,0,60,,But Hina-tan, if nobody gets it, you won't be able to eat,
+Dialogue: 0,2:01:32.08,2:01:34.06,Default,Kuriyama Rina,0,0,60,,so why not cut the number down nicely?
+Dialogue: 0,2:01:34.54,2:01:36.32,Default,Takemoto Kurumi,0,0,60,,How is it? Anyone correct?
+Dialogue: 0,2:01:36.62,2:01:38.04,Default,Yasui Hina,0,0,60,,Nobody's correct, but
+Dialogue: 0,2:01:38.12,2:01:40.84,Default,Yasui Hina,0,0,60,,if Saa-chan went a little higher—
+Dialogue: 0,2:01:41.66,2:01:42.08,Default,Akiyoshi Yuka,0,0,60,,38?
+Dialogue: 0,2:01:42.16,2:01:42.81,Default,Imamura Maria,0,0,60,,Is that it?
+Dialogue: 0,2:01:43.72,2:01:44.76,Default,Morisaki Saaya,0,0,60,,38 or more?
+Dialogue: 0,2:01:45.22,2:01:46.62,Default,Imamura Maria,0,0,60,,So we can rewrite it?
+Dialogue: 0,2:01:47.40,2:01:48.04,Default,Yasui Hina,0,0,60,,Sure.
+Dialogue: 0,2:01:48.12,2:01:48.56,Default,Takemoto Kurumi,0,0,60,,No.
+Dialogue: 0,2:01:49.60,2:01:50.50,Default,Yasui Hina,0,0,60,,Aw, no!
+Dialogue: 0,2:01:50.75,2:01:52.65,Default,Takemoto Kurumi,0,0,60,,Then, the answer, please.
+Dialogue: 0,2:01:52.73,2:01:55.13,Default,Yasui Hina,0,0,60,,The answer is 41!
+Dialogue: 0,2:01:56.87,2:01:58.67,Default,Izawa Miyu,0,0,60,,Wow, that's a lot, huh.
+Dialogue: 0,2:01:59.81,2:02:00.67,Default,Ouchi Rinka,0,0,60,,But, but, but—
+Dialogue: 0,2:02:00.75,2:02:02.52,Default,Ouchi Rinka,0,0,60,,what if she decluttered...
+Dialogue: 0,2:02:03.08,2:02:04.04,Default,Yasui Hina,0,0,60,,Oh, right!
+Dialogue: 0,2:02:04.12,2:02:05.20,Default,Multiple,0,0,60,,True, true.
+Dialogue: 0,2:02:05.28,2:02:08.70,Default,Takemoto Kurumi,0,0,60,,If she declutters, it'd be 38?
+Dialogue: 0,2:02:08.78,2:02:10.26,Default,Kuriyama Rina,0,0,60,,If decluttering gets it down to 14,
+Dialogue: 0,2:02:10.34,2:02:12.50,Default,Kuriyama Rina,0,0,60,,Rinka will take you out for yakiniku!
+Dialogue: 0,2:02:12.58,2:02:13.60,Default,Yasui Hina,0,0,60,,Yay!
+Dialogue: 0,2:02:13.68,2:02:14.78,Default,Takemoto Kurumi,0,0,60,,She's older, after all.
+Dialogue: 0,2:02:14.86,2:02:15.66,Default,Yasui Hina,0,0,60,,Thank you!
+Dialogue: 0,2:02:16.84,2:02:17.72,Default,Takemoto Kurumi,0,0,60,,Alright, so,
+Dialogue: 0,2:02:18.20,2:02:20.16,Default,Takemoto Kurumi,0,0,60,,Hina-tan, this is bad.
+Dialogue: 0,2:02:20.24,2:02:21.68,Default,Takemoto Kurumi,0,0,60,,Everyone, what do you think?
+Dialogue: 0,2:02:21.76,2:02:23.98,Default,Takemoto Kurumi,0,0,60,,We've done three questions now, but
+Dialogue: 0,2:02:24.88,2:02:26.42,Default,Yasui Hina,0,0,60,,do you know Hina?
+Dialogue: 0,2:02:27.76,2:02:28.92,Default,Akiyoshi Yuka,0,0,60,,Way too hard.
+Dialogue: 0,2:02:29.56,2:02:31.44,Default,Yasui Hina,0,0,60,,Last question.
+Dialogue: 0,2:02:31.52,2:02:32.88,Default,Multiple,0,0,60,,It's pretty hard.
+Dialogue: 0,2:02:32.96,2:02:34.24,Default,Yasui Hina,0,0,60,,It's super hard.
+Dialogue: 0,2:02:34.32,2:02:35.91,Default,Yasui Hina,0,0,60,,This one's the hardest.
+Dialogue: 1,2:02:35.31,2:02:37.16,Default,Takemoto Kurumi,0,0,105,,They've been hard so far, but
+Dialogue: 0,2:02:37.24,2:02:39.22,Default,Takemoto Kurumi,0,0,60,,can you get them by guessing?
+Dialogue: 0,2:02:39.70,2:02:40.80,Default,Yasui Hina,0,0,60,,No, seriously,
+Dialogue: 0,2:02:43.26,2:02:46.34,Default,Yasui Hina,0,0,60,,I think you can probably get one,
+Dialogue: 0,2:02:46.42,2:02:48.84,Default,Multiple,0,0,60,,If you get even just one—
+Dialogue: 0,2:02:48.92,2:02:50.62,Default,Yasui Hina,0,0,60,,Please guess them all together!
+Dialogue: 0,2:02:50.70,2:02:53.94,Default,Takemoto Kurumi,0,0,60,,Then question 4, the very last one, please!
+Dialogue: 0,2:02:54.52,2:03:00.30,Default,Yasui Hina,0,0,60,,Everyone, name five lessons I've taken before!
+Dialogue: 0,2:03:01.18,2:03:01.66,Default,Akiyoshi Yuka,0,0,60,,Five, huh.
+Dialogue: 0,2:03:01.74,2:03:08.05,Default,Takemoto Kurumi,0,0,60,,Then with 16 of us, we'll be fine getting five.
+Dialogue: 0,2:03:08.13,2:03:09.47,Default,Imamura Maria,0,0,60,,So we can put down lots?
+Dialogue: 0,2:03:09.55,2:03:10.69,Default,Takemoto Kurumi,0,0,60,,They can put down lots, right?
+Dialogue: 0,2:03:10.77,2:03:11.89,Default,Yasui Hina,0,0,60,,You can.
+Dialogue: 0,2:03:12.41,2:03:13.82,Default,Takemoto Kurumi,0,0,60,,The star says it's fine.
+Dialogue: 0,2:03:14.60,2:03:17.74,Default,Takemoto Kurumi,0,0,60,,This is bad — next time she can't eat tongue anymore.
+Dialogue: 0,2:03:18.02,2:03:18.48,Default,Jitoe Nene,0,0,60,,Scary.
+Dialogue: 0,2:03:18.56,2:03:20.50,Default,Yasui Hina,0,0,60,,Please get them right!
+Dialogue: 0,2:03:20.58,2:03:21.46,Default,Takemoto Kurumi,0,0,60,,It's forbidden.
+Dialogue: 0,2:03:21.88,2:03:22.92,Default,Takemoto Kurumi,0,0,60,,This is bad.
+Dialogue: 0,2:03:25.03,2:03:26.81,Default,Imamura Maria,0,0,60,,So we can write more than five?
+Dialogue: 0,2:03:26.89,2:03:28.79,Default,Takemoto Kurumi,0,0,60,,We can get a lot!
+Dialogue: 0,2:03:28.87,2:03:30.22,Default,Takemoto Kurumi,0,0,60,,If everyone tries hard.
+Dialogue: 0,2:03:31.51,2:03:32.83,Default,Takemoto Kurumi,0,0,60,,Okay, time's up!
+Dialogue: 0,2:03:33.38,2:03:35.90,Default,Takemoto Kurumi,0,0,60,,Everyone, stop writing now, please.
+Dialogue: 0,2:03:35.98,2:03:38.92,Default,Yasui Hina,0,0,60,,There are things I haven't even told the fans.
+Dialogue: 0,2:03:39.48,2:03:41.18,Default,Takemoto Kurumi,0,0,60,,We might learn about Hina-tan here.
+Dialogue: 0,2:03:41.26,2:03:45.24,Default,Takemoto Kurumi,0,0,60,,Then let's all hold them up at once.
+Dialogue: 0,2:03:45.74,2:03:46.68,Default,Takemoto Kurumi,0,0,60,,Ready, go!
+Dialogue: 0,2:03:46.76,2:03:47.90,Default,Takemoto Kurumi,0,0,60,,Ta-da!
+Dialogue: 0,2:03:50.05,2:03:50.73,Default,Takemoto Kurumi,0,0,60,,Not bad?
+Dialogue: 0,2:03:50.99,2:03:51.69,Default,Imamura Maria,0,0,60,,How is it?
+Dialogue: 0,2:03:52.23,2:03:52.57,Default,Akiyoshi Yuka,0,0,60,,Well?
+Dialogue: 0,2:03:52.75,2:03:54.00,Default,Takemoto Kurumi,0,0,60,,Shall we go one by one?
+Dialogue: 0,2:03:54.17,2:03:55.11,Default,Takemoto Kurumi,0,0,60,,Hina-tan.
+Dialogue: 0,2:03:55.63,2:03:56.47,Default,Yasui Hina,0,0,60,,Um...
+Dialogue: 0,2:03:56.55,2:03:56.79,Default,Imamura Maria,0,0,60,,Okay.
+Dialogue: 0,2:03:57.79,2:03:58.51,Default,Yasui Hina,0,0,60,,Dance.
+Dialogue: 0,2:03:58.59,2:03:59.57,Default,Multiple,0,0,60,,Here it comes!
+Dialogue: 0,2:03:59.65,2:04:00.49,Default,Multiple,0,0,60,,Got it!
+Dialogue: 0,2:04:00.97,2:04:02.39,Default,Kuriyama Rina,0,0,60,,It's turning into a bingo game!
+Dialogue: 0,2:04:03.50,2:04:05.50,Default,Multiple,0,0,60,,Reach! Reach!
+Dialogue: 1,2:04:04.85,2:04:05.61,Default,Yasui Hina,0,0,105,,Uh...
+Dialogue: 0,2:04:05.69,2:04:06.77,Default,Yasui Hina,0,0,60,,Walking.
+Dialogue: 0,2:04:06.85,2:04:07.91,Default,Takemoto Kurumi,0,0,60,,Walking?
+Dialogue: 0,2:04:08.07,2:04:08.60,Default,Tanaka Iori,0,0,60,,Walking?!
+Dialogue: 0,2:04:08.79,2:04:09.44,Default,Takemoto Kurumi,0,0,60,,Walking...?
+Dialogue: 0,2:04:09.53,2:04:10.27,Default,Kuriyama Rina,0,0,60,,That's a hobby!
+Dialogue: 0,2:04:10.35,2:04:10.79,Default,Takemoto Kurumi,0,0,60,,Like modeling?
+Dialogue: 0,2:04:10.87,2:04:11.57,Default,Yasui Hina,0,0,60,,Yes, yes!
+Dialogue: 0,2:04:11.65,2:04:13.29,Default,Yasui Hina,0,0,60,,I took lessons in it.
+Dialogue: 0,2:04:13.37,2:04:13.85,Default,Akiyoshi Yuka,0,0,60,,Exercise.
+Dialogue: 0,2:04:13.93,2:04:14.22,Default,Yasui Hina,0,0,60,,Also—
+Dialogue: 0,2:04:14.53,2:04:15.21,Default,Akiyoshi Yuka,0,0,60,,I'm curious.
+Dialogue: 0,2:04:15.29,2:04:16.17,Default,Yasui Hina,0,0,60,,Swimming.
+Dialogue: 0,2:04:17.33,2:04:18.49,Default,Imamura Maria,0,0,60,,That's two!
+Dialogue: 0,2:04:18.89,2:04:19.63,Default,Akiyoshi Yuka,0,0,60,,Me too!
+Dialogue: 0,2:04:19.71,2:04:20.45,Default,Yasui Hina,0,0,60,,Calligraphy.
+Dialogue: 0,2:04:21.65,2:04:23.80,Default,Akiyoshi Yuka,0,0,60,,Everyone does calligraphy, right?
+Dialogue: 0,2:04:23.87,2:04:24.71,Default,Yasui Hina,0,0,60,,Piano.
+Dialogue: 0,2:04:24.72,2:04:26.12,Default,Imamura Maria,0,0,60,,Yes! That's three!
+Dialogue: 0,2:04:26.72,2:04:27.62,Default,Jitoe Nene,0,0,60,,Oh! Reach, reach!
+Dialogue: 0,2:04:29.30,2:04:31.50,Default,Yasui Hina,0,0,60,,And the last one is abacus!
+Dialogue: 0,2:04:40.38,2:04:43.24,Default,Jitoe Nene,0,0,60,,So with Maria-san, harami, kalbi and beef tongue are unlocked!
+Dialogue: 0,2:04:43.32,2:04:48.08,Default,Yasui Hina,0,0,60,,Just a moment ago Maria-san and I were talking about going out to eat.
+Dialogue: 0,2:04:49.31,2:04:51.35,Default,Imamura Maria,0,0,60,,I went and wrote seven of them.
+Dialogue: 0,2:04:51.43,2:04:52.84,Default,Jitoe Nene,0,0,60,,You went and wrote them?
+Dialogue: 0,2:04:53.55,2:04:55.41,Default,Imamura Maria,0,0,60,,Let's go! Let's go for yakiniku next time.
+Dialogue: 0,2:04:55.49,2:04:59.13,Default,Takemoto Kurumi,0,0,60,,Then it's settled: yakiniku with Maria-san!
+Dialogue: 0,2:05:00.17,2:05:02.76,Default,Takemoto Kurumi,0,0,60,,Everyone, did you learn lots about Hina-tan?
+Dialogue: 0,2:05:06.94,2:05:10.98,Default,Takemoto Kurumi,0,0,60,,And that was "Hina-tan Quiz: who can take first place?!"
+Dialogue: 0,2:05:16.54,2:05:19.86,Default,Takemoto Kurumi,0,0,60,,Now, we've been entrusted with a letter from a certain someone.
+Dialogue: 0,2:05:19.94,2:05:21.64,Default,Takemoto Kurumi,0,0,60,,Then, Ere-chan, please.
+Dialogue: 0,2:05:26.70,2:05:28.76,Default,Imamura Maria,0,0,60,,Wait a moment, please.
+Dialogue: 0,2:05:31.42,2:05:33.33,Default,Jitoe Nene,0,0,60,,Hina-tan's all ready!
+Dialogue: 0,2:05:34.77,2:05:36.30,Default,Jitoe Nene,0,0,60,,I don't even know anymore.
+Dialogue: 0,2:05:43.33,2:05:44.07,Default,Sakamoto Erena,0,0,60,,Is she okay?
+Dialogue: 0,2:05:44.75,2:05:46.48,Default,Kuriyama Rina,0,0,60,,Just a little more, sorry.
+Dialogue: 0,2:05:47.04,2:05:47.63,Default,Member,0,0,60,,Thank you.
+Dialogue: 0,2:05:50.27,2:05:51.75,Default,Sakamoto Erena,0,0,60,,Then I'll read it.
+Dialogue: 0,2:05:52.55,2:05:53.35,Default,Sakamoto Erena,0,0,60,,"To Hina-tan,
+Dialogue: 0,2:05:54.23,2:05:55.97,Default,Sakamoto Erena,0,0,60,,happy 14th birthday.
+Dialogue: 0,2:05:56.61,2:06:00.35,Default,Sakamoto Erena,0,0,60,,Before I knew it, you started looking up to me, calling me 'Ere-chan, Ere-chan,'
+Dialogue: 0,2:06:00.43,2:06:03.06,Default,Sakamoto Erena,0,0,60,,and as your big sister, I'm really happy about that.
+Dialogue: 0,2:06:03.14,2:06:06.92,Default,Sakamoto Erena,0,0,60,,You often invite me out to eat and come talk to me,
+Dialogue: 0,2:06:07.00,2:06:10.96,Default,Sakamoto Erena,0,0,60,,so you feel less like a junior and more like a cute little sister.
+Dialogue: 0,2:06:11.48,2:06:15.72,Default,Sakamoto Erena,0,0,60,,You have a mysteriously high charm level that's almost enviable,
+Dialogue: 0,2:06:16.10,2:06:19.14,Default,Sakamoto Erena,0,0,60,,and you're the kind of girl who can push right in with seniors and juniors alike,
+Dialogue: 0,2:06:19.22,2:06:21.34,Default,Sakamoto Erena,0,0,60,,so positive — I think it's amazing.
+Dialogue: 0,2:06:22.44,2:06:25.06,Default,Sakamoto Erena,0,0,60,,But looking at you from where I stand as your senior,
+Dialogue: 0,2:06:25.14,2:06:28.62,Default,Sakamoto Erena,0,0,60,,I often feel you're the type
+Dialogue: 0,2:06:28.70,2:06:30.26,Default,Sakamoto Erena,0,0,60,,who doesn't show people your worries or weak spots.
+Dialogue: 0,2:06:30.34,2:06:33.46,Default,Sakamoto Erena,0,0,60,,Once, when you came to me saying, 'I'm worried about this kind of thing,'
+Dialogue: 0,2:06:33.54,2:06:36.38,Default,Sakamoto Erena,0,0,60,,and talked to me about something small,
+Dialogue: 0,2:06:36.46,2:06:38.46,Default,Sakamoto Erena,0,0,60,,I thought, this girl really watches the people around her,
+Dialogue: 0,2:06:38.54,2:06:41.78,Default,Sakamoto Erena,0,0,60,,she's grown-up and calm for 14,
+Dialogue: 0,2:06:41.86,2:06:44.74,Default,Sakamoto Erena,0,0,60,,and she's someone who worries a lot about others.
+Dialogue: 0,2:06:45.28,2:06:47.58,Default,Sakamoto Erena,0,0,60,,And I was really happy
+Dialogue: 0,2:06:47.66,2:06:49.90,Default,Sakamoto Erena,0,0,60,,that you opened up to me about your worries then.
+Dialogue: 0,2:06:49.98,2:06:52.76,Default,Sakamoto Erena,0,0,60,,Looking at you, Hina, an only child like me,
+Dialogue: 0,2:06:52.84,2:06:54.94,Default,Sakamoto Erena,0,0,60,,I feel we're alike somehow,
+Dialogue: 0,2:06:55.32,2:06:56.72,Default,Sakamoto Erena,0,0,60,,and somehow I can't leave you alone.
+Dialogue: 0,2:06:56.80,2:07:01.50,Default,Sakamoto Erena,0,0,60,,I find myself thinking, 'Is Hina okay?' like I would about a little sister.
+Dialogue: 0,2:07:03.76,2:07:06.04,Default,Sakamoto Erena,0,0,60,,Hina, you're good at both dancing and singing,
+Dialogue: 0,2:07:06.12,2:07:08.59,Default,Sakamoto Erena,0,0,60,,and I think your potential is really high,
+Dialogue: 0,2:07:08.70,2:07:10.02,Default,Sakamoto Erena,0,0,60,,and now that you're a team member,
+Dialogue: 0,2:07:10.10,2:07:12.42,Default,Sakamoto Erena,0,0,60,,have more and more confidence in yourself,
+Dialogue: 0,2:07:12.50,2:07:16.10,Default,Sakamoto Erena,0,0,60,,and I think it's fine to show yourself off without holding back.
+Dialogue: 0,2:07:16.18,2:07:19.80,Default,Sakamoto Erena,0,0,60,,Every time I bring up the word 'graduation' in the dressing room or an MC,
+Dialogue: 0,2:07:19.88,2:07:24.22,Default,Sakamoto Erena,0,0,60,,you tell me, with teary eyes, 'I almost cried' — that's you, Hina-tan.
+Dialogue: 0,2:07:24.76,2:07:28.52,Default,Sakamoto Erena,0,0,60,,Thank you so much for being so close to me and looking up to me.
+Dialogue: 0,2:07:29.12,2:07:31.00,Default,Sakamoto Erena,0,0,60,,You come and talk to me a lot,
+Dialogue: 0,2:07:31.36,2:07:35.60,Default,Sakamoto Erena,0,0,60,,but we're ten years apart, so sometimes I feel a generation gap,
+Dialogue: 0,2:07:36.12,2:07:39.26,Default,Sakamoto Erena,0,0,60,,and sometimes I wonder if we're even having a conversation,
+Dialogue: 0,2:07:39.34,2:07:42.36,Default,Sakamoto Erena,0,0,60,,but just you talking to me makes me really happy.
+Dialogue: 0,2:07:45.93,2:07:47.77,Default,Sakamoto Erena,0,0,60,,I'm graduating soon,
+Dialogue: 0,2:07:47.85,2:07:49.92,Default,Sakamoto Erena,0,0,60,,so our time together is limited,
+Dialogue: 0,2:07:50.00,2:07:52.06,Default,Sakamoto Erena,0,0,60,,but let's make lots of memories.
+Dialogue: 0,2:07:52.54,2:07:54.84,Default,Sakamoto Erena,0,0,60,,There'll be lots of worries,
+Dialogue: 0,2:07:54.92,2:07:57.28,Default,Sakamoto Erena,0,0,60,,and lots of things will happen from here on,
+Dialogue: 0,2:07:57.36,2:07:58.76,Default,Sakamoto Erena,0,0,60,,but you're only 14.
+Dialogue: 0,2:07:58.84,2:08:01.96,Default,Sakamoto Erena,0,0,60,,If you keep running at full speed from here,
+Dialogue: 0,2:08:02.04,2:08:04.63,Default,Sakamoto Erena,0,0,60,,I'm sure a bright future is waiting for you.
+Dialogue: 0,2:08:05.50,2:08:08.74,Default,Sakamoto Erena,0,0,60,,So keep going and enjoy it, the Hina-tan way.
+Dialogue: 0,2:08:09.58,2:08:11.68,Default,Sakamoto Erena,0,0,60,,If anything happens, I'll always listen.
+Dialogue: 0,2:08:11.76,2:08:14.52,Default,Sakamoto Erena,0,0,60,,Let's go for that shabu-shabu again anytime.
+Dialogue: 0,2:08:15.38,2:08:17.52,Default,Sakamoto Erena,0,0,60,,I'm looking forward to watching you grow, too.
+Dialogue: 0,2:08:17.60,2:08:18.84,Default,Sakamoto Erena,0,0,60,,Love you!
+Dialogue: 0,2:08:18.92,2:08:20.78,Default,Sakamoto Erena,0,0,60,,Here's to a wonderful year.
+Dialogue: 0,2:08:21.32,2:08:22.56,Default,Sakamoto Erena,0,0,60,,From Sakamoto Erena."
+Dialogue: 0,2:08:30.98,2:08:31.76,Default,Imamura Maria,0,0,60,,Baby!
+Dialogue: 0,2:08:31.84,2:08:34.06,Default,Takemoto Kurumi,0,0,60,,The letter from Ere-chan —
+Dialogue: 0,2:08:34.14,2:08:35.20,Default,Takemoto Kurumi,0,0,60,,how was it?
+Dialogue: 0,2:08:38.27,2:08:40.17,Default,Yasui Hina,0,0,60,,I'm lonely.
+Dialogue: 0,2:08:42.10,2:08:43.28,Default,Sakamoto Erena,0,0,60,,I'm still here!
+Dialogue: 0,2:08:44.46,2:08:47.12,Default,Yasui Hina,0,0,60,,but in 43 days you'll be gone.
+Dialogue: 0,2:08:47.84,2:08:49.24,Default,Takemoto Kurumi,0,0,60,,That's so precise!
+Dialogue: 1,2:08:48.03,2:08:50.03,Default,Sakamoto Erena,0,0,105,,You were counting!? Incredible!
+Dialogue: 0,2:08:52.58,2:08:53.32,Default,Yasui Hina,0,0,60,,I was happy.
+Dialogue: 0,2:08:53.40,2:08:53.99,Default,Sakamoto Erena,0,0,60,,Thank you.
+Dialogue: 0,2:08:55.59,2:08:57.39,Default,Yasui Hina,0,0,60,,Thank you.
+Dialogue: 0,2:08:58.22,2:09:00.02,Default,Sakamoto Erena,0,0,60,,Do your best — I'm rooting for you.
+Dialogue: 0,2:09:00.10,2:09:00.51,Default,Yasui Hina,0,0,60,,I will!
+Dialogue: 0,2:09:03.87,2:09:04.87,Default,Takemoto Kurumi,0,0,60,,It's lonely, huh.
+Dialogue: 0,2:09:07.21,2:09:08.01,Default,Takemoto Kurumi,0,0,60,,But you know,
+Dialogue: 0,2:09:08.09,2:09:13.39,Default,Takemoto Kurumi,0,0,60,,I think you'll still get to see her in Fukuoka — or, well, see her,
+Dialogue: 0,2:09:14.45,2:09:16.45,Default,Takemoto Kurumi,0,0,60,,why am I the one wrapping this up?
+Dialogue: 0,2:09:17.31,2:09:19.69,Default,Takemoto Kurumi,0,0,60,,Let's keep leaning on her from now on.
+Dialogue: 0,2:09:19.77,2:09:22.65,Default,Takemoto Kurumi,0,0,60,,Even though there aren't many days left.
+Dialogue: 0,2:09:23.11,2:09:24.09,Default,Takemoto Kurumi,0,0,60,,Do you need a tissue?
+Dialogue: 0,2:09:24.77,2:09:25.63,Default,Sakamoto Erena,0,0,60,,Is there a tissue?
+Dialogue: 0,2:09:29.22,2:09:30.30,Default,Sakamoto Erena,0,0,60,,Don't cry.
+Dialogue: 0,2:09:31.01,2:09:33.23,Default,Imamura Maria,0,0,60,,Seeing this makes me think, she's really 14.
+Dialogue: 0,2:09:33.31,2:09:35.56,Default,Takemoto Kurumi,0,0,60,,Now she'll give her speech,
+Dialogue: 0,2:09:35.64,2:09:37.24,Default,Takemoto Kurumi,0,0,60,,so let her fix her face first.
+Dialogue: 0,2:09:37.32,2:09:38.73,Default,Multiple,0,0,60,,Right, that's important.
+Dialogue: 0,2:09:40.00,2:09:40.71,Default,Member,0,0,60,,Such a baby.
+Dialogue: 0,2:09:41.38,2:09:47.79,Default,Takemoto Kurumi,0,0,60,,Then, to all the fans, a word or two, or as much as you like.
+Dialogue: 0,2:09:56.83,2:10:01.57,Default,Yasui Hina,0,0,60,,First, to the fans who held this birthday show for me today,
+Dialogue: 0,2:10:01.65,2:10:03.11,Default,Yasui Hina,0,0,60,,everyone who came,
+Dialogue: 0,2:10:03.19,2:10:05.27,Default,Yasui Hina,0,0,60,,and everyone watching on DMM:
+Dialogue: 0,2:10:05.35,2:10:06.45,Default,Yasui Hina,0,0,60,,thank you so much.
+Dialogue: 0,2:10:12.60,2:10:13.17,Default,Yasui Hina,0,0,60,,Before I give my speech —
+Dialogue: 0,2:10:14.28,2:10:16.06,Default,Yasui Hina,0,0,60,,my Japanese is weak,
+Dialogue: 0,2:10:16.14,2:10:18.79,Default,Yasui Hina,0,0,60,,so I'm really sorry if I say something weird.
+Dialogue: 0,2:10:20.76,2:10:26.20,Default,Yasui Hina,0,0,60,,I felt that being 13 was a really intense year.
+Dialogue: 0,2:10:26.86,2:10:30.90,Default,Yasui Hina,0,0,60,,What left the biggest impression on me at 13
+Dialogue: 0,2:10:30.98,2:10:32.24,Default,Member,0,0,60,,was my
+Dialogue: 0,2:10:36.88,2:10:38.52,Default,Yasui Hina,0,0,60,,promotion.
+Dialogue: 0,2:10:44.47,2:10:48.33,Default,Yasui Hina,0,0,60,,When I first joined, I didn't really understand promotions,
+Dialogue: 0,2:10:48.41,2:10:51.90,Default,Yasui Hina,0,0,60,,and I was really confident in myself,
+Dialogue: 0,2:10:53.39,2:10:55.99,Default,Yasui Hina,0,0,60,,and I thought I'd get promoted right away.
+Dialogue: 0,2:11:00.45,2:11:06.00,Default,Yasui Hina,0,0,60,,But every time promotions were announced, my name wasn't called,
+Dialogue: 0,2:11:08.91,2:11:14.71,Default,Yasui Hina,0,0,60,,and I kept watching my same-gens get promoted, and I lost confidence in myself, and
+Dialogue: 0,2:11:16.34,2:11:16.60,Default,Yasui Hina,0,0,60,,I
+Dialogue: 0,2:11:16.68,2:11:20.10,Default,Yasui Hina,0,0,60,,really thought I wasn't cut out to be an idol at all.
+Dialogue: 0,2:11:24.62,2:11:25.96,Default,Yasui Hina,0,0,60,,I —
+Dialogue: 0,2:11:26.37,2:11:31.23,Default,Yasui Hina,0,0,60,,with Yuina, who was struggling with the promotion alongside me the whole time,
+Dialogue: 0,2:11:31.73,2:11:33.07,Default,Yasui Hina,0,0,60,,we thought it over many times,
+Dialogue: 0,2:11:33.15,2:11:35.59,Default,Yasui Hina,0,0,60,,we cried together,
+Dialogue: 0,2:11:36.37,2:11:38.71,Default,Yasui Hina,0,0,60,,and we messaged on LINE so many times
+Dialogue: 0,2:11:39.17,2:11:41.35,Default,Yasui Hina,0,0,60,,about what we were lacking.
+Dialogue: 0,2:11:43.87,2:11:49.74,Default,Yasui Hina,0,0,60,,We could only open up to each other about our worries,
+Dialogue: 0,2:11:50.11,2:11:55.89,Default,Yasui Hina,0,0,60,,and I couldn't talk about what I was struggling with to the other members either.
+Dialogue: 0,2:12:02.51,2:12:04.31,Default,Yasui Hina,0,0,60,,Staff and fans
+Dialogue: 0,2:12:05.55,2:12:10.02,Default,Yasui Hina,0,0,60,,really do ask me, "Hina, don't you have any worries?"
+Dialogue: 0,2:12:11.47,2:12:17.47,Default,Yasui Hina,0,0,60,,but like I said, even though I had worries, I'd say I didn't,
+Dialogue: 0,2:12:17.55,2:12:20.55,Default,Yasui Hina,0,0,60,,I couldn't tell the people around me how I felt,
+Dialogue: 0,2:12:21.36,2:12:24.24,Default,Yasui Hina,0,0,60,,and all I could do was run away from my feelings,
+Dialogue: 0,2:12:25.95,2:12:30.57,Default,Yasui Hina,0,0,60,,and to my mom, who's supported me all along and still does,
+Dialogue: 0,2:12:30.65,2:12:32.97,Default,Yasui Hina,0,0,60,,I always felt so sorry,
+Dialogue: 0,2:12:33.05,2:12:34.26,Default,Yasui Hina,0,0,60,,and I...
+Dialogue: 0,2:12:39.86,2:12:45.95,Default,Yasui Hina,0,0,60,,...and I...thought I was a hopeless person.
+Dialogue: 0,2:12:49.40,2:12:52.16,Default,Yasui Hina,0,0,60,,At a concert...
+Dialogue: 0,2:12:55.83,2:12:58.03,Default,Yasui Hina,0,0,60,,...when we did "HaKaTa Kyuuketsuki,"
+Dialogue: 0,2:13:00.71,2:13:01.95,Default,Yasui Hina,0,0,60,,apart from the quartet —
+Dialogue: 0,2:13:02.03,2:13:05.38,Default,Yasui Hina,0,0,60,,the three in the quartet other than me were at the front,
+Dialogue: 0,2:13:07.06,2:13:09.14,Default,Yasui Hina,0,0,60,,and Hina and the 7th gens were at the back,
+Dialogue: 0,2:13:10.23,2:13:11.79,Default,Yasui Hina,0,0,60,,and joining the rehearsals,
+Dialogue: 0,2:13:11.87,2:13:18.28,Default,Yasui Hina,0,0,60,,and going out in front of the fans in the real show — I really hated it, it was embarrassing and frustrating.
+Dialogue: 0,2:13:22.96,2:13:27.02,Default,Yasui Hina,0,0,60,,At other concerts too, I was always at the edge,
+Dialogue: 0,2:13:27.10,2:13:32.33,Default,Yasui Hina,0,0,60,,but even when I was at the edge, the fans always looked for me and found me,
+Dialogue: 0,2:13:32.43,2:13:33.97,Default,Yasui Hina,0,0,60,,and I'm always grateful.
+Dialogue: 0,2:13:38.07,2:13:39.54,Default,Yasui Hina,0,0,60,,At the high-touch events,
+Dialogue: 0,2:13:39.98,2:13:45.71,Default,Yasui Hina,0,0,60,,while lots of my same-gens had long lines in the lanes next to me,
+Dialogue: 0,2:13:45.91,2:13:48.98,Default,Yasui Hina,0,0,60,,only a few people came to me,
+Dialogue: 0,2:13:50.24,2:13:51.44,Default,Yasui Hina,0,0,60,,and I felt sad,
+Dialogue: 0,2:13:54.08,2:13:56.82,Default,Yasui Hina,0,0,60,,and I thought really hard about
+Dialogue: 0,2:13:56.90,2:13:59.19,Default,Yasui Hina,0,0,60,,how I could get lots of people to come.
+Dialogue: 0,2:14:00.97,2:14:04.31,Default,Yasui Hina,0,0,60,,But lately I've been in lots of shows,
+Dialogue: 0,2:14:05.17,2:14:08.03,Default,Yasui Hina,0,0,60,,and lots of people tell me things like,
+Dialogue: 0,2:14:08.11,2:14:10.70,Default,Yasui Hina,0,0,60,,"I saw you at a show and you caught my eye,"
+Dialogue: 0,2:14:11.05,2:14:13.85,Default,Yasui Hina,0,0,60,,and so many fans line up for me
+Dialogue: 0,2:14:13.93,2:14:16.28,Default,Yasui Hina,0,0,60,,that I'm talking nonstop the whole time,
+Dialogue: 0,2:14:16.65,2:14:18.25,Default,Yasui Hina,0,0,60,,and I almost cry.
+Dialogue: 0,2:14:19.90,2:14:21.18,Default,Yasui Hina,0,0,60,,Thank you so much.
+Dialogue: 0,2:14:22.42,2:14:26.46,Default,Yasui Hina,0,0,60,,I'll work hard so that lots more people get to know me.
+Dialogue: 0,2:14:28.15,2:14:34.03,Default,Yasui Hina,0,0,60,,I think 13 was a year I struggled more than ever before.
+Dialogue: 0,2:14:35.76,2:14:39.96,Default,Yasui Hina,0,0,60,,At 14, I want to work hard properly, take on every challenge,
+Dialogue: 0,2:14:40.42,2:14:44.52,Default,Yasui Hina,0,0,60,,and make it a good year, smiling all the time, with no worries.
+Dialogue: 0,2:14:44.60,2:14:48.32,Default,Yasui Hina,0,0,60,,Once again, thank you for holding my birthday show
+Dialogue: 0,2:14:48.40,2:14:50.72,Default,Yasui Hina,0,0,60,,and for coming out to see it.
+Dialogue: 0,2:14:51.72,2:14:53.84,Default,Yasui Hina,0,0,60,,Please keep supporting me at 14 too!
+Dialogue: 0,2:15:02.51,2:15:04.65,Default,Takemoto Kurumi,0,0,60,,When we went out to eat, Hina-tan
+Dialogue: 0,2:15:05.29,2:15:10.55,Default,Takemoto Kurumi,0,0,60,,told me every single time how happy she was to have joined HKT's KIV,
+Dialogue: 0,2:15:10.63,2:15:11.71,Default,Takemoto Kurumi,0,0,60,,which makes me happy too,
+Dialogue: 0,2:15:11.79,2:15:16.09,Default,Takemoto Kurumi,0,0,60,,and before joining HKT she sometimes didn't like school,
+Dialogue: 0,2:15:16.17,2:15:18.73,Default,Takemoto Kurumi,0,0,60,,and had a run of tough days,
+Dialogue: 0,2:15:18.81,2:15:22.23,Default,Takemoto Kurumi,0,0,60,,but since joining HKT she says it's always really fun,
+Dialogue: 0,2:15:22.31,2:15:23.73,Default,Takemoto Kurumi,0,0,60,,and that made me happy too, so
+Dialogue: 0,2:15:23.81,2:15:27.05,Default,Takemoto Kurumi,0,0,60,,give yourself proper credit for your potential —
+Dialogue: 0,2:15:27.13,2:15:29.21,Default,Takemoto Kurumi,0,0,60,,you've gotten so cute already —
+Dialogue: 0,2:15:29.29,2:15:33.05,Default,Takemoto Kurumi,0,0,60,,so that lots more people can see your charm from here on,
+Dialogue: 0,2:15:33.13,2:15:34.83,Default,Takemoto Kurumi,0,0,60,,let's work hard together!
+Dialogue: 0,2:15:34.91,2:15:36.29,Default,Takemoto Kurumi,0,0,60,,Congratulations!
+Dialogue: 0,2:15:42.12,2:15:45.36,Default,Takemoto Kurumi,0,0,60,,Now, finally, let's all wish Hina-tan a happy birthday!
+Dialogue: 0,2:15:45.84,2:15:47.37,Default,Takemoto Kurumi,0,0,60,,Hina-tan, happy birthday —
+Dialogue: 0,2:15:47.82,2:15:48.88,Default,All,0,0,60,,Congratulations!
+Dialogue: 0,2:15:58.62,2:16:01.10,Default,Takemoto Kurumi,0,0,60,,Next is the last song,
+Dialogue: 0,2:16:01.18,2:16:04.80,Default,Takemoto Kurumi,0,0,60,,everyone, are you ready to call for Hina-tan?
+Dialogue: 0,2:16:06.94,2:16:10.64,Default,Takemoto Kurumi,0,0,60,,Hina-tan, anything to hype everyone up?
+Dialogue: 0,2:16:15.18,2:16:17.10,Default,Yasui Hina,0,0,60,,Some of you might not like it, but —
+Dialogue: 0,2:16:17.18,2:16:18.28,Default,Yasui Hina,0,0,60,,do you like meat?
+Dialogue: 0,2:16:21.89,2:16:24.79,Default,Takemoto Kurumi,0,0,60,,Satisfied? That surprised me!
+Dialogue: 1,2:16:23.01,2:16:23.79,Default,Yasui Hina,0,0,105,,Satisfied!
+Dialogue: 0,2:16:24.87,2:16:25.59,Default,Takemoto Kurumi,0,0,60,,Oh, really.
+Dialogue: 0,2:16:26.37,2:16:30.05,Default,Takemoto Kurumi,0,0,60,,But seeing a little 14-year-old like this think and worry so much
+Dialogue: 0,2:16:30.13,2:16:34.17,Default,Takemoto Kurumi,0,0,60,,and work so hard makes you really want to support her, but
+Dialogue: 0,2:16:34.25,2:16:37.37,Default,Takemoto Kurumi,0,0,60,,everyone, will you keep loving Hina-tan from here on?
+Dialogue: 0,2:16:39.83,2:16:40.95,Default,Takemoto Kurumi,0,0,60,,Then please listen:
+Dialogue: 0,2:16:41.03,2:16:42.27,Default,Takemoto Kurumi,0,0,60,,"Saikyou Idol
+Dialogue: 0,2:16:42.77,2:16:43.42,Default,All,0,0,60,,Yoroshiku!"
+Dialogue: 0,2:19:45.90,2:19:48.90,Default,Imamura Maria,0,0,60,,Thank you so much for coming today.
+Dialogue: 0,2:19:50.32,2:19:51.50,Default,All,0,0,60,,Thank you very much.
+Dialogue: 0,2:19:59.06,2:20:02.78,Default,Imamura Maria,0,0,60,,After the show, we'll see you off to express our gratitude.
+Dialogue: 0,2:20:02.86,2:20:05.92,Default,Imamura Maria,0,0,60,,Please wait where you are until the staff guide you.
+Dialogue: 0,2:20:06.34,2:20:08.28,Default,Imamura Maria,0,0,60,,Then let's do the final greeting.
+Dialogue: 0,2:20:14.88,2:20:15.70,Default,Imamura Maria,0,0,60,,Wait a moment.
+Dialogue: 0,2:20:17.77,2:20:19.97,Default,Crowd,0,0,60,,Hina-tan's 14th birthday —
+Dialogue: 0,2:20:20.48,2:20:21.28,Default,Yasui Hina,0,0,60,,Ready, go!
+Dialogue: 0,2:20:21.86,2:20:23.20,Default,Crowd,0,0,60,,Congratulations!
+Dialogue: 0,2:20:30.38,2:20:31.34,Default,All,0,0,60,,Congratulations!
+Dialogue: 0,2:22:53.07,2:22:54.97,Default,Yasui Hina,0,0,60,,The show is over!
+Dialogue: 0,2:22:57.68,2:22:59.88,Default,Imamura Maria,0,0,60,,How was it?
+Dialogue: 1,2:22:57.83,2:22:59.03,Default,Sakamoto Erena,0,0,105,,Good work, everyone!
+Dialogue: 0,2:22:59.92,2:23:01.13,Default,Yasui Hina,0,0,60,,It was fun!
+Dialogue: 0,2:23:01.40,2:23:02.32,Default,Sakamoto Erena,0,0,60,,Were you nervous?
+Dialogue: 0,2:23:02.40,2:23:04.04,Default,Yasui Hina,0,0,60,,I was only nervous for 'ONEW'.
+Dialogue: 0,2:23:04.12,2:23:04.96,Default,Sakamoto Erena,0,0,60,,I see.
+Dialogue: 0,2:23:06.40,2:23:08.56,Default,Imamura Maria,0,0,60,,Since way back, ever since ONEW was decided,
+Dialogue: 0,2:23:08.64,2:23:11.74,Default,Imamura Maria,0,0,60,,Hina-tan had been saying she'd decide the hairstyles.
+Dialogue: 0,2:23:11.82,2:23:13.24,Default,Sakamoto Erena,0,0,60,,You were saying it from quite a few shows back, right?
+Dialogue: 0,2:23:13.32,2:23:14.92,Default,Yasui Hina,0,0,60,,I was saying it from quite a while back.
+Dialogue: 0,2:23:15.00,2:23:16.86,Default,Sakamoto Erena,0,0,60,,It's a matching symmetry-partner hairstyle with Ere-chan.
+Dialogue: 0,2:23:16.94,2:23:19.34,Default,Imamura Maria,0,0,60,,And Hina-tan's braids combine the two of them.
+Dialogue: 0,2:23:19.42,2:23:20.36,Default,Yasui Hina,0,0,60,,That's right!
+Dialogue: 0,2:23:20.84,2:23:21.70,Default,Imamura Maria,0,0,60,,She picked it for us.
+Dialogue: 0,2:23:21.78,2:23:22.37,Default,Sakamoto Erena,0,0,60,,Thank you.
+Dialogue: 0,2:23:22.88,2:23:23.60,Default,Yasui Hina,0,0,60,,Thank you so much.
+Dialogue: 0,2:23:23.68,2:23:24.44,Default,Yasui Hina,0,0,60,,Thank you too.
+Dialogue: 0,2:23:24.52,2:23:26.22,Default,Sakamoto Erena,0,0,60,,So, which one do you like more?
+Dialogue: 0,2:23:26.30,2:23:27.04,Default,Imamura Maria,0,0,60,,Uh-oh.
+Dialogue: 0,2:23:29.23,2:23:31.82,Default,Imamura Maria,0,0,60,,This decides who she goes for yakiniku with.
+Dialogue: 0,2:23:34.96,2:23:36.48,Default,Sakamoto Erena,0,0,60,,Okay, 5, 4—
+Dialogue: 0,2:23:36.56,2:23:37.34,Default,Yasui Hina,0,0,60,,Which one?
+Dialogue: 0,2:23:37.54,2:23:39.06,Default,Yasui Hina,0,0,60,,Which one?
+Dialogue: 0,2:23:41.26,2:23:43.04,Default,Yasui Hina,0,0,60,,Then let's go for yakiniku, the three of us!
+Dialogue: 0,2:23:43.12,2:23:43.46,Default,Sakamoto Erena,0,0,60,,Let's go!
+Dialogue: 0,2:23:43.54,2:23:44.84,Default,Imamura Maria,0,0,60,,Wow, thanks for the treat, Ere-chan!
+Dialogue: 0,2:23:48.62,2:23:49.22,Default,Imamura Maria,0,0,60,,I can't wait.
+Dialogue: 0,2:23:51.78,2:23:53.62,Default,Sakamoto Erena,0,0,60,,Do your best at the next one too!
+Dialogue: 0,2:23:53.70,2:23:54.28,Default,Yasui Hina,0,0,60,,I will!
+Dialogue: 0,2:23:54.36,2:23:56.40,Default,Sakamoto Erena,0,0,60,,Be confident and stay positive!
+Dialogue: 0,2:23:56.48,2:23:57.22,Default,Yasui Hina,0,0,60,,I will!
+Dialogue: 0,2:23:58.28,2:24:00.28,Default,Imamura Maria,0,0,60,,So please watch the next show too.
+Dialogue: 0,2:24:00.70,2:24:01.30,Default,Multiple,0,0,60,,Bye-bye!
+Dialogue: 0,2:24:01.38,2:24:02.18,Default,Sakamoto Erena,0,0,60,,Congratulations!
+Dialogue: 0,2:24:02.26,2:24:03.44,Default,Yasui Hina,0,0,60,,Thank you very much!

@@ -39,6 +39,8 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 | `subs post-asr [seg..]` | C/D prep | segment silence → `cleanup_ja.py` → `build_cues_from_asr.py` → `find_gaps.py` → `ja_lists/<seg>.txt` |
 | `subs crops a-b ...` | D / evidence | tight VAD-off large-v3 crops at T0.0 + T0.4, resumable JSON |
 | `subs rescan --ver V` | D (TRIAL) | missed-line rescan: <3 s gaps + holes inside ballooned cues → T0 screen → candidates + T0.4 confirm |
+| `subs endscan [--investigate] [--from T] [--to T] [--cues versions/V_cues.json]` | D (TRIAL) | end-greeting screener: faster-whisper **base** (filter only, CPU int8, 20 s chunks, VAD off) over the end span (finder `end_greetings`/`sendoff` start → audio end) → `logs/endscan_hits.tsv` (+ `endscan_segments.tsv`, resumable `endscan_screen.json`). A screener segment is deviant when what is left after removing ありがとう/thanks/fillers has ≥ 4 JA chars or ≥ 2 Latin words. `--investigate` = `vmcheck`, then large-v3 VAD-off crops (T0.0 + T0.4, ≤ 20 s windows) on the padded hits → `logs/endscan_candidates.json` (nothing inserted). Screener text never becomes cue text |
+| `subs ja-cues V` | D / Diarizer | stitch `cues_ja` + `edits.json` + `inserts.tsv` → `versions/V_cues.json` (no EN, no ASS; keeps crop times) |
 | `subs hints --cues --hints -o` | speakers | Diarizer hints by the standing rules + pronoun-pass list |
 | `subs build V` | E/F | `en_maps/*.tsv` + `edits.json` + `inserts.tsv` → `stitched_V.json`, `versions/V_pre_onset.ass` |
 | `subs remap SEG` / `subs patch-en TSV` | E | keep EN when a segment is re-ASR'd / patch EN rows by `seg:idx` |
@@ -46,12 +48,15 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 | `subs gate V [--earlystart] [--promote]` | G | onset fix + onset gate + cue re-sync + check_cues; exit 0 only on PASS and LEAD 0; `--promote` copies to `<title>.ass` |
 | `subs earlystart --ver V` | G (TRIAL) | early-start flags F1/F4b, review-only |
 
-Heavy commands (`asr`, `crops`, `rescan`) run `vmcheck` first and refuse when busy (`--force` only if the load is your own).
+Heavy commands (`asr`, `crops`, `rescan`, `endscan --investigate`) run `vmcheck` first and refuse when busy (`--force` only if the load is your own).
 Run them as a background helper / `block_until_ms: 0` (no `nohup`/`&`).
 
 QC scripts are not copied: `check_cues.py`, `onset_gate.py`, `write_ass.py`, `cleanup_ja.py`,
 `build_cues_from_asr.py`, `find_gaps.py`, `voicing.py` are taken from `$SUBS_SCRIPTS`, else `/workspace/scripts/`
 (live), else the repo mirror `assets/scripts/`.
+
+`subs gate` prints a WARNING (never a FAIL) when the finder marked a tail `end_greetings`/`sendoff` span `translate: false` and there is no `logs/endscan_hits.tsv` → run `subs endscan`.
+The screener's `base` model lives in `/workspace/models/hf` (downloaded 2026-12-10, 145 MB, next to large-v3); set `HF_HUB_CACHE=/workspace/models/hf` so faster-whisper finds it there. Without that variable it looks in `~/.cache/huggingface` and downloads it again.
 
 ## Review-app export → new version
 `review_decisions.jsonl` ops: `set_speaker` (name/guest/off_cast), `set_text`, `retime` (+layer/margin_v),
@@ -71,8 +76,10 @@ Any overlap between user-timed cues left unlayered is auto-stacked (disable with
 Export refuses while WIP/empty lines remain.
 
 ## Smoke test (2026-12-07, 250320 Kure Yuna birthday)
-`subs apply-review --base v03` from that show's review-app export, then `subs gate v04`, reproduced
-`v04_pre_onset.ass`, `v04.ass`, `v04_cues.json`, `stitched_v04.json` and the onset/check_cues logs
+`subs apply-review --base v03 --review diarization/user_review_v03_20261206/review_decisions.jsonl
+--resolve review/v04_resolve.json --ver v04 --out work/subs-pipeline-smoke/250320` then
+`subs gate v04 --allow-gaps allow_gaps_v04.json --out ...` reproduced `v04_pre_onset.ass`, `v04.ass`,
+`v04_cues.json`, `stitched_v04.json`, `onset_v04_fix.json`, `onset_gate_v04.txt` and `check_cues_v04.txt`
 byte-for-byte (auto-stack added nothing). `subs gate v06` re-gated v06 byte-for-byte. `subs build v01_pre_diar`
 reproduced the v01 ASS byte-for-byte (cue JSON differs only by 5 extra `ritual_ok` flags from the show regex).
 `subs earlystart --ver v03` reproduced the 18 graded flags.

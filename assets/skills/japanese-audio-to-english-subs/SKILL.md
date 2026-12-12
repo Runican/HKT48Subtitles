@@ -42,7 +42,8 @@ Every build is a numbered version: `versions/vNN.ass` + `vNN_cues.json` (never o
 1. Dropouts: re-ASR every gap in `gaps.json` (≥ 8 s, low silence cover) with tight crops; flip VAD once if empty; chunk ≤ 45 s; still empty → leave blank + NOTES. Ghost fillers are deleted only when ear and silence agree.
 2. **TRIAL — missed-line rescan:** `subs rescan --ver <v>` covers gaps < 3 s and the holes inside ballooned cues, and lists candidates. Verify each one with `subs crops` (T0 + T0.4) and `voicing.py`. Keep real short fast-turn replies, and drop crop hallucinations on cheers.
 3. Evidence for any suspect line (cut mid-phrase, stub, soft under cheers, JA shorter than the ear, crosstalk, call-and-response): `subs crops a-b`. Never whole-show VAD off.
-4. Hand the verified, untranslated JA list to **Diarizer** for speaker hints.
+4. **End-greeting scan:** if the finder marked a tail `end_greetings`/`sendoff` span "skip" (the gate warns when `logs/endscan_hits.tsv` is missing), run `subs endscan`. Its faster-whisper base screener is a **filter only**; its text never becomes cue text. For each deviant hit outside an existing talk segment, run `subs endscan --investigate` (large-v3 crops; read both T0.0 and T0.4, T0.0 can loop ありがとー over talk; pause if `vmcheck` says busy, never downgrade) and verify the candidates like rescan candidates. Song tails, venue announcements and せーの/バイバイ also flag; short words like 相方 can fall under the deviant threshold, so read the padded window, not just flagged lines.
+5. Hand the verified, untranslated JA list to **Diarizer** for speaker hints.
 
 **Speakers.** `subs hints --cues … --hints <Diarizer tsv> [--skip skip.json] -o …` applies the rules above. Its pronoun-pass list feeds Pass E.
 

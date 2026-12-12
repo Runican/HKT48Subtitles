@@ -49,3 +49,5 @@ Also: `q-20261202-h6-hijiri-grad-250322.md` (250322 Team H Mokugekisha 17:00 —
 Also: `q-20261203-kks5-kure-bd-250320.md` (250320 KKS5 Ramune no Nomikata 17:00 — Kure Yuna birthday: official 16-member cast matches the user list with Tsutsumi Fuka added; no guests or 前座; Kure-kure call, Amiyun shiritori and Ayane iro stack confirmed; Riria letter and the Nachi script gag; Hinako theater call and Tsutsumi mic call are ear-only).
 
 Also: `q-20261207-himawari-shonichi-250318.md` (250318 Himawarigumi Saka Agari 18:30 — Ijima Riria and Ishikawa Amiyu shonichi: official 16-member billed cast matches the user list, no guests or 前座; Riria turn stack and Amiyun shiritori confirmed; Kurihara name-line only; setlist and March sketch 卒業式〜贈る言葉〜).
+
+Also: `q-20261210-kiv4-yasui-bd-250315.md` (250315 KIV4 Koko ni Datte Tenshi wa Iru 17:00 — Yasui Hina birthday: official 16-member billed cast matches the user list, no absences, substitutes or guests; Hina 14 (DOB 2011-02-09); intro お題 やすい pun; first おNEW center with Erena and Imamura; birthday block hosted by Takemoto, ひなたんクイズ; letter from Sakamoto Erena).
