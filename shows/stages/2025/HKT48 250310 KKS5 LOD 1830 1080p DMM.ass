@@ -1,0 +1,963 @@
+﻿[Script Info]
+Title: HKT48 250310 KKS5 LOD 1830 1080p DMM
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+Style: Note,Arial,46,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,-1,0,0,100,100,0,0,1,3,1,8,60,60,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+
+
+Dialogue: 0,0:19:04.52,0:19:05.87,Default,Ryuto Ayane,0,0,60,,Good evening, everyone!
+Dialogue: 0,0:19:06.38,0:19:09.78,Default,All,0,0,60,,We're HKT48's 7th-gen trainees!
+Dialogue: 0,0:19:17.06,0:19:21.88,Default,Ryuto Ayane,0,0,60,,HKT48 7th-gen trainees' Ramune no Nomikata performance has started!
+Dialogue: 0,0:19:26.80,0:19:30.51,Default,Ryuto Ayane,0,0,60,,It's our first Ramune in a month — did you get your voices out?
+Dialogue: 0,0:19:32.52,0:19:33.11,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:19:33.34,0:19:36.38,Default,Ryuto Ayane,0,0,60,,First off, "Kizashi," "Koutei no Koinu," "Disco Hokenshitsu,"
+Dialogue: 0,0:19:36.46,0:19:39.20,Default,Ryuto Ayane,0,0,60,,and "Omatase Set list" — you've just heard four songs in a row!
+Dialogue: 0,0:19:39.28,0:19:41.84,Default,Ryuto Ayane,0,0,60,,Now we'd like to take a photo!
+Dialogue: 0,0:19:42.18,0:19:43.86,Default,Crowd,0,0,60,,Whoo!
+Dialogue: 0,0:19:44.26,0:19:47.01,Default,Crowd,0,0,60,,Welcome back!
+Dialogue: 0,0:19:50.20,0:19:51.70,Default,Tsutsumi Fuka,0,0,60,,Thank you!
+Dialogue: 0,0:19:55.29,0:19:56.47,Default,Tsutsumi Fuka,0,0,60,,Is the middle okay?
+Dialogue: 0,0:19:56.55,0:19:57.47,Default,Multiple,0,0,60,,Please, please!
+Dialogue: 0,0:19:58.13,0:20:00.55,Default,Ryuto Ayane,0,0,60,,So, Uka-Uka, what pose should we do?
+Dialogue: 0,0:20:00.63,0:20:04.31,Default,Tsutsumi Fuka,0,0,60,,I think the 7th-gen pose would be good!
+Dialogue: 0,0:20:16.58,0:20:17.64,Default,Ryuto Ayane,0,0,60,,Then for the second one —
+Dialogue: 0,0:20:17.72,0:20:18.38,Default,Tsutsumi Fuka,0,0,60,,It's all me!
+Dialogue: 0,0:20:18.46,0:20:19.20,Default,Ryuto Ayane,0,0,60,,Of course.
+Dialogue: 0,0:20:23.90,0:20:26.74,Default,Tsutsumi Fuka,0,0,60,,Then, since everyone's so full of love, let's do a heart.
+Dialogue: 0,0:20:26.82,0:20:27.32,Default,Ryuto Ayane,0,0,60,,Okay.
+Dialogue: 0,0:20:34.99,0:20:35.58,Default,All,0,0,60,,Thank you!
+Dialogue: 0,0:20:36.79,0:20:37.49,Default,Ryuto Ayane,0,0,60,,And for the last one —
+Dialogue: 0,0:20:37.57,0:20:40.71,Default,Tsutsumi Fuka,0,0,60,,Okay, well, I've lost some muscle, but —
+Dialogue: 0,0:20:40.79,0:20:41.21,Default,Ryuto Ayane,0,0,60,,Okay.
+Dialogue: 0,0:20:41.67,0:20:42.08,Default,Tsutsumi Fuka,0,0,60,,Please.
+Dialogue: 0,0:20:57.26,0:21:01.00,Default,Ryuto Ayane,0,0,60,,The photos we just took will be on sale in the lobby after the show,
+Dialogue: 0,0:21:01.08,0:21:03.43,Default,Ryuto Ayane,0,0,60,,so please stop by as a memento of today!
+Dialogue: 0,0:21:04.30,0:21:05.66,Default,All,0,0,60,,Thank you!
+Dialogue: 0,0:21:12.88,0:21:15.82,Default,Ryuto Ayane,0,0,60,,Now, we'd each like to do a self-introduction!
+Dialogue: 0,0:21:15.90,0:21:19.48,Default,Ryuto Ayane,0,0,60,,Today's topic is what we did this winter!
+Dialogue: 0,0:21:19.56,0:21:20.50,Default,All,0,0,60,,Yeah!
+Dialogue: 0,0:21:22.58,0:21:24.32,Default,Ryuto Ayane,0,0,60,,Then, starting with Rara percent, please!
+Dialogue: 0,0:21:24.96,0:21:27.08,Default,Nagano Rara,0,0,60,,Okay, what percent is my mood today?
+Dialogue: 0,0:21:27.18,0:21:28.52,Default,Crowd,0,0,60,,Rara percent!
+Dialogue: 0,0:21:29.00,0:21:31.05,Default,Nagano Rara,0,0,60,,What percent is my love today?
+Dialogue: 0,0:21:31.35,0:21:32.51,Default,Crowd,0,0,60,,Rara percent!
+Dialogue: 0,0:21:33.53,0:21:35.25,Default,Nagano Rara,0,0,60,,Is Rara's dancing 100 percent?
+Dialogue: 0,0:21:35.33,0:21:35.59,Default,Crowd,0,0,60,,Nope!
+Dialogue: 0,0:21:35.67,0:21:36.91,Default,Nagano Rara,0,0,60,,200 percent?
+Dialogue: 0,0:21:37.07,0:21:37.45,Default,Crowd,0,0,60,,Nope!
+Dialogue: 0,0:21:37.53,0:21:38.45,Default,Crowd,0,0,60,,Rara percent!
+Dialogue: 0,0:21:40.95,0:21:44.41,Default,Nagano Rara,0,0,60,,Thank you! From Nagasaki, 14 — Rara-pa, Nagano Rara!
+Dialogue: 0,0:21:44.49,0:21:45.35,Default,Nagano Rara,0,0,60,,Please take care of me!
+Dialogue: 0,0:21:45.43,0:21:46.57,Default,Crowd,0,0,60,,Rara-pa!
+Dialogue: 0,0:21:49.65,0:21:50.24,Default,Nagano Rara,0,0,60,,Thank you!
+Dialogue: 0,0:21:50.93,0:21:55.37,Default,Nagano Rara,0,0,60,,As for what I did this winter,
+Dialogue: 0,0:21:55.95,0:21:59.30,Default,Nagano Rara,0,0,60,,was take lessons and play with my fellow 7th-gen members.
+Dialogue: 0,0:22:02.43,0:22:04.71,Default,Nagano Rara,0,0,60,,I had a really fun winter.
+Dialogue: 0,0:22:06.93,0:22:08.64,Default,Nagano Rara,0,0,60,,Please take care of me today!
+Dialogue: 0,0:22:13.32,0:22:16.04,Default,Yoshida Mei,0,0,60,,When I point the mic at you, please say "Mei-mei"!
+Dialogue: 0,0:22:16.12,0:22:17.47,Default,Yoshida Mei,0,0,60,,Please take care of me!
+Dialogue: 0,0:22:19.04,0:22:20.22,Default,Yoshida Mei,0,0,60,,Loves melon —
+Dialogue: 0,0:22:20.30,0:22:21.08,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:22:21.16,0:22:22.08,Default,Yoshida Mei,0,0,60,,Always energetic —
+Dialogue: 0,0:22:22.96,0:22:23.90,Default,Yoshida Mei,0,0,60,,Bright smile —
+Dialogue: 0,0:22:24.72,0:22:25.81,Default,Yoshida Mei,0,0,60,,Thank you!
+Dialogue: 0,0:22:25.84,0:22:29.26,Default,Yoshida Mei,0,0,60,,From Yamaguchi, just graduated from junior high —
+Dialogue: 0,0:22:29.88,0:22:30.76,Default,Yoshida Mei,0,0,60,,Yoshida Mei!
+Dialogue: 0,0:22:30.84,0:22:32.19,Default,Yoshida Mei,0,0,60,,Please take care of me!
+Dialogue: 0,0:22:36.14,0:22:37.03,Default,Yoshida Mei,0,0,60,,Thank you!
+Dialogue: 0,0:22:37.49,0:22:39.55,Default,Yoshida Mei,0,0,60,,This isn't really about winter, but
+Dialogue: 0,0:22:40.59,0:22:43.95,Default,Yoshida Mei,0,0,60,,as I just said, I recently graduated from junior high,
+Dialogue: 0,0:22:44.03,0:22:44.97,Default,All,0,0,60,,Congratulations!
+Dialogue: 0,0:22:47.53,0:22:48.42,Default,Yoshida Mei,0,0,60,,Thank you!
+Dialogue: 0,0:22:48.91,0:22:51.57,Default,Yoshida Mei,0,0,60,,and to celebrate, I ate melon,
+Dialogue: 0,0:22:52.83,0:22:54.09,Default,Yoshida Mei,0,0,60,,and it was so delicious,
+Dialogue: 0,0:22:54.17,0:22:56.29,Default,Yoshida Mei,0,0,60,,I ate it on a Showroom stream,
+Dialogue: 0,0:22:56.37,0:22:57.93,Default,Yoshida Mei,0,0,60,,and it was really, really delicious,
+Dialogue: 0,0:22:58.01,0:22:59.35,Default,Yoshida Mei,0,0,60,,so I had a happy winter.
+Dialogue: 0,0:22:59.43,0:23:01.43,Default,Yoshida Mei,0,0,60,,Please take care of me today, too!
+Dialogue: 0,0:23:05.14,0:23:06.64,Default,Ryuto Ayane,0,0,60,,When I point the mic at you,
+Dialogue: 0,0:23:06.72,0:23:08.01,Default,Ryuto Ayane,0,0,60,,please say "Aya-chan"!
+Dialogue: 0,0:23:09.90,0:23:12.22,Default,Ryuto Ayane,0,0,60,,Sparkling eyes and round cheeks — if you say that, it's —
+Dialogue: 0,0:23:12.30,0:23:14.12,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:23:15.14,0:23:17.18,Default,Ryuto Ayane,0,0,60,,Right cheek has charm,
+Dialogue: 0,0:23:17.62,0:23:19.22,Default,Ryuto Ayane,0,0,60,,Left cheek packed with power —
+Dialogue: 0,0:23:19.30,0:23:21.58,Default,Ryuto Ayane,0,0,60,,delivering power to everyone today!
+Dialogue: 0,0:23:23.48,0:23:24.27,Default,Ryuto Ayane,0,0,60,,Thank you!
+Dialogue: 0,0:23:24.36,0:23:26.64,Default,Ryuto Ayane,0,0,60,,From Nagasaki, 14 — Ryuto Ayane!
+Dialogue: 0,0:23:26.72,0:23:28.07,Default,Ryuto Ayane,0,0,60,,Please take care of me!
+Dialogue: 0,0:23:33.83,0:23:35.05,Default,Ryuto Ayane,0,0,60,,This winter,
+Dialogue: 0,0:23:35.13,0:23:36.27,Default,Ryuto Ayane,0,0,60,,I got New Year's money,
+Dialogue: 0,0:23:36.35,0:23:37.99,Default,Ryuto Ayane,0,0,60,,from lots of people,
+Dialogue: 0,0:23:38.85,0:23:41.14,Default,Ryuto Ayane,0,0,60,,Hey, everyone, why are you going "ooh"?
+Dialogue: 0,0:23:41.33,0:23:42.67,Default,Ryuto Ayane,0,0,60,,I got New Year's money,
+Dialogue: 0,0:23:42.75,0:23:44.69,Default,Ryuto Ayane,0,0,60,,and bought clothes I like,
+Dialogue: 0,0:23:45.15,0:23:46.57,Default,Ryuto Ayane,0,0,60,,and hung out with my fellow 7th-gen members and friends,
+Dialogue: 0,0:23:46.65,0:23:47.69,Default,Ryuto Ayane,0,0,60,,and
+Dialogue: 0,0:23:47.77,0:23:50.13,Default,Ryuto Ayane,0,0,60,,the thing that stays in my memory most
+Dialogue: 0,0:23:50.21,0:23:52.37,Default,Ryuto Ayane,0,0,60,,is — Nagasaki is my hometown,
+Dialogue: 0,0:23:52.45,0:23:53.87,Default,Ryuto Ayane,0,0,60,,and in that hometown, Nagasaki,
+Dialogue: 0,0:23:53.95,0:23:56.03,Default,Ryuto Ayane,0,0,60,,I was finally able to hang out, just the two of us, with Nagano Rara
+Dialogue: 0,0:23:56.11,0:23:57.88,Default,Ryuto Ayane,0,0,60,,for the first time in a while!
+Dialogue: 0,0:23:58.71,0:24:00.35,Default,Ryuto Ayane,0,0,60,,That made me so happy,
+Dialogue: 0,0:24:00.43,0:24:03.21,Default,Ryuto Ayane,0,0,60,,and even backstage, Rara kept saying,
+Dialogue: 0,0:24:03.29,0:24:04.57,Default,Ryuto Ayane,0,0,60,,"That was so fun!"
+Dialogue: 0,0:24:06.35,0:24:07.27,Default,Ryuto Ayane,0,0,60,,so
+Dialogue: 0,0:24:07.35,0:24:09.87,Default,Ryuto Ayane,0,0,60,,I was happy too,
+Dialogue: 0,0:24:09.95,0:24:12.35,Default,Ryuto Ayane,0,0,60,,and I could buy lots of clothes with my New Year's money, too,
+Dialogue: 0,0:24:12.43,0:24:14.57,Default,Ryuto Ayane,0,0,60,,so it was a really fun winter.
+Dialogue: 0,0:24:14.65,0:24:16.47,Default,Ryuto Ayane,0,0,60,,Please take care of me today!
+Dialogue: 0,0:24:16.55,0:24:18.05,Default,All,0,0,60,,Yay!
+Dialogue: 0,0:24:21.60,0:24:24.62,Default,Yamakawa Maria,0,0,60,,What you like is marshmallows? Macarons?
+Dialogue: 0,0:24:24.70,0:24:26.14,Default,Crowd,0,0,60,,Mari-tan!
+Dialogue: 0,0:24:27.17,0:24:27.76,Default,Yamakawa Maria,0,0,60,,Thank you!
+Dialogue: 0,0:24:28.03,0:24:29.95,Default,Yamakawa Maria,0,0,60,,I love sweets — even at 19,
+Dialogue: 0,0:24:30.03,0:24:32.79,Default,Yamakawa Maria,0,0,60,,I still, still, still, still, still, still, still, still
+Dialogue: 0,0:24:32.87,0:24:35.23,Default,Yamakawa Maria,0,0,60,,want to be spoiled — Mari-tan, Yamakawa Maria!
+Dialogue: 0,0:24:35.31,0:24:36.75,Default,Crowd,0,0,60,,Mari-tan!
+Dialogue: 0,0:24:39.64,0:24:40.23,Default,Yamakawa Maria,0,0,60,,Thank you!
+Dialogue: 0,0:24:40.80,0:24:42.68,Default,Yamakawa Maria,0,0,60,,What I did this winter is, well,
+Dialogue: 0,0:24:43.20,0:24:45.26,Default,Yamakawa Maria,0,0,60,,it's kind of about New Year's money,
+Dialogue: 0,0:24:45.34,0:24:49.26,Default,Yamakawa Maria,0,0,60,,this year, for the first time, I was the one giving New Year's money —
+Dialogue: 0,0:24:49.34,0:24:49.98,Default,All,0,0,60,,Woo-hoo!
+Dialogue: 0,0:24:51.28,0:24:52.22,Default,Multiple,0,0,60,,Congratulations!
+Dialogue: 0,0:24:53.90,0:24:57.02,Default,Multiple,0,0,60,,I got none!
+Dialogue: 0,0:24:57.56,0:24:58.44,Default,Yamakawa Maria,0,0,60,,That's scary!
+Dialogue: 0,0:24:58.52,0:24:59.58,Default,Ishii Ayane,0,0,60,,I didn't get any!
+Dialogue: 0,0:25:00.16,0:25:01.21,Default,Yamakawa Maria,0,0,60,,Okay, um,
+Dialogue: 0,0:25:01.29,0:25:03.97,Default,Yamakawa Maria,0,0,60,,to Ikuko and Meiko-chan,
+Dialogue: 0,0:25:04.05,0:25:05.95,Default,Yamakawa Maria,0,0,60,,I just handed it over, and then I —
+Dialogue: 0,0:25:06.03,0:25:07.21,Default,Yamakawa Maria,0,0,60,,Uh, it's not my job.
+Dialogue: 0,0:25:09.84,0:25:12.16,Default,Yamakawa Maria,0,0,60,,I thought, I'm already at this age,
+Dialogue: 0,0:25:12.24,0:25:14.92,Default,Yamakawa Maria,0,0,60,,really, this winter,
+Dialogue: 0,0:25:16.02,0:25:19.34,Default,Yamakawa Maria,0,0,60,,turning 19 is kind of a big deal, right?
+Dialogue: 0,0:25:19.42,0:25:21.82,Default,Yamakawa Maria,0,0,60,,So, after all, the road of adulthood —
+Dialogue: 0,0:25:21.90,0:25:23.72,Default,Yamakawa Maria,0,0,60,,I thought I must be walking it,
+Dialogue: 0,0:25:25.44,0:25:28.84,Default,Yamakawa Maria,0,0,60,,so this year I thought I'd try to act more grown-up,
+Dialogue: 0,0:25:29.56,0:25:31.80,Default,Yamakawa Maria,0,0,60,,and that's what I decided this winter.
+Dialogue: 0,0:25:34.16,0:25:36.22,Default,Yamakawa Maria,0,0,60,,Please take care of me today!
+Dialogue: 0,0:25:40.62,0:25:42.22,Default,Matsumoto Moka,0,0,60,,Born from a strawberry field —
+Dialogue: 0,0:25:42.60,0:25:44.16,Default,Crowd,0,0,60,,Moka-pi!
+Dialogue: 0,0:25:44.24,0:25:46.30,Default,Matsumoto Moka,0,0,60,,Cute like a strawberry blossom?
+Dialogue: 0,0:25:46.48,0:25:47.48,Default,Crowd,0,0,60,,You're cute!
+Dialogue: 0,0:25:48.44,0:25:49.03,Default,Matsumoto Moka,0,0,60,,Thank you!
+Dialogue: 0,0:25:49.12,0:25:51.68,Default,Matsumoto Moka,0,0,60,,Fresh as a strawberry, 16 — Matsumoto Moka!
+Dialogue: 0,0:25:51.78,0:25:52.92,Default,Matsumoto Moka,0,0,60,,Please take care of me!
+Dialogue: 0,0:25:53.00,0:25:53.94,Default,Crowd,0,0,60,,Moka-pi!
+Dialogue: 0,0:25:57.28,0:26:01.06,Default,Matsumoto Moka,0,0,60,,This winter, I actually got totally hooked on anime,
+Dialogue: 0,0:26:01.94,0:26:06.76,Default,Matsumoto Moka,0,0,60,,and lately I've been binge-watching all kinds of anime,
+Dialogue: 0,0:26:06.84,0:26:10.02,Default,Matsumoto Moka,0,0,60,,and there are quite a few members who like anime, too,
+Dialogue: 0,0:26:11.38,0:26:12.50,Default,Matsumoto Moka,0,0,60,,She looks so confident.
+Dialogue: 0,0:26:12.58,0:26:15.78,Default,Matsumoto Moka,0,0,60,,so I've been getting recommendations for fun anime from the members,
+Dialogue: 0,0:26:15.86,0:26:20.30,Default,Matsumoto Moka,0,0,60,,and if all of you could recommend fun anime to me, too, I'll watch it,
+Dialogue: 0,0:26:20.38,0:26:21.48,Default,Matsumoto Moka,0,0,60,,so please tell me!
+Dialogue: 0,0:26:24.08,0:26:25.79,Default,Matsumoto Moka,0,0,60,,Please take care of me today!
+Dialogue: 0,0:26:31.60,0:26:33.88,Default,Nakano Minami,0,0,60,,East, west, south, north — my favorite direction is?
+Dialogue: 0,0:26:33.96,0:26:34.32,Default,Crowd,0,0,60,,South!
+Dialogue: 0,0:26:35.60,0:26:36.76,Default,Nakano Minami,0,0,60,,When looking for a room?
+Dialogue: 0,0:26:36.84,0:26:38.26,Default,Crowd,0,0,60,,South-facing!
+Dialogue: 0,0:26:39.15,0:26:40.17,Default,Nakano Minami,0,0,60,,When looking for a cutie?
+Dialogue: 0,0:26:40.25,0:26:41.33,Default,Crowd,0,0,60,,Southwest!
+Dialogue: 0,0:26:42.41,0:26:42.69,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,0:26:42.77,0:26:46.23,Default,Nakano Minami,0,0,60,,Thank you. Southern Cross of Hakata — Mii-na, Nakano Minami!
+Dialogue: 0,0:26:46.31,0:26:47.51,Default,Crowd,0,0,60,,Twinkle, twinkle!
+Dialogue: 0,0:26:55.61,0:26:57.67,Default,Nakano Minami,0,0,60,,Thank you. Sorry, how embarrassing.
+Dialogue: 0,0:26:59.05,0:27:01.11,Default,Nakano Minami,0,0,60,,It's been a while since we've seen each other, so.
+Dialogue: 0,0:27:01.19,0:27:04.65,Default,Nakano Minami,0,0,60,,Anyway, what I did this winter, or rather,
+Dialogue: 0,0:27:04.73,0:27:06.73,Default,Nakano Minami,0,0,60,,there's one thing that stays in my memory most,
+Dialogue: 0,0:27:06.81,0:27:07.92,Default,Nakano Minami,0,0,60,,and that's, I'm 12 —
+Dialogue: 0,0:27:08.00,0:27:09.70,Default,Nakano Minami,0,0,60,,My birthday is September 29,
+Dialogue: 0,0:27:09.80,0:27:12.96,Default,Nakano Minami,0,0,60,,and on that day, Fuka-chan said happy birthday to me,
+Dialogue: 0,0:27:13.18,0:27:15.44,Default,Nakano Minami,0,0,60,,I received a congratulations message.
+Dialogue: 0,0:27:15.52,0:27:15.94,Default,Tsutsumi Fuka,0,0,60,,I did.
+Dialogue: 0,0:27:16.20,0:27:16.79,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,0:27:17.54,0:27:23.28,Default,Nakano Minami,0,0,60,,And back then, I'd been agonizing over whether it was okay to message Fuka-chan,
+Dialogue: 0,0:27:23.36,0:27:27.34,Default,Nakano Minami,0,0,60,,so just receiving that message, and from that day on,
+Dialogue: 0,0:27:27.42,0:27:32.32,Default,Nakano Minami,0,0,60,,I started talking to Fuka-chan a lot,
+Dialogue: 0,0:27:32.76,0:27:34.50,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,0:27:34.66,0:27:35.01,Default,Tsutsumi Fuka,0,0,60,,Yahoo!
+Dialogue: 0,0:27:35.46,0:27:36.60,Default,Tsutsumi Fuka,0,0,60,,Congratulations!
+Dialogue: 0,0:27:38.52,0:27:41.72,Default,Nakano Minami,0,0,60,,So today, I want to get everyone fired up, all 16 of us!
+Dialogue: 0,0:27:41.80,0:27:43.51,Default,Nakano Minami,0,0,60,,Please take care of me today!
+Dialogue: 0,0:27:49.30,0:27:49.90,Default,Eura Yuka,0,0,60,,Always cheerful —
+Dialogue: 0,0:27:49.98,0:27:50.72,Default,Crowd,0,0,60,,Yuka!
+Dialogue: 0,0:27:51.10,0:27:51.80,Default,Eura Yuka,0,0,60,,This is —
+Dialogue: 0,0:27:52.00,0:27:52.94,Default,Multiple,0,0,60,,Yuka! (floor)
+Dialogue: 0,0:27:52.94,0:27:53.64,Default,Eura Yuka,0,0,60,,And I am?
+Dialogue: 0,0:27:53.64,0:27:54.24,Default,All,0,0,60,,Yuka!
+Dialogue: 0,0:27:55.98,0:27:58.71,Default,Eura Yuka,0,0,60,,With a smile-ball, I want to score a goal in everyone's heart!
+Dialogue: 0,0:27:58.79,0:28:03.63,Default,Eura Yuka,0,0,60,,From Fukuoka, 13 — Yuka, Eura Yuka!
+Dialogue: 0,0:28:03.71,0:28:05.06,Default,Eura Yuka,0,0,60,,Please take care of me!
+Dialogue: 0,0:28:11.51,0:28:14.35,Default,Eura Yuka,0,0,60,,What I did this winter
+Dialogue: 0,0:28:14.83,0:28:17.83,Default,Eura Yuka,0,0,60,,was stay in the kotatsu playing games all the time,
+Dialogue: 0,0:28:18.17,0:28:19.85,Default,Eura Yuka,0,0,60,,with my family, too,
+Dialogue: 0,0:28:19.93,0:28:23.17,Default,Eura Yuka,0,0,60,,and Rara often came to stay over this winter,
+Dialogue: 0,0:28:23.53,0:28:25.91,Default,Eura Yuka,0,0,60,,and I played tons of games with Rara, too,
+Dialogue: 0,0:28:25.99,0:28:28.53,Default,Eura Yuka,0,0,60,,but what I've gotten into lately
+Dialogue: 0,0:28:28.61,0:28:31.35,Default,Eura Yuka,0,0,60,,is — we like the same drama,
+Dialogue: 0,0:28:31.43,0:28:33.85,Default,Eura Yuka,0,0,60,,so we make the room dark,
+Dialogue: 0,0:28:34.33,0:28:37.11,Default,Eura Yuka,0,0,60,,and watch it like a movie, eating popcorn,
+Dialogue: 0,0:28:37.19,0:28:38.93,Default,Eura Yuka,0,0,60,,that's how I've been spending my time.
+Dialogue: 0,0:28:39.01,0:28:42.51,Default,Eura Yuka,0,0,60,,Please take care of me today!
+Dialogue: 0,0:28:47.88,0:28:49.14,Default,Katahira Sara,0,0,60,,If Sara wishes it —
+Dialogue: 0,0:28:49.80,0:28:50.98,Default,All,0,0,60,,to what lies beyond!
+Dialogue: 0,0:28:51.89,0:28:53.89,Default,Katahira Sara,0,0,60,,I'm small, but be sure to find me!
+Dialogue: 0,0:28:55.47,0:28:58.22,Default,Katahira Sara,0,0,60,,From Aichi, graduated from junior high —
+Dialogue: 0,0:29:02.09,0:29:04.86,Default,Katahira Sara,0,0,60,,I'm 15 — Katahira Sara. Please take care of me!
+Dialogue: 0,0:29:09.68,0:29:13.52,Default,Katahira Sara,0,0,60,,Thank you! As for what I did this winter,
+Dialogue: 0,0:29:13.60,0:29:17.22,Default,Katahira Sara,0,0,60,,there was something I did every single day,
+Dialogue: 0,0:29:17.30,0:29:19.70,Default,Katahira Sara,0,0,60,,I ate roasted sweet potatoes.
+Dialogue: 0,0:29:20.98,0:29:25.00,Default,Katahira Sara,0,0,60,,It's been freezing this winter, hasn't it?
+Dialogue: 0,0:29:25.08,0:29:28.90,Default,Katahira Sara,0,0,60,,So I had the stove going every day, and on top of that stove,
+Dialogue: 0,0:29:28.98,0:29:30.86,Default,Katahira Sara,0,0,60,,I'd just put the sweet potatoes,
+Dialogue: 0,0:29:30.94,0:29:34.46,Default,Katahira Sara,0,0,60,,and they'd roast! Yes, that's right — I ate them every day.
+Dialogue: 0,0:29:35.20,0:29:36.98,Default,Katahira Sara,0,0,60,,Please take care of me today!
+Dialogue: 0,0:29:41.72,0:29:44.88,Default,Ijima Riria,0,0,60,,My turn, your turn, everyone's turn is —
+Dialogue: 0,0:29:44.96,0:29:46.22,Default,Crowd,0,0,60,,Rii-ri-taan!
+Dialogue: 0,0:29:46.30,0:29:50.68,Default,Ijima Riria,0,0,60,,From Nagasaki, 13 — Rii-ri-taan, Ijima Riria!
+Dialogue: 0,0:29:50.76,0:29:51.46,Default,Ijima Riria,0,0,60,,Please take care of me!
+Dialogue: 0,0:29:51.54,0:29:52.94,Default,Crowd,0,0,60,,Rii-ri-taan!
+Dialogue: 0,0:30:00.01,0:30:02.01,Default,Ijima Riria,0,0,60,,What I was up to this winter
+Dialogue: 0,0:30:02.09,0:30:08.25,Default,Ijima Riria,0,0,60,,was, as always, finding new gummy products,
+Dialogue: 0,0:30:08.33,0:30:12.05,Default,Ijima Riria,0,0,60,,a slightly pricey premium kind,
+Dialogue: 0,0:30:12.13,0:30:17.01,Default,Ijima Riria,0,0,60,,and there were lots of the Shine Muscat gummies I love,
+Dialogue: 0,0:30:17.09,0:30:19.05,Default,Ijima Riria,0,0,60,,so I had a very happy winter.
+Dialogue: 0,0:30:19.13,0:30:21.48,Default,Ijima Riria,0,0,60,,I want to find lots more in spring, too.
+Dialogue: 0,0:30:21.89,0:30:23.89,Default,Ijima Riria,0,0,60,,Please take care of me today!
+Dialogue: 0,0:30:28.34,0:30:32.54,Default,Tsurukawa Nachi,0,0,60,,From Fukuoka, 14, a bit clumsy but full of smiles —
+Dialogue: 0,0:30:33.02,0:30:33.98,Default,Crowd,0,0,60,,Nacchi!
+Dialogue: 0,0:30:35.62,0:30:38.66,Default,Tsurukawa Nachi,0,0,60,,Thank you! Nacchi, Tsurukawa Nachi. Please take care of me!
+Dialogue: 0,0:30:38.74,0:30:40.62,Default,Crowd,0,0,60,,Nacchi!
+Dialogue: 0,0:30:43.24,0:30:43.90,Default,Tsurukawa Nachi,0,0,60,,Thank you!
+Dialogue: 0,0:30:45.20,0:30:49.36,Default,Tsurukawa Nachi,0,0,60,,In winter, it's kotatsu, games, and ice cream, of course.
+Dialogue: 0,0:30:50.24,0:30:54.22,Default,Tsurukawa Nachi,0,0,60,,I spent it eating ice cream while playing games.
+Dialogue: 0,0:30:55.90,0:30:56.72,Default,Tsurukawa Nachi,0,0,60,,And this year,
+Dialogue: 0,0:30:58.28,0:30:59.34,Default,Tsurukawa Nachi,0,0,60,,I'm happy.
+Dialogue: 0,0:31:01.58,0:31:04.50,Default,Tsurukawa Nachi,0,0,60,,The ice cream I ate most this year was
+Dialogue: 0,0:31:06.58,0:31:07.32,Default,Tsurukawa Nachi,0,0,60,,what was it?
+Dialogue: 0,0:31:10.12,0:31:11.59,Default,Matsumoto Moka,0,0,60,,What was it, what was it?
+Dialogue: 0,0:31:11.82,0:31:12.46,Default,Tsurukawa Nachi,0,0,60,,Jumbo —
+Dialogue: 0,0:31:12.54,0:31:14.74,Default,Tsurukawa Nachi,0,0,60,,Monaka Jumbo!
+Dialogue: 0,0:31:16.02,0:31:17.64,Default,Tsurukawa Nachi,0,0,60,,I ate Monaka Jumbo the most.
+Dialogue: 0,0:31:17.72,0:31:19.72,Default,Tsurukawa Nachi,0,0,60,,The Monaka Jumbo
+Dialogue: 0,0:31:19.80,0:31:22.64,Default,Tsurukawa Nachi,0,0,60,,was something my mom had originally been looking forward to,
+Dialogue: 0,0:31:22.72,0:31:23.82,Default,Tsurukawa Nachi,0,0,60,,ice cream,
+Dialogue: 0,0:31:23.90,0:31:26.14,Default,Tsurukawa Nachi,0,0,60,,but Nachi didn't know that and ate it,
+Dialogue: 0,0:31:27.50,0:31:29.15,Default,Tsurukawa Nachi,0,0,60,,so I bought her one instead.
+Dialogue: 0,0:31:34.24,0:31:37.25,Default,Tsurukawa Nachi,0,0,60,,Please take care of me today!
+Dialogue: 0,0:31:39.53,0:31:41.41,Default,Ishikawa Amiyu,0,0,60,,Okay, shiritori, here we go!
+Dialogue: 0,0:31:44.57,0:31:45.65,Default,Ishikawa Amiyu,0,0,60,,Little devil!
+Dialogue: 0,0:31:46.28,0:31:47.50,Default,Crowd,0,0,60,,Magokoro!
+Dialogue: 0,0:31:47.96,0:31:48.86,Default,Ishikawa Amiyu,0,0,60,,Long hair!
+Dialogue: 0,0:31:48.94,0:31:50.08,Default,Ishikawa Amiyu,0,0,60,,Ready —
+Dialogue: 0,0:31:50.16,0:31:51.50,Default,Crowd,0,0,60,,Amiyun!
+Dialogue: 0,0:31:53.00,0:31:53.92,Default,Ishikawa Amiyu,0,0,60,,Thank you!
+Dialogue: 0,0:31:54.00,0:31:56.08,Default,Multiple,0,0,60,,Fukuoka's lucky girl is?
+Dialogue: 0,0:31:56.08,0:31:57.22,Default,Ishikawa Amiyu,0,0,60,,Fukuoka's lucky girl is?
+Dialogue: 0,0:31:57.30,0:31:59.00,Default,Crowd,0,0,60,,Amiyun!
+Dialogue: 0,0:32:00.12,0:32:00.52,Default,Ishikawa Amiyu,0,0,60,,Thank you!
+Dialogue: 0,0:32:00.60,0:32:03.08,Default,Ishikawa Amiyu,0,0,60,,From Fukuoka, 13 —
+Dialogue: 0,0:32:03.16,0:32:04.56,Default,Ishikawa Amiyu,0,0,60,,Amiyun, Ishikawa Amiyu!
+Dialogue: 0,0:32:04.64,0:32:05.99,Default,Ishikawa Amiyu,0,0,60,,Please take care of me!
+Dialogue: 0,0:32:09.94,0:32:12.13,Default,Ishikawa Amiyu,0,0,60,,Thank...thank you!
+Dialogue: 0,0:32:12.47,0:32:14.67,Default,Ishikawa Amiyu,0,0,60,,How I spent my winter
+Dialogue: 0,0:32:16.23,0:32:16.95,Default,Ishikawa Amiyu,0,0,60,,was, this winter,
+Dialogue: 0,0:32:17.03,0:32:18.19,Default,Ishikawa Amiyu,0,0,60,,I moved,
+Dialogue: 0,0:32:19.03,0:32:20.67,Default,Ishikawa Amiyu,0,0,60,,and all along,
+Dialogue: 0,0:32:20.75,0:32:22.61,Default,Ishikawa Amiyu,0,0,60,,I went to my new home,
+Dialogue: 0,0:32:22.69,0:32:24.29,Default,Ishikawa Amiyu,0,0,60,,with the heating not even working,
+Dialogue: 0,0:32:24.37,0:32:26.53,Default,Ishikawa Amiyu,0,0,60,,no slippers, barefoot,
+Dialogue: 0,0:32:27.05,0:32:30.15,Default,Ishikawa Amiyu,0,0,60,,I was barefoot, building furniture the whole time,
+Dialogue: 0,0:32:30.23,0:32:34.59,Default,Ishikawa Amiyu,0,0,60,,What do you think I built all by myself?
+Dialogue: 0,0:32:35.13,0:32:36.31,Default,Ishikawa Amiyu,0,0,60,,That's a little off.
+Dialogue: 0,0:32:38.27,0:32:41.21,Default,Ishikawa Amiyu,0,0,60,,What I built all by myself was a trash can!
+Dialogue: 0,0:32:45.25,0:32:48.97,Default,Ishikawa Amiyu,0,0,60,,I got to make a big, magnificent trash can.
+Dialogue: 0,0:32:49.45,0:32:51.16,Default,Ishikawa Amiyu,0,0,60,,Please take care of me today!
+Dialogue: 0,0:32:57.98,0:33:01.96,Default,Aoki Hinako,0,0,60,,When I say "your," please say "eyes" and "heart"!
+Dialogue: 0,0:33:04.02,0:33:05.28,Default,Aoki Hinako,0,0,60,,Here we go, everyone!
+Dialogue: 0,0:33:07.06,0:33:08.22,Default,Aoki Hinako,0,0,60,,Your —
+Dialogue: 0,0:33:08.22,0:33:09.28,Default,Crowd,0,0,60,,Eyes!
+Dialogue: 0,0:33:09.35,0:33:10.05,Default,Aoki Hinako,0,0,60,,Your —
+Dialogue: 0,0:33:10.15,0:33:11.75,Default,Aoki Hinako,0,0,60,,Heart!
+Dialogue: 0,0:33:11.78,0:33:13.19,Default,Aoki Hinako,0,0,60,,I'm always by your side!
+Dialogue: 0,0:33:13.99,0:33:17.96,Default,Aoki Hinako,0,0,60,,From Chiba, 16 — Aoki Hinako! Please take care of me!
+Dialogue: 0,0:33:23.52,0:33:24.51,Default,Aoki Hinako,0,0,60,,Thank you!
+Dialogue: 0,0:33:24.82,0:33:26.72,Default,Aoki Hinako,0,0,60,,This winter, what I did was
+Dialogue: 0,0:33:27.30,0:33:29.64,Default,Aoki Hinako,0,0,60,,is a bit like what Riria said,
+Dialogue: 0,0:33:30.06,0:33:34.04,Default,Aoki Hinako,0,0,60,,I was also searching hard for a popular snack that's impossible to get,
+Dialogue: 0,0:33:34.12,0:33:35.56,Default,Aoki Hinako,0,0,60,,and I found a comrade,
+Dialogue: 0,0:33:35.64,0:33:36.76,Default,Aoki Hinako,0,0,60,,it was Mei-mei,
+Dialogue: 0,0:33:37.84,0:33:40.04,Default,Aoki Hinako,0,0,60,,Mei-mei was looking for the same one,
+Dialogue: 0,0:33:40.70,0:33:43.24,Default,Aoki Hinako,0,0,60,,so we decided to go looking together, and we went,
+Dialogue: 0,0:33:43.32,0:33:46.26,Default,Aoki Hinako,0,0,60,,but my eyes were in amazing shape that day,
+Dialogue: 0,0:33:46.34,0:33:50.78,Default,Aoki Hinako,0,0,60,,so I could see all the way to a convenience store so far off you'd think it was impossible to see,
+Dialogue: 0,0:33:50.86,0:33:53.78,Default,Aoki Hinako,0,0,60,,so in the end we walked 10,000 steps,
+Dialogue: 0,0:33:54.20,0:33:55.38,Default,Aoki Hinako,0,0,60,,but we couldn't find it.
+Dialogue: 0,0:33:55.46,0:33:58.60,Default,Aoki Hinako,0,0,60,,That's how I spent it.
+Dialogue: 0,0:33:58.68,0:34:00.39,Default,Aoki Hinako,0,0,60,,Please take care of me today!
+Dialogue: 0,0:34:05.03,0:34:08.33,Default,Tsutsumi Fuka,0,0,60,,When I point the mic at you, please shout "Uka!"
+Dialogue: 0,0:34:08.41,0:34:09.11,Default,Tsutsumi Fuka,0,0,60,,Here I go!
+Dialogue: 0,0:34:09.19,0:34:09.87,Default,Tsutsumi Fuka,0,0,60,,Fuku?
+Dialogue: 0,0:34:09.95,0:34:10.77,Default,Tsutsumi Fuka,0,0,60,,Oka?
+Dialogue: 0,0:34:10.85,0:34:12.05,Default,Crowd,0,0,60,,Uka-a!
+Dialogue: 0,0:34:13.30,0:34:14.13,Default,Tsutsumi Fuka,0,0,60,,Thank you!
+Dialogue: 0,0:34:14.26,0:34:17.96,Default,Tsutsumi Fuka,0,0,60,,From Fukuoka, 18 — Uka-chan, Tsutsumi Fuka!
+Dialogue: 0,0:34:18.22,0:34:19.08,Default,Tsutsumi Fuka,0,0,60,,I'm back!
+Dialogue: 0,0:34:19.52,0:34:20.70,Default,All,0,0,60,,Welcome back!
+Dialogue: 0,0:34:29.86,0:34:34.66,Default,Tsutsumi Fuka,0,0,60,,What I did this winter — I think everyone's curious —
+Dialogue: 0,0:34:35.54,0:34:37.72,Default,Tsutsumi Fuka,0,0,60,,was research cooking, the whole time.
+Dialogue: 0,0:34:38.22,0:34:39.58,Default,Tsutsumi Fuka,0,0,60,,What I mean is,
+Dialogue: 0,0:34:39.74,0:34:44.78,Default,Tsutsumi Fuka,0,0,60,,there are a few things I'll probably be making from now on,
+Dialogue: 0,0:34:44.86,0:34:47.74,Default,Tsutsumi Fuka,0,0,60,,like miso soup and tamagoyaki,
+Dialogue: 0,0:34:47.90,0:34:52.76,Default,Tsutsumi Fuka,0,0,60,,things I'll probably be eating from now on — they come up often, right?
+Dialogue: 0,0:34:53.32,0:34:56.48,Default,Tsutsumi Fuka,0,0,60,,so I thought I'd research them to suit my own taste,
+Dialogue: 0,0:34:56.62,0:34:59.72,Default,Tsutsumi Fuka,0,0,60,,first, level one, I started making miso soup,
+Dialogue: 0,0:35:00.90,0:35:05.12,Default,Tsutsumi Fuka,0,0,60,,one that goes with my miso soup base.
+Dialogue: 0,0:35:08.00,0:35:09.82,Default,Tsutsumi Fuka,0,0,60,,I made the broth from scratch, properly.
+Dialogue: 0,0:35:09.90,0:35:10.62,Default,Ishii Ayane,0,0,60,,Dashi?
+Dialogue: 0,0:35:10.80,0:35:12.15,Default,Tsutsumi Fuka,0,0,60,,That's right, properly.
+Dialogue: 0,0:35:12.90,0:35:14.88,Default,Tsutsumi Fuka,0,0,60,,Dashi, dashi, it's dashi.
+Dialogue: 0,0:35:16.20,0:35:17.67,Default,Tsutsumi Fuka,0,0,60,,Properly, from the dashi,
+Dialogue: 0,0:35:18.66,0:35:19.78,Default,Tsutsumi Fuka,0,0,60,,to my own taste —
+Dialogue: 0,0:35:19.86,0:35:21.42,Default,Tsutsumi Fuka,0,0,60,,like, "this is a little lacking,"
+Dialogue: 0,0:35:21.50,0:35:22.85,Default,Tsutsumi Fuka,0,0,60,,and so on, and made it,
+Dialogue: 0,0:35:23.86,0:35:25.33,Default,Tsutsumi Fuka,0,0,60,,and I managed to make it!
+Dialogue: 0,0:35:25.88,0:35:27.38,Default,Tsutsumi Fuka,0,0,60,,Next, tamagoyaki, I thought,
+Dialogue: 0,0:35:27.46,0:35:29.60,Default,Tsutsumi Fuka,0,0,60,,and I've made tamagoyaki many times,
+Dialogue: 0,0:35:29.68,0:35:31.86,Default,Tsutsumi Fuka,0,0,60,,but it doesn't go well,
+Dialogue: 0,0:35:31.94,0:35:34.04,Default,Tsutsumi Fuka,0,0,60,,everyone, if there's a place with good tamagoyaki,
+Dialogue: 0,0:35:34.12,0:35:35.36,Default,Tsutsumi Fuka,0,0,60,,please tell me.
+Dialogue: 0,0:35:35.44,0:35:38.38,Default,Tsutsumi Fuka,0,0,60,,I'd like to go eat there and study it.
+Dialogue: 0,0:35:38.92,0:35:42.02,Default,Tsutsumi Fuka,0,0,60,,For now, I'd like all of you to try my miso soup,
+Dialogue: 0,0:35:42.84,0:35:44.49,Default,Tsutsumi Fuka,0,0,60,,if there's a chance, please.
+Dialogue: 0,0:35:45.10,0:35:46.81,Default,Tsutsumi Fuka,0,0,60,,Please take care of me today!
+Dialogue: 0,0:35:52.69,0:35:54.04,Default,Kure Yuna,0,0,60,,From Fukuoka, 13 —
+Dialogue: 0,0:35:54.88,0:35:57.10,Default,Kure Yuna,0,0,60,,I love 100-yen shops — Yuu-chan,
+Dialogue: 0,0:35:57.18,0:35:58.48,Default,Kure Yuna,0,0,60,,Kure-kure, Kure-kure,
+Dialogue: 0,0:35:58.56,0:36:00.06,Default,Crowd,0,0,60,,Kure Yuna!
+Dialogue: 0,0:36:01.34,0:36:03.60,Default,Kure Yuna,0,0,60,,I'll give you love — now recruiting oshi!
+Dialogue: 0,0:36:03.68,0:36:05.03,Default,Kure Yuna,0,0,60,,Please take care of me!
+Dialogue: 0,0:36:10.18,0:36:13.46,Default,Kure Yuna,0,0,60,,What I spent my winter doing
+Dialogue: 0,0:36:13.54,0:36:16.14,Default,Kure Yuna,0,0,60,,was eat lots of cake.
+Dialogue: 0,0:36:17.86,0:36:21.60,Default,Kure Yuna,0,0,60,,In winter, there are lots of birthdays in my family,
+Dialogue: 0,0:36:21.68,0:36:27.42,Default,Kure Yuna,0,0,60,,my little brother, grandma, mom, me, and my cousin —
+Dialogue: 0,0:36:27.50,0:36:28.65,Default,Tsutsumi Fuka,0,0,60,,so many!
+Dialogue: 1,0:36:28.35,0:36:30.32,Default,Kure Yuna,0,0,105,,There are a lot of them, though,
+Dialogue: 0,0:36:30.40,0:36:32.36,Default,Kure Yuna,0,0,60,,so I ate lots of cake,
+Dialogue: 0,0:36:32.44,0:36:35.22,Default,Kure Yuna,0,0,60,,my favorite is shortcake,
+Dialogue: 0,0:36:35.30,0:36:38.65,Default,Kure Yuna,0,0,60,,and all those strawberries always reminded me of Moka-pi.
+Dialogue: 0,0:36:39.86,0:36:42.18,Default,Kure Yuna,0,0,60,,Please take care of me today!
+Dialogue: 0,0:36:47.16,0:36:48.56,Default,Matsunaga Yui,0,0,60,,What bread does Yui like?
+Dialogue: 0,0:36:48.73,0:36:50.81,Default,All,0,0,60,,Mentaiko French bread!
+Dialogue: 0,0:36:50.89,0:36:53.09,Default,Matsunaga Yui,0,0,60,,What bread does everyone like?
+Dialogue: 0,0:36:53.33,0:36:54.57,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:36:55.05,0:36:56.14,Default,Matsunaga Yui,0,0,60,,Thank you!
+Dialogue: 0,0:36:56.65,0:36:58.05,Default,Matsunaga Yui,0,0,60,,I'm graduating soon.
+Dialogue: 0,0:36:58.13,0:36:59.89,Default,Matsunaga Yui,0,0,60,,Please take care of me!
+Dialogue: 0,0:37:06.48,0:37:12.28,Default,Matsunaga Yui,0,0,60,,I have gone out to eat, just me and Ryuto, quite a few times,
+Dialogue: 0,0:37:12.82,0:37:15.80,Default,Matsunaga Yui,0,0,60,,and when I do, I tease Ryuto,
+Dialogue: 0,0:37:15.88,0:37:20.16,Default,Matsunaga Yui,0,0,60,,I say, "There's no baby food, but is that okay?"
+Dialogue: 0,0:37:20.24,0:37:22.92,Default,Matsunaga Yui,0,0,60,,and she gets pretty seriously mad at me,
+Dialogue: 0,0:37:23.68,0:37:25.56,Default,Matsunaga Yui,0,0,60,,so I'll be careful from now on.
+Dialogue: 0,0:37:25.64,0:37:27.26,Default,Matsunaga Yui,0,0,60,,Please take care of me today!
+Dialogue: 0,0:37:31.84,0:37:33.84,Default,Ishii Ayane,0,0,60,,Okay, when I point the mic at you,
+Dialogue: 0,0:37:33.92,0:37:35.10,Default,Ishii Ayane,0,0,60,,"Ayane-iro"...
+Dialogue: 0,0:37:35.18,0:37:36.52,Default,Ishii Ayane,0,0,60,,...right?
+Dialogue: 0,0:37:36.76,0:37:38.26,Default,Ishii Ayane,0,0,60,,please say "Ayane-iro"!
+Dialogue: 0,0:37:38.92,0:37:39.32,Default,All,0,0,60,,Okay.
+Dialogue: 0,0:37:40.64,0:37:41.60,Default,Ishii Ayane,0,0,60,,Okay, here I go!
+Dialogue: 0,0:37:41.76,0:37:43.28,Default,Ishii Ayane,0,0,60,,This tone is —
+Dialogue: 0,0:37:45.80,0:37:46.88,Default,Ishii Ayane,0,0,60,,everyone's hearts, too —
+Dialogue: 0,0:37:46.96,0:37:47.80,Default,Crowd,0,0,60,,Ayane-iro!
+Dialogue: 0,0:37:48.96,0:37:51.22,Default,Ishii Ayane,0,0,60,,From Fukuoka, graduated from high school,
+Dialogue: 0,0:37:51.30,0:37:52.90,Default,Crowd,0,0,60,,Eighteen!
+Dialogue: 0,0:37:53.44,0:37:56.14,Default,Ishii Ayane,0,0,60,,Ishii Ayane! Please take care of me!
+Dialogue: 0,0:38:02.63,0:38:05.19,Default,Ishii Ayane,0,0,60,,Okay, what I enjoyed this winter was,
+Dialogue: 0,0:38:05.43,0:38:06.45,Default,Multiple,0,0,60,,"Enjoyed"?
+Dialogue: 0,0:38:06.69,0:38:07.85,Default,Tsutsumi Fuka,0,0,60,,The topic, the topic.
+Dialogue: 0,0:38:07.93,0:38:08.83,Default,Ishii Ayane,0,0,60,,Fun — huh?
+Dialogue: 0,0:38:08.91,0:38:10.77,Default,Ishii Ayane,0,0,60,,What I spent my winter doing is,
+Dialogue: 0,0:38:10.85,0:38:13.83,Default,Ishii Ayane,0,0,60,,I safely graduated from high school!
+Dialogue: 0,0:38:13.91,0:38:15.14,Default,Crowd,0,0,60,,Yay, congratulations!
+Dialogue: 0,0:38:18.02,0:38:21.76,Default,Ishii Ayane,0,0,60,,In particular this winter, I was swamped with assignments,
+Dialogue: 0,0:38:22.78,0:38:26.94,Default,Ishii Ayane,0,0,60,,but it was good for my future, too,
+Dialogue: 0,0:38:27.02,0:38:29.06,Default,Ishii Ayane,0,0,60,,and I probably got a bit smarter,
+Dialogue: 0,0:38:29.14,0:38:33.04,Default,Ishii Ayane,0,0,60,,so bring on any problem!
+Dialogue: 0,0:38:35.32,0:38:38.70,Default,Ishii Ayane,0,0,60,,Today's a 16-member show, so I want to enjoy it to the fullest!
+Dialogue: 0,0:38:38.78,0:38:40.13,Default,Ishii Ayane,0,0,60,,Please take care of me!
+Dialogue: 0,0:38:45.54,0:38:49.64,Default,Ishii Ayane,0,0,60,,HKT48 7th-gen trainees' Ramune no Nomikata performance,
+Dialogue: 0,0:38:49.72,0:38:52.08,Default,Ishii Ayane,0,0,60,,we'll be doing it with all 16 of us!
+Dialogue: 0,0:38:52.94,0:38:56.00,Default,Ishii Ayane,0,0,60,,Everyone, it's our first 16-member show in a while — can you shout?
+Dialogue: 0,0:38:58.78,0:39:01.10,Default,Ishii Ayane,0,0,60,,Let's get even more fired up!
+Dialogue: 0,0:39:03.88,0:39:06.42,Default,Ishii Ayane,0,0,60,,From here, various units will appear.
+Dialogue: 0,0:39:06.50,0:39:07.98,Default,Ishii Ayane,0,0,60,,First, this unit —
+Dialogue: 0,0:59:57.53,0:59:59.47,Default,Ishii Ayane,0,0,60,,"Cross," "Finland Miracle,"
+Dialogue: 0,0:59:59.55,1:00:00.45,Default,Ishii Ayane,0,0,60,,"Manazashi Sayonara,"
+Dialogue: 0,1:00:00.53,1:00:01.65,Default,Ishii Ayane,0,0,60,,"Usotsuki na Dachou,"
+Dialogue: 0,1:00:01.73,1:00:02.63,Default,Ishii Ayane,0,0,60,,and "Nice to meet you!" —
+Dialogue: 0,1:00:02.71,1:00:05.37,Default,Ishii Ayane,0,0,60,,you've heard five songs in a row,
+Dialogue: 0,1:00:05.45,1:00:07.09,Default,Ishii Ayane,0,0,60,,is everyone excited?
+Dialogue: 0,1:00:10.31,1:00:11.10,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,1:00:11.71,1:00:13.67,Default,Ishii Ayane,0,0,60,,This MC is unusual:
+Dialogue: 0,1:00:13.75,1:00:16.01,Default,Ishii Ayane,0,0,60,,we'd like to do it with four people.
+Dialogue: 0,1:00:17.55,1:00:18.23,Default,Ishii Ayane,0,0,60,,Okay, then,
+Dialogue: 0,1:00:19.18,1:00:20.08,Default,Ishii Ayane,0,0,60,,Fuka!
+Dialogue: 0,1:00:20.14,1:00:20.54,Default,Tsutsumi Fuka,0,0,60,,Okay.
+Dialogue: 0,1:00:22.04,1:00:22.84,Default,Tsutsumi Fuka,0,0,60,,Well, yes,
+Dialogue: 0,1:00:23.52,1:00:25.44,Default,Tsutsumi Fuka,0,0,60,,doing an MC in front of everyone like this
+Dialogue: 0,1:00:25.52,1:00:27.42,Default,Tsutsumi Fuka,0,0,60,,for the first time in a while,
+Dialogue: 0,1:00:27.86,1:00:29.40,Default,Tsutsumi Fuka,0,0,60,,makes me nervous, but
+Dialogue: 0,1:00:30.28,1:00:31.38,Default,Tsutsumi Fuka,0,0,60,,actually, with the members,
+Dialogue: 0,1:00:31.46,1:00:32.64,Default,Tsutsumi Fuka,0,0,60,,I hadn't seen them at all,
+Dialogue: 0,1:00:32.72,1:00:35.80,Default,Tsutsumi Fuka,0,0,60,,and meeting the members makes me really nervous too,
+Dialogue: 0,1:00:36.98,1:00:38.00,Default,Tsutsumi Fuka,0,0,60,,At the office,
+Dialogue: 0,1:00:38.08,1:00:39.49,Default,Tsutsumi Fuka,0,0,60,,right when I went there,
+Dialogue: 0,1:00:39.86,1:00:40.66,Default,Tsutsumi Fuka,0,0,60,,with Ishii Ayane,
+Dialogue: 0,1:00:41.84,1:00:43.32,Default,Tsutsumi Fuka,0,0,60,,when we were practicing on our own,
+Dialogue: 0,1:00:43.40,1:00:45.22,Default,Tsutsumi Fuka,0,0,60,,our timing happened to overlap,
+Dialogue: 0,1:00:45.52,1:00:46.80,Default,Tsutsumi Fuka,0,0,60,,so we got to meet,
+Dialogue: 0,1:00:46.88,1:00:50.04,Default,Tsutsumi Fuka,0,0,60,,and right then, it was just after graduating,
+Dialogue: 0,1:00:50.82,1:00:53.16,Default,Tsutsumi Fuka,0,0,60,,just after graduating from high school,
+Dialogue: 0,1:00:56.40,1:01:00.76,Default,Tsutsumi Fuka,0,0,60,,and I thought, "let's give a present,"
+Dialogue: 0,1:01:00.84,1:01:01.62,Default,Tsutsumi Fuka,0,0,60,,I thought,
+Dialogue: 0,1:01:02.92,1:01:05.36,Default,Tsutsumi Fuka,0,0,60,,but my love of pranks kicked in,
+Dialogue: 0,1:01:06.66,1:01:07.70,Default,Tsutsumi Fuka,0,0,60,,so I made a paper twist,
+Dialogue: 0,1:01:07.78,1:01:08.98,Default,Tsutsumi Fuka,0,0,60,,unused, but
+Dialogue: 0,1:01:09.06,1:01:12.14,Default,Tsutsumi Fuka,0,0,60,,I was going to do the "used" thing,
+Dialogue: 0,1:01:13.28,1:01:14.98,Default,Tsutsumi Fuka,0,0,60,,Next to the dressing room at the office,
+Dialogue: 0,1:01:15.06,1:01:17.70,Default,Tsutsumi Fuka,0,0,60,,there's a spot where a sofa is set up,
+Dialogue: 0,1:01:18.44,1:01:19.56,Default,Tsutsumi Fuka,0,0,60,,and there, I
+Dialogue: 0,1:01:19.64,1:01:21.42,Default,Tsutsumi Fuka,0,0,60,,thought Ayane would be,
+Dialogue: 0,1:01:22.04,1:01:23.56,Default,Tsutsumi Fuka,0,0,60,,so I made the paper twist,
+Dialogue: 0,1:01:23.64,1:01:24.42,Default,Tsutsumi Fuka,0,0,60,,and brought it over,
+Dialogue: 0,1:01:24.50,1:01:27.58,Default,Tsutsumi Fuka,0,0,60,,thinking, "All right, let's do this!" — but she wasn't there,
+Dialogue: 0,1:01:27.66,1:01:30.32,Default,Tsutsumi Fuka,0,0,60,,she just wasn't there, and I was like, what do I do,
+Dialogue: 0,1:01:30.40,1:01:31.24,Default,Tsutsumi Fuka,0,0,60,,so embarrassing,
+Dialogue: 0,1:01:31.32,1:01:34.78,Default,Tsutsumi Fuka,0,0,60,,there I was, all excited by myself, making the paper twist,
+Dialogue: 0,1:01:34.86,1:01:36.24,Default,Tsutsumi Fuka,0,0,60,,it was perfect in my imagination,
+Dialogue: 0,1:01:36.32,1:01:38.42,Default,Tsutsumi Fuka,0,0,60,,I thought she'd turn it down with an "I don't need it,"
+Dialogue: 0,1:01:38.50,1:01:39.84,Default,Tsutsumi Fuka,0,0,60,,I said so, but she wasn't there,
+Dialogue: 0,1:01:39.92,1:01:42.16,Default,Tsutsumi Fuka,0,0,60,,so I ended up making it "used" myself,
+Dialogue: 0,1:01:42.86,1:01:43.40,Default,Tsutsumi Fuka,0,0,60,,I did.
+Dialogue: 0,1:01:44.82,1:01:46.72,Default,Ishii Ayane,0,0,60,,The timing was bad.
+Dialogue: 0,1:01:46.72,1:01:47.86,Default,Tsutsumi Fuka,0,0,60,,Yeah, the timing was bad, right?
+Dialogue: 0,1:01:49.14,1:01:51.55,Default,Tsutsumi Fuka,0,0,60,,Kure-chan happened to be there then, too,
+Dialogue: 0,1:01:52.76,1:01:54.76,Default,Tsutsumi Fuka,0,0,60,,and her height has grown so much,
+Dialogue: 0,1:01:54.84,1:01:56.68,Default,Ishii Ayane,0,0,60,,Huh? Aren't you the same as Fuka?
+Dialogue: 0,1:01:56.68,1:01:59.06,Default,Tsutsumi Fuka,0,0,60,,I'm wearing these now, so it's a bit of a thing, but
+Dialogue: 0,1:01:59.64,1:02:01.32,Default,Kure Yuna,0,0,60,,I'm not wearing heels.
+Dialogue: 0,1:02:01.40,1:02:02.58,Default,Ishii Ayane,0,0,60,,You're being teased!
+Dialogue: 0,1:02:04.28,1:02:05.26,Default,Tsutsumi Fuka,0,0,60,,I don't like it.
+Dialogue: 0,1:02:06.12,1:02:07.47,Default,Tsutsumi Fuka,0,0,60,,What surprised me today
+Dialogue: 0,1:02:08.06,1:02:09.50,Default,Tsutsumi Fuka,0,0,60,,is that today the costume staff told me
+Dialogue: 0,1:02:09.58,1:02:11.60,Default,Tsutsumi Fuka,0,0,60,,that among the 7th gen, I'm the one
+Dialogue: 0,1:02:11.68,1:02:13.12,Default,Tsutsumi Fuka,0,0,60,,with the smallest feet.
+Dialogue: 0,1:02:14.46,1:02:15.93,Default,Tsutsumi Fuka,0,0,60,,Smaller than Kure-chan's?
+Dialogue: 0,1:02:16.80,1:02:18.88,Default,Aoki Hinako,0,0,60,,Don't say that... ah, sorry.
+Dialogue: 1,1:02:16.80,1:02:18.95,Default,Kure Yuna,0,0,105,,I...
+Dialogue: 0,1:02:19.40,1:02:21.70,Default,Tsutsumi Fuka,0,0,60,,Hey, don't say that — don't say —
+Dialogue: 1,1:02:21.16,1:02:23.90,Default,Kure Yuna,0,0,105,,well, closer to 25, 24.5 centimeters.
+Dialogue: 0,1:02:23.98,1:02:26.62,Default,Multiple,0,0,60,,Big! Isn't that something?
+Dialogue: 0,1:02:26.72,1:02:28.19,Default,Ishii Ayane,0,0,60,,But it's 3.5, though —
+Dialogue: 0,1:02:29.28,1:02:31.00,Default,Ishii Ayane,0,0,60,,23.5! Mine are 23.5!
+Dialogue: 0,1:02:31.50,1:02:32.52,Default,Ishii Ayane,0,0,60,,23.5 centimeters.
+Dialogue: 0,1:02:32.60,1:02:35.88,Default,Tsutsumi Fuka,0,0,60,,I was so surprised — I thought I had the smallest,
+Dialogue: 0,1:02:35.96,1:02:37.42,Default,Aoki Hinako,0,0,60,,How many centimeters are yours?
+Dialogue: 0,1:02:37.50,1:02:41.38,Default,Tsutsumi Fuka,0,0,60,,Closer to 23 — 22.75 centimeters.
+Dialogue: 0,1:02:41.46,1:02:43.40,Default,Ishii Ayane,0,0,60,,That's 0.75 — they're small!
+Dialogue: 0,1:02:44.14,1:02:45.56,Default,Tsutsumi Fuka,0,0,60,,It really bothers me.
+Dialogue: 0,1:02:46.40,1:02:49.50,Default,Tsutsumi Fuka,0,0,60,,They say if your own feet are big, you grow taller, don't they?
+Dialogue: 0,1:02:49.58,1:02:50.26,Default,Aoki Hinako,0,0,60,,Is that so?
+Dialogue: 0,1:02:50.34,1:02:52.96,Default,Ishii Ayane,0,0,60,,Kure-chan, how many centimeters did you grow this winter?
+Dialogue: 0,1:02:53.04,1:02:53.84,Default,Kure Yuna,0,0,60,,Two centimeters.
+Dialogue: 0,1:02:53.92,1:02:55.12,Default,Ishii Ayane,0,0,60,,That's crazy, right?
+Dialogue: 0,1:02:55.20,1:02:55.58,Default,Tsutsumi Fuka,0,0,60,,As I thought.
+Dialogue: 0,1:02:55.66,1:02:57.44,Default,Tsutsumi Fuka,0,0,60,,Because I was shocked when we met,
+Dialogue: 0,1:02:57.52,1:02:59.02,Default,Tsutsumi Fuka,0,0,60,,like, "You got taller,"
+Dialogue: 0,1:02:59.10,1:03:00.34,Default,Tsutsumi Fuka,0,0,60,,You did get taller!
+Dialogue: 0,1:03:02.83,1:03:04.54,Default,Ishii Ayane,0,0,60,,What's "ah" supposed to mean?
+Dialogue: 0,1:03:05.19,1:03:07.37,Default,Ishii Ayane,0,0,60,,I've got a big attitude, so I'm fine.
+Dialogue: 0,1:03:08.40,1:03:09.20,Default,Ishii Ayane,0,0,60,,I never said that!
+Dialogue: 1,1:03:08.81,1:03:09.61,Default,Ishii Ayane,0,0,105,,Be careful with that.
+Dialogue: 0,1:03:09.69,1:03:10.63,Default,Tsutsumi Fuka,0,0,60,,That's not good.
+Dialogue: 0,1:03:11.25,1:03:13.95,Default,Tsutsumi Fuka,0,0,60,,It's not okay.
+Dialogue: 1,1:03:12.63,1:03:14.85,Default,Ishii Ayane,0,0,105,,Why is everyone getting excited about this?
+Dialogue: 0,1:03:14.93,1:03:15.93,Default,Ishii Ayane,0,0,60,,Weird.
+Dialogue: 0,1:03:16.93,1:03:18.61,Default,Tsutsumi Fuka,0,0,60,,Because Kure-chan had grown bigger,
+Dialogue: 0,1:03:18.69,1:03:22.27,Default,Tsutsumi Fuka,0,0,60,,I wondered if she's matured inside too, maybe a rebellious phase,
+Dialogue: 0,1:03:22.35,1:03:24.01,Default,Tsutsumi Fuka,0,0,60,,and I'm a little curious.
+Dialogue: 0,1:03:24.63,1:03:25.95,Default,Kure Yuna,0,0,60,,I wonder if I do?
+Dialogue: 0,1:03:26.03,1:03:27.15,Default,Tsutsumi Fuka,0,0,60,,Doesn't seem like it.
+Dialogue: 0,1:03:27.23,1:03:28.87,Default,Ishii Ayane,0,0,60,,No way she has one, absolutely not.
+Dialogue: 0,1:03:29.95,1:03:31.47,Default,Tsutsumi Fuka,0,0,60,,That's right — I'm still in my rebellious phase!
+Dialogue: 0,1:03:31.55,1:03:32.43,Default,Ishii Ayane,0,0,60,,Me too, me too!
+Dialogue: 0,1:03:33.05,1:03:33.53,Default,Ishii Ayane,0,0,60,,Me too.
+Dialogue: 0,1:03:33.61,1:03:34.69,Default,Tsutsumi Fuka,0,0,60,,Wait, you better grow up!
+Dialogue: 1,1:03:34.33,1:03:35.23,Default,Aoki Hinako,0,0,105,,Aren't you 18?
+Dialogue: 0,1:03:35.27,1:03:35.75,Default,Ishii Ayane,0,0,60,,Why?
+Dialogue: 0,1:03:36.39,1:03:38.33,Default,Ishii Ayane,0,0,60,,Because we graduated from high school,
+Dialogue: 0,1:03:38.41,1:03:39.63,Default,Ishii Ayane,0,0,60,,so we're fine now.
+Dialogue: 0,1:03:40.07,1:03:42.13,Default,Tsutsumi Fuka,0,0,60,,From now on, the rebellious phase is gradually going away,
+Dialogue: 0,1:03:42.21,1:03:44.91,Default,Tsutsumi Fuka,0,0,60,,the side that's heading into a rebellious phase.
+Dialogue: 1,1:03:44.78,1:03:46.08,Default,Kure Yuna,0,0,105,,Ehh, what do I do?
+Dialogue: 0,1:03:45.99,1:03:48.13,Default,Tsutsumi Fuka,0,0,60,,No way — if our Kure-chan
+Dialogue: 0,1:03:48.46,1:03:51.12,Default,Tsutsumi Fuka,0,0,60,,said she hates everything, what would we do?
+Dialogue: 0,1:03:51.20,1:03:53.92,Default,Ishii Ayane,0,0,60,,What would you do? Like a year from now?
+Dialogue: 0,1:03:54.00,1:03:58.30,Default,Ishii Ayane,0,0,60,,She'd come up to us when she wants money and say "give me money, give me money"
+Dialogue: 0,1:03:58.38,1:03:59.40,Default,Tsutsumi Fuka,0,0,60,,Ugh, no!
+Dialogue: 0,1:03:59.96,1:04:01.16,Default,Aoki Hinako,0,0,60,,No!
+Dialogue: 0,1:04:01.24,1:04:02.96,Default,Ishii Ayane,0,0,60,,Won't you say it? Won't you?
+Dialogue: 0,1:04:03.10,1:04:03.82,Default,Kure Yuna,0,0,60,,I won't.
+Dialogue: 0,1:04:03.90,1:04:04.80,Default,Kure Yuna,0,0,60,,I promise!
+Dialogue: 0,1:04:05.08,1:04:05.42,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,1:04:05.50,1:04:08.92,Default,Ishii Ayane,0,0,60,,That's how we'll raise you, Kure-chan.
+Dialogue: 0,1:04:09.00,1:04:10.76,Default,Ishii Ayane,0,0,60,,Everyone, please rest assured.
+Dialogue: 0,1:04:12.28,1:04:14.62,Default,Ishii Ayane,0,0,60,,So let's keep the second half lively, too!
+Dialogue: 0,1:04:14.70,1:04:16.52,Default,Crowd,0,0,60,,Woo!
+Dialogue: 0,1:04:18.19,1:04:21.31,Default,Ishii Ayane,0,0,60,,Everyone, you can still get your voices ready, right?
+Dialogue: 0,1:04:23.70,1:04:25.60,Default,Ishii Ayane,0,0,60,,Louder than us, everyone —
+Dialogue: 0,1:04:28.87,1:04:29.36,Default,Ishii Ayane,0,0,60,,Thank you!
+Dialogue: 0,1:04:30.59,1:04:32.27,Default,Ishii Ayane,0,0,60,,Next is this song. Please!
+Dialogue: 0,1:16:19.80,1:16:22.98,Default,Matsumoto Moka,0,0,60,,"Kodoku na Ballerina," "Ima Kimi to Irareru Koto," "Winning Ball" —
+Dialogue: 0,1:16:23.06,1:16:24.92,Default,Matsumoto Moka,0,0,60,,you've heard three songs in a row,
+Dialogue: 0,1:16:25.00,1:16:25.96,Default,Matsumoto Moka,0,0,60,,how is everyone?
+Dialogue: 0,1:16:28.82,1:16:29.41,Default,Matsumoto Moka,0,0,60,,Thank you!
+Dialogue: 0,1:16:30.76,1:16:34.28,Default,Matsumoto Moka,0,0,60,,Today, since we get to hear all kinds of stories,
+Dialogue: 0,1:16:36.42,1:16:38.18,Default,Matsumoto Moka,0,0,60,,Yui has been saying all along
+Dialogue: 0,1:16:38.26,1:16:42.34,Default,Matsumoto Moka,0,0,60,,that there are things she can talk about on LINE too, so guess it,
+Dialogue: 0,1:16:43.08,1:16:45.90,Default,Matsumoto Moka,0,0,60,,I'm curious, so Yui, would you go first?
+Dialogue: 0,1:16:46.04,1:16:49.54,Default,Matsunaga Yui,0,0,60,,I've had the bar raised on me now, so it's a bit tough, but
+Dialogue: 0,1:16:50.98,1:16:53.04,Default,Matsunaga Yui,0,0,60,,the other day at a lesson,
+Dialogue: 0,1:16:53.12,1:16:54.26,Default,Matsunaga Yui,0,0,60,,the dance teacher
+Dialogue: 0,1:16:54.34,1:16:56.70,Default,Matsunaga Yui,0,0,60,,was giving us advice to cherish the lyrics,
+Dialogue: 0,1:16:56.78,1:16:58.22,Default,Matsunaga Yui,0,0,60,,and everyone's listening seriously, right?
+Dialogue: 0,1:16:58.30,1:17:00.82,Default,Matsunaga Yui,0,0,60,,Everyone's listening properly, aren't they?
+Dialogue: 0,1:17:00.90,1:17:01.49,Default,Matsunaga Yui,0,0,60,,seriously,
+Dialogue: 0,1:17:01.86,1:17:05.24,Default,Matsunaga Yui,0,0,60,,and then, about Akimoto Yasushi-sensei,
+Dialogue: 0,1:17:05.32,1:17:07.02,Default,Matsunaga Yui,0,0,60,,the teacher said "Akiyoshi-sensei,"
+Dialogue: 0,1:17:07.10,1:17:08.32,Default,Tsutsumi Fuka,0,0,60,,and Yuka-san came up,
+Dialogue: 0,1:17:08.40,1:17:09.98,Default,Matsunaga Yui,0,0,60,,a slip of the tongue,
+Dialogue: 0,1:17:10.06,1:17:12.16,Default,Matsunaga Yui,0,0,60,,you absolutely can't laugh, right?
+Dialogue: 0,1:17:12.24,1:17:14.32,Default,Tsutsumi Fuka,0,0,60,,Right, right, it's serious, isn't it?
+Dialogue: 0,1:17:14.40,1:17:15.66,Default,Matsunaga Yui,0,0,60,,I didn't laugh, but
+Dialogue: 0,1:17:16.98,1:17:18.18,Default,Matsunaga Yui,0,0,60,,it was awkward,
+Dialogue: 0,1:17:18.26,1:17:18.74,Default,Matsunaga Yui,0,0,60,,awk...
+Dialogue: 0,1:17:19.82,1:17:20.70,Default,Multiple,0,0,60,,Awkward?
+Dialogue: 0,1:17:21.28,1:17:23.68,Default,Matsunaga Yui,0,0,60,,I just really had to tell that story,
+Dialogue: 0,1:17:23.76,1:17:25.28,Default,Matsunaga Yui,0,0,60,,I really wanted to.
+Dialogue: 0,1:17:26.02,1:17:26.66,Default,Matsumoto Moka,0,0,60,,I see.
+Dialogue: 0,1:17:26.74,1:17:28.68,Default,Matsunaga Yui,0,0,60,,Because the bar was raised on me.
+Dialogue: 0,1:17:29.54,1:17:30.80,Default,Matsumoto Moka,0,0,60,,Is it Moka's fault?
+Dialogue: 0,1:17:31.64,1:17:33.10,Default,Matsumoto Moka,0,0,60,,But, you know, true,
+Dialogue: 0,1:17:33.18,1:17:35.28,Default,Matsumoto Moka,0,0,60,,if they called Yui "Matsumoto-sensei" or something,
+Dialogue: 0,1:17:35.36,1:17:36.50,Default,Matsumoto Moka,0,0,60,,you'd be a bit —
+Dialogue: 0,1:17:36.58,1:17:37.84,Default,Matsumoto Moka,0,0,60,,thrown, naturally.
+Dialogue: 0,1:17:37.92,1:17:38.96,Default,Matsunaga Yui,0,0,60,,Exactly.
+Dialogue: 0,1:17:39.04,1:17:41.90,Default,Matsumoto Moka,0,0,60,,So after that, in your head,
+Dialogue: 0,1:17:41.98,1:17:43.92,Default,Matsumoto Moka,0,0,60,,did the rest of the talk sink in?
+Dialogue: 0,1:17:44.16,1:17:44.68,Default,Tsutsumi Fuka,0,0,60,,True.
+Dialogue: 0,1:17:44.76,1:17:46.18,Default,Matsumoto Moka,0,0,60,,The dance teacher's talk,
+Dialogue: 0,1:17:46.26,1:17:47.64,Default,Matsunaga Yui,0,0,60,,"Okyuse... okyuse... huh?"
+Dialogue: 0,1:17:47.72,1:17:48.78,Default,Tsutsumi Fuka,0,0,60,,It didn't sink in.
+Dialogue: 0,1:17:51.18,1:17:53.50,Default,Yamakawa Maria,0,0,60,,But on that note, I have one too,
+Dialogue: 0,1:17:54.46,1:17:57.70,Default,Yamakawa Maria,0,0,60,,I can never remember names,
+Dialogue: 0,1:17:59.02,1:18:00.98,Default,Matsumoto Moka,0,0,60,,Surely you remember the members' names, right?
+Dialogue: 0,1:18:01.06,1:18:03.06,Default,Yamakawa Maria,0,0,60,,No, no, not me — the teacher —
+Dialogue: 0,1:18:04.16,1:18:04.80,Default,Tsutsumi Fuka,0,0,60,,I see?
+Dialogue: 0,1:18:05.06,1:18:06.32,Default,Matsumoto Moka,0,0,60,,Ah, that's what you meant.
+Dialogue: 0,1:18:06.40,1:18:10.26,Default,Yamakawa Maria,0,0,60,,Sometimes there's a Marika and a Marina,
+Dialogue: 0,1:18:10.70,1:18:11.26,Default,Aoki Hinako,0,0,60,,True.
+Dialogue: 0,1:18:11.34,1:18:12.06,Default,Tsutsumi Fuka,0,0,60,,Who's that?
+Dialogue: 0,1:18:12.14,1:18:13.62,Default,Yamakawa Maria,0,0,60,,"Marika" is a bit —
+Dialogue: 0,1:18:14.44,1:18:16.92,Default,Yamakawa Maria,0,0,60,,a bit more, even in the words of the lyrics —
+Dialogue: 0,1:18:17.00,1:18:18.65,Default,Yamakawa Maria,0,0,60,,I get told that quite often,
+Dialogue: 0,1:18:18.78,1:18:20.66,Default,Yamakawa Maria,0,0,60,,and sometimes "Marina" comes out,
+Dialogue: 0,1:18:20.74,1:18:21.03,Default,Yamakawa Maria,0,0,60,,like,
+Dialogue: 0,1:18:23.08,1:18:25.06,Default,Yamakawa Maria,0,0,60,,Mostly I'm called by my surname,
+Dialogue: 0,1:18:25.14,1:18:25.90,Default,Matsumoto Moka,0,0,60,,"Yamakawa,"
+Dialogue: 0,1:18:27.90,1:18:29.10,Default,Yamakawa Maria,0,0,60,,and it gets quite muddled,
+Dialogue: 0,1:18:29.18,1:18:31.24,Default,Yamakawa Maria,0,0,60,,and sometimes I'm called by my first name,
+Dialogue: 0,1:18:31.32,1:18:32.44,Default,Yamakawa Maria,0,0,60,,and at that moment,
+Dialogue: 0,1:18:32.78,1:18:33.58,Default,Yamakawa Maria,0,0,60,,"Marika is a bit —"
+Dialogue: 0,1:18:33.66,1:18:36.24,Default,Yamakawa Maria,0,0,60,,the members start buzzing.
+Dialogue: 0,1:18:36.32,1:18:38.36,Default,Tsutsumi Fuka,0,0,60,,You're talking so seriously.
+Dialogue: 0,1:18:39.28,1:18:40.08,Default,Yamakawa Maria,0,0,60,,"What should I do?"
+Dialogue: 0,1:18:40.24,1:18:42.78,Default,Matsunaga Yui,0,0,60,,But, it's hard to call that out, though.
+Dialogue: 0,1:18:43.98,1:18:44.82,Default,Matsunaga Yui,0,0,60,,But Maria —
+Dialogue: 0,1:18:44.90,1:18:45.60,Default,Matsunaga Yui,0,0,60,,"It's Maria,"
+Dialogue: 0,1:18:46.48,1:18:47.66,Default,Matsunaga Yui,0,0,60,,I do say that.
+Dialogue: 1,1:18:47.54,1:18:48.20,Default,Tsutsumi Fuka,0,0,105,,Say it properly!
+Dialogue: 0,1:18:48.28,1:18:52.36,Default,Yamakawa Maria,0,0,60,,properly, I just want to correct that one thing.
+Dialogue: 0,1:18:52.44,1:18:53.42,Default,Matsumoto Moka,0,0,60,,I see.
+Dialogue: 0,1:18:54.04,1:18:55.20,Default,Tsutsumi Fuka,0,0,60,,I'd like you to remember it.
+Dialogue: 0,1:18:55.28,1:18:55.82,Default,Aoki Hinako,0,0,60,,True, true.
+Dialogue: 0,1:18:55.90,1:18:59.58,Default,Matsumoto Moka,0,0,60,,But Sara, you sometimes check my name with me, right?
+Dialogue: 0,1:18:59.66,1:19:01.12,Default,Matsumoto Moka,0,0,60,,like, like,
+Dialogue: 0,1:19:03.50,1:19:07.08,Default,Matsumoto Moka,0,0,60,,like once, when we get picked in an MC,
+Dialogue: 0,1:19:07.16,1:19:10.69,Default,Matsumoto Moka,0,0,60,,at that moment, "Um, Moka-pi's surname is Matsumoto, right?"
+Dialogue: 0,1:19:11.46,1:19:12.48,Default,Matsumoto Moka,0,0,60,,she checked.
+Dialogue: 0,1:19:12.56,1:19:16.82,Default,Katahira Sara,0,0,60,,I asked once, and I get confused whether it's Matsunaga or Matsumoto.
+Dialogue: 0,1:19:16.90,1:19:17.56,Default,Matsumoto Moka,0,0,60,,I see.
+Dialogue: 0,1:19:17.64,1:19:19.18,Default,Matsumoto Moka,0,0,60,,You get confused.
+Dialogue: 0,1:19:19.26,1:19:22.54,Default,Katahira Sara,0,0,60,,Yeah, so the other day I even said "Matsunaga Moka-pi."
+Dialogue: 0,1:19:22.62,1:19:22.90,Default,Matsumoto Moka,0,0,60,,Huh?
+Dialogue: 0,1:19:23.48,1:19:24.86,Default,Tsutsumi Fuka,0,0,60,,I remember, I remember.
+Dialogue: 0,1:19:25.50,1:19:27.04,Default,Matsumoto Moka,0,0,60,,Was that wrong, after all?
+Dialogue: 0,1:19:27.26,1:19:28.20,Default,Katahira Sara,0,0,60,,It was wrong.
+Dialogue: 0,1:19:28.72,1:19:29.48,Default,Matsumoto Moka,0,0,60,,You've learned it?
+Dialogue: 0,1:19:29.48,1:19:29.90,Default,Katahira Sara,0,0,60,,I did!
+Dialogue: 0,1:19:30.42,1:19:36.86,Default,Tsutsumi Fuka,0,0,60,,And then, Sara-tan, today before the show I was checking my bangs and stuff in the mirror,
+Dialogue: 0,1:19:37.26,1:19:42.85,Default,Tsutsumi Fuka,0,0,60,,and then, "I'm really looking forward to coming out for a moment, Minami," something like that,
+Dialogue: 0,1:19:46.34,1:19:48.40,Default,Tsutsumi Fuka,0,0,60,,Huh? I was like, "Mina? Minami?"
+Dialogue: 0,1:19:48.48,1:19:49.80,Default,Tsutsumi Fuka,0,0,60,,"I got it wrong!"
+Dialogue: 0,1:19:50.58,1:19:53.46,Default,Tsutsumi Fuka,0,0,60,,It's been so long — how can you make such a mistake?
+Dialogue: 0,1:19:53.54,1:19:57.96,Default,Katahira Sara,0,0,60,,Sometimes what you're thinking in your head and the words you say are different.
+Dialogue: 0,1:19:58.04,1:19:58.44,Default,Tsutsumi Fuka,0,0,60,,True.
+Dialogue: 0,1:20:01.82,1:20:03.52,Default,Matsumoto Moka,0,0,60,,Rara relates to that, but
+Dialogue: 0,1:20:03.60,1:20:05.38,Default,Matsunaga Yui,0,0,60,,she kept saying, "I get it, I get it!"
+Dialogue: 0,1:20:05.46,1:20:11.10,Default,Nagano Rara,0,0,60,,Rara also says things she's not thinking even as she thinks them.
+Dialogue: 0,1:20:11.18,1:20:13.34,Default,Matsumoto Moka,0,0,60,,I often say it — people tell me I'm loud.
+Dialogue: 0,1:20:13.42,1:20:14.94,Default,Matsumoto Moka,0,0,60,,Today again, in the dressing room,
+Dialogue: 0,1:20:15.02,1:20:16.56,Default,Yamakawa Maria,0,0,60,,she was really loud today.
+Dialogue: 0,1:20:20.02,1:20:21.40,Default,Nagano Rara,0,0,60,,Okay, Rara isn't loud today.
+Dialogue: 0,1:20:21.48,1:20:22.44,Default,Multiple,0,0,60,,No, no, no, no.
+Dialogue: 0,1:20:22.52,1:20:23.56,Default,Multiple,0,0,60,,Honestly —
+Dialogue: 0,1:20:23.64,1:20:24.50,Default,Yamakawa Maria,0,0,60,,You were really loud!
+Dialogue: 0,1:20:24.58,1:20:26.80,Default,Matsunaga Yui,0,0,60,,Okay, then I'll speak on your behalf.
+Dialogue: 0,1:20:26.88,1:20:27.62,Default,Tsutsumi Fuka,0,0,60,,What, what?
+Dialogue: 0,1:20:27.80,1:20:30.74,Default,Matsunaga Yui,0,0,60,,Just now Maria said she wants to be more grown-up, but
+Dialogue: 0,1:20:31.24,1:20:34.82,Default,Matsunaga Yui,0,0,60,,when it comes down to it, the loudest one in the dressing room was Maria.
+Dialogue: 0,1:20:34.90,1:20:35.64,Default,Tsutsumi Fuka,0,0,60,,True.
+Dialogue: 0,1:20:36.22,1:20:37.38,Default,Matsunaga Yui,0,0,60,,Maria was the loudest.
+Dialogue: 0,1:20:37.46,1:20:38.44,Default,Multiple,0,0,60,,She was loud today.
+Dialogue: 0,1:20:38.52,1:20:40.20,Default,Matsumoto Moka,0,0,60,,She was amazing today.
+Dialogue: 0,1:20:40.28,1:20:41.24,Default,Multiple,0,0,60,,She was amazing today.
+Dialogue: 0,1:20:41.32,1:20:41.94,Default,Yamakawa Maria,0,0,60,,No, no.
+Dialogue: 0,1:20:42.44,1:20:43.68,Default,Katahira Sara,0,0,60,,Even the costume staff were laughing.
+Dialogue: 0,1:20:43.76,1:20:44.22,Default,Nagano Rara,0,0,60,,Yes.
+Dialogue: 0,1:20:45.50,1:20:46.74,Default,Matsunaga Yui,0,0,60,,It's a bit noisy.
+Dialogue: 0,1:20:46.81,1:20:48.31,Default,Matsumoto Moka,0,0,60,,Hey, come on — hey —
+Dialogue: 1,1:20:46.82,1:20:49.31,Default,Tsutsumi Fuka,0,0,105,,Ugh... you're so loud! So loud! Ugh... this — so loud, ugh.
+Dialogue: 0,1:20:49.11,1:20:51.12,Default,Matsumoto Moka,0,0,60,,Everyone, you're showing too much of yourselves.
+Dialogue: 0,1:20:51.86,1:20:52.82,Default,Nagano Rara,0,0,60,,Yes, I have something to say.
+Dialogue: 0,1:20:52.90,1:20:53.66,Default,Matsumoto Moka,0,0,60,,Okay, go ahead.
+Dialogue: 0,1:20:53.74,1:20:56.18,Default,Nagano Rara,0,0,60,,But Maria, the loudest, the oldest,
+Dialogue: 0,1:20:56.26,1:20:58.46,Default,Nagano Rara,0,0,60,,made Valentine's treats for everyone today.
+Dialogue: 0,1:20:58.54,1:20:58.88,Default,Multiple,0,0,60,,Yes.
+Dialogue: 0,1:21:00.36,1:21:01.72,Default,Katahira Sara,0,0,60,,I ate it earlier, Sara.
+Dialogue: 0,1:21:01.80,1:21:02.80,Default,Nagano Rara,0,0,60,,Was it delicious?
+Dialogue: 0,1:21:03.00,1:21:05.68,Default,Katahira Sara,0,0,60,,I ate it before the middle songs started.
+Dialogue: 0,1:21:05.76,1:21:06.16,Default,Yamakawa Maria,0,0,60,,Huh?
+Dialogue: 0,1:21:07.64,1:21:08.33,Default,Matsumoto Moka,0,0,60,,Are you ok?
+Dialogue: 0,1:21:10.44,1:21:12.50,Default,Matsumoto Moka,0,0,60,,Then I'll eat mine after we finish.
+Dialogue: 0,1:21:13.14,1:21:15.60,Default,Tsutsumi Fuka,0,0,60,,I'm saving it for the end, as a reward for today's effort.
+Dialogue: 0,1:21:15.68,1:21:16.28,Default,Yamakawa Maria,0,0,60,,Nice.
+Dialogue: 0,1:21:16.68,1:21:19.14,Default,Yamakawa Maria,0,0,60,,Yeah, I made 16 portions, including my own.
+Dialogue: 0,1:21:19.22,1:21:23.12,Default,Tsutsumi Fuka,0,0,60,,Ryuto was eating hers next to me, looking delicious,
+Dialogue: 0,1:21:23.90,1:21:25.66,Default,Tsutsumi Fuka,0,0,60,,and while I wanted to eat too,
+Dialogue: 0,1:21:25.96,1:21:26.92,Default,Nagano Rara,0,0,60,,the happy time has come!
+Dialogue: 0,1:21:27.00,1:21:28.70,Default,Nagano Rara,0,0,60,,It's not Valentine's, it's White Day, right?
+Dialogue: 0,1:21:28.78,1:21:31.31,Default,Yamakawa Maria,0,0,60,,so I couldn't give them out on Valentine's,
+Dialogue: 0,1:21:32.64,1:21:33.60,Default,Yamakawa Maria,0,0,60,,I'm glad I gave them out today.
+Dialogue: 0,1:21:33.68,1:21:34.27,Default,Multiple,0,0,60,,Thank you!
+Dialogue: 0,1:21:36.26,1:21:37.85,Default,Katahira Sara,0,0,60,,I have to return the favor.
+Dialogue: 0,1:21:38.48,1:21:39.54,Default,Katahira Sara,0,0,60,,I'll work hard on the return gift!
+Dialogue: 0,1:21:39.62,1:21:42.82,Default,Matsumoto Moka,0,0,60,,So, everyone, let's enjoy them after we finish.
+Dialogue: 0,1:21:44.10,1:21:45.46,Default,Matsumoto Moka,0,0,60,,Now, we're switching to the second-half group.
+Dialogue: 0,1:21:45.54,1:21:45.98,Default,Matsumoto Moka,0,0,60,,Please!
+Dialogue: 0,1:21:56.48,1:21:59.72,Default,Ishikawa Amiyu,0,0,60,,Okay, the second half will be delivered by these eight!
+Dialogue: 0,1:22:03.19,1:22:05.55,Default,Ishikawa Amiyu,0,0,60,,So, who shall we have speak first?
+Dialogue: 0,1:22:05.63,1:22:07.26,Default,Ishikawa Amiyu,0,0,60,,Riria-chan!
+Dialogue: 0,1:22:08.72,1:22:10.66,Default,Ijima Riria,0,0,60,,There's something I want to talk about,
+Dialogue: 0,1:22:10.74,1:22:12.14,Default,Ijima Riria,0,0,60,,a story that made me chuckle,
+Dialogue: 0,1:22:12.22,1:22:14.46,Default,Ijima Riria,0,0,60,,and it's
+Dialogue: 0,1:22:14.54,1:22:16.70,Default,Ijima Riria,0,0,60,,the other day, with a 3-year-old,
+Dialogue: 0,1:22:17.62,1:22:23.03,Default,Ijima Riria,0,0,60,,and then, that child ran a little ahead of us,
+Dialogue: 0,1:22:23.19,1:22:24.93,Default,Ijima Riria,0,0,60,,um, falling down?
+Dialogue: 0,1:22:25.11,1:22:25.93,Default,Ijima Riria,0,0,60,,Falling down on purpose?
+Dialogue: 0,1:22:26.01,1:22:28.47,Default,Ijima Riria,0,0,60,,that's apparently the child's latest trend or something.
+Dialogue: 0,1:22:28.55,1:22:29.91,Default,Tsurukawa Nachi,0,0,60,,Oh, Nachi too, Nachi too, Nachi too.
+Dialogue: 0,1:22:29.99,1:22:33.65,Default,Tsurukawa Nachi,0,0,60,,Nachi, too — with my older sister and my niece, then we were...
+Dialogue: 0,1:22:33.77,1:22:35.51,Default,Tsurukawa Nachi,0,0,60,,when we were out at the supermarket,
+Dialogue: 0,1:22:35.59,1:22:39.83,Default,Tsurukawa Nachi,0,0,60,,my sister was shopping ahead, and Nachi and my niece,
+Dialogue: 0,1:22:39.93,1:22:43.31,Default,Tsurukawa Nachi,0,0,60,,Nachi was walking behind, and my niece was walking in front,
+Dialogue: 0,1:22:43.39,1:22:45.39,Default,Tsurukawa Nachi,0,0,60,,and my niece suddenly flopped down,
+Dialogue: 0,1:22:45.47,1:22:47.41,Default,Tsurukawa Nachi,0,0,60,,looked around, and walked again,
+Dialogue: 0,1:22:47.49,1:22:48.41,Default,Tsurukawa Nachi,0,0,60,,and flopped down again.
+Dialogue: 0,1:22:48.89,1:22:50.47,Default,Ishikawa Amiyu,0,0,60,,I thought Nachi was the one that flopped down.
+Dialogue: 0,1:22:52.19,1:22:54.47,Default,Ishikawa Amiyu,0,0,60,,I wondered what she was doing.
+Dialogue: 0,1:22:54.55,1:22:55.81,Default,Tsurukawa Nachi,0,0,60,,I'm not that dumb!
+Dialogue: 0,1:22:56.37,1:22:58.01,Default,Tsurukawa Nachi,0,0,60,,I'm not that dumb!
+Dialogue: 0,1:22:59.45,1:23:01.07,Default,Ijima Riria,0,0,60,,Isn't that super cute?
+Dialogue: 0,1:23:01.27,1:23:02.15,Default,Tsurukawa Nachi,0,0,60,,Super cute!
+Dialogue: 0,1:23:02.23,1:23:04.07,Default,Ijima Riria,0,0,60,,My child, like,
+Dialogue: 0,1:23:06.84,1:23:07.98,Default,Multiple,0,0,60,,Huh? You gave birth!?
+Dialogue: 0,1:23:09.50,1:23:10.07,Default,Member,0,0,60,,You're a mom?
+Dialogue: 0,1:23:10.08,1:23:10.92,Default,Ryuto Ayane,0,0,60,,Hey, Rii-ritan,
+Dialogue: 0,1:23:11.00,1:23:12.25,Default,Ijima Riria,0,0,60,,Oh, sorry!
+Dialogue: 0,1:23:15.96,1:23:17.44,Default,Ijima Riria,0,0,60,,That's not right!
+Dialogue: 0,1:23:17.52,1:23:18.16,Default,Ijima Riria,0,0,60,,Sorry.
+Dialogue: 0,1:23:18.24,1:23:19.26,Default,Ijima Riria,0,0,60,,She's a friend.
+Dialogue: 0,1:23:20.79,1:23:23.65,Default,Ijima Riria,0,0,60,,that child
+Dialogue: 0,1:23:24.25,1:23:27.43,Default,Ijima Riria,0,0,60,,keeps checking whether I'm watching, looking back behind her,
+Dialogue: 0,1:23:27.51,1:23:30.21,Default,Ijima Riria,0,0,60,,it's really cute, and it made me chuckle.
+Dialogue: 0,1:23:31.75,1:23:34.01,Default,Nakano Minami,0,0,60,,A 3-year-old isn't that different, is it? But Rii-ritan —
+Dialogue: 0,1:23:35.19,1:23:36.17,Default,Ijima Riria,0,0,60,,It's very different, right?
+Dialogue: 0,1:23:36.25,1:23:37.19,Default,Nakano Minami,0,0,60,,Is it?
+Dialogue: 0,1:23:37.75,1:23:40.41,Default,Ishikawa Amiyu,0,0,60,,Today "niece, niece" keeps coming up, but
+Dialogue: 0,1:23:40.49,1:23:42.55,Default,Ishikawa Amiyu,0,0,60,,I never understood what a niece is,
+Dialogue: 0,1:23:43.29,1:23:44.49,Default,Ishii Ayane,0,0,60,,A niece is
+Dialogue: 0,1:23:48.54,1:23:49.26,Default,Ishii Ayane,0,0,60,,like, that.
+Dialogue: 0,1:23:50.69,1:23:51.69,Default,Nakano Minami,0,0,60,,Teacher Aa-tan.
+Dialogue: 0,1:23:51.70,1:23:53.12,Default,Ishii Ayane,0,0,60,,So please don't say I'd get it wrong.
+Dialogue: 0,1:23:53.90,1:23:57.86,Default,Ishii Ayane,0,0,60,,Um, a "niece" is, um, a mom's or dad's
+Dialogue: 0,1:23:58.36,1:24:00.62,Default,Ishii Ayane,0,0,60,,older brother's child,
+Dialogue: 0,1:24:00.70,1:24:01.78,Default,Tsurukawa Nachi,0,0,60,,a girl child,
+Dialogue: 0,1:24:01.86,1:24:02.58,Default,Ishikawa Amiyu,0,0,60,,Isn't that a cousin?
+Dialogue: 0,1:24:03.86,1:24:04.58,Default,Ishikawa Amiyu,0,0,60,,Isn't that a cousin?
+Dialogue: 0,1:24:04.66,1:24:05.58,Default,Tsurukawa Nachi,0,0,60,,Isn't it?
+Dialogue: 0,1:24:05.86,1:24:06.36,Default,Ishikawa Amiyu,0,0,60,,That's a cousin.
+Dialogue: 0,1:24:06.64,1:24:07.28,Default,Ishikawa Amiyu,0,0,60,,That's a cousin.
+Dialogue: 0,1:24:07.36,1:24:08.83,Default,Ishii Ayane,0,0,60,,Wh-what's the difference?
+Dialogue: 0,1:24:08.92,1:24:11.80,Default,Ryuto Ayane,0,0,60,,But, you know, this talk will never end, so next.
+Dialogue: 0,1:24:13.41,1:24:13.82,Default,Nakano Minami,0,0,60,,Right.
+Dialogue: 0,1:24:13.90,1:24:14.58,Default,Ishikawa Amiyu,0,0,60,,True.
+Dialogue: 0,1:24:15.50,1:24:16.92,Default,Ishikawa Amiyu,0,0,60,,Then, um, Ryu-chan,
+Dialogue: 0,1:24:17.00,1:24:18.12,Default,Ishii Ayane,0,0,60,,Yes, me?
+Dialogue: 0,1:24:18.24,1:24:22.12,Default,Ryuto Ayane,0,0,60,,I'm honestly chuckling pretty much every day, but
+Dialogue: 0,1:24:22.26,1:24:26.20,Default,Ryuto Ayane,0,0,60,,lately Mari-tan really cracks me up,
+Dialogue: 0,1:24:26.82,1:24:30.12,Default,Ryuto Ayane,0,0,60,,there's a rumor Mari-tan is funny on Showroom, right?
+Dialogue: 0,1:24:30.20,1:24:34.16,Default,Ryuto Ayane,0,0,60,,so I've been, not exactly watching her, but
+Dialogue: 0,1:24:34.24,1:24:36.76,Default,Ryuto Ayane,0,0,60,,keeping an eye on Mari-tan's behavior,
+Dialogue: 0,1:24:36.84,1:24:40.62,Default,Ryuto Ayane,0,0,60,,and then, in the dressing room, she's laughing all by herself the whole time,
+Dialogue: 0,1:24:40.70,1:24:43.26,Default,Ryuto Ayane,0,0,60,,and her laugh isn't like "ha ha,"
+Dialogue: 0,1:24:43.34,1:24:44.40,Default,Ryuto Ayane,0,0,60,,it's "ee-hee-hee,"
+Dialogue: 0,1:24:44.48,1:24:46.30,Default,Ishikawa Amiyu,0,0,60,,I get it, I get it.
+Dialogue: 0,1:24:46.38,1:24:48.82,Default,Ryuto Ayane,0,0,60,,so I was surprised,
+Dialogue: 0,1:24:48.90,1:24:50.62,Default,Ryuto Ayane,0,0,60,,when I hear Maria's "ee-hee-hee,"
+Dialogue: 0,1:24:50.70,1:24:52.04,Default,Ryuto Ayane,0,0,60,,I know it's Mari-tan.
+Dialogue: 0,1:24:52.66,1:24:54.76,Default,Ryuto Ayane,0,0,60,,And Mari-tan laughs like that too,
+Dialogue: 0,1:24:54.84,1:24:56.18,Default,Ryuto Ayane,0,0,60,,and even the makeup artists
+Dialogue: 0,1:24:56.26,1:24:58.98,Default,Ryuto Ayane,0,0,60,,say, "Mari-tan, are you okay?"
+Dialogue: 0,1:24:59.80,1:25:01.16,Default,Nakano Minami,0,0,60,,people are quite worried about her.
+Dialogue: 0,1:25:01.24,1:25:02.32,Default,Ishii Ayane,0,0,60,,What was it?
+Dialogue: 0,1:25:02.40,1:25:04.52,Default,Ishii Ayane,0,0,60,,To the makeup artist, Maria —
+Dialogue: 0,1:25:04.60,1:25:07.40,Default,Ishii Ayane,0,0,60,,"If I do this, I'll report to you,"
+Dialogue: 0,1:25:07.48,1:25:09.82,Default,Ishii Ayane,0,0,60,,she doesn't have their contact info, apparently.
+Dialogue: 0,1:25:09.90,1:25:11.16,Default,Ishii Ayane,0,0,60,,over who-knows-what,
+Dialogue: 0,1:25:11.24,1:25:12.65,Default,Ishii Ayane,0,0,60,,laughing all by herself,
+Dialogue: 0,1:25:12.78,1:25:13.98,Default,Ishii Ayane,0,0,60,,yeah, so we all —
+Dialogue: 0,1:25:14.52,1:25:16.11,Default,Ishii Ayane,0,0,60,,What are you saying, Maria?
+Dialogue: 0,1:25:16.34,1:25:17.58,Default,Tsurukawa Nachi,0,0,60,,Yeah, today
+Dialogue: 0,1:25:17.66,1:25:19.74,Default,Tsurukawa Nachi,0,0,60,,Mari-tan was unusually rowdy.
+Dialogue: 0,1:25:19.82,1:25:20.17,Default,Multiple,0,0,60,,Right.
+Dialogue: 0,1:25:20.42,1:25:21.83,Default,Tsurukawa Nachi,0,0,60,,She swapped with Rara.
+Dialogue: 0,1:25:22.64,1:25:24.32,Default,Nakano Minami,0,0,60,,It might be the first time I've seen it in person,
+Dialogue: 0,1:25:24.40,1:25:25.30,Default,Nakano Minami,0,0,60,,Mari-tan's, um,
+Dialogue: 0,1:25:25.82,1:25:26.22,Default,Tsurukawa Nachi,0,0,60,,True.
+Dialogue: 0,1:25:26.30,1:25:27.80,Default,Ishikawa Amiyu,0,0,60,,I watched a lot of it on Showroom.
+Dialogue: 0,1:25:27.88,1:25:30.00,Default,Nakano Minami,0,0,60,,Yeah, that vibe on Showroom is a bit —
+Dialogue: 0,1:25:30.08,1:25:31.46,Default,Nakano Minami,0,0,60,,I kind of knew,
+Dialogue: 0,1:25:31.92,1:25:33.36,Default,Nakano Minami,0,0,60,,but when I actually saw it, it's a bit —
+Dialogue: 0,1:25:33.44,1:25:34.28,Default,Nakano Minami,0,0,60,,off-putting, right?
+Dialogue: 0,1:25:34.36,1:25:34.84,Default,Ishii Ayane,0,0,60,,Yeah.
+Dialogue: 0,1:25:35.58,1:25:36.24,Default,Member,0,0,60,,I was shocked.
+Dialogue: 0,1:25:36.32,1:25:37.08,Default,Ryuto Ayane,0,0,60,,Hey, Minami —
+Dialogue: 0,1:25:37.62,1:25:38.94,Default,Ryuto Ayane,0,0,60,,Yes, and also —
+Dialogue: 0,1:25:39.02,1:25:40.26,Default,Ryuto Ayane,0,0,60,,and also, on top of that,
+Dialogue: 0,1:25:40.34,1:25:41.80,Default,Ryuto Ayane,0,0,60,,and then, today everyone —
+Dialogue: 0,1:25:41.88,1:25:44.82,Default,Ryuto Ayane,0,0,60,,was saying, "It wasn't like this at the audition, was it?"
+Dialogue: 0,1:25:44.90,1:25:47.94,Default,Ryuto Ayane,0,0,60,,and "Maybe someone was putting on a cat front?"
+Dialogue: 1,1:25:44.90,1:25:47.94,Note,Note,0,0,300,,{\an8}Note: 猫をかぶる (lit. 'wearing a cat') = acting all innocent
+Dialogue: 0,1:25:48.02,1:25:51.84,Default,Ryuto Ayane,0,0,60,,and then Maria said, "But didn't she not have a cat back then?"
+Dialogue: 0,1:25:52.52,1:25:52.88,Default,Ishikawa Amiyu,0,0,60,,No!
+Dialogue: 0,1:25:53.06,1:25:54.52,Default,Nakano Minami,0,0,60,,The meaning's different, you know.
+Dialogue: 0,1:25:54.60,1:25:55.72,Default,Ryuto Ayane,0,0,60,,I was shocked, too.
+Dialogue: 0,1:25:55.87,1:25:57.55,Default,Ishii Ayane,0,0,60,,It's really scary.
+Dialogue: 0,1:25:57.63,1:26:00.83,Default,Ryuto Ayane,0,0,60,,Mari-tan seems to be talking about something else entirely,
+Dialogue: 0,1:26:01.29,1:26:02.93,Default,Ryuto Ayane,0,0,60,,I was really shocked today.
+Dialogue: 0,1:26:03.87,1:26:07.11,Default,Ishikawa Amiyu,0,0,60,,But Mari-tan is kind, so she made Valentine's treats for all of us
+Dialogue: 0,1:26:07.19,1:26:08.03,Default,Multiple,0,0,60,,That's right.
+Dialogue: 0,1:26:08.11,1:26:09.75,Default,Ishikawa Amiyu,0,0,60,,she made them for us,
+Dialogue: 1,1:26:08.48,1:26:09.18,Default,Tsurukawa Nachi,0,0,105,,I got some!
+Dialogue: 1,1:26:09.33,1:26:11.13,Default,Nakano Minami,0,0,105,,It was delicious.
+Dialogue: 0,1:26:09.83,1:26:11.65,Default,Ishii Ayane,0,0,60,,So I'd like to taste-test mine.
+Dialogue: 0,1:26:14.17,1:26:16.29,Default,Ishii Ayane,0,0,60,,Don't react so awkwardly, though.
+Dialogue: 0,1:26:17.14,1:26:20.12,Default,Nakano Minami,0,0,60,,But yeah, as for a chuckle story, I also —
+Dialogue: 0,1:26:20.64,1:26:23.54,Default,Nakano Minami,0,0,60,,I didn't laugh, but it's a story that really moved me today,
+Dialogue: 0,1:26:23.62,1:26:27.74,Default,Nakano Minami,0,0,60,,in that unit, "Nice to meet you!"
+Dialogue: 0,1:26:27.82,1:26:29.96,Default,Nakano Minami,0,0,60,,Fuka performed today, right?
+Dialogue: 0,1:26:30.04,1:26:32.88,Default,Nakano Minami,0,0,60,,and watching that from the dressing room, I was so —
+Dialogue: 0,1:26:32.96,1:26:35.04,Default,Nakano Minami,0,0,60,,I really felt, "Fuka's here."
+Dialogue: 0,1:26:35.66,1:26:36.92,Default,Nakano Minami,0,0,60,,Was somebody crying?
+Dialogue: 0,1:26:39.02,1:26:40.26,Default,Ishii Ayane,0,0,60,,I'm not crying.
+Dialogue: 0,1:26:41.30,1:26:42.54,Default,Ishii Ayane,0,0,60,,Can you see that much?
+Dialogue: 0,1:26:42.62,1:26:43.94,Default,Nakano Minami,0,0,60,,She got shown quite a lot.
+Dialogue: 0,1:26:44.02,1:26:46.40,Default,Ishikawa Amiyu,0,0,60,,All the time, it was like this the whole time.
+Dialogue: 0,1:26:46.48,1:26:48.60,Default,Ishii Ayane,0,0,60,,No, no, no, I wasn't crying, right?
+Dialogue: 0,1:26:48.96,1:26:49.17,Default,Ishii Ayane,0,0,60,,"Not crying" — as if.
+Dialogue: 0,1:26:49.37,1:26:50.20,Default,Nakano Minami,0,0,60,,You were crying, weren't you?
+Dialogue: 0,1:26:50.62,1:26:51.88,Default,Ishii Ayane,0,0,60,,...so confidently.
+Dialogue: 0,1:26:52.68,1:26:55.03,Default,Nakano Minami,0,0,60,,But it's great that all 16 are together.
+Dialogue: 0,1:26:55.16,1:26:56.80,Default,Ishii Ayane,0,0,60,,Something really got to me.
+Dialogue: 0,1:26:56.88,1:26:57.76,Default,Nakano Minami,0,0,60,,True.
+Dialogue: 0,1:26:57.84,1:26:59.52,Default,Nakano Minami,0,0,60,,It's hard to get all 16 together,
+Dialogue: 0,1:26:59.60,1:27:00.60,Default,Ishii Ayane,0,0,60,,Was that a chuckle?
+Dialogue: 0,1:27:00.68,1:27:02.54,Default,Nakano Minami,0,0,60,,No, I was quietly moved.
+Dialogue: 0,1:27:02.62,1:27:03.56,Default,Ishikawa Amiyu,0,0,60,,Moved, moved.
+Dialogue: 0,1:27:03.64,1:27:05.76,Default,Nakano Minami,0,0,60,,Because I was moved,
+Dialogue: 0,1:27:06.56,1:27:09.12,Default,Nakano Minami,0,0,60,,It's not easy to get all 16 together, so
+Dialogue: 0,1:27:09.20,1:27:10.70,Default,Nakano Minami,0,0,60,,I thought it's important.
+Dialogue: 0,1:27:11.26,1:27:12.20,Default,Ishii Ayane,0,0,60,,True, true.
+Dialogue: 0,1:27:13.20,1:27:15.00,Default,Ishikawa Amiyu,0,0,60,,So if we end on something touching,
+Dialogue: 0,1:27:15.08,1:27:16.18,Default,Ishikawa Amiyu,0,0,60,,it feels a bit wistful,
+Dialogue: 0,1:27:16.26,1:27:17.66,Default,Multiple,0,0,60,,Feeling wistful?
+Dialogue: 0,1:27:17.86,1:27:19.08,Default,Ishikawa Amiyu,0,0,60,,Then, Eura-chan,
+Dialogue: 0,1:27:19.16,1:27:20.50,Default,Ishikawa Amiyu,0,0,60,,Tell us a funny story.
+Dialogue: 0,1:27:20.50,1:27:21.38,Default,Eura Yuka,0,0,60,,I also, like, show—
+Dialogue: 0,1:27:22.18,1:27:23.68,Default,Eura Yuka,0,0,60,,Don't say that!
+Dialogue: 0,1:27:24.12,1:27:24.48,Default,Ishikawa Amiyu,0,0,60,,Eh?
+Dialogue: 0,1:27:24.56,1:27:25.46,Default,Eura Yuka,0,0,60,,Don't say that!
+Dialogue: 0,1:27:26.06,1:27:28.36,Default,Eura Yuka,0,0,60,,I'll tell one where I chuckled, too —
+Dialogue: 0,1:27:29.12,1:27:32.52,Default,Eura Yuka,0,0,60,,my dad watches the 7th-gen Showrooms a lot,
+Dialogue: 0,1:27:33.58,1:27:35.10,Default,Eura Yuka,0,0,60,,honestly more than I do,
+Dialogue: 0,1:27:35.18,1:27:37.22,Default,Eura Yuka,0,0,60,,and he even knows things I don't,
+Dialogue: 0,1:27:38.40,1:27:42.52,Default,Eura Yuka,0,0,60,,he especially comments on Moka's, Mei-mei's and Rara's Showrooms,
+Dialogue: 0,1:27:42.60,1:27:43.38,Default,All,0,0,60,,Eh?!
+Dialogue: 0,1:27:44.25,1:27:45.29,Default,Ishii Ayane,0,0,60,,Let's find him!
+Dialogue: 0,1:27:46.81,1:27:48.83,Default,Eura Yuka,0,0,60,,he does it for everyone, but,
+Dialogue: 0,1:27:49.43,1:27:51.55,Default,Eura Yuka,0,0,60,,apparently Mei-mei often reads them,
+Dialogue: 0,1:27:51.89,1:27:53.49,Default,Eura Yuka,0,0,60,,Yay! Mei-mei read it!
+Dialogue: 0,1:27:58.78,1:28:00.98,Default,Ryuto Ayane,0,0,60,,So what does your dad comment?
+Dialogue: 0,1:28:01.20,1:28:02.12,Default,Eura Yuka,0,0,60,,I don't know exactly,
+Dialogue: 0,1:28:02.20,1:28:05.10,Default,Eura Yuka,0,0,60,,to Rara, "What percent is your mood today?"
+Dialogue: 0,1:28:07.87,1:28:08.43,Default,Ishii Ayane,0,0,60,,Rara, too —
+Dialogue: 1,1:28:08.11,1:28:09.57,Default,Nakano Minami,0,0,105,,He knows her well.
+Dialogue: 0,1:28:10.17,1:28:12.48,Default,Eura Yuka,0,0,60,,He's also nice to Moka,
+Dialogue: 0,1:28:12.96,1:28:15.78,Default,Eura Yuka,0,0,60,,I don't know if he's been possessed by Moka, but
+Dialogue: 0,1:28:16.16,1:28:16.92,Default,Ishii Ayane,0,0,60,,Possessed?
+Dialogue: 0,1:28:17.00,1:28:20.41,Default,Eura Yuka,0,0,60,,when he LINEs me, he adds a strawberry emoji to his sentence endings,
+Dialogue: 0,1:28:21.06,1:28:23.02,Default,Ryuto Ayane,0,0,60,,That means he's a Moka fan.
+Dialogue: 0,1:28:23.10,1:28:24.84,Default,Ishii Ayane,0,0,60,,He's not a Moka fan — that's my dad!
+Dialogue: 0,1:28:24.92,1:28:26.52,Default,Ishikawa Amiyu,0,0,60,,I might laugh,
+Dialogue: 1,1:28:25.07,1:28:26.27,Default,Eura Yuka,0,0,105,,Right? Maybe so.
+Dialogue: 0,1:28:26.77,1:28:28.77,Default,Ishikawa Amiyu,0,0,60,,Right? You'd laugh.
+Dialogue: 1,1:28:28.52,1:28:30.32,Default,Ishikawa Amiyu,0,0,105,,You'll laugh.
+Dialogue: 0,1:28:30.40,1:28:32.34,Default,Ishikawa Amiyu,0,0,60,,So that was a really funny story,
+Dialogue: 0,1:28:35.02,1:28:37.31,Default,Ishikawa Amiyu,0,0,60,,and now let's move on to the next song.
+Dialogue: 0,1:28:38.44,1:28:42.88,Default,Ishikawa Amiyu,0,0,60,,We'd like to convey the gratitude and feelings we can't usually tell our precious fans
+Dialogue: 0,1:28:42.96,1:28:44.58,Default,Ishikawa Amiyu,0,0,60,,through our next song.
+Dialogue: 0,1:28:45.10,1:28:45.80,Default,Ishikawa Amiyu,0,0,60,,Please listen to
+Dialogue: 0,1:28:45.88,1:28:46.76,Default,Ishikawa Amiyu,0,0,60,,"Akushu no Ai."
+Dialogue: 0,1:38:27.97,1:38:30.37,Default,Ryuto Ayane,0,0,60,,Thank you for your encore call, everyone!
+Dialogue: 0,1:38:30.62,1:38:32.62,Default,Ryuto Ayane,0,0,60,,It's been a month since Ramune — are you still fired up?
+Dialogue: 0,1:46:05.41,1:46:06.88,Default,Nakano Minami,0,0,60,,Thank you for the encore!
+Dialogue: 0,1:46:07.49,1:46:08.08,Default,All,0,0,60,,Thank you!
+Dialogue: 0,1:46:14.09,1:46:16.29,Default,Nakano Minami,0,0,60,,"Bowling Ganbou" and "16-iro no Yume Crayon" —
+Dialogue: 0,1:46:16.37,1:46:18.17,Default,Nakano Minami,0,0,60,,you've heard two songs in a row,
+Dialogue: 0,1:46:18.25,1:46:19.75,Default,Nakano Minami,0,0,60,,is everyone excited?
+Dialogue: 0,1:46:22.91,1:46:24.00,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,1:46:24.01,1:46:26.31,Default,Nakano Minami,0,0,60,,Here, we'd like to ask a few members
+Dialogue: 0,1:46:26.39,1:46:27.51,Default,Nakano Minami,0,0,60,,for their impressions,
+Dialogue: 0,1:46:27.59,1:46:29.95,Default,Nakano Minami,0,0,60,,Fuka-chan, who performed for the first time in a while today,
+Dialogue: 0,1:46:30.03,1:46:30.77,Default,Nakano Minami,0,0,60,,how was it?
+Dialogue: 0,1:46:31.89,1:46:33.71,Default,Tsutsumi Fuka,0,0,60,,Excuse me, then, to the front —
+Dialogue: 0,1:46:34.57,1:46:35.35,Default,Tsutsumi Fuka,0,0,60,,To everyone watching
+Dialogue: 0,1:46:35.43,1:46:37.63,Default,Tsutsumi Fuka,0,0,60,,on the stream,
+Dialogue: 0,1:46:37.71,1:46:39.77,Default,Tsutsumi Fuka,0,0,60,,and everyone who made the trip to the theater,
+Dialogue: 0,1:46:39.85,1:46:41.03,Default,Tsutsumi Fuka,0,0,60,,to everyone who came to watch,
+Dialogue: 0,1:46:41.11,1:46:43.91,Default,Tsutsumi Fuka,0,0,60,,thank you so much for today.
+Dialogue: 0,1:46:51.42,1:46:55.10,Default,Tsutsumi Fuka,0,0,60,,I recently
+Dialogue: 0,1:46:55.18,1:46:58.94,Default,Tsutsumi Fuka,0,0,60,,announced that I'm resuming activities,
+Dialogue: 0,1:46:59.02,1:47:01.02,Default,Tsutsumi Fuka,0,0,60,,not recently — yesterday.
+Dialogue: 0,1:47:01.96,1:47:03.82,Default,Tsutsumi Fuka,0,0,60,,Yesterday, I did.
+Dialogue: 0,1:47:07.48,1:47:11.28,Default,Tsutsumi Fuka,0,0,60,,To be honest, resuming activities
+Dialogue: 0,1:47:11.36,1:47:14.10,Default,Tsutsumi Fuka,0,0,60,,was also a worry,
+Dialogue: 0,1:47:14.77,1:47:20.33,Default,Tsutsumi Fuka,0,0,60,,but when I reported it, the many warm messages from everyone,
+Dialogue: 0,1:47:20.75,1:47:24.77,Default,Tsutsumi Fuka,0,0,60,,and seeing everyone's smiles like this today,
+Dialogue: 0,1:47:24.85,1:47:31.26,Default,Tsutsumi Fuka,0,0,60,,I'm feeling again how glad I am to have been able to come back to this place.
+Dialogue: 0,1:47:36.25,1:47:40.08,Default,Tsutsumi Fuka,0,0,60,,And to the fans who waited for me,
+Dialogue: 0,1:47:40.16,1:47:43.98,Default,Tsutsumi Fuka,0,0,60,,and all my fellow members, thank you so much.
+Dialogue: 0,1:47:50.30,1:47:51.83,Default,Tsutsumi Fuka,0,0,60,,Today, all of us together,
+Dialogue: 0,1:47:54.00,1:47:59.48,Default,Tsutsumi Fuka,0,0,60,,performed joyfully, and I'm so happy, and so
+Dialogue: 0,1:48:00.63,1:48:02.08,Default,Tsutsumi Fuka,0,0,60,,it was fun.
+Dialogue: 0,1:48:06.52,1:48:07.52,Default,Tsutsumi Fuka,0,0,60,,From now on, too,
+Dialogue: 0,1:48:08.62,1:48:14.38,Default,Tsutsumi Fuka,0,0,60,,never forgetting my gratitude for being able to perform joyfully and for the fans' support,
+Dialogue: 0,1:48:15.06,1:48:19.72,Default,Tsutsumi Fuka,0,0,60,,I'll keep working hard every day.
+Dialogue: 0,1:48:20.56,1:48:24.44,Default,Tsutsumi Fuka,0,0,60,,Please keep supporting the 7th gen. Today, really,
+Dialogue: 0,1:48:24.52,1:48:25.70,Default,Tsutsumi Fuka,0,0,60,,thank you very much!
+Dialogue: 0,1:48:32.96,1:48:34.68,Default,Nakano Minami,0,0,60,,Today, for the first time in a while,
+Dialogue: 0,1:48:34.76,1:48:37.24,Default,Nakano Minami,0,0,60,,to hold the Ramune no Nomikata performance, after a month,
+Dialogue: 0,1:48:37.32,1:48:38.94,Default,Nakano Minami,0,0,60,,and moreover with all 16,
+Dialogue: 0,1:48:39.02,1:48:40.67,Default,Nakano Minami,0,0,60,,everyone together like this,
+Dialogue: 0,1:48:41.00,1:48:42.44,Default,Nakano Minami,0,0,60,,to be able to hold it,
+Dialogue: 0,1:48:42.52,1:48:44.32,Default,Nakano Minami,0,0,60,,we're so happy,
+Dialogue: 0,1:48:44.40,1:48:46.22,Default,Nakano Minami,0,0,60,,and everyone who waited for us
+Dialogue: 0,1:48:47.30,1:48:48.64,Default,Nakano Minami,0,0,60,,must be so happy, too,
+Dialogue: 0,1:48:49.08,1:48:51.12,Default,Nakano Minami,0,0,60,,and having all 16 together
+Dialogue: 0,1:48:51.20,1:48:54.08,Default,Nakano Minami,0,0,60,,really isn't something ordinary,
+Dialogue: 0,1:48:54.16,1:48:56.32,Default,Nakano Minami,0,0,60,,it's not something to take for granted,
+Dialogue: 0,1:48:56.40,1:48:57.68,Default,Nakano Minami,0,0,60,,and for being together,
+Dialogue: 0,1:48:57.76,1:48:59.96,Default,Nakano Minami,0,0,60,,we have to be grateful every day,
+Dialogue: 0,1:49:00.04,1:49:01.39,Default,Nakano Minami,0,0,60,,I felt that again, too,
+Dialogue: 0,1:49:03.08,1:49:05.18,Default,Nakano Minami,0,0,60,,Fuka came back,
+Dialogue: 0,1:49:05.26,1:49:08.46,Default,Nakano Minami,0,0,60,,and I'm sure she was anxious, but
+Dialogue: 0,1:49:09.34,1:49:10.28,Default,Nakano Minami,0,0,60,,I can't take it.
+Dialogue: 0,1:49:13.62,1:49:16.76,Default,Nakano Minami,0,0,60,,Today I was able to perform with Fuka,
+Dialogue: 0,1:49:17.56,1:49:19.98,Default,Nakano Minami,0,0,60,,and make fun memories with everyone,
+Dialogue: 0,1:49:20.06,1:49:21.20,Default,Nakano Minami,0,0,60,,and I'm really glad.
+Dialogue: 0,1:49:21.28,1:49:23.72,Default,Nakano Minami,0,0,60,,From now on, too, for the Ramune no Nomikata performance,
+Dialogue: 0,1:49:23.80,1:49:25.66,Default,Nakano Minami,0,0,60,,so that we can keep doing it with all 16 like this,
+Dialogue: 0,1:49:25.74,1:49:26.82,Default,Nakano Minami,0,0,60,,we'll keep doing our best,
+Dialogue: 0,1:49:26.90,1:49:29.19,Default,Nakano Minami,0,0,60,,so everyone, please keep supporting us!
+Dialogue: 0,1:49:29.86,1:49:31.74,Default,All,0,0,60,,Thank you for your support!
+Dialogue: 0,1:49:39.82,1:49:40.91,Default,Nakano Minami,0,0,60,,Thank you!
+Dialogue: 0,1:49:41.66,1:49:44.42,Default,Nakano Minami,0,0,60,,And now, the song that's also the title of this performance —
+Dialogue: 0,1:49:44.50,1:49:46.32,Default,Nakano Minami,0,0,60,,please listen to this last one,
+Dialogue: 0,1:49:46.46,1:49:47.70,Default,Nakano Minami,0,0,60,,"Ramune no Nomikata."
+Dialogue: 0,1:54:20.98,1:54:23.14,Default,Ryuto Ayane,0,0,60,,Thank you for coming today!
+Dialogue: 0,1:54:24.40,1:54:24.99,Default,All,0,0,60,,Thank you!
+Dialogue: 0,1:54:35.88,1:54:40.10,Default,Ryuto Ayane,0,0,60,,After this, with our gratitude, we'll see you all off.
+Dialogue: 0,1:54:40.18,1:54:42.98,Default,Ryuto Ayane,0,0,60,,Please wait where you are until the staff give you instructions.
+Dialogue: 0,1:54:43.06,1:54:45.20,Default,Ryuto Ayane,0,0,60,,Now, let's give our final greeting.
+Dialogue: 0,1:58:26.36,1:58:27.16,Default,Tsutsumi Fuka,0,0,60,,What? What?
+Dialogue: 0,1:58:28.27,1:58:29.37,Default,Tsutsumi Fuka,0,0,60,,Ah, what was that "nice pose" just now?
+Dialogue: 0,1:59:17.73,1:59:21.20,Default,Tsutsumi Fuka,0,0,60,,Thank you for coming to the Ramune no Nomikata performance!
+Dialogue: 0,1:59:23.48,1:59:24.22,Default,Nakano Minami,0,0,60,,It's been a while!
+Dialogue: 0,1:59:24.30,1:59:25.89,Default,Multiple,0,0,60,,It's been such a long time!
+Dialogue: 0,1:59:26.94,1:59:27.90,Default,Tsutsumi Fuka,0,0,60,,I'm back!
+Dialogue: 0,1:59:28.30,1:59:29.30,Default,Multiple,0,0,60,,Welcome back!
+Dialogue: 0,1:59:32.02,1:59:33.04,Default,Nakano Minami,0,0,60,,How was it?
+Dialogue: 0,1:59:34.06,1:59:35.72,Default,Tsutsumi Fuka,0,0,60,,It was over in a flash.
+Dialogue: 0,1:59:37.20,1:59:40.60,Default,Tsutsumi Fuka,0,0,60,,I thought today would be over in a flash,
+Dialogue: 0,1:59:40.76,1:59:42.90,Default,Tsutsumi Fuka,0,0,60,,but it was even faster than I expected.
+Dialogue: 0,1:59:42.98,1:59:43.80,Default,Member,0,0,60,,It was too much fun.
+Dialogue: 0,1:59:43.88,1:59:47.92,Default,Tsutsumi Fuka,0,0,60,,But I really think everyone
+Dialogue: 0,1:59:48.00,1:59:53.58,Default,Tsutsumi Fuka,0,0,60,,enjoyed it, as much as
+Dialogue: 0,1:59:53.66,1:59:55.58,Default,Tsutsumi Fuka,0,0,60,,I enjoyed it myself,
+Dialogue: 0,1:59:55.66,1:59:58.90,Default,Tsutsumi Fuka,0,0,60,,and I'm sure the happy members enjoyed it too,
+Dialogue: 0,1:59:59.30,2:00:00.22,Default,Nakano Minami,0,0,60,,It was fun.
+Dialogue: 0,2:00:00.40,2:00:01.08,Default,Ishii Ayane,0,0,60,,It was fun!
+Dialogue: 0,2:00:01.20,2:00:01.66,Default,Multiple,0,0,60,,It was fun.
+Dialogue: 0,2:00:01.74,2:00:03.16,Default,Tsutsumi Fuka,0,0,60,,It was fun, really!
+Dialogue: 0,2:00:03.16,2:00:03.82,Default,Nakano Minami,0,0,60,,It's been so long for today's
+Dialogue: 0,2:00:03.90,2:00:04.34,Default,Nakano Minami,0,0,60,,been a while,
+Dialogue: 0,2:00:04.42,2:00:06.44,Default,Nakano Minami,0,0,60,,with all 16 of us.
+Dialogue: 1,2:00:05.12,2:00:05.54,Default,Tsutsumi Fuka,0,0,105,,That's right.
+Dialogue: 0,2:00:07.34,2:00:08.36,Default,Ishii Ayane,0,0,60,,so exciting.
+Dialogue: 0,2:00:08.78,2:00:13.32,Default,Ishii Ayane,0,0,60,,Being back after so long felt like going back to the very beginning — the beginning of the beginning.
+Dialogue: 0,2:00:13.40,2:00:15.88,Default,Multiple,0,0,60,,The very beginning of the beginning.
+Dialogue: 0,2:00:15.96,2:00:19.56,Default,Ishii Ayane,0,0,60,,Beginning, level 2, you could say — it was really fun.
+Dialogue: 0,2:00:20.60,2:00:24.84,Default,Tsutsumi Fuka,0,0,60,,Let's leave it here for today, drink some Ramune and quench everyone's thirst.
+Dialogue: 0,2:00:26.46,2:00:28.36,Default,Ishii Ayane,0,0,60,,Please look forward
+Dialogue: 0,2:00:28.44,2:00:30.15,Default,All,0,0,60,,to our next performance, too!
+Dialogue: 0,2:00:30.85,2:00:31.63,Default,Nakano Minami,0,0,60,,See you!
