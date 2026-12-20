@@ -53,3 +53,5 @@ Also: `q-20261207-himawari-shonichi-250318.md` (250318 Himawarigumi Saka Agari 1
 Also: `q-20261210-kiv4-yasui-bd-250315.md` (250315 KIV4 Koko ni Datte Tenshi wa Iru 17:00 — Yasui Hina birthday: official 16-member billed cast matches the user list, no absences, substitutes or guests; Hina 14 (DOB 2011-02-09); intro お題 やすい pun; first おNEW center with Erena and Imamura; birthday block hosted by Takemoto, ひなたんクイズ; letter from Sakamoto Erena).
 
 Also: `q-20261212-kks5-ramune-250310.md` (250310 KKS5 Ramune no Nomikata 18:30 — Tsutsumi Fuka return show: official 16-member cast matches the user list, Tsutsumi added after the 15-member notice; no guests or 前座; narration by Eura Yuka; self-intro topic この冬してた事; full setlist with default units; Tsutsumi 2024 catch).
+
+Also: `q-20261212-h6-yueru-grad-250308.md` (250308 Team H Mokugekisha 17:00 — Ito Yueru graduation performance: official 16-member cast (Ikuno Rina), 前座 Matsumoto/Eura/Ishii, Draft-3 OGs Watanabe/Baba/Seki as guests, ceremony order, album/bouquet/speech, Yueru ゆえるって言える intro, Toyonaga nick あきちゃん resolved; letters, narrator and rest of setlist UNKNOWN).
