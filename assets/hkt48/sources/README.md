@@ -55,3 +55,5 @@ Also: `q-20261210-kiv4-yasui-bd-250315.md` (250315 KIV4 Koko ni Datte Tenshi wa 
 Also: `q-20261212-kks5-ramune-250310.md` (250310 KKS5 Ramune no Nomikata 18:30 — Tsutsumi Fuka return show: official 16-member cast matches the user list, Tsutsumi added after the 15-member notice; no guests or 前座; narration by Eura Yuka; self-intro topic この冬してた事; full setlist with default units; Tsutsumi 2024 catch).
 
 Also: `q-20261212-h6-yueru-grad-250308.md` (250308 Team H Mokugekisha 17:00 — Ito Yueru graduation performance: official 16-member cast (Ikuno Rina), 前座 Matsumoto/Eura/Ishii, Draft-3 OGs Watanabe/Baba/Seki as guests, ceremony order, album/bouquet/speech, Yueru ゆえるって言える intro, Toyonaga nick あきちゃん resolved; letters, narrator and rest of setlist UNKNOWN).
+
+Also: `q-20261217-h6-minami-under-250305.md` (250305 Team H Mokugekisha 18:30 — Nakano Minami under debut: official 15-member cast with Kawahira Hijiri absent, 前座 Nagano/Ryuto/Tsurukawa, 影アナ Fujino Kokoha; Minami 7th-gen kenkyuusei first Mokugekisha; イチロー = Aichi + Hiiro; サーちゃん PROV Saaya; パジャドラ LOCK Pajama Drive; 博多の薫り sausages; Yueru last regular Mokugekisha).
