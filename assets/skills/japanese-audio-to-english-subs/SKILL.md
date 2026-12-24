@@ -82,7 +82,7 @@ The resolve file holds the JA and EN for timing-only inserts and WIP lines (from
 When the user is not reviewing each show, publish it as unreviewed instead of waiting for a review:
 - Folder: `unreviewedShows/stages/<year>/<exact title>/` (mirror `shows/` layout; concerts go under `unreviewedShows/concerts/<year>/`).
 - Contents: the current `<exact title>.ass`, `doubts.md`, `NOTES.md`, HKT Loremaster's `lore.md`, and Diarizer's `speaker_hints.tsv`, `possible_overlaps.tsv` and `speaker_notes.md`, with the speaker files' subtitle-speaker column matched to the published version.
-- Leave out audio and other heavy files. Do not add the show to the voice bank, and do not change the shared glossary from an unreviewed show.
+- Leave out audio and other heavy files. Do not add the show to the voice bank. A durable term from an unreviewed show goes into the shared glossary when official or trusted fan sources back it, the same standard as a lock; anything that rests only on the audio, or is still disputed, stays in that show's `lore.md`. There is no separate unreviewed glossary.
 - Commit and push once Subtitleist, HKT Loremaster and Diarizer have all finished their part, without waiting for the user's review. The user takes the ASS from GitHub.
 - If the show is reviewed later, move the finished ASS into `shows/`, its lore note into `assets/hkt48/sources`, and add its confirmed lines to the bank then.
 
