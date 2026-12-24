@@ -1,4 +1,4 @@
-﻿[Script Info]
+[Script Info]
 Title: HKT48 261223 H6 LOD 1830 1080p DMM HD@UNITEDLAB
 ScriptType: v4.00+
 PlayResX: 1920
@@ -13,8 +13,8 @@ Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:15.54,0:00:16.78,Default,Member,0,0,60,,The show's about to begin!
-Dialogue: 0,0:00:16.86,0:00:18.68,Default,Member,0,0,60,,Before Team H-san's stage starts,
-Dialogue: 0,0:00:18.76,0:00:21.60,Default,Member,0,0,60,,we, the Zenza Girls,
+Dialogue: 0,0:00:16.86,0:00:18.68,Default,Member,0,0,60,,In Team H-san's show,
+Dialogue: 0,0:00:18.76,0:00:21.60,Default,Member,0,0,60,,before it starts, we, the Zenza Girls,
 Dialogue: 0,0:00:21.68,0:00:23.80,Default,Member,0,0,60,,will be performing one song for you!
 Dialogue: 0,0:00:24.38,0:00:25.66,Default,Yamakawa Maria,0,0,60,,I'm Yamakawa Maria!
 Dialogue: 0,0:00:29.15,0:00:30.38,Default,Tsurukawa Nacchi,0,0,60,,I'm Tsurukawa Nacchi!
@@ -48,7 +48,7 @@ Dialogue: 0,0:23:50.19,0:23:51.33,Default,Member,0,0,60,,Fairies!
 Dialogue: 0,0:23:52.63,0:23:54.60,Default,Toyonaga Aki,0,0,60,,Since we're Team H, right!
 Dialogue: 0,0:24:00.76,0:24:04.92,Default,Ryuto Ayane,0,0,60,,Okay, everyone strike whatever pose you think is cutest!
 Dialogue: 0,0:24:05.00,0:24:06.20,Default,Member,0,0,60,,Okay, time to pose!
-Dialogue: 0,0:24:23.92,0:24:25.50,Default,Kurihara Sae,0,0,60,,Thank you, cameraman!
+Dialogue: 0,0:24:23.92,0:24:25.50,Default,Kurihara Sae,0,0,60,,Thank you, fairies!
 Dialogue: 0,0:24:25.96,0:24:26.55,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:24:29.28,0:24:33.02,Default,Ryuto Ayane,0,0,60,,The photo we just took will be on sale in the lobby after the show,
 Dialogue: 0,0:24:33.10,0:24:36.63,Default,Ryuto Ayane,0,0,60,,so please stop by to pick up a souvenir of today! Thank you!
@@ -164,7 +164,7 @@ Dialogue: 0,0:30:05.52,0:30:09.30,Default,Kurihara Sae,0,0,60,,Are you being car
 Dialogue: 0,0:30:09.40,0:30:10.75,Default,Yoshida Mei,0,0,60,,Oh, I fixed it already!
 Dialogue: 0,0:30:13.18,0:30:15.83,Default,Kurihara Sae,0,0,60,,I'm sure Amiyun has lots of quirky sides too,
 Dialogue: 0,0:30:16.04,0:30:19.51,Default,Kurihara Sae,0,0,60,,so I want to discover lots of them during today's show too!
-Dialogue: 0,0:30:23.65,0:30:25.09,Default,Ishimatsu Yuina,0,0,60,,My smile is my charm point!
+Dialogue: 0,0:30:23.65,0:30:25.09,Default,Ishimatsu Yuina,0,0,60,,My worried face & droopy eyes are my charm points!
 Dialogue: 0,0:30:25.17,0:30:25.89,Default,Ishimatsu Yuina,0,0,60,,Always smiling—
 Dialogue: 0,0:30:25.97,0:30:27.17,Default,Crowd,0,0,60,,Yuina!
 Dialogue: 0,0:30:27.25,0:30:30.93,Default,Ishimatsu Yuina,0,0,60,,It's Yuina! Junior high 3rd year, 15-year-old Ishimatsu Yuina!
@@ -575,7 +575,7 @@ Dialogue: 0,1:22:23.91,1:22:26.27,Default,Yanase Reia,0,0,60,,and everyone was g
 Dialogue: 0,1:22:26.35,1:22:28.00,Default,Yanase Reia,0,0,60,,Aichi-san went, "Ryu-chan...
 Dialogue: 0,1:22:28.85,1:22:31.79,Default,Yanase Reia,0,0,60,,Ryu-chan, why are you going to an eyebrow salon?!"
 Dialogue: 0,1:22:32.57,1:22:33.45,Default,Member,0,0,60,,Yeah, she really did!
-Dialogue: 0,1:22:33.53,1:22:34.35,Default,Member,0,0,60,,She said that!
+Dialogue: 0,1:22:33.53,1:22:34.35,Default,Kurihara Sae,0,0,60,,She said that!
 Dialogue: 0,1:22:35.15,1:22:38.53,Default,Yanase Reia,0,0,60,,"Going to an eyebrow salon made your eyebrows all thin, Ryu-chan!"
 Dialogue: 0,1:22:38.61,1:22:40.20,Default,Member,0,0,60,,Wait, is that not allowed?!
 Dialogue: 0,1:22:44.10,1:22:46.70,Default,Ichimura Airi,0,0,60,,Because I thought they were her charm point!
@@ -759,6 +759,28 @@ Dialogue: 0,1:30:28.65,1:30:30.73,Default,Nakano Minami,0,0,60,,Now, we'd like t
 Dialogue: 0,1:30:30.81,1:30:32.52,Default,Nakano Minami,0,0,60,,Everyone, please come on out!
 Dialogue: 0,1:30:41.10,1:30:42.12,Default,Nakano Minami,0,0,60,,Now please listen:
 Dialogue: 0,1:30:42.20,1:30:43.52,Default,Nakano Minami,0,0,60,,"Inochi no Imi".
+Dialogue: 0,1:37:26.92,1:37:28.76,Default,Fan,0,0,60,,Good evening, everyone!
+Dialogue: 0,1:37:28.98,1:37:29.96,Default,Crowd,0,0,60,,Good evening!
+Dialogue: 0,1:37:31.10,1:37:33.18,Default,Fan,0,0,60,,At today's Mokugekisha show,
+Dialogue: 0,1:37:33.48,1:37:38.14,Default,Fan,0,0,60,,Yoshida Mei-san has reached her 100th theater performance.
+Dialogue: 0,1:37:43.46,1:37:48.56,Default,Fan,0,0,60,,Since the first day of "Kono Ramune no Nomikata" on August 11, 2024,
+Dialogue: 0,1:37:48.56,1:37:50.18,Default,Fan,0,0,60,,about two years and four months have passed,
+Dialogue: 0,1:37:50.94,1:37:54.40,Default,Fan,0,0,60,,and through trainee shows, understudy appearances in each team's shows,
+Dialogue: 0,1:37:54.78,1:37:58.00,Default,Fan,0,0,60,,and Himawarigumi shows, she has gained lots of experience.
+Dialogue: 0,1:37:59.34,1:38:02.54,Default,Fan,0,0,60,,In September, she was promoted to Team H,
+Dialogue: 0,1:38:03.06,1:38:06.90,Default,Fan,0,0,60,,and with unit appearances in team shows and more, her opportunities have grown,
+Dialogue: 0,1:38:06.90,1:38:09.88,Default,Fan,0,0,60,,making her future activities more exciting than ever.
+Dialogue: 0,1:38:15.14,1:38:18.58,Default,Fan,0,0,60,,Also, at the SHOWROOM event held the day before,
+Dialogue: 0,1:38:19.06,1:38:25.38,Default,Fan,0,0,60,,thanks to Mei-mei's efforts and the support of many of you, she won first place.
+Dialogue: 0,1:38:30.00,1:38:32.78,Default,Fan,0,0,60,,To everyone who supported her, thank you very much!
+Dialogue: 0,1:38:34.32,1:38:40.10,Default,Fan,0,0,60,,Let's look forward to the upcoming filming and broadcast, and see what kind of drama it becomes.
+Dialogue: 0,1:38:41.68,1:38:46.74,Default,Fan,0,0,60,,From now on too, in true Mei-mei style,
+Dialogue: 0,1:38:47.14,1:38:50.66,Default,Fan,0,0,60,,we hope she keeps bringing smiles and energy to everyone who supports her,
+Dialogue: 0,1:38:50.66,1:38:52.10,Default,Fan,0,0,60,,and we all wish that for her.
+Dialogue: 0,1:38:57.86,1:39:01.82,Default,Fan,0,0,60,,Today's encore will be the usual encore, but
+Dialogue: 0,1:39:02.44,1:39:05.72,Default,Fan,0,0,60,,at the send-off and on social media,
+Dialogue: 0,1:39:06.08,1:39:08.70,Default,Fan,0,0,60,,we would be grateful if you would share words of congratulations.
+Dialogue: 0,1:39:11.50,1:39:13.62,Default,Fan,0,0,60,,Alright! Let's call for the encore!
 Dialogue: 0,1:50:48.37,1:50:52.43,Default,Toyonaga Aki,0,0,60,,"I'm crying." and "Zutto Zutto" — that was two songs in a row!
 Dialogue: 0,1:50:52.51,1:50:53.98,Default,Toyonaga Aki,0,0,60,,Thank you for the encore!
 Dialogue: 0,1:50:54.89,1:50:55.48,Default,Member,0,0,60,,Thank you!
@@ -975,4 +997,6 @@ Dialogue: 0,2:11:10.17,2:11:11.73,Default,Shibui Mina,0,0,60,,Hey, our beloved C
 Dialogue: 0,2:11:15.32,2:11:16.68,Default,Member,0,0,60,,That's all from Team H!
 Dialogue: 0,2:11:17.30,2:11:18.48,Default,Member,0,0,60,,Thank you very much!
 Dialogue: 0,2:11:21.29,2:11:22.23,Default,Toyonaga Aki,0,0,60,,Merry Christmas!
-Dialogue: 0,2:11:23.66,2:11:24.86,Default,Member,0,0,60,,Next comment!
+Dialogue: 0,2:11:23.66,2:11:25.04,Default,Member,0,0,60,,For the next show, too...
+Dialogue: 0,2:11:25.12,2:11:26.96,Default,All,0,0,60,,Look forward to it!
+Dialogue: 0,2:11:27.66,2:11:29.10,Default,All,0,0,60,,Merry Christmas!
