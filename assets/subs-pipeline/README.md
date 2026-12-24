@@ -45,7 +45,8 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 | `subs build V` | E/F | `en_maps/*.tsv` + `edits.json` + `inserts.tsv` → `stitched_V.json`, `versions/V_pre_onset.ass` |
 | `subs remap SEG` / `subs patch-en TSV` | E | keep EN when a segment is re-ASR'd / patch EN rows by `seg:idx` |
 | `subs apply-review --base B --review JSONL [--resolve R] --ver V` | review | review-app export → `versions/V_pre_onset.ass` (user times kept) |
-| `subs gate V [--earlystart] [--promote]` | G | onset fix + onset gate + cue re-sync + check_cues; exit 0 only on PASS and LEAD 0; `--promote` copies to `<title>.ass` |
+| `subs thankyou-fix V [--all-thankyou] [--dry-run]` | G helper | dns64 speech denoiser + Silero VAD (`C_gated_0.5`) on applause-pinned Thank-you/ありがとう `onset_gate` STUBs; moves gated onsets forward (≥+0.5 s when original span <20% denoised speech, scanning up to +6.5 s) and logs `MOVED` / `FLAG_ZERO_SPEECH` to `logs/thankyou_fix_V.tsv` |
+| `subs gate V [--thankyou-fix\|--no-thankyou-fix] [--earlystart] [--promote]` | G | onset fix + auto `thankyou-fix` (pre-review builds only) + onset gate + cue re-sync + check_cues; exit 0 only on PASS and LEAD 0; `--promote` copies to `<title>.ass` |
 | `subs earlystart --ver V` | G (TRIAL) | early-start flags F1/F4b, review-only |
 
 Heavy commands (`asr`, `crops`, `rescan`, `endscan --investigate`) run `vmcheck` first and refuse when busy (`--force` only if the load is your own).
@@ -54,6 +55,8 @@ Run them as a background helper / `block_until_ms: 0` (no `nohup`/`&`).
 QC scripts are not copied: `check_cues.py`, `onset_gate.py`, `write_ass.py`, `cleanup_ja.py`,
 `build_cues_from_asr.py`, `find_gaps.py`, `voicing.py` are taken from `$SUBS_SCRIPTS`, else `/workspace/scripts/`
 (live), else the repo mirror `assets/scripts/`.
+
+`subs gate` runs `thankyou-fix` automatically on pre-review first builds (right after `onset_gate --fix` and before the final `onset_gate` + `check_cues` pass) when the show wav exists. It skips automatically on `apply-review` builds (detected via `stitched_V.json` `source="apply-review"`, `build/V/apply_log.json`, or user-review cue fields), on re-gates without a `<ver>_pre_onset.ass`, or when the wav is missing — override with `--thankyou-fix` / `--no-thankyou-fix`.
 
 `subs gate` prints a WARNING (never a FAIL) when the finder marked a tail `end_greetings`/`sendoff` span `translate: false` and there is no `logs/endscan_hits.tsv` → run `subs endscan`.
 The screener's `base` model lives in `/workspace/models/hf` (downloaded 2026-12-10, 145 MB, next to large-v3); set `HF_HUB_CACHE=/workspace/models/hf` so faster-whisper finds it there. Without that variable it looks in `~/.cache/huggingface` and downloads it again.
@@ -84,13 +87,13 @@ byte-for-byte (auto-stack added nothing). `subs gate v06` re-gated v06 byte-for-
 reproduced the v01 ASS byte-for-byte (cue JSON differs only by 5 extra `ritual_ok` flags from the show regex).
 `subs earlystart --ver v03` reproduced the 18 graded flags.
 
-This repo publishes the skill write-ups, `LESSONS.md`, this README, and `bin/subs`. The runnable Python
-package (`subspipe/`) is the live toolset and is not mirrored here yet; `bin/subs` needs that package
-on `PYTHONPATH` to run.
-
 ## Not in the toolkit (on purpose)
 - Voice bank / repo index candidates: Diarizer owns them (`assets/diarization/scripts/bank_add.py`, `score_review.py`).
 - Talk-segment finder: separate skill (`idol-show-talk-segment-finder`), outputs `segments_def.json`.
 - Commit/push: manual, only after the user's go + Loremaster "synced" + Diarizer's last word.
 
 See `LESSONS.md` for the why behind each rule.
+
+This repo publishes the skill write-ups, `LESSONS.md`, this README, and `bin/subs`. The runnable Python
+package (`subspipe/`) is the live toolset and is not mirrored here yet; `bin/subs` needs that package
+on `PYTHONPATH` to run.

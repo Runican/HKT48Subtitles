@@ -17,10 +17,12 @@ Never copy or hand-edit per-show pipeline scripts; if something is missing, add 
 
 ## Hard rules
 - **ASR model:** faster-whisper **large-v3 only**. Before any heavy job run `subs vmcheck`; if busy, **pause**, ask the owning agent for a heads-up, recheck on a timed wait. Never fall back to a smaller model.
+- **On-demand ASR helpers (never automatic):** Qwen3-ASR (`Qwen/Qwen3-ASR-0.6B-hf`) is a second opinion for doubt-list clips. htdemucs vocal separation + large-v3 is a fallback only when raw large-v3 returns empty or garbage over loud BGM/applause. Never auto-apply either; the automated passes stay on raw large-v3.
 - **Never invent dialogue.** A span with no ASR/crop evidence is cut and re-ASR'd, or left empty with a note. Lore and notes only disambiguate what is heard; they never add words.
-- **Glossary wins:** repo `assets/hkt48/glossary.json` `locked` + `reject` beat ASR, context and your taste. This skill never restates member facts. The glossary holds names, nicks, catchphrases, jargon and traps, not everyday slang. No nick↔nick maps or EN phrasebooks in show files. Change an ASR nick only with a lock, word-level ASR confirmation, or Loremaster; otherwise doubt list.
+- **Glossary wins:** repo `assets/hkt48/glossary.json` `locked` + `reject` beat ASR, context and your taste. This skill never restates member facts. The glossary holds names, nicks, catchphrases, jargon and traps, not everyday slang. No nick↔nick maps or EN phrasebooks in show files. Keep spoken name forms as heard (surname, given name, or nickname) — do not substitute a member's glossary nickname for a spoken surname or full name (e.g. 栗山 → Kuriyama, not Kurina) unless the ASR transcription itself is uncertain. Change an ASR nick only with a lock, word-level ASR confirmation, or Loremaster; otherwise doubt list.
 - **Speakers:** apply Diarizer high + medium hints, plus unsure top-1 when its margin over the runner-up is ≥ 0.10; skip a hint only on explicit content evidence (self-naming, named in 3rd person, one continuous turn). Name field = members' **full names** exactly as Diarizer writes them; unknown → `Member`.
-- **Speaker before pronoun:** after hints, re-read every changed-speaker line with I/you/she/we before finalising EN; unsure → phrase without a subject.
+- **Speaker before pronoun:** after hints, re-read every changed-speaker line with I/you/she/we before finalising EN. When subject or object is still ambiguous (especially on `Member` / unsure speakers or dropped-subject JA), check the prior 3–5 turns for who is on topic, prefer subject-neutral phrasing, and doubt-list the line if guessing would flip the meaning.
+- **Overlap splitter (on demand only):** `/home/box/shared/diarizer/overlap_sep/run_split.sh` (MossFormer2 + large-v3, from Diarizer) is for human-confirmed messy overlaps during review rounds. Never use it to auto-tag `possible_overlaps.tsv`, and never as an automatic outro transcription step. Its suggestions stay suggestions until a person confirms them.
 - **Overlaps:** never merge overlapping speech. User-timed overlaps show together: the later cue goes on Layer 1, MarginV 105. Otherwise no visual overlap (60–80 ms de-collide).
 - **Timing:** cue ≈ its speech, cap ≈ 5.5–6.5 s, prefer 2–5 s phrases; overflow → tail cue, never a mid-clause ellipsis.
 - **EN is English:** no raw JA, leftover romaji or invented interjections. A rare untranslatable pun keeps the sound plus a short gloss (not a glossary lock). POV = who is on the mic.
@@ -43,11 +45,17 @@ Every build is a numbered version: `versions/vNN.ass` + `vNN_cues.json` (never o
 2. **TRIAL — missed-line rescan:** `subs rescan --ver <v>` covers gaps < 3 s and the holes inside ballooned cues, and lists candidates. Verify each one with `subs crops` (T0 + T0.4) and `voicing.py`. Keep real short fast-turn replies, and drop crop hallucinations on cheers.
 3. Evidence for any suspect line (cut mid-phrase, stub, soft under cheers, JA shorter than the ear, crosstalk, call-and-response): `subs crops a-b`. Never whole-show VAD off.
 4. **End-greeting scan:** if the finder marked a tail `end_greetings`/`sendoff` span "skip" (the gate warns when `logs/endscan_hits.tsv` is missing), run `subs endscan`. Its faster-whisper base screener is a **filter only**; its text never becomes cue text. For each deviant hit outside an existing talk segment, run `subs endscan --investigate` (large-v3 crops; read both T0.0 and T0.4, T0.0 can loop ありがとー over talk; pause if `vmcheck` says busy, never downgrade) and verify the candidates like rescan candidates. Song tails, venue announcements and せーの/バイバイ also flag; short words like 相方 can fall under the deviant threshold, so read the padded window, not just flagged lines.
-5. Hand the verified, untranslated JA list to **Diarizer** for speaker hints.
+5. Hand the verified, untranslated JA list to **Diarizer** for speaker hints. Do this before translating; do not wait to be asked.
 
-**Speakers.** `subs hints --cues … --hints <Diarizer tsv> [--skip skip.json] -o …` applies the rules above. Its pronoun-pass list feeds Pass E.
+**Talk coverage.** Translate spoken Japanese wherever it appears, including spoken encore hype calls at the tail of an encore break, song-bed spoken lines and spoken graduation announcements. Still skip pure crowd-only chants and repetitive ありがとう end-greeting rounds (`endscan` catches deviant speech there).
 
-**E — translate.** Fill `en_maps/<seg>.tsv` (`idx \t Full Name \t EN`) from the JA, the glossary and the speaker, in phrase units. Each EN covers only its cue: no topic paste or copy-forward, and themed intros are written per member block. Apply a locked glossary hit before guessing a brand or platform. Intro catchphrases and chants must be subtitled whenever they're spoken. Use `subs remap <seg>` after re-ASR and `subs patch-en` for crop fixes.
+**Speakers.** `subs hints --cues … --hints <Diarizer tsv> [--skip skip.json] -o …` applies the rules above. Its pronoun-pass list feeds Pass E. It also tags pure JA-cheer `intro` `unsure` cues as `Crowd` (no name-call auto-tag); an unsure top-1 never overrides that.
+
+**Intro thank-you timing.** `thankyou-fix` is timing-only. A `FLAG_ZERO_SPEECH` line is an ear-check, never a blind auto-promotion.
+
+**Remaps.** On every `v0x` remap, send both `v0x.ass` and `v0x_cues.json` to Diarizer so its remap can re-embed from the raw WAV, with Crowd and JA-cheer protection.
+
+**E — translate.** Read each talk/MC exchange in story-beat windows (10–15 lines at a time with speakers) before writing any EN, tracking who is telling the story and who is being talked about. If a literal ASR string clashes with the local topic (e.g., an absurd near-homophone), treat it as a likely ASR mishearing — run a crop or flag it in the doubt list rather than translating it literally. Fill `en_maps/<seg>.tsv` (`idx \t Full Name \t EN`) from the JA, the glossary and the speaker, in phrase units. Each EN covers only its cue: no topic paste or copy-forward, and themed intros are written per member block. Apply a locked glossary hit before guessing a brand or platform. Intro catchphrases and chants must be subtitled whenever they're spoken. Use `subs remap <seg>` after re-ASR and `subs patch-en` for crop fixes.
 
 **F — build.** `subs build vNN` (stitch, tighten, cap, de-collide, write ASS). Inserts go in `inserts.tsv` / `edits.json`. Time stock phrases beside a Crowd cue with `voicing.py` (single-voice run after the cheer; no run → drop). This is a hard check on every intro/thank-you beside a Crowd cue. Keep crowd echoes as their own Crowd cue (translate call words; name calls use the given name).
 
@@ -58,20 +66,28 @@ Every build is a numbered version: `versions/vNN.ass` + `vNN_cues.json` (never o
 - **TRIAL early-start flags** (F1: ≥ 3 s and < 2 JA chars/s; F4b: in-cue word gap ≥ 1.5 s). Re-listen to each flagged line and fix by ear. Never auto-fix.
 Then watch through 3 random minutes, every former dropout and every member intro catch.
 
-**H — coherence.** Walk the cues with their JA. Repair non sequiturs, truncation stubs, Q/A gaps, setup→payoff jumps (re-ASR the gap), cheer-gap phantoms (< 0.4 s whole-clause cues on applause) and N-song undercounts. In soft zones (cheer, birthday hush, photo) fix structure only; never invent over true silence. After any retime or re-ASR, rerun the glossary check and Pass G.
+**H — coherence.** Walk the cues with their JA in story-beat windows. Repair non sequiturs, topic/homophone clashes (lines that make no sense in the surrounding story — re-crop or doubt-list instead of keeping a literal reading), flipped subjects/objects/POV, truncation stubs, Q/A gaps, setup→payoff jumps (re-ASR the gap), cheer-gap phantoms (< 0.4 s whole-clause cues on applause) and N-song undercounts. In soft zones (cheer, birthday hush, photo) fix structure only; never invent over true silence. After any retime or re-ASR, rerun the glossary check and Pass G.
 
 ## Review rounds
 Use **idol-show-subtitle-review**. A review-app export becomes the next version with:
 `subs apply-review --base vNN --review <review_decisions.jsonl> --resolve review/vMM_resolve.json --ver vMM`, then `subs gate vMM --promote`.
-The resolve file holds the JA and EN for timing-only inserts and WIP lines (from crops plus the user's romaji; the user wins), typo fixes, stacking and pronoun-pass edits. User times are never re-snapped.
+The resolve file holds the JA and EN for timing-only inserts and WIP lines (from crops plus the user's romaji; the user wins), typo fixes, stacking and pronoun-pass edits. User times are never re-snapped. Read `review_decisions.jsonl` only; `speaker_decisions.jsonl` notes are for Diarizer, and the user copies any that matter into `review_decisions.jsonl`.
 
 ## Delivery
 - Deliver in the show's 1:1 room: say the version is ready and give a short doubt list (show time, gist, why), or say "no doubts".
 - Attach the ASS file (`<exact title>.ass`) only when the user asks for it.
 - Optimise aggressively. Say early if a task is too big rather than thrashing.
 
+## Unreviewed shows
+When the user is not reviewing each show, publish it as unreviewed instead of waiting for a review:
+- Folder: `unreviewedShows/stages/<year>/<exact title>/` (mirror `shows/` layout; concerts go under `unreviewedShows/concerts/<year>/`).
+- Contents: the current `<exact title>.ass`, `doubts.md`, `NOTES.md`, HKT Loremaster's `lore.md`, and Diarizer's `speaker_hints.tsv`, `possible_overlaps.tsv` and `speaker_notes.md`, with the speaker files' subtitle-speaker column matched to the published version.
+- Leave out audio and other heavy files. Do not add the show to the voice bank, and do not change the shared glossary from an unreviewed show.
+- Commit and push once Subtitleist, HKT Loremaster and Diarizer have all finished their part, without waiting for the user's review. The user takes the ASS from GitHub.
+- If the show is reviewed later, move the finished ASS into `shows/`, its lore note into `assets/hkt48/sources`, and add its confirmed lines to the bank then.
+
 ## Commit (HKT48Subtitles repo)
-Commit and push only when all three are in:
+For reviewed shows, commit and push only when all three are in:
 1. the user's go in the show's 1:1 room,
 2. HKT Loremaster's "synced",
 3. Diarizer's last word, including its bank and index candidate if it has one.
@@ -84,3 +100,4 @@ Any job over ~2 min (ASR, crops, rescan, diarization) runs as a background helpe
 - NOTES/doubts are working memory. Log review fixes in the show's `POSTMORTEM.md`. Only a **real recurring pattern** that the user agrees to gets promoted, into this skill, the toolkit or `LESSONS.md`. One-off hears never get promoted.
 - When the next clip starts, delete the previous job's heavy audio (`original.wav`, `gaps/`, crops audio). Keep the ASS, cues, ASR JSON, NOTES, doubts and POSTMORTEM. Never touch the repo `assets/hkt48/`.
 - TRIAL steps (rescan, early-start) are scored against the user's review on the next show before they become standard.
+- Keep the public repo's workflow copies current: when this skill, the review or finder skill, or the toolkit docs change, update `assets/skills/`, `assets/subs-pipeline/README.md`, `LESSONS.md` and `bin/subs` in HKT48Subtitles and push. Keep the repo's relative paths in those copies. The runnable `subspipe/` package is not mirrored.
