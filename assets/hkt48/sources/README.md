@@ -59,3 +59,5 @@ Also: `q-20261212-h6-yueru-grad-250308.md` (250308 Team H Mokugekisha 17:00 — 
 Also: `q-20261217-h6-minami-under-250305.md` (250305 Team H Mokugekisha 18:30 — Nakano Minami under debut: official 15-member cast with Kawahira Hijiri absent, 前座 Nagano/Ryuto/Tsurukawa, 影アナ Fujino Kokoha; Minami 7th-gen kenkyuusei first Mokugekisha; イチロー = Aichi + Hiiro; サーちゃん PROV Saaya; パジャドラ LOCK Pajama Drive; 博多の薫り sausages; Yueru last regular Mokugekisha).
 
 Also: `q-20261220-kiv4-250304.md` (250304 Team KIV Koko ni Datte Tenshi wa Iru 18:30 — regular 16-member KIV show, no debut/milestone/absences; official X notes 早口言葉 MC and uses ここ天 → "Kokoten"; units UNKNOWN).
+
+Also: `q-20261222-reset-revival-250301.md` (250301 Team H RESET revival — one day, 12:30 sche_id 19366 + 17:00 sche_id 19367, same 16; official teamh06 song list; Nishispo: 心の端のソファー Rino/Yueru/Aki, ウッホウッホホ gorilla Hijiri; MCs/encore/other units UNKNOWN).
