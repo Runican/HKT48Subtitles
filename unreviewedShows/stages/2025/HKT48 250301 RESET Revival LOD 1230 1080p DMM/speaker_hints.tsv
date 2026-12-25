@@ -1,0 +1,945 @@
+start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner_up
+0:17:20.00	0:17:22.84	intro	Ito Yueru	リセットリバイバル恋が始まりました	Ito Yueru	medium	0.667	0.088	Morisaki Saaya
+0:17:27.21	0:17:29.71	intro	Ito Yueru	まずはじめにリセット選択モンたち	Ito Yueru	medium	0.799	0.17	Sakamoto Rino
+0:17:29.71	0:17:30.85	intro	Ito Yueru	彼女になれますか?	Ito Yueru	medium	0.731	0.235	Sakamoto Rino
+0:17:30.85	0:17:31.45	intro	Member	ウフフフフ	unsure	unsure	0.463	0.005	Ito Yueru
+0:17:31.45	0:17:33.31	intro	Ito Yueru	4曲続けて聴いていただきましたが	Ito Yueru	medium	0.76	0.15	Sakamoto Rino
+0:17:33.31	0:17:35.17	intro	Ito Yueru	皆さん盛り上がってますか?	Ito Yueru	medium	0.505	0.154	Sakamoto Rino
+0:17:35.36	0:17:36.92	intro	Crowd	イエーイ	unsure	unsure	0.175	0.097	Kitagawa Hiiro
+0:17:38.90	0:17:39.26	intro	Member	ありがとうございます	unsure	unsure	0.187	0.009	Ichimura Airi
+0:17:40.06	0:17:41.24	intro	Ito Yueru	すごい盛り上がりで	Ito Yueru	medium	0.524	0.213	Kitagawa Hiiro
+0:17:41.72	0:17:42.64	intro	Member	嬉しいですね	unsure	unsure	0.461	0.037	Shibui Mina
+0:17:42.64	0:17:44.22	intro	Ito Yueru	コールも2年ぶり	Ito Yueru	medium	0.699	0.239	Morisaki Saaya
+0:17:44.22	0:17:45.06	intro	Member	2年ぶり?	unsure	unsure	0.33	0.09	Ichimura Airi
+0:17:45.16	0:17:45.68	intro	Member	もっとだね	unsure	unsure	0.369	0.05	Kitagawa Hiiro
+0:17:45.68	0:17:47.20	intro	Member	3,4,5年ぶり?	unsure	unsure	0.447	0.046	Akiyoshi Yuka
+0:17:47.32	0:17:47.92	intro	Ito Yueru	4年ぶりとか?	unsure	unsure	0.53	0.109	Kitagawa Hiiro
+0:17:48.86	0:17:51.92	intro	Toyonaga Aki	だって2020年からコールできなくなったから	Toyonaga Aki	medium	0.779	0.321	Akiyoshi Yuka
+0:17:51.92	0:17:52.74	intro	Member	そうなの?	unsure	unsure	0.277	0.053	Toyonaga Aki
+0:17:52.90	0:17:53.72	intro	Member	5年ぶりじゃない?	unsure	unsure	0.241	0.023	Toyonaga Aki
+0:17:53.74	0:17:54.30	intro	Member	5年ぶりか	unsure	unsure	0.296	0.006	Sakamoto Rino
+0:17:54.82	0:17:56.86	intro	Ito Yueru	今日ちょっと喉かえるかもしれないですけど	Ito Yueru	medium	0.763	0.239	Sakamoto Rino
+0:17:56.86	0:17:58.56	intro	Ito Yueru	頑張ってコールをお願いします	Ito Yueru	medium	0.648	0.195	Akiyoshi Yuka
+0:18:00.97	0:18:03.19	intro	Ito Yueru	ということで早速ひね撮影を行いたいと思います	Ito Yueru	medium	0.823	0.216	Morisaki Saaya
+0:18:05.46	0:18:07.14	intro	Akiyoshi Yuka	なんかあきちゃん帽子飛んでたよね	Akiyoshi Yuka	medium	0.661	0.2	Toyonaga Aki
+0:18:07.76	0:18:08.40	intro	Member	早かった	unsure	unsure	0.367	0.047	Takemoto Kurumi
+0:18:08.40	0:18:12.62	intro	Toyonaga Aki	みんなが初日の再現してほしいって言うから	Toyonaga Aki	medium	0.745	0.29	Akiyoshi Yuka
+0:18:12.62	0:18:13.06	intro	Toyonaga Aki	あえて	unsure	unsure	0.275	0.035	Akiyoshi Yuka
+0:18:13.06	0:18:16.32	intro	Kuriyama Rina	ちなみにどの段階で飛んだんですか?	Kuriyama Rina	medium	0.597	0.187	Akiyoshi Yuka
+0:18:16.40	0:18:18.62	intro	Ichimura Airi	いや、もう1曲目だよ、もう	Ichimura Airi	medium	0.481	0.091	Kuriyama Rina
+0:18:18.62	0:18:19.12	intro	Ichimura Airi	早っ	unsure	unsure	0.42	0.155	Kuriyama Rina
+0:18:20.20	0:18:22.06	intro	Akiyoshi Yuka	なんか最後の方後頭部についてたよね	Akiyoshi Yuka	medium	0.614	0.155	Kitagawa Hiiro
+0:18:23.72	0:18:24.78	intro	Toyonaga Aki	再現再現	Toyonaga Aki	medium	0.512	0.102	Takemoto Kurumi
+0:18:24.78	0:18:28.42	intro	Jitoe Nene	再現だったら上脱いでもらわないと	Jitoe Nene	medium	0.69	0.176	Ito Yueru
+0:18:28.50	0:18:30.32	intro	Ichimura Airi	あー確かに確かに	Ichimura Airi	medium	0.406	0.162	Kitagawa Hiiro
+0:18:30.40	0:18:31.70	intro	Toyonaga Aki	そんな時もあったな	unsure	unsure	0.462	0.031	Akiyoshi Yuka
+0:18:31.70	0:18:34.82	intro	Toyonaga Aki	それはあまりにもみんなに脱がないでねって言われたから	Toyonaga Aki	medium	0.791	0.349	Akiyoshi Yuka
+0:18:34.82	0:18:35.82	intro	Ito Yueru	言われたからね	Ito Yueru	medium	0.715	0.18	Sakamoto Rino
+0:18:35.82	0:18:36.64	intro	Toyonaga Aki	すいません	Toyonaga Aki	medium	0.626	0.351	Izawa Miyu
+0:18:37.10	0:18:38.46	intro	Ito Yueru	何のポーズにしますか	Ito Yueru	medium	0.777	0.283	Akiyoshi Yuka
+0:18:38.46	0:18:39.12	intro	Member	何する	unsure	unsure	0.387	0.038	Ito Yueru
+0:18:39.88	0:18:40.40	intro	Member	マッツ	unsure	unsure	0.299	0.011	Ishibashi Ibuki
+0:18:40.40	0:18:42.34	intro	Member	何だろうね	unsure	unsure	0.397	0.007	Toyonaga Aki
+0:18:42.34	0:18:43.06	intro	Member	H	unsure	unsure	0.339	0.087	Kitagawa Hiiro
+0:18:44.08	0:18:45.50	intro	Toyonaga Aki	最初からいいの	Toyonaga Aki	medium	0.475	0.056	Ito Yueru
+0:18:54.45	0:18:55.95	intro	Member	ありがとうございます	unsure	unsure	0.478	0.003	Ito Yueru
+0:18:56.96	0:18:58.24	intro	Ito Yueru	お弁当作る	Ito Yueru	medium	0.633	0.217	Kuriyama Rina
+0:18:58.24	0:19:00.10	intro	Member	配信でもね	unsure	unsure	0.607	0.021	Toyonaga Aki
+0:19:00.48	0:19:06.28	intro	Member	何がいいの	unsure	unsure	0.13	0.027	Takemoto Kurumi
+0:19:16.80	0:19:17.86	intro	Member	何がいいかな	unsure	unsure	0.429	0.042	Izawa Miyu
+0:19:20.08	0:19:21.52	intro	Ito Yueru	じゃあゴリラやろうよ	Ito Yueru	medium	0.579	0.118	Morisaki Saaya
+0:19:22.98	0:19:23.68	intro	Member	すごかったね	unsure	unsure	0.259	0.016	Ito Yueru
+0:19:23.68	0:19:24.56	intro	Member	最高だったもんね	unsure	unsure	0.294	0.016	Takemoto Kurumi
+0:19:24.56	0:19:25.18	intro	Member	めっちゃキレキレ	unsure	unsure	0.396	0.048	Ichimura Airi
+0:19:36.00	0:19:37.40	intro	All	ありがとうございました	unsure	unsure	0.376	0.039	Izawa Miyu
+0:19:42.45	0:19:45.47	intro	Ito Yueru	今撮った写真は公演終了後ロミニで販売されますので	Ito Yueru	medium	0.844	0.22	Morisaki Saaya
+0:19:45.47	0:19:47.35	intro	Ito Yueru	今日の記念にぜひお立ち寄りください	Ito Yueru	medium	0.674	0.153	Morisaki Saaya
+0:19:47.35	0:19:48.41	intro	Member	よろしくお願いします	unsure	unsure	0.637	0.063	Morisaki Saaya
+0:19:49.45	0:19:50.01	intro	All	よろしくお願いします	unsure	unsure	0.158	0.018	Morisaki Saaya
+0:19:55.66	0:19:57.70	intro	Ito Yueru	それでは一人一人自己紹介させてください	Ito Yueru	medium	0.791	0.181	Morisaki Saaya
+0:19:57.70	0:20:00.32	intro	Ito Yueru	今日のお題はお昼公演の意気込みです	Ito Yueru	medium	0.85	0.196	Morisaki Saaya
+0:20:00.66	0:20:01.74	intro	Ito Yueru	栗名ちゃんからお願いします	Ito Yueru	medium	0.739	0.169	Morisaki Saaya
+0:20:02.38	0:20:05.20	intro	Kuriyama Rina	はい、大分県と矢場温泉市田県なしかボス大分県出身	Kuriyama Rina	medium	0.827	0.261	Morisaki Saaya
+0:20:05.20	0:20:06.66	intro	Kuriyama Rina	24歳の栗名真里奈です	Kuriyama Rina	medium	0.736	0.18	Izawa Miyu
+0:20:06.66	0:20:07.70	intro	Crowd	りながら	unsure	unsure	0.282	0.05	Akiyoshi Yuka
+0:20:08.20	0:20:13.07	intro	Kuriyama Rina	知ってますありがとうございます	Kuriyama Rina	medium	0.656	0.186	Morisaki Saaya
+0:20:13.81	0:20:17.13	intro	Kuriyama Rina	私はさっきあきさんが若干いじられてたんですけど	Kuriyama Rina	medium	0.864	0.234	Ichimura Airi
+0:20:17.61	0:20:22.41	intro	Kuriyama Rina	実は私もこの緑のベストを脱いで出てきちゃったことがあるんですよ	Kuriyama Rina	medium	0.818	0.327	Ichimura Airi
+0:20:22.41	0:20:27.21	intro	Kuriyama Rina	しかもそれがなこさんが帰ってきてからの一発目の生誕祭でやっちゃって	Kuriyama Rina	medium	0.924	0.333	Ichimura Airi
+0:20:27.21	0:20:28.65	intro	Member	注目度高いやつ	unsure	unsure	0.571	0.039	Toyonaga Aki
+0:20:28.65	0:20:32.11	intro	Kuriyama Rina	結構大事な公演でやらかしちゃったんですけど	Kuriyama Rina	medium	0.812	0.303	Ichimura Airi
+0:20:32.11	0:20:34.09	intro	Kuriyama Rina	今日は無事北馬出てこれたので	Kuriyama Rina	medium	0.87	0.276	Ichimura Airi
+0:20:34.09	0:20:37.11	intro	Kuriyama Rina	お昼公演は脱ぎすぎないように頑張りたいなと思います	Kuriyama Rina	medium	0.879	0.263	Ichimura Airi
+0:20:37.11	0:20:38.21	intro	Kuriyama Rina	今日はよろしくお願いします	Kuriyama Rina	medium	0.744	0.217	Izawa Miyu
+0:20:38.63	0:20:40.41	intro	Crowd	イエーイ	unsure	unsure	0.12	0.008	Kitagawa Hiiro
+0:20:42.59	0:20:44.61	intro	Takemoto Kurumi	はいあなたのハートをくるみたい	Takemoto Kurumi	medium	0.785	0.257	Ishibashi Ibuki
+0:20:45.65	0:20:46.01	intro	Takemoto Kurumi	ありがとうございます	unsure	unsure	0.072	0.008	Ichimura Airi
+0:20:47.22	0:20:48.90	intro	Takemoto Kurumi	クルタンこと竹本くるみです	Takemoto Kurumi	medium	0.707	0.285	Ishibashi Ibuki
+0:20:48.90	0:20:50.58	intro	Crowd	クルタン	unsure	unsure	0.387	0.113	Kuriyama Rina
+0:20:53.19	0:20:53.55	intro	Takemoto Kurumi	ありがとうございます	unsure	unsure	0.088	0.012	Ito Yueru
+0:20:54.57	0:20:56.09	intro	Takemoto Kurumi	はい私の意気込みはですね	Takemoto Kurumi	medium	0.718	0.386	Morisaki Saaya
+0:20:56.09	0:20:59.93	intro	Takemoto Kurumi	今日このポジがアンダーデビューって言うんですか	Takemoto Kurumi	medium	0.818	0.391	Ishibashi Ibuki
+0:20:59.93	0:21:01.57	intro	Takemoto Kurumi	リセットのアンダーデビューしたポジと	Takemoto Kurumi	medium	0.758	0.302	Ishibashi Ibuki
+0:21:01.57	0:21:03.45	intro	Takemoto Kurumi	全く同じのポジなので	Takemoto Kurumi	medium	0.747	0.245	Ishibashi Ibuki
+0:21:03.85	0:21:06.45	intro	Takemoto Kurumi	やっぱり成長を見せれるように	Takemoto Kurumi	medium	0.74	0.323	Ishibashi Ibuki
+0:21:06.45	0:21:10.51	intro	Takemoto Kurumi	精一杯大人っぴな曲もたくさんあると思うので	Takemoto Kurumi	medium	0.786	0.404	Akiyoshi Yuka
+0:21:10.51	0:21:11.59	intro	Takemoto Kurumi	この公演は	unsure	unsure	0.312	0.002	Ito Yueru
+0:21:11.59	0:21:14.49	intro	Takemoto Kurumi	だからねこういうのとかあったりするじゃないですか	Takemoto Kurumi	medium	0.808	0.393	Akiyoshi Yuka
+0:21:14.49	0:21:16.89	intro	Takemoto Kurumi	だからもう魅了してるようにね	Takemoto Kurumi	medium	0.744	0.334	Akiyoshi Yuka
+0:21:16.89	0:21:19.49	intro	Takemoto Kurumi	頑張りたいと思います	Takemoto Kurumi	medium	0.798	0.336	Ishibashi Ibuki
+0:21:19.49	0:21:21.28	intro	Takemoto Kurumi	今日は楽しみましょう。よろしくお願いします。	Takemoto Kurumi	medium	0.62	0.262	Ishibashi Ibuki
+0:21:21.92	0:21:23.98	intro	Crowd	イエーイ!	unsure	unsure	0.167	0.003	Takemoto Kurumi
+0:21:25.49	0:21:28.13	intro	Ito Yueru	東京都出身21歳チームHの伊藤イエルです	Ito Yueru	medium	0.844	0.23	Morisaki Saaya
+0:21:31.80	0:21:32.12	intro	Ito Yueru	ありがとうございます	unsure	unsure	0.186	0.041	Morisaki Saaya
+0:21:34.40	0:21:38.22	intro	Ito Yueru	私今日の意気込みは本当に楽しみにしてて	Ito Yueru	medium	0.891	0.342	Akiyoshi Yuka
+0:21:38.86	0:21:43.52	intro	Ito Yueru	みんながこの衣装を着てるのを見るとタイムスリップした気がして	Ito Yueru	medium	0.842	0.264	Akiyoshi Yuka
+0:21:44.34	0:21:48.44	intro	Ito Yueru	メイクしてる時とか全部が懐かしくて幸せだったので	Ito Yueru	medium	0.893	0.3	Jitoe Nene
+0:21:48.96	0:21:51.56	intro	Ito Yueru	幸せをかみしめながら今日は頑張りたいなと思います	Ito Yueru	medium	0.914	0.363	Sakamoto Rino
+0:21:51.56	0:21:53.20	intro	Ito Yueru	今日も一日よろしくお願いします	Ito Yueru	medium	0.88	0.281	Morisaki Saaya
+0:21:53.66	0:21:55.10	intro	Crowd	イエーイ	unsure	unsure	0.07	0.022	Ishibashi Ibuki
+0:21:56.39	0:21:59.38	intro	Tanaka Iori	はい誕生日は8月31日野菜の日	Tanaka Iori	medium	0.868	0.284	Sakamoto Rino
+0:21:59.38	0:22:00.54	intro	Tanaka Iori	タコ好きな大和キュウリバイ	Tanaka Iori	medium	0.826	0.216	Morisaki Saaya
+0:22:00.54	0:22:02.50	intro	Tanaka Iori	熊本県出身の田中イオリです	Tanaka Iori	medium	0.791	0.259	Sakamoto Rino
+0:22:02.50	0:22:04.46	intro	Crowd	イエーイ	unsure	unsure	0.306	0.035	Morisaki Saaya
+0:22:05.80	0:22:06.40	intro	Tanaka Iori	ありがとうございます	unsure	unsure	0.237	0.03	Izawa Miyu
+0:22:07.80	0:22:09.36	intro	Tanaka Iori	私の今日の意気込みは	Tanaka Iori	medium	0.86	0.251	Ishibashi Ibuki
+0:22:09.36	0:22:12.80	intro	Tanaka Iori	私始まる前にすごい謎にとってもとっても緊張していて	Tanaka Iori	medium	0.808	0.251	Jitoe Nene
+0:22:12.80	0:22:14.72	intro	Tanaka Iori	すごいドキドキだったんですけど	Tanaka Iori	medium	0.732	0.205	Morisaki Saaya
+0:22:14.72	0:22:16.44	intro	Tanaka Iori	ファンの方のコールとか聞いたら	Tanaka Iori	medium	0.765	0.221	Ishibashi Ibuki
+0:22:16.44	0:22:17.86	intro	Tanaka Iori	すごいすごい楽しくなったので	Tanaka Iori	medium	0.679	0.256	Izawa Miyu
+0:22:17.86	0:22:19.84	intro	Tanaka Iori	今日は全力で楽しみたいなと思います	Tanaka Iori	medium	0.758	0.267	Ishibashi Ibuki
+0:22:19.84	0:22:21.78	intro	Tanaka Iori	今日は一日よろしくお願いします	Tanaka Iori	medium	0.676	0.189	Izawa Miyu
+0:22:22.16	0:22:23.52	intro	Crowd	イエーイ	unsure	unsure	0.28	0.01	Izawa Miyu
+0:22:26.76	0:22:29.90	intro	Morisaki Saaya	はい、みなさん一緒に手拍子とコールお願いしまーす	Morisaki Saaya	medium	0.873	0.245	Kawahira Hijiri
+0:22:29.90	0:22:30.74	intro	Crowd	はぁー	unsure	unsure	0.099	0.043	Ichimura Airi
+0:22:30.74	0:22:33.75	intro	Morisaki Saaya	モーガーさん、はい	Morisaki Saaya	medium	0.757	0.244	Ito Yueru
+0:22:35.26	0:22:36.54	intro	Morisaki Saaya	今日も冴えてる	Morisaki Saaya	medium	0.661	0.21	Shibui Mina
+0:22:36.54	0:22:37.06	intro	Crowd	そうよ	unsure	unsure	0.115	0.049	Takemoto Kurumi
+0:22:37.06	0:22:38.16	intro	Morisaki Saaya	どんな色だる	unsure	unsure	0.344	0.05	Tanaka Iori
+0:22:38.16	0:22:38.78	intro	Crowd	そうよ	unsure	unsure	0.131	0.06	Takemoto Kurumi
+0:22:38.78	0:22:40.48	intro	Morisaki Saaya	リセット公演よろしくね	Morisaki Saaya	medium	0.579	0.126	Tanaka Iori
+0:22:40.48	0:22:41.00	intro	Morisaki Saaya	うー	unsure	unsure	0.165	0.03	Akiyoshi Yuka
+0:22:41.62	0:22:42.22	intro	Crowd	そうよ	unsure	unsure	0.066	0.026	Izawa Miyu
+0:22:42.84	0:22:43.32	intro	Morisaki Saaya	ありがとうございます	unsure	unsure	0.088	0.007	Takemoto Kurumi
+0:22:44.12	0:22:45.44	intro	Morisaki Saaya	熊本県出身	Morisaki Saaya	medium	0.758	0.229	Kawahira Hijiri
+0:22:45.44	0:22:47.94	intro	Morisaki Saaya	20歳チームKの森﨑冴彩です	Morisaki Saaya	medium	0.884	0.205	Ishibashi Ibuki
+0:22:52.10	0:22:52.90	intro	Morisaki Saaya	ありがとうございます	unsure	unsure	0.081	0.0	Toyonaga Aki
+0:22:54.91	0:22:58.89	intro	Morisaki Saaya	私はこのチームHさんのリセット公演で	Morisaki Saaya	medium	0.909	0.24	Kawahira Hijiri
+0:22:58.89	0:23:02.39	intro	Morisaki Saaya	アンダーデビューだったり劇場デビューだったりさせていただいたんですけど	Morisaki Saaya	medium	0.797	0.091	Kawahira Hijiri
+0:23:02.39	0:23:03.75	intro	Morisaki Saaya	えーと、今日は	Morisaki Saaya	medium	0.765	0.161	Tanaka Iori
+0:23:04.97	0:23:07.97	intro	Morisaki Saaya	えー、旧チームHメンバーだったっていうくらいの	Morisaki Saaya	medium	0.806	0.179	Ishibashi Ibuki
+0:23:07.97	0:23:10.87	intro	Morisaki Saaya	大人っぽいとかパワフルだったりかわいいパフォーマンスを	Morisaki Saaya	medium	0.865	0.22	Tanaka Iori
+0:23:10.87	0:23:13.73	intro	Morisaki Saaya	で、盛り上げていきたいなって思います	Morisaki Saaya	medium	0.837	0.285	Kawahira Hijiri
+0:23:13.73	0:23:15.19	intro	Morisaki Saaya	今日一日よろしくお願いします	Morisaki Saaya	medium	0.769	0.258	Izawa Miyu
+0:23:15.67	0:23:16.51	intro	Crowd	イェーイ	unsure	unsure	0.199	0.025	Takemoto Kurumi
+0:23:20.72	0:23:23.90	intro	Izawa Miyu	はい、私がマイクを向けたら振って言ってください。お願いします。	Izawa Miyu	medium	0.859	0.338	Tanaka Iori
+0:23:25.00	0:23:25.72	intro	Crowd	はーい。	unsure	unsure	0.157	0.069	Ichimura Airi
+0:23:26.16	0:23:27.82	intro	Izawa Miyu	はい、ほんわかスマイル担当。	Izawa Miyu	medium	0.742	0.103	Morisaki Saaya
+0:23:27.82	0:23:30.60	intro	Izawa Miyu	今日という一日を永遠の一日に変えてみせるけん。	Izawa Miyu	medium	0.856	0.324	Tanaka Iori
+0:23:32.44	0:23:32.80	intro	Izawa Miyu	ありがとうございます。	unsure	unsure	0.216	0.075	Eguchi Kokoha
+0:23:33.48	0:23:37.66	intro	Izawa Miyu	福岡県出身、夏生まれの18歳、高校3年生の伊沢美優です。	Izawa Miyu	medium	0.88	0.378	Tanaka Iori
+0:23:38.22	0:23:39.30	intro	Crowd	美優ちゃーん。	unsure	unsure	0.308	0.094	Ishibashi Ibuki
+0:23:42.72	0:23:43.08	intro	Izawa Miyu	ありがとうございます。	unsure	unsure	0.394	0.06	Shibui Mina
+0:23:43.84	0:23:48.90	intro	Izawa Miyu	はい、私の意気込みは、今回リセット行為に初めて出演させていただくので、	Izawa Miyu	medium	0.911	0.317	Kawahira Hijiri
+0:23:49.04	0:23:52.80	intro	Izawa Miyu	すごい緊張と楽しみな気持ちがたくさんあるんですけど、	Izawa Miyu	medium	0.861	0.25	Kawahira Hijiri
+0:23:52.80	0:23:57.08	intro	Izawa Miyu	最初からリセットしたり、洗濯物干したり、お弁当作ったり、	Izawa Miyu	medium	0.89	0.362	Kawahira Hijiri
+0:23:57.14	0:23:58.02	intro	Izawa Miyu	ゴリラになったりで、	Izawa Miyu	medium	0.744	0.286	Tanaka Iori
+0:23:58.10	0:24:00.80	intro	Izawa Miyu	すごくパワフルな公演だなって感じるので、	Izawa Miyu	medium	0.809	0.255	Tanaka Iori
+0:24:00.90	0:24:03.46	intro	Izawa Miyu	この勢いのまま、エネルギー全開で頑張ります。	Izawa Miyu	medium	0.856	0.399	Eguchi Kokoha
+0:24:03.62	0:24:04.80	intro	Izawa Miyu	今日も一日よろしくお願いします。	Izawa Miyu	medium	0.769	0.301	Tanaka Iori
+0:24:09.00	0:24:11.74	intro	Shibui Mina	ミニトマトと笑顔と笑い声が好きっちゃ、	Shibui Mina	medium	0.776	0.189	Kuriyama Rina
+0:24:11.86	0:24:14.18	intro	Shibui Mina	みんながみんな笑顔にするけん、ずっと見とってね。	Shibui Mina	medium	0.85	0.395	Morisaki Saaya
+0:24:14.30	0:24:17.60	intro	Shibui Mina	東京都出身、高校1年生、15歳な渋谷美奈です。	Shibui Mina	medium	0.91	0.349	Morisaki Saaya
+0:24:17.60	0:24:18.78	intro	Crowd	みなとー!	unsure	unsure	0.463	0.042	Izawa Miyu
+0:24:21.12	0:24:21.60	intro	Shibui Mina	ありがとうございます	unsure	unsure	0.363	0.115	Kitagawa Hiiro
+0:24:22.52	0:24:28.30	intro	Shibui Mina	私も研究生の頃に出させていただいてた公演なんですけど	Shibui Mina	medium	0.927	0.388	Morisaki Saaya
+0:24:28.30	0:24:32.68	intro	Shibui Mina	その時はマジで本当に猫かぶり渋いみたいな	Shibui Mina	medium	0.94	0.381	Morisaki Saaya
+0:24:32.68	0:24:37.10	intro	Shibui Mina	本当に今の	Shibui Mina	medium	0.69	0.283	Kawahira Hijiri
+0:24:37.10	0:24:40.64	intro	Shibui Mina	私とかじゃなくて本当に猫かぶってた私だったので	Shibui Mina	medium	0.893	0.297	Morisaki Saaya
+0:24:40.64	0:24:44.44	intro	Shibui Mina	なのでこの今日は今の私を全力で	Shibui Mina	medium	0.896	0.352	Morisaki Saaya
+0:24:44.44	0:24:47.94	intro	Shibui Mina	出し切って楽しみたいなと思いますし	Shibui Mina	medium	0.9	0.365	Morisaki Saaya
+0:24:47.94	0:24:49.80	intro	Shibui Mina	ユニットも初めてさせていただくので	Shibui Mina	medium	0.897	0.303	Morisaki Saaya
+0:24:49.80	0:24:53.00	intro	Shibui Mina	それも皆さんぜひ楽しみにしていただけたらなと思います	Shibui Mina	medium	0.899	0.417	Morisaki Saaya
+0:24:53.00	0:24:55.18	intro	Shibui Mina	はい今日は一日よろしくお願いします	Shibui Mina	medium	0.832	0.333	Morisaki Saaya
+0:24:59.58	0:25:02.34	intro	Kitagawa Hiiro	私がスーパーって言ったらヒーローってお願いします	Kitagawa Hiiro	medium	0.825	0.233	Ito Yueru
+0:25:04.30	0:25:07.64	intro	Kitagawa Hiiro	太陽みたいに鮮やかに博多のスーパー	Kitagawa Hiiro	medium	0.86	0.286	Sakamoto Rino
+0:25:08.22	0:25:09.20	intro	Crowd	ヒーロー	unsure	unsure	0.198	0.068	Ishibashi Ibuki
+0:25:09.71	0:25:10.15	intro	Kitagawa Hiiro	ありがとうございます	unsure	unsure	0.305	0.064	Jitoe Nene
+0:25:10.15	0:25:14.01	intro	Kitagawa Hiiro	福岡県出身21歳チームHの北川ヒーローです	Kitagawa Hiiro	medium	0.903	0.329	Ito Yueru
+0:25:14.01	0:25:15.53	intro	Crowd	ヒーロー	unsure	unsure	0.296	0.021	Kitagawa Hiiro
+0:25:15.53	0:25:15.77	intro	Kitagawa Hiiro	ありがとうございます	unsure	unsure	0.137	0.059	Ichimura Airi
+0:25:20.00	0:25:23.98	intro	Kitagawa Hiiro	私もあの研究生の時にここのリセット公演でア	Kitagawa Hiiro	medium	0.922	0.345	Sakamoto Rino
+0:25:23.98	0:25:28.04	intro	Kitagawa Hiiro	ンダーデビューをさせていただいたり劇場公演デビューをさせていただいたんですけど	Kitagawa Hiiro	medium	0.876	0.373	Kuriyama Rina
+0:25:28.04	0:25:34.18	intro	Kitagawa Hiiro	その加入する前はこうやって皆さんが今座っているところにリセット公演見に来たことがあって	Kitagawa Hiiro	medium	0.944	0.423	Ito Yueru
+0:25:34.18	0:25:35.52	intro	Kitagawa Hiiro	そちらの席で	Kitagawa Hiiro	medium	0.707	0.403	Ito Yueru
+0:25:35.52	0:25:40.12	intro	Kitagawa Hiiro	だからその時に私憧れの先輩が小島優衣さんなんですけど	Kitagawa Hiiro	medium	0.941	0.349	Sakamoto Rino
+0:25:40.12	0:25:46.04	intro	Kitagawa Hiiro	今日はなんとこのリバイバル公演でその憧れのジーナさんのポジションをさせていただくので	Kitagawa Hiiro	medium	0.902	0.337	Ito Yueru
+0:25:46.04	0:25:46.74	intro	Kitagawa Hiiro	ありがとうございます	unsure	unsure	0.29	0.034	Akiyoshi Yuka
+0:25:48.58	0:25:51.14	intro	Kitagawa Hiiro	はいなのでこのポジションをかみしめながら	Kitagawa Hiiro	medium	0.839	0.379	Akiyoshi Yuka
+0:25:51.14	0:25:53.60	intro	Kitagawa Hiiro	皆さんと精一杯今日は楽しめたらいいなと思います	Kitagawa Hiiro	medium	0.883	0.363	Sakamoto Rino
+0:25:53.60	0:25:55.42	intro	Kitagawa Hiiro	今日は一日よろしくお願いします	Kitagawa Hiiro	medium	0.722	0.254	Akiyoshi Yuka
+0:25:55.90	0:25:57.14	intro	Crowd	イエーイ	unsure	unsure	0.284	0.001	Izawa Miyu
+0:26:00.05	0:26:02.41	intro	Sakamoto Rino	はい眠りの国のお姫様リノのこと起こしてください	Sakamoto Rino	medium	0.691	0.203	Jitoe Nene
+0:26:02.77	0:26:03.81	intro	Crowd	起こしてください	unsure	unsure	0.51	0.079	Tanaka Iori
+0:26:05.66	0:26:08.38	intro	Sakamoto Rino	ありがとうございますチーム一のリノちゃんこと坂本リノです	Sakamoto Rino	medium	0.771	0.133	Tanaka Iori
+0:26:08.38	0:26:09.30	intro	Crowd	リノちゃん	unsure	unsure	0.407	0.022	Kawahira Hijiri
+0:26:11.97	0:26:12.29	intro	Sakamoto Rino	ありがとうございます	unsure	unsure	0.144	0.03	Sakamoto Rino
+0:26:13.21	0:26:15.13	intro	Sakamoto Rino	私の今日の意気込みはですね	Sakamoto Rino	medium	0.78	0.219	Tanaka Iori
+0:26:15.13	0:26:17.37	intro	Sakamoto Rino	あのオープニングの一曲目に	Sakamoto Rino	medium	0.714	0.179	Tanaka Iori
+0:26:17.81	0:26:19.87	intro	Sakamoto Rino	ジャーッジャッジャーッってあったじゃん	unsure	unsure	0.581	0.03	Kuriyama Rina
+0:26:19.87	0:26:21.57	intro	Member	なんでそんな感じだったっけ?	unsure	unsure	0.199	0.008	Takemoto Kurumi
+0:26:22.01	0:26:23.71	intro	Sakamoto Rino	あ、じゃあ、あのさ	unsure	unsure	0.385	0.111	Tanaka Iori
+0:26:23.71	0:26:24.73	intro	Member	真っ暗いって最初ね	unsure	unsure	0.393	0.047	Ito Yueru
+0:26:24.73	0:26:27.25	intro	Sakamoto Rino	そう、あのダンスね、私初めてできたの	Sakamoto Rino	medium	0.708	0.316	Kitagawa Hiiro
+0:26:28.37	0:26:31.47	intro	Sakamoto Rino	え、違う、私今まで9チーム1だったけど	Sakamoto Rino	medium	0.762	0.26	Ito Yueru
+0:26:31.47	0:26:33.89	intro	Sakamoto Rino	1回も回ってことに終わっちゃって	Sakamoto Rino	medium	0.767	0.175	Jitoe Nene
+0:26:33.89	0:26:34.41	intro	Member	え、そうだね	unsure	unsure	0.107	0.015	Ishibashi Ibuki
+0:26:34.41	0:26:35.53	intro	Toyonaga Aki	させてもらえなかった	unsure	unsure	0.398	0.156	Akiyoshi Yuka
+0:26:35.53	0:26:36.73	intro	Sakamoto Rino	させてもらえなかったんだけど	Sakamoto Rino	medium	0.462	0.136	Jitoe Nene
+0:26:36.73	0:26:38.97	intro	Sakamoto Rino	今日はもう人数も減っちゃったこともあって	Sakamoto Rino	medium	0.787	0.227	Tanaka Iori
+0:26:38.97	0:26:41.13	intro	Sakamoto Rino	初めてできて、成功したから	Sakamoto Rino	medium	0.641	0.212	Ito Yueru
+0:26:41.13	0:26:42.91	intro	Sakamoto Rino	もう今日9割くらいもう成功した	Sakamoto Rino	medium	0.762	0.204	Jitoe Nene
+0:26:42.91	0:26:45.65	intro	Ichimura Airi	もう帰ろうとするんじゃないよ	Ichimura Airi	medium	0.637	0.234	Kuriyama Rina
+0:26:45.65	0:26:48.69	intro	Toyonaga Aki	確かにそこ見たことないぐらい練習してた	Toyonaga Aki	medium	0.713	0.166	Akiyoshi Yuka
+0:26:48.69	0:26:49.95	intro	Sakamoto Rino	マジで練習したんですよ	Sakamoto Rino	medium	0.446	0.144	Ito Yueru
+0:26:49.95	0:26:52.33	intro	Sakamoto Rino	なんですけどこの後も楽しみがいっぱいなので	Sakamoto Rino	medium	0.743	0.272	Kawahira Hijiri
+0:26:52.33	0:26:53.91	intro	Sakamoto Rino	ちょっと頑張りたいと思います	Sakamoto Rino	medium	0.764	0.214	Morisaki Saaya
+0:26:53.91	0:26:55.03	intro	Sakamoto Rino	今日もよろしくお願いします	Sakamoto Rino	medium	0.65	0.227	Jitoe Nene
+0:26:59.66	0:27:02.60	intro	Ichimura Airi	今日も安全第一健康第一みんなの	Ichimura Airi	medium	0.752	0.172	Kuriyama Rina
+0:27:02.60	0:27:03.76	intro	Crowd	愛知	unsure	unsure	0.325	0.004	Takemoto Kurumi
+0:27:05.05	0:27:05.49	intro	Ichimura Airi	ありがとうございます	unsure	unsure	0.481	0.299	Eguchi Kokoha
+0:27:06.01	0:27:08.73	intro	Ichimura Airi	神奈川県出身愛知こと市村愛理です	Ichimura Airi	medium	0.835	0.223	Kuriyama Rina
+0:27:08.73	0:27:09.71	intro	Crowd	愛知	unsure	unsure	0.409	0.013	Kuriyama Rina
+0:27:12.80	0:27:13.24	intro	Ichimura Airi	ありがとうございます	unsure	unsure	0.459	0.064	Kuriyama Rina
+0:27:14.32	0:27:17.16	intro	Ichimura Airi	私はリセットに初めて出たのが	Ichimura Airi	medium	0.917	0.298	Kuriyama Rina
+0:27:17.16	0:27:19.74	intro	Ichimura Airi	2021年の4月	Ichimura Airi	medium	0.814	0.272	Kuriyama Rina
+0:27:21.14	0:27:26.14	intro	Ichimura Airi	そこからすごい何度もアンダーでリセット公演に出させていただいたので	Ichimura Airi	medium	0.937	0.284	Kuriyama Rina
+0:27:26.14	0:27:30.30	intro	Ichimura Airi	ポジションもずっとアンダーの時と変わらずのポジションで今日はやるので	Ichimura Airi	medium	0.908	0.373	Kuriyama Rina
+0:27:30.30	0:27:33.62	intro	Ichimura Airi	いろいろ思い返しながらできたらなと思うし	Ichimura Airi	medium	0.887	0.321	Kuriyama Rina
+0:27:33.98	0:27:37.38	intro	Ichimura Airi	リセットでのハプニング事件結構	Ichimura Airi	medium	0.885	0.406	Kuriyama Rina
+0:27:37.38	0:27:40.86	intro	Ichimura Airi	あきさんがマイクを逆にしたりとか	Ichimura Airi	medium	0.865	0.317	Kuriyama Rina
+0:27:41.20	0:27:44.80	intro	Ichimura Airi	なっちゃんが何かを引っ掛けたりとか	Ichimura Airi	medium	0.839	0.299	Kuriyama Rina
+0:27:45.22	0:27:47.40	intro	Ichimura Airi	もう私一緒に公演出てたので	Ichimura Airi	medium	0.904	0.376	Kuriyama Rina
+0:27:47.40	0:27:49.58	intro	Ichimura Airi	いろいろなことを振り返りながら	Ichimura Airi	medium	0.813	0.397	Akiyoshi Yuka
+0:27:49.58	0:27:51.66	intro	Ichimura Airi	皆さんと一緒に楽しめたらいいなと思います	Ichimura Airi	medium	0.902	0.349	Kuriyama Rina
+0:27:51.66	0:27:53.22	intro	Ichimura Airi	今日もいちいちよろしくお願いします	Ichimura Airi	medium	0.832	0.267	Kuriyama Rina
+0:27:53.68	0:27:55.00	intro	Crowd	イエーイ	unsure	unsure	0.157	0.019	Kuriyama Rina
+0:27:57.66	0:28:00.58	intro	Eguchi Kokoha	はいみんなココのことを探してください	Eguchi Kokoha	medium	0.83	0.416	Izawa Miyu
+0:28:01.38	0:28:02.58	intro	Crowd	どこにいる	unsure	unsure	0.526	0.17	Akiyoshi Yuka
+0:28:03.36	0:28:04.22	intro	Eguchi Kokoha	ここだよー	Eguchi Kokoha	medium	0.539	0.304	Izawa Miyu
+0:28:05.64	0:28:06.04	intro	Eguchi Kokoha	ありがとうございます	unsure	unsure	0.165	0.007	Takemoto Kurumi
+0:28:06.68	0:28:08.24	intro	Eguchi Kokoha	いつでもコでまっとるけん	Eguchi Kokoha	medium	0.807	0.337	Ishibashi Ibuki
+0:28:08.24	0:28:09.46	intro	Eguchi Kokoha	ココのとこにあいりこんね	Eguchi Kokoha	medium	0.773	0.34	Izawa Miyu
+0:28:09.46	0:28:12.20	intro	Eguchi Kokoha	長崎県出身高校2年生17歳の	Eguchi Kokoha	medium	0.871	0.336	Izawa Miyu
+0:28:12.20	0:28:13.50	intro	Eguchi Kokoha	コちゃんコテイグチココ派です	Eguchi Kokoha	medium	0.737	0.374	Izawa Miyu
+0:28:13.50	0:28:14.46	intro	Crowd	ココちゃん	unsure	unsure	0.34	0.009	Shibui Mina
+0:28:16.72	0:28:17.08	intro	Eguchi Kokoha	ありがとうございます	unsure	unsure	0.228	0.012	Shibui Mina
+0:28:18.04	0:28:18.40	intro	Eguchi Kokoha	ありがとうございます	unsure	unsure	0.571	0.331	Izawa Miyu
+0:28:18.88	0:28:20.52	intro	Eguchi Kokoha	私の今日の意気込みは	Eguchi Kokoha	medium	0.828	0.296	Izawa Miyu
+0:28:20.52	0:28:22.38	intro	Eguchi Kokoha	私も研究生の頃に	Eguchi Kokoha	medium	0.878	0.446	Ishibashi Ibuki
+0:28:22.38	0:28:26.32	intro	Eguchi Kokoha	一回だけアンダーで出させていただいたんですよ	Eguchi Kokoha	medium	0.857	0.365	Tanaka Iori
+0:28:26.32	0:28:30.92	intro	Eguchi Kokoha	本当に最後の千秋楽が終わるギリギリに出させていただいて	Eguchi Kokoha	medium	0.843	0.375	Ishibashi Ibuki
+0:28:30.92	0:28:31.88	intro	Eguchi Kokoha	すごい楽しかった	Eguchi Kokoha	medium	0.816	0.454	Izawa Miyu
+0:28:31.88	0:28:34.70	intro	Eguchi Kokoha	本当に本当に楽しくてあんま踊った記憶ないんですけど	Eguchi Kokoha	medium	0.898	0.44	Kawahira Hijiri
+0:28:35.34	0:28:37.52	intro	Eguchi Kokoha	本当にそれくらいめちゃめちゃ楽しかったので	Eguchi Kokoha	medium	0.8	0.498	Akiyoshi Yuka
+0:28:37.52	0:28:41.14	intro	Eguchi Kokoha	今日も一瞬で終わっちゃうのが寂しいなっていう気持ちもあるんですけど	Eguchi Kokoha	medium	0.918	0.501	Izawa Miyu
+0:28:41.14	0:28:44.08	intro	Eguchi Kokoha	かみしめながら今日は一日楽しみたいなって思います	Eguchi Kokoha	medium	0.889	0.472	Izawa Miyu
+0:28:44.08	0:28:45.36	intro	Eguchi Kokoha	今日は一日よろしくお願いします	Eguchi Kokoha	medium	0.704	0.29	Izawa Miyu
+0:28:50.77	0:28:52.35	intro	Kawahira Hijiri	栄養満点な食べ物といえば	Kawahira Hijiri	medium	0.698	0.206	Morisaki Saaya
+0:28:52.35	0:28:54.55	intro	Kawahira Hijiri	ひじき元気満点な南国娘といえば	Kawahira Hijiri	medium	0.695	0.166	Izawa Miyu
+0:28:55.31	0:28:56.11	intro	Crowd	ひじり	unsure	unsure	0.161	0.001	Morisaki Saaya
+0:28:56.93	0:28:57.25	intro	Kawahira Hijiri	ありがとうございます	unsure	unsure	0.188	0.039	Kitagawa Hiiro
+0:28:58.05	0:28:59.45	intro	Kawahira Hijiri	沖縄県から飛んできました	Kawahira Hijiri	medium	0.71	0.155	Morisaki Saaya
+0:28:59.45	0:29:01.63	intro	Kawahira Hijiri	20歳チームHの河平ひじりです	Kawahira Hijiri	medium	0.75	0.086	Morisaki Saaya
+0:29:01.97	0:29:02.95	intro	Crowd	ひじり	unsure	unsure	0.224	0.032	Sakamoto Rino
+0:29:03.69	0:29:04.01	intro	Kawahira Hijiri	ありがとうございます	unsure	unsure	0.121	0.021	Takemoto Kurumi
+0:29:07.09	0:29:08.75	intro	Kawahira Hijiri	私のリセットの意気込みは	Kawahira Hijiri	medium	0.833	0.303	Morisaki Saaya
+0:29:08.75	0:29:11.09	intro	Kawahira Hijiri	さっきからみんながハプニングの話してて	Kawahira Hijiri	medium	0.838	0.279	Morisaki Saaya
+0:29:11.09	0:29:13.49	intro	Kawahira Hijiri	私もちょっと思い返してみたんですけど	Kawahira Hijiri	medium	0.828	0.275	Izawa Miyu
+0:29:13.49	0:29:15.61	intro	Kawahira Hijiri	そういえば初めて出た時に	Kawahira Hijiri	medium	0.834	0.302	Jitoe Nene
+0:29:16.43	0:29:18.53	intro	Kawahira Hijiri	この緑のスカート	Kawahira Hijiri	medium	0.709	0.259	Tanaka Iori
+0:29:19.01	0:29:19.87	intro	Kawahira Hijiri	緑のスカート	Kawahira Hijiri	medium	0.662	0.231	Akiyoshi Yuka
+0:29:20.00	0:29:23.10	intro	Kawahira Hijiri	このボタンは私は初めて出たとき止め忘れて出ちゃって	Kawahira Hijiri	medium	0.853	0.266	Morisaki Saaya
+0:29:23.58	0:29:25.94	intro	Kawahira Hijiri	洗濯物たちのイントロで回るとき	Kawahira Hijiri	medium	0.787	0.275	Jitoe Nene
+0:29:25.94	0:29:28.60	intro	Kawahira Hijiri	スカートが下がってきたっていうことがあって	Kawahira Hijiri	medium	0.588	0.165	Akiyoshi Yuka
+0:29:28.96	0:29:31.18	intro	Kawahira Hijiri	それをすごい思い出しちゃって	Kawahira Hijiri	medium	0.87	0.318	Morisaki Saaya
+0:29:31.18	0:29:34.82	intro	Kawahira Hijiri	さっきも踊りながら下がってないかなって不安だったんですけど	Kawahira Hijiri	medium	0.835	0.28	Akiyoshi Yuka
+0:29:34.82	0:29:36.68	intro	Kawahira Hijiri	今日はちゃんとここにあったので	Kawahira Hijiri	medium	0.839	0.225	Morisaki Saaya
+0:29:36.68	0:29:38.44	intro	Kawahira Hijiri	この調子で頑張っていこうと思います	Kawahira Hijiri	medium	0.757	0.195	Morisaki Saaya
+0:29:38.86	0:29:40.40	intro	Kawahira Hijiri	今日も一日よろしくお願いします	Kawahira Hijiri	medium	0.801	0.117	Morisaki Saaya
+0:29:44.70	0:29:47.42	intro	Ishibashi Ibuki	私がマイクを向けたらいぶきって言ってください	Ishibashi Ibuki	medium	0.836	0.291	Morisaki Saaya
+0:29:47.78	0:29:48.10	intro	Ishibashi Ibuki	いきます	unsure	unsure	0.317	0.074	Eguchi Kokoha
+0:29:48.68	0:29:49.86	intro	Ishibashi Ibuki	いぶいぶいぶいぶ	Ishibashi Ibuki	medium	0.631	0.203	Morisaki Saaya
+0:29:49.86	0:29:52.92	intro	Crowd	いぶいぶいぶ	unsure	unsure	0.506	0.181	Morisaki Saaya
+0:29:52.92	0:29:58.76	intro	Ishibashi Ibuki	ありがとうございますHKTに新しい風を吹かせますキックボクシングが大好きな福岡県出身の石橋いぶきです	Ishibashi Ibuki	medium	0.878	0.362	Tanaka Iori
+0:30:02.72	0:30:03.08	intro	Ishibashi Ibuki	ありがとうございます	unsure	unsure	0.354	0.105	Eguchi Kokoha
+0:30:03.84	0:30:07.92	intro	Ishibashi Ibuki	はいえっと私の今日の意気込みは私もチーム	Ishibashi Ibuki	medium	0.871	0.368	Morisaki Saaya
+0:30:07.92	0:30:10.78	intro	Ishibashi Ibuki	Hのリセット公演がアンダーデビューだったので	Ishibashi Ibuki	medium	0.91	0.339	Morisaki Saaya
+0:30:10.78	0:30:14.84	intro	Ishibashi Ibuki	あのその頃は多分中学校とか中1	Ishibashi Ibuki	medium	0.864	0.246	Tanaka Iori
+0:30:14.84	0:30:18.22	intro	Ishibashi Ibuki	とかだったのですごい若い時だったので	Ishibashi Ibuki	medium	0.863	0.192	Tanaka Iori
+0:30:18.90	0:30:19.88	intro	Toyonaga Aki	そんなちっちゃかった	Toyonaga Aki	medium	0.616	0.249	Ichimura Airi
+0:30:19.88	0:30:20.34	intro	Member	これか	unsure	unsure	0.357	0.059	Ito Yueru
+0:30:20.34	0:30:21.04	intro	Ishibashi Ibuki	そうかな	unsure	unsure	0.359	0.069	Akiyoshi Yuka
+0:30:22.64	0:30:24.68	intro	Ishibashi Ibuki	とってもちっちゃかったと思うので	Ishibashi Ibuki	medium	0.781	0.201	Takemoto Kurumi
+0:30:25.06	0:30:30.10	intro	Ishibashi Ibuki	今日はこの後の曲とかも大人っぽいものがもしかしたらあるかもしれないので	Ishibashi Ibuki	medium	0.851	0.194	Morisaki Saaya
+0:30:30.10	0:30:35.10	intro	Ishibashi Ibuki	そういうところでたくさんみんなを大人になったねって言わせたいと思います	Ishibashi Ibuki	medium	0.878	0.237	Morisaki Saaya
+0:30:35.56	0:30:37.62	intro	Ishibashi Ibuki	今日も一日よろしくお願いします	Ishibashi Ibuki	medium	0.664	0.339	Morisaki Saaya
+0:30:43.96	0:30:46.30	intro	Toyonaga Aki	秋の阿波 アシラの阿 池戸ココラボ	Toyonaga Aki	medium	0.756	0.334	Akiyoshi Yuka
+0:30:46.30	0:30:49.48	intro	Toyonaga Aki	さっさとただいま修行中の25歳 秋こと豊永明です	Toyonaga Aki	medium	0.642	0.167	Tanaka Iori
+0:30:53.63	0:30:55.13	intro	Jitoe Nene	もうそんななら脱ぎなさい	Jitoe Nene	medium	0.641	0.172	Sakamoto Rino
+0:30:56.01	0:31:00.11	intro	Toyonaga Aki	せめてキャップ取られたら何もなかったようにしようと思ったんですけど	Toyonaga Aki	medium	0.852	0.34	Akiyoshi Yuka
+0:31:00.71	0:31:01.71	intro	Toyonaga Aki	どうでもいいんですけど	Toyonaga Aki	medium	0.594	0.273	Eguchi Kokoha
+0:31:02.55	0:31:05.33	intro	Toyonaga Aki	私はチームに昇格して	Toyonaga Aki	medium	0.853	0.374	Izawa Miyu
+0:31:05.33	0:31:07.81	intro	Toyonaga Aki	同時にリセットの開催が	Toyonaga Aki	medium	0.834	0.288	Izawa Miyu
+0:31:07.81	0:31:10.65	intro	Member	気になって全然入ってこない話が	unsure	unsure	0.573	0.01	Toyonaga Aki
+0:31:10.65	0:31:14.07	intro	Toyonaga Aki	リセットの開催が始まるよっていうのが	Toyonaga Aki	medium	0.846	0.407	Izawa Miyu
+0:31:14.07	0:31:16.21	intro	Toyonaga Aki	昇格と同時に発表されたんですけど	Toyonaga Aki	medium	0.85	0.329	Akiyoshi Yuka
+0:31:16.21	0:31:19.71	intro	Toyonaga Aki	その時はまだ高校生とかだったんですよ	Toyonaga Aki	medium	0.832	0.369	Ito Yueru
+0:31:20.00	0:31:23.88	intro	Toyonaga Aki	でも気づいたら今日最年長で	Toyonaga Aki	medium	0.832	0.323	Izawa Miyu
+0:31:24.30	0:31:27.52	intro	Toyonaga Aki	しかも初日のさしあらさんと同い年	Toyonaga Aki	medium	0.841	0.408	Izawa Miyu
+0:31:29.33	0:31:31.09	intro	Toyonaga Aki	なんですよめっちゃ怖くないですか	Toyonaga Aki	medium	0.646	0.334	Akiyoshi Yuka
+0:31:31.57	0:31:33.61	intro	Toyonaga Aki	めっちゃ怖いなと思ったんですけど	Toyonaga Aki	medium	0.773	0.357	Akiyoshi Yuka
+0:31:33.61	0:31:37.57	intro	Toyonaga Aki	初日もリハーサル全部してっていう2回公演と同じだったので	Toyonaga Aki	medium	0.904	0.422	Ito Yueru
+0:31:37.57	0:31:39.23	intro	Toyonaga Aki	さしあらさんを超えるべく	Toyonaga Aki	medium	0.812	0.412	Kitagawa Hiiro
+0:31:39.23	0:31:41.69	intro	Toyonaga Aki	今日は元気いっぱい頑張りたいなと思ったら	Toyonaga Aki	medium	0.867	0.433	Kawahira Hijiri
+0:31:41.69	0:31:43.07	intro	Toyonaga Aki	最初からちょっと飛ばしちゃったんですけど	Toyonaga Aki	medium	0.766	0.323	Sakamoto Rino
+0:31:43.07	0:31:45.79	intro	Toyonaga Aki	飛ばしすぎなくらい噛み締めて頑張りたいなと思います	Toyonaga Aki	medium	0.839	0.385	Tanaka Iori
+0:31:45.79	0:31:47.95	intro	Toyonaga Aki	今日一緒に楽しみましょうよろしくお願いします	Toyonaga Aki	medium	0.641	0.287	Akiyoshi Yuka
+0:31:47.95	0:31:48.19	intro	All	よろしくお願いします	unsure	unsure	0.181	0.102	Eguchi Kokoha
+0:31:52.63	0:31:55.41	intro	Jitoe Nene	宮崎県出身チームKIVの地頭うねれです	Jitoe Nene	medium	0.845	0.244	Sakamoto Rino
+0:31:59.60	0:31:59.94	intro	Jitoe Nene	ありがとうございます	unsure	unsure	0.25	0.038	Jitoe Nene
+0:32:01.52	0:32:04.34	intro	Jitoe Nene	私は喫水のKIVっ子なので	Jitoe Nene	medium	0.845	0.231	Tanaka Iori
+0:32:05.14	0:32:07.10	intro	Jitoe Nene	毎回アンダーに来るたびに	Jitoe Nene	medium	0.752	0.385	Kawahira Hijiri
+0:32:07.57	0:32:10.38	intro	Jitoe Nene	Hってマジでうるさいなっていつも思ってたんですよ	Jitoe Nene	medium	0.841	0.264	Kawahira Hijiri
+0:32:10.38	0:32:13.78	intro	Jitoe Nene	でも昔で言うと夏みかんさんとか	Jitoe Nene	medium	0.876	0.246	Sakamoto Rino
+0:32:13.78	0:32:17.32	intro	Jitoe Nene	りこきさんとかめるさんとかみくさんとかが	Jitoe Nene	medium	0.862	0.338	Sakamoto Rino
+0:32:17.32	0:32:20.70	intro	Jitoe Nene	ずっとわちゃわちゃ言っててすごいにぎやかだったんですけど	Jitoe Nene	medium	0.856	0.263	Sakamoto Rino
+0:32:20.70	0:32:25.76	intro	Jitoe Nene	今日楽屋行ったら、今日もすっごくうるさくて、	Jitoe Nene	medium	0.804	0.234	Sakamoto Rino
+0:32:27.16	0:32:31.44	intro	Jitoe Nene	今日はゆえるとりのちゃんが爆音で音楽を流し始めて、	Jitoe Nene	medium	0.932	0.348	Sakamoto Rino
+0:32:31.88	0:32:34.94	intro	Jitoe Nene	それにひじりと愛知がリサイタルを始めるっていう、	Jitoe Nene	medium	0.841	0.318	Sakamoto Rino
+0:32:36.02	0:32:40.06	intro	Jitoe Nene	もうなんかやっぱHってどうなっても変わらないんだなと思って、	Jitoe Nene	medium	0.809	0.249	Sakamoto Rino
+0:32:40.18	0:32:44.06	intro	Jitoe Nene	すごい賑やかなチームHを思い出して、私もすごく懐かしい気持ちになったので、	Jitoe Nene	medium	0.915	0.314	Sakamoto Rino
+0:32:44.18	0:32:47.14	intro	Jitoe Nene	賑やかなHに負けないように、私も元気いっぱい頑張りたいと思います。	Jitoe Nene	medium	0.852	0.397	Sakamoto Rino
+0:32:47.34	0:32:48.44	intro	Jitoe Nene	今日は一日よろしくお願いします。	Jitoe Nene	medium	0.77	0.242	Sakamoto Rino
+0:32:48.44	0:32:49.06	intro	All	よろしくお願いしまーす	unsure	unsure	0.286	0.004	Jitoe Nene
+0:32:53.06	0:32:56.04	intro	Akiyoshi Yuka	私がなりたいって言ったらなりたいって言ってください	Akiyoshi Yuka	medium	0.73	0.175	Ito Yueru
+0:32:56.04	0:32:57.36	intro	Akiyoshi Yuka	これ最近始まったんですよ	unsure	unsure	0.46	0.028	Sakamoto Rino
+0:32:57.36	0:32:58.68	intro	Member	噂に聞いてた	unsure	unsure	0.472	0.008	Eguchi Kokoha
+0:32:59.70	0:33:02.62	intro	Akiyoshi Yuka	博多に咲く優しい花になりたーい	Akiyoshi Yuka	medium	0.627	0.225	Sakamoto Rino
+0:33:02.62	0:33:04.16	intro	Crowd	なりたーい	unsure	unsure	0.158	0.011	Ichimura Airi
+0:33:05.94	0:33:06.30	intro	Akiyoshi Yuka	ありがとうございます	unsure	unsure	0.246	0.039	Kuriyama Rina
+0:33:08.32	0:33:10.42	intro	Akiyoshi Yuka	やってほしくて最近始めたんです	Akiyoshi Yuka	medium	0.686	0.264	Toyonaga Aki
+0:33:10.82	0:33:12.38	intro	Toyonaga Aki	夢だった参加するの	Toyonaga Aki	medium	0.738	0.36	Izawa Miyu
+0:33:12.38	0:33:13.88	intro	Akiyoshi Yuka	後輩がうらやましくて	Akiyoshi Yuka	medium	0.654	0.256	Kuriyama Rina
+0:33:14.54	0:33:15.62	intro	Jitoe Nene	13年目で	Jitoe Nene	medium	0.483	0.067	Akiyoshi Yuka
+0:33:16.16	0:33:19.12	intro	Akiyoshi Yuka	お芝居とギターが大好きなゆかちゃんことは九州香です	Akiyoshi Yuka	medium	0.727	0.348	Ito Yueru
+0:33:23.66	0:33:24.30	intro	Akiyoshi Yuka	ありがとうございます	unsure	unsure	0.458	0.077	Kawahira Hijiri
+0:33:25.24	0:33:28.08	intro	Akiyoshi Yuka	私は今チームKIVで活動してるんですけど	Akiyoshi Yuka	medium	0.691	0.26	Kitagawa Hiiro
+0:33:28.08	0:33:32.62	intro	Akiyoshi Yuka	小学6年生から10年間ぐらいずっとチームHだったから	Akiyoshi Yuka	medium	0.802	0.351	Kawahira Hijiri
+0:33:33.22	0:33:35.40	intro	Akiyoshi Yuka	なんか実家に帰ってきた感じの	Akiyoshi Yuka	medium	0.776	0.41	Ito Yueru
+0:33:35.40	0:33:36.14	intro	Member	おかえり	unsure	unsure	0.27	0.009	Toyonaga Aki
+0:33:36.14	0:33:37.02	intro	Akiyoshi Yuka	気持ちなんです	Akiyoshi Yuka	medium	0.632	0.352	Kitagawa Hiiro
+0:33:37.02	0:33:37.66	intro	Akiyoshi Yuka	ありがとうございます	unsure	unsure	0.534	0.271	Toyonaga Aki
+0:33:38.62	0:33:40.34	intro	Akiyoshi Yuka	いろいろ思い出あるけど	Akiyoshi Yuka	medium	0.726	0.369	Kitagawa Hiiro
+0:33:40.34	0:33:45.76	intro	Akiyoshi Yuka	チームHめっちゃ何年も前に台風で1回公演が中止になったことがあって	Akiyoshi Yuka	medium	0.852	0.352	Ito Yueru
+0:33:46.26	0:33:49.78	intro	Akiyoshi Yuka	その時の振り返りを今日も使えるって聞いたんですけど	Akiyoshi Yuka	medium	0.763	0.265	Ito Yueru
+0:33:49.78	0:33:52.86	intro	Akiyoshi Yuka	さすがに今日はいらっしゃらない	Akiyoshi Yuka	medium	0.717	0.265	Takemoto Kurumi
+0:33:53.58	0:33:54.60	intro	Akiyoshi Yuka	あ、いた!	unsure	unsure	0.29	0.001	Akiyoshi Yuka
+0:33:55.32	0:33:55.88	intro	Member	すごい!	unsure	unsure	0.178	0.098	Kitagawa Hiiro
+0:33:57.62	0:33:59.22	intro	Akiyoshi Yuka	一人だけありがとうございます	Akiyoshi Yuka	medium	0.5	0.116	Toyonaga Aki
+0:33:59.78	0:34:02.60	intro	Akiyoshi Yuka	お姉いるかなぁ?大丈夫かなぁ?	Toyonaga Aki	medium	0.657	0.202	Akiyoshi Yuka
+0:34:02.60	0:34:04.42	intro	Akiyoshi Yuka	あ、くるみうちは	Akiyoshi Yuka	medium	0.623	0.339	Toyonaga Aki
+0:34:04.42	0:34:06.72	intro	Akiyoshi Yuka	よかったです	Akiyoshi Yuka	medium	0.473	0.168	Toyonaga Aki
+0:34:07.28	0:34:09.50	intro	Akiyoshi Yuka	今日はDMMでなんか	Akiyoshi Yuka	medium	0.745	0.261	Jitoe Nene
+0:34:09.50	0:34:11.88	intro	Akiyoshi Yuka	若にゃんが見てるらしいので	Akiyoshi Yuka	medium	0.785	0.42	Jitoe Nene
+0:34:11.88	0:34:13.28	intro	Member	若にゃん!	unsure	unsure	0.146	0.007	Morisaki Saaya
+0:34:13.76	0:34:15.66	intro	Akiyoshi Yuka	やめてくださいよ	Toyonaga Aki	medium	0.473	0.137	Akiyoshi Yuka
+0:34:16.36	0:34:18.06	intro	Akiyoshi Yuka	若にゃんが見てるらしいので	Akiyoshi Yuka	medium	0.73	0.351	Jitoe Nene
+0:34:18.06	0:34:20.94	intro	Akiyoshi Yuka	もちろん皆さんのためにパフォーマンスするんですけど	Akiyoshi Yuka	medium	0.796	0.366	Toyonaga Aki
+0:34:20.94	0:34:22.12	intro	Akiyoshi Yuka	若にゃんのためにも	Akiyoshi Yuka	medium	0.744	0.338	Kuriyama Rina
+0:34:23.36	0:34:26.86	intro	Akiyoshi Yuka	今日は若にゃんに向けたしなつくしの歌を届けていきたいなと思います	Akiyoshi Yuka	medium	0.708	0.235	Toyonaga Aki
+0:34:27.58	0:34:29.68	intro	Akiyoshi Yuka	今日は一日楽しみましょうよろしくお願いします	Akiyoshi Yuka	medium	0.713	0.28	Morisaki Saaya
+0:34:34.60	0:34:38.20	intro	Toyonaga Aki	というわけで旧チームHリセット公演始まりましたが	Toyonaga Aki	medium	0.82	0.393	Ito Yueru
+0:34:38.20	0:34:39.74	intro	Toyonaga Aki	以上のメンバーでお送りします	Toyonaga Aki	medium	0.582	0.318	Izawa Miyu
+0:34:39.74	0:34:42.00	intro	Toyonaga Aki	皆さんいっぱい声出していきますか	Toyonaga Aki	medium	0.735	0.325	Kawahira Hijiri
+0:34:42.00	0:34:46.09	intro	Toyonaga Aki	多分メンバーの中	Toyonaga Aki	medium	0.542	0.223	Izawa Miyu
+0:34:46.09	0:34:49.01	intro	Toyonaga Aki	にもコール初めて体験するメンバー多いと思うんですけども	Toyonaga Aki	medium	0.86	0.374	Izawa Miyu
+0:34:49.47	0:34:52.67	intro	Toyonaga Aki	そのメンバーをびっくりさせるくらい声出せますか	Toyonaga Aki	medium	0.721	0.264	Izawa Miyu
+0:34:55.21	0:34:56.99	intro	Toyonaga Aki	その調子で盛り上がっていきましょう	Toyonaga Aki	medium	0.577	0.147	Tanaka Iori
+0:34:56.99	0:35:00.13	intro	Toyonaga Aki	チームHリセット公演以上のメンバーでお送りします	Toyonaga Aki	medium	0.601	0.311	Izawa Miyu
+0:35:00.13	0:35:02.35	intro	Toyonaga Aki	続いては様々なユニットの登場です	Toyonaga Aki	medium	0.732	0.228	Akiyoshi Yuka
+0:35:02.35	0:35:03.49	intro	Toyonaga Aki	まずはこのユニットから	Toyonaga Aki	medium	0.622	0.322	Kawahira Hijiri
+0:54:52.56	0:54:54.98	mc2	Sakamoto Rino	アフターのためにキスを心の端のソファー	Sakamoto Rino	medium	0.769	0.186	Jitoe Nene
+0:54:54.98	0:54:56.78	mc2	Sakamoto Rino	5曲続けていただきましたが	Sakamoto Rino	medium	0.69	0.254	Jitoe Nene
+0:54:56.78	0:54:58.34	mc2	Sakamoto Rino	皆さん盛り上がってますかー?	Sakamoto Rino	medium	0.644	0.16	Jitoe Nene
+0:54:58.82	0:54:59.78	mc2	Crowd	イェーイ	unsure	unsure	0.111	0.052	Toyonaga Aki
+0:55:01.06	0:55:01.42	mc2	Member	ありがとうございます	unsure	unsure	0.329	0.051	Toyonaga Aki
+0:55:02.30	0:55:05.94	mc2	Sakamoto Rino	このユニットアーキーMCはQHのメンバーで	Sakamoto Rino	medium	0.693	0.191	Kitagawa Hiiro
+0:55:05.94	0:55:06.90	mc2	Crowd	イェーイ	unsure	unsure	0.365	0.081	Takemoto Kurumi
+0:55:06.90	0:55:08.32	mc2	Member	お話ししていきたいと思います	unsure	unsure	0.498	0.016	Ito Yueru
+0:55:08.32	0:55:08.92	mc2	All	お願いします	unsure	unsure	0.127	0.015	Ichimura Airi
+0:55:10.58	0:55:12.32	mc2	Sakamoto Rino	もう5人になっちゃったんだね	Sakamoto Rino	medium	0.701	0.18	Jitoe Nene
+0:55:12.32	0:55:13.44	mc2	Member	やばいよね早い	unsure	unsure	0.477	0.024	Ito Yueru
+0:55:13.44	0:55:15.06	mc2	Toyonaga Aki	このメンツだったらさ変わりません	Toyonaga Aki	medium	0.484	0.15	Ito Yueru
+0:55:15.06	0:55:18.00	mc2	Sakamoto Rino	確かにね早く秋代さん来てほしいよね	Sakamoto Rino	medium	0.693	0.087	Tanaka Iori
+0:55:18.60	0:55:18.96	mc2	Member	そう	unsure	unsure	0.21	0.074	Takemoto Kurumi
+0:55:18.96	0:55:19.84	mc2	Ito Yueru	来ないかな	Ito Yueru	medium	0.461	0.088	Sakamoto Rino
+0:55:20.68	0:55:22.70	mc2	Kuriyama Rina	今頑張って着替えてますから裏で	Kuriyama Rina	medium	0.77	0.207	Ichimura Airi
+0:55:22.70	0:55:24.64	mc2	Toyonaga Aki	これってこんな急ぎだったっけ?	Toyonaga Aki	medium	0.516	0.072	Izawa Miyu
+0:55:24.76	0:55:25.64	mc2	Member	めっちゃ急ぎだよ	unsure	unsure	0.251	0.063	Takemoto Kurumi
+0:55:26.56	0:55:27.76	mc2	Sakamoto Rino	みんな似合うね	Sakamoto Rino	medium	0.528	0.19	Jitoe Nene
+0:55:28.48	0:55:29.40	mc2	Member	まだ似合う	unsure	unsure	0.198	0.07	Akiyoshi Yuka
+0:55:29.40	0:55:30.30	mc2	Member	似合うよね	unsure	unsure	0.162	0.001	Takemoto Kurumi
+0:55:32.26	0:55:33.24	mc2	Member	いけるいける	unsure	unsure	0.183	0.061	Eguchi Kokoha
+0:55:33.92	0:55:34.96	mc2	Kuriyama Rina	こんな出てたっけ?	Kuriyama Rina	medium	0.503	0.117	Morisaki Saaya
+0:55:36.50	0:55:38.00	mc2	Member	出過ぎじゃない?	unsure	unsure	0.275	0.007	Sakamoto Rino
+0:55:38.14	0:55:40.18	mc2	Kuriyama Rina	みんなのヒャラヒャラで隠れてるけど	Kuriyama Rina	medium	0.762	0.285	Shibui Mina
+0:55:40.18	0:55:41.60	mc2	Kuriyama Rina	私だけ全然ないんですけど	Kuriyama Rina	medium	0.542	0.22	Shibui Mina
+0:55:42.04	0:55:43.84	mc2	Sakamoto Rino	クリーナーこういうの好きだもんね	Sakamoto Rino	medium	0.652	0.17	Kitagawa Hiiro
+0:55:43.84	0:55:46.68	mc2	Kuriyama Rina	さっきの自己紹介で	Kuriyama Rina	medium	0.68	0.172	Ichimura Airi
+0:55:46.68	0:55:48.28	mc2	Kuriyama Rina	今日は脱ぎすぎないように頑張ります	Kuriyama Rina	medium	0.789	0.246	Ichimura Airi
+0:55:48.28	0:55:49.46	mc2	Kuriyama Rina	って言ったらこんな出てきた	Kuriyama Rina	medium	0.448	0.185	Ichimura Airi
+0:55:50.34	0:55:52.42	mc2	Sakamoto Rino	普段ジッパーやってるからさ	Sakamoto Rino	medium	0.635	0.197	Jitoe Nene
+0:55:53.96	0:55:54.96	mc2	Kuriyama Rina	抵抗はないです	Kuriyama Rina	medium	0.493	0.098	Ito Yueru
+0:55:54.96	0:55:56.06	mc2	Ito Yueru	懐かしいよね	Ito Yueru	medium	0.424	0.188	Jitoe Nene
+0:55:56.06	0:55:58.10	mc2	Sakamoto Rino	もうちょっと可愛く猫ちゃん持ってよ	Sakamoto Rino	medium	0.6	0.134	Ito Yueru
+0:55:58.54	0:56:00.48	mc2	Toyonaga Aki	首輪やめてあげなさいよ	Toyonaga Aki	medium	0.51	0.257	Tanaka Iori
+0:56:01.28	0:56:02.46	mc2	Sakamoto Rino	てかちょっと待って	Sakamoto Rino	medium	0.543	0.072	Tanaka Iori
+0:56:02.86	0:56:04.80	mc2	Toyonaga Aki	解説しないと全然分かんないから	Toyonaga Aki	medium	0.563	0.175	Kawahira Hijiri
+0:56:04.80	0:56:07.24	mc2	Sakamoto Rino	実はヤクタン王子様の時に	Sakamoto Rino	medium	0.719	0.134	Jitoe Nene
+0:56:07.24	0:56:08.88	mc2	Sakamoto Rino	私が今日やったんですけど	Sakamoto Rino	medium	0.733	0.145	Tanaka Iori
+0:56:09.28	0:56:11.26	mc2	Sakamoto Rino	王子様がいないからさ	Sakamoto Rino	medium	0.712	0.119	Tanaka Iori
+0:56:11.26	0:56:13.30	mc2	Sakamoto Rino	王子様いないかなって探した	Sakamoto Rino	medium	0.724	0.229	Jitoe Nene
+0:56:13.30	0:56:14.52	mc2	Sakamoto Rino	ゆえりちゃんが出てきてくれて	Sakamoto Rino	medium	0.524	0.236	Jitoe Nene
+0:56:15.14	0:56:17.74	mc2	Sakamoto Rino	そこに本当はこのワンちゃんが	Sakamoto Rino	medium	0.637	0.114	Kitagawa Hiiro
+0:56:17.74	0:56:18.90	mc2	Sakamoto Rino	出演予定だったんですよ	Sakamoto Rino	medium	0.725	0.095	Jitoe Nene
+0:56:18.90	0:56:21.82	mc2	Sakamoto Rino	おばあちゃんとお散歩するっていう設定だったんですけど	Sakamoto Rino	medium	0.781	0.143	Jitoe Nene
+0:56:21.82	0:56:25.38	mc2	Sakamoto Rino	ゆえるちゃんが私は犬じゃなくて猫派とか言い始めて	Sakamoto Rino	medium	0.781	0.182	Ito Yueru
+0:56:26.26	0:56:27.06	mc2	Ito Yueru	猫がいいね	unsure	unsure	0.384	0.02	Kitagawa Hiiro
+0:56:27.06	0:56:29.62	mc2	Sakamoto Rino	猫がいいって言ったら急いでマネージャーさんがさ	Sakamoto Rino	medium	0.631	0.196	Ito Yueru
+0:56:29.62	0:56:30.90	mc2	Sakamoto Rino	買ってくれて	Sakamoto Rino	medium	0.409	0.094	Kitagawa Hiiro
+0:56:30.90	0:56:33.62	mc2	Toyonaga Aki	これさ動いたらめっちゃ可愛いんだよね	Toyonaga Aki	medium	0.412	0.173	Sakamoto Rino
+0:56:33.62	0:56:34.94	mc2	Sakamoto Rino	動いたらめっちゃ可愛い	Sakamoto Rino	medium	0.61	0.247	Kitagawa Hiiro
+0:56:34.94	0:56:36.90	mc2	Sakamoto Rino	でも見えないもんね前の方の方ね	Sakamoto Rino	medium	0.702	0.134	Kitagawa Hiiro
+0:56:37.56	0:56:38.58	mc2	Member	遅いんだよね	unsure	unsure	0.369	0.078	Ichimura Airi
+0:56:40.94	0:56:42.20	mc2	Member	かわいい	unsure	unsure	0.144	0.052	Kitagawa Hiiro
+0:56:42.90	0:56:44.62	mc2	Member	かわいすぎる	unsure	unsure	0.052	0.063	Takemoto Kurumi
+0:56:45.20	0:56:46.18	mc2	Member	止めて止めて	unsure	unsure	0.437	0.031	Izawa Miyu
+0:56:47.30	0:56:48.90	mc2	Sakamoto Rino	そうかわいくて	Sakamoto Rino	medium	0.524	0.055	Kitagawa Hiiro
+0:56:48.90	0:56:52.68	mc2	Toyonaga Aki	こんな貴重な日に猫に時間割くのやめようよ	Toyonaga Aki	medium	0.608	0.074	Tanaka Iori
+0:56:53.36	0:56:54.20	mc2	Member	かわいい	unsure	unsure	0.155	0.023	Sakamoto Rino
+0:56:54.20	0:56:55.22	mc2	Member	そっか	unsure	unsure	0.189	0.029	Sakamoto Rino
+0:56:55.22	0:56:56.26	mc2	Toyonaga Aki	ゆかちゃん来ないからね	Toyonaga Aki	medium	0.645	0.346	Izawa Miyu
+0:56:56.26	0:56:58.52	mc2	Ito Yueru	出てくるときめっちゃ恥ずかしかった	Ito Yueru	medium	0.487	0.068	Akiyoshi Yuka
+0:56:58.52	0:56:59.66	mc2	Member	来た?	unsure	unsure	0.359	0.058	Kuriyama Rina
+0:57:01.24	0:57:02.12	mc2	Member	めっちゃ急いでる	unsure	unsure	0.396	0.027	Tanaka Iori
+0:57:02.58	0:57:02.90	mc2	Member	ありがとうございます	unsure	unsure	0.112	0.008	Ito Yueru
+0:57:04.60	0:57:04.92	mc2	Member	ありがとうございます	unsure	unsure	0.255	0.016	Ishibashi Ibuki
+0:57:06.40	0:57:07.88	mc2	Toyonaga Aki	やっぱ実家だからさ	Toyonaga Aki	medium	0.562	0.172	Akiyoshi Yuka
+0:57:10.18	0:57:12.42	mc2	Akiyoshi Yuka	なんかメンバーにしかわからんかもしれんけど	Akiyoshi Yuka	medium	0.766	0.376	Kitagawa Hiiro
+0:57:12.94	0:57:15.02	mc2	Akiyoshi Yuka	この前衣装合わせをして帰ったときに	Akiyoshi Yuka	medium	0.796	0.285	Kitagawa Hiiro
+0:57:15.02	0:57:16.64	mc2	Akiyoshi Yuka	太ももにこのスパンコールついてて	Akiyoshi Yuka	medium	0.73	0.383	Takemoto Kurumi
+0:57:17.22	0:57:18.34	mc2	Akiyoshi Yuka	懐かしいってなった	Akiyoshi Yuka	medium	0.567	0.189	Kitagawa Hiiro
+0:57:18.80	0:57:20.14	mc2	Ito Yueru	お風呂に浮いてんだよね	Ito Yueru	medium	0.622	0.099	Toyonaga Aki
+0:57:20.14	0:57:22.48	mc2	Akiyoshi Yuka	セットあるあるなんですよ	Akiyoshi Yuka	medium	0.563	0.207	Kawahira Hijiri
+0:57:22.48	0:57:26.34	mc2	Sakamoto Rino	確かにね 懐かしいね やばいね	Sakamoto Rino	medium	0.651	0.228	Jitoe Nene
+0:57:26.34	0:57:31.34	mc2	Toyonaga Aki	リハの時からチェーンは離れて頻繁に話さなくなったから	Toyonaga Aki	medium	0.802	0.343	Akiyoshi Yuka
+0:57:31.34	0:57:34.04	mc2	Toyonaga Aki	どう話してたっけみたいなのを思ってたんだけど	Toyonaga Aki	medium	0.738	0.267	Akiyoshi Yuka
+0:57:34.04	0:57:36.58	mc2	Toyonaga Aki	あのレッスン場行ったら一気に昔だったよね	Toyonaga Aki	medium	0.736	0.276	Akiyoshi Yuka
+0:57:36.58	0:57:42.78	mc2	Sakamoto Rino	でも何が大変って振り付けがみんな違うことで大変だったくない?	Sakamoto Rino	medium	0.789	0.188	Jitoe Nene
+0:57:43.52	0:57:45.68	mc2	Sakamoto Rino	みんな個性が豊かすぎたから	Sakamoto Rino	medium	0.686	0.173	Jitoe Nene
+0:57:46.14	0:57:48.30	mc2	Sakamoto Rino	一個の振り付けでいろんなメンバーに	Sakamoto Rino	medium	0.682	0.198	Jitoe Nene
+0:57:48.30	0:57:51.40	mc2	Sakamoto Rino	この振り付けはどうなんですかって言われた時に	Sakamoto Rino	medium	0.682	0.162	Kitagawa Hiiro
+0:57:51.40	0:57:52.72	mc2	Member	誰もわからないよね	unsure	unsure	0.315	0.004	Kuriyama Rina
+0:57:53.18	0:57:54.54	mc2	Toyonaga Aki	私はこうやったって	Toyonaga Aki	medium	0.42	0.11	Kawahira Hijiri
+0:57:54.54	0:57:55.62	mc2	Member	私はこれですとか	unsure	unsure	0.139	0.018	Toyonaga Aki
+0:57:55.62	0:57:57.74	mc2	Ito Yueru	みんなさアレンジ加えてかっこつけたから	Ito Yueru	medium	0.765	0.088	Morisaki Saaya
+0:57:57.74	0:58:01.22	mc2	Ito Yueru	全然違うところで顔上げてたりするんだよね	Ito Yueru	medium	0.524	0.079	Morisaki Saaya
+0:58:01.22	0:58:04.46	mc2	Toyonaga Aki	先生からそこ結構昔のエイチみんなやってるけど	Toyonaga Aki	medium	0.775	0.289	Akiyoshi Yuka
+0:58:04.46	0:58:05.64	mc2	Member	それってフリだっけみたいな	unsure	unsure	0.564	0.015	Akiyoshi Yuka
+0:58:06.04	0:58:08.16	mc2	Toyonaga Aki	かっこつけで流行ってましたみたいな	Toyonaga Aki	medium	0.645	0.246	Ito Yueru
+0:58:08.54	0:58:09.56	mc2	Sakamoto Rino	流行りだよね	Sakamoto Rino	medium	0.484	0.054	Jitoe Nene
+0:58:09.56	0:58:11.54	mc2	Akiyoshi Yuka	ニュアンスですねっていうのめっちゃ言ったよね	Akiyoshi Yuka	medium	0.598	0.351	Kitagawa Hiiro
+0:58:11.54	0:58:13.78	mc2	Toyonaga Aki	ニュアンスと個性めっちゃ使って	Toyonaga Aki	medium	0.661	0.23	Akiyoshi Yuka
+0:58:13.78	0:58:17.28	mc2	Toyonaga Aki	今日のエンジンで秋吉先輩からのありがたい一言があって	Toyonaga Aki	medium	0.849	0.389	Akiyoshi Yuka
+0:58:18.10	0:58:19.98	mc2	Member	エイチはもう個性派やから	unsure	unsure	0.575	0.002	Toyonaga Aki
+0:58:20.98	0:58:22.20	mc2	Ichimura Airi	そろえなくていいよ	Ichimura Airi	medium	0.406	0.059	Akiyoshi Yuka
+0:58:22.20	0:58:23.94	mc2	Sakamoto Rino	そろえなくていいってね	Sakamoto Rino	medium	0.593	0.218	Morisaki Saaya
+0:58:23.94	0:58:25.58	mc2	Akiyoshi Yuka	どんだけ自分を出せるかっていう	Akiyoshi Yuka	medium	0.574	0.283	Toyonaga Aki
+0:58:25.58	0:58:26.38	mc2	Member	そうですよね	unsure	unsure	0.449	0.037	Ito Yueru
+0:58:26.38	0:58:30.28	mc2	Kuriyama Rina	リハは先生が見てるから結構ちゃんとしないと怒られちゃいますから	Kuriyama Rina	medium	0.736	0.267	Izawa Miyu
+0:58:30.28	0:58:32.46	mc2	Toyonaga Aki	夜声あるから昼声も見られてるかもしれない	Toyonaga Aki	medium	0.593	0.244	Akiyoshi Yuka
+0:58:33.56	0:58:34.96	mc2	Member	夜声もあるもんね	unsure	unsure	0.49	0.006	Kitagawa Hiiro
+0:58:34.96	0:58:37.62	mc2	Ito Yueru	でもさ個性派って言ってもさこの恥二人がさ	Ito Yueru	medium	0.551	0.092	Sakamoto Rino
+0:58:37.62	0:58:38.44	mc2	Member	いや分かるよ	unsure	unsure	0.319	0.008	Ito Yueru
+0:58:38.84	0:58:39.16	mc2	Member	違う	unsure	unsure	0.267	0.017	Akiyoshi Yuka
+0:58:39.16	0:58:39.96	mc2	Member	そうだよね	unsure	unsure	0.14	0.021	Tanaka Iori
+0:58:41.42	0:58:42.06	mc2	Toyonaga Aki	違うよ	unsure	unsure	0.408	0.165	Akiyoshi Yuka
+0:58:42.06	0:58:43.72	mc2	Member	いやゆかちゃんでしょ	unsure	unsure	0.281	0.094	Izawa Miyu
+0:58:44.08	0:58:45.66	mc2	Akiyoshi Yuka	だってマイクをこう	Akiyoshi Yuka	medium	0.531	0.252	Takemoto Kurumi
+0:58:46.90	0:58:47.88	mc2	Member	反対にして	unsure	unsure	0.36	0.057	Kitagawa Hiiro
+0:58:48.32	0:58:51.18	mc2	Akiyoshi Yuka	自声で声聞こえてた伝説がありますもんね	Akiyoshi Yuka	medium	0.753	0.31	Ito Yueru
+0:58:51.18	0:58:51.88	mc2	Toyonaga Aki	いやいやあなた	Toyonaga Aki	medium	0.405	0.077	Akiyoshi Yuka
+0:58:52.00	0:58:55.66	mc2	Toyonaga Aki	だってあの昔のQHって括りではスカート履かないで出てきたじゃないですか	Toyonaga Aki	medium	0.733	0.224	Akiyoshi Yuka
+0:58:55.66	0:58:56.20	mc2	Member	そうですよ	unsure	unsure	0.335	0.053	Tanaka Iori
+0:58:56.20	0:58:57.70	mc2	Kuriyama Rina	何してるんですか本当に	Kuriyama Rina	medium	0.571	0.169	Ito Yueru
+0:58:57.70	0:58:58.40	mc2	Akiyoshi Yuka	履くつもりでしたけど	unsure	unsure	0.276	0.103	Toyonaga Aki
+0:58:58.86	0:59:01.18	mc2	Toyonaga Aki	私もこっちに持ったつもりだったんで	Toyonaga Aki	medium	0.681	0.256	Kawahira Hijiri
+0:59:01.18	0:59:02.94	mc2	Member	どんどん出てくるよね	unsure	unsure	0.411	0.041	Akiyoshi Yuka
+0:59:03.98	0:59:05.86	mc2	Toyonaga Aki	可愛かったよねステージの裏でさ	Toyonaga Aki	medium	0.566	0.179	Izawa Miyu
+0:59:05.86	0:59:08.72	mc2	Toyonaga Aki	最初5人で踊ったじゃないですかリセットのイントロ	Toyonaga Aki	medium	0.849	0.323	Akiyoshi Yuka
+0:59:08.72	0:59:12.52	mc2	Toyonaga Aki	だから袖にみんないてうちらしかいなかったから	Toyonaga Aki	medium	0.829	0.314	Akiyoshi Yuka
+0:59:12.52	0:59:14.74	mc2	Toyonaga Aki	こうやってみんなでちっちゃくエンジンしたんですよ	Toyonaga Aki	medium	0.627	0.256	Akiyoshi Yuka
+0:59:14.74	0:59:15.60	mc2	Toyonaga Aki	可愛くないですか	Toyonaga Aki	medium	0.483	0.148	Akiyoshi Yuka
+0:59:16.72	0:59:17.48	mc2	Member	可愛いよね	unsure	unsure	0.435	0.03	Jitoe Nene
+0:59:17.90	0:59:18.70	mc2	Akiyoshi Yuka	懐かしかったね	Akiyoshi Yuka	medium	0.496	0.183	Kawahira Hijiri
+0:59:19.10	0:59:20.28	mc2	Sakamoto Rino	懐かしすぎる	Sakamoto Rino	medium	0.462	0.197	Jitoe Nene
+0:59:20.28	0:59:21.18	mc2	Member	変わんない	unsure	unsure	0.399	0.055	Kawahira Hijiri
+0:59:21.18	0:59:24.84	mc2	Toyonaga Aki	でもさゆうて選手役からめっちゃ減ったとか	Toyonaga Aki	medium	0.792	0.276	Akiyoshi Yuka
+0:59:24.84	0:59:26.48	mc2	Toyonaga Aki	っていうわけでもないじゃん意外と	Toyonaga Aki	medium	0.665	0.212	Akiyoshi Yuka
+0:59:26.48	0:59:27.96	mc2	Member	何減っちゃったんだろう	unsure	unsure	0.554	0.026	Jitoe Nene
+0:59:27.96	0:59:28.78	mc2	Toyonaga Aki	3位は	Toyonaga Aki	medium	0.444	0.13	Izawa Miyu
+0:59:28.78	0:59:30.34	mc2	Sakamoto Rino	3位くらい減っちゃったよ	Sakamoto Rino	medium	0.451	0.161	Jitoe Nene
+0:59:30.34	0:59:32.10	mc2	Member	あかりと和奏とめくちゃん	unsure	unsure	0.426	0.018	Kuriyama Rina
+0:59:32.10	0:59:35.64	mc2	Toyonaga Aki	あそっかなこちゃんもか	Toyonaga Aki	medium	0.619	0.142	Sakamoto Rino
+0:59:35.64	0:59:36.38	mc2	Member	選手役	unsure	unsure	0.298	0.023	Ito Yueru
+0:59:36.38	0:59:39.26	mc2	Member	そうなんだよね	unsure	unsure	0.371	0.0	Toyonaga Aki
+0:59:39.94	0:59:41.82	mc2	Toyonaga Aki	って考えるとすごい面白い	Toyonaga Aki	medium	0.653	0.209	Sakamoto Rino
+0:59:41.82	0:59:42.82	mc2	Ito Yueru	私もいなくなります	Ito Yueru	medium	0.607	0.109	Morisaki Saaya
+0:59:42.82	0:59:43.34	mc2	Toyonaga Aki	やめてよ	unsure	unsure	0.466	0.174	Sakamoto Rino
+0:59:43.34	0:59:46.82	mc2	Member	4人になっちゃう	unsure	unsure	0.446	0.032	Sakamoto Rino
+0:59:46.82	0:59:47.68	mc2	Member	4人だね	unsure	unsure	0.405	0.015	Ito Yueru
+0:59:48.30	0:59:49.40	mc2	Akiyoshi Yuka	できてよかったよね	Akiyoshi Yuka	medium	0.574	0.147	Ichimura Airi
+0:59:49.40	0:59:51.20	mc2	Member	本当に奇跡ですよね	unsure	unsure	0.302	0.052	Kawahira Hijiri
+0:59:51.20	0:59:53.10	mc2	Akiyoshi Yuka	誰が言ったと?なんかやりたいって	Akiyoshi Yuka	medium	0.7	0.334	Kuriyama Rina
+0:59:53.10	0:59:54.94	mc2	Sakamoto Rino	え、誰だ?私なのかな?	Sakamoto Rino	medium	0.612	0.179	Ito Yueru
+0:59:55.22	0:59:57.50	mc2	Toyonaga Aki	リナが私に言ってきたのよ	Toyonaga Aki	medium	0.689	0.228	Akiyoshi Yuka
+0:59:57.50	0:59:59.06	mc2	Toyonaga Aki	私そんな権限ないのに	Toyonaga Aki	medium	0.679	0.301	Akiyoshi Yuka
+0:59:59.06	1:00:01.70	mc2	Sakamoto Rino	そうね、キャプタンリゾット公演やりたーいって	Sakamoto Rino	medium	0.684	0.2	Tanaka Iori
+1:00:02.90	1:00:03.68	mc2	Member	そう、でも	unsure	unsure	0.305	0.044	Takemoto Kurumi
+1:00:03.68	1:00:07.54	mc2	Toyonaga Aki	ちょくちょくみんなからね、やりたいよねみたいな話はね出てきて	Toyonaga Aki	medium	0.806	0.356	Izawa Miyu
+1:00:07.92	1:00:09.76	mc2	Sakamoto Rino	だってこんなにいい公演ないよ	Sakamoto Rino	medium	0.671	0.103	Jitoe Nene
+1:00:09.76	1:00:10.48	mc2	Member	そうだね	unsure	unsure	0.481	0.004	Tanaka Iori
+1:00:10.48	1:00:11.56	mc2	Member	本当に素敵	unsure	unsure	0.26	0.019	Akiyoshi Yuka
+1:00:11.56	1:00:12.26	mc2	Member	すごい	unsure	unsure	0.295	0.087	Kitagawa Hiiro
+1:00:12.26	1:00:14.78	mc2	Toyonaga Aki	思い出がね、いっぱい詰まってるからね	Toyonaga Aki	medium	0.555	0.204	Sakamoto Rino
+1:00:14.78	1:00:15.62	mc2	Member	そうよ、本当にそう	unsure	unsure	0.582	0.045	Jitoe Nene
+1:00:15.62	1:00:17.12	mc2	Akiyoshi Yuka	なんか頭4曲あるのに	Akiyoshi Yuka	medium	0.729	0.348	Kawahira Hijiri
+1:00:17.12	1:00:19.18	mc2	Akiyoshi Yuka	気づいたらゴリラになっててもう	Akiyoshi Yuka	medium	0.671	0.355	Takemoto Kurumi
+1:00:19.80	1:00:21.90	mc2	Akiyoshi Yuka	あっという間に終わっちゃいそうだよね本当	Akiyoshi Yuka	medium	0.54	0.221	Takemoto Kurumi
+1:00:21.90	1:00:23.02	mc2	Toyonaga Aki	ゴリラやばかった	Toyonaga Aki	medium	0.432	0.295	Ito Yueru
+1:00:23.02	1:00:28.06	mc2	Toyonaga Aki	なんか辞める人の覚悟すごいんだなって思った	Toyonaga Aki	medium	0.709	0.269	Akiyoshi Yuka
+1:00:28.58	1:00:29.58	mc2	Member	すごかったよね	unsure	unsure	0.21	0.008	Sakamoto Rino
+1:00:30.08	1:00:31.30	mc2	Ito Yueru	失うもん名前	unsure	unsure	0.242	0.01	Akiyoshi Yuka
+1:00:31.90	1:00:32.68	mc2	Member	すごかったよ	unsure	unsure	0.296	0.025	Takemoto Kurumi
+1:00:32.68	1:00:34.20	mc2	Ito Yueru	何回かやったことあるのよ	Ito Yueru	medium	0.466	0.094	Toyonaga Aki
+1:00:34.20	1:00:37.94	mc2	Ito Yueru	あるけどその時はちょっと恥ずかしさがあったんですけど	Ito Yueru	medium	0.828	0.181	Morisaki Saaya
+1:00:37.94	1:00:39.32	mc2	Ito Yueru	今日はもう振り切りって	Ito Yueru	medium	0.576	0.153	Toyonaga Aki
+1:00:39.32	1:00:40.60	mc2	Toyonaga Aki	最高だった	Toyonaga Aki	medium	0.433	0.082	Ito Yueru
+1:00:40.60	1:00:41.20	mc2	Member	すごかった	unsure	unsure	0.145	0.011	Sakamoto Rino
+1:00:41.92	1:00:43.62	mc2	Sakamoto Rino	一番今までかっこよかったよ	Sakamoto Rino	medium	0.57	0.168	Ito Yueru
+1:00:44.20	1:00:45.16	mc2	Member	マジかっこよかった	unsure	unsure	0.309	0.08	Akiyoshi Yuka
+1:00:45.16	1:00:47.66	mc2	Toyonaga Aki	一番近くで見てるりのが言うなら間違いない	Toyonaga Aki	medium	0.553	0.165	Eguchi Kokoha
+1:00:47.66	1:00:48.92	mc2	Member	めっちゃかっこよかったんですけども	unsure	unsure	0.616	0.012	Jitoe Nene
+1:00:48.92	1:00:51.86	mc2	Sakamoto Rino	この後も皆さんまだまだ盛り上がる準備はできてます	Sakamoto Rino	medium	0.76	0.155	Jitoe Nene
+1:00:52.66	1:00:53.78	mc2	Crowd	イエーイ	unsure	unsure	0.229	0.032	Kuriyama Rina
+1:00:55.66	1:00:55.98	mc2	Member	ありがとうございます	unsure	unsure	0.15	0.047	Takemoto Kurumi
+1:00:55.98	1:00:58.02	mc2	Sakamoto Rino	続いてはこちらの曲です	Sakamoto Rino	medium	0.747	0.203	Jitoe Nene
+1:00:58.02	1:00:58.64	mc2	All	どうぞ	unsure	unsure	0.383	0.088	Takemoto Kurumi
+1:14:27.62	1:14:33.54	mc3	Shibui Mina	極雲あきらホワイトデーには3曲続けて いただきました3曲続けて聴いていただき	Shibui Mina	medium	0.778	0.177	Kuriyama Rina
+1:14:33.54	1:14:36.30	mc3	Shibui Mina	ましたが皆さん楽しんでますか?	Shibui Mina	medium	0.727	0.165	Morisaki Saaya
+1:14:40.55	1:14:44.41	mc3	Shibui Mina	ここからのMCはこのメンバーでお話をして いこうと思います	Shibui Mina	medium	0.792	0.176	Kawahira Hijiri
+1:14:47.62	1:14:51.84	mc3	Jitoe Nene	ちょっとさ夜はね 夜やって欲しいことがあって	Jitoe Nene	medium	0.727	0.164	Sakamoto Rino
+1:14:52.42	1:14:56.46	mc3	Jitoe Nene	この曲の最後にセンターの子の名前を言う	Jitoe Nene	medium	0.836	0.197	Sakamoto Rino
+1:14:56.46	1:15:00.18	mc3	Member	っていうやつが今スイントしててびっくりした	unsure	unsure	0.549	0.031	Jitoe Nene
+1:15:00.18	1:15:04.90	mc3	Jitoe Nene	そうそうだそれを良かったらねまぁそういうのはね最後は久しぶり	Jitoe Nene	medium	0.79	0.081	Sakamoto Rino
+1:15:05.22	1:15:09.36	mc3	Ichimura Airi	多分昼夜当たってる人あんまいないんですか見てるかも	Ichimura Airi	medium	0.77	0.255	Kuriyama Rina
+1:15:11.56	1:15:15.22	mc3	Jitoe Nene	今いる人たちが噂広めてくださった 言って欲しい	Jitoe Nene	medium	0.788	0.188	Sakamoto Rino
+1:15:15.74	1:15:20.24	mc3	Jitoe Nene	ロビーとかであったらね 多分夜もゆえるだと思うから	Jitoe Nene	medium	0.717	0.154	Sakamoto Rino
+1:15:20.24	1:15:20.66	mc3	Member	そうそう	unsure	unsure	0.189	0.025	Tanaka Iori
+1:15:22.32	1:15:24.32	mc3	Member	じゃあ一旦練習してみますよ	unsure	unsure	0.257	0.045	Ito Yueru
+1:15:24.40	1:15:25.14	mc3	Member	あ、そうなんだ	unsure	unsure	0.142	0.011	Kuriyama Rina
+1:15:25.30	1:15:26.92	mc3	Member	ゆうかを仮定して	unsure	unsure	0.32	0.013	Toyonaga Aki
+1:15:26.92	1:15:28.24	mc3	Kuriyama Rina	ゆうかを仮定して	Kuriyama Rina	medium	0.643	0.192	Ichimura Airi
+1:15:28.24	1:15:29.58	mc3	Member	クリーンホンちゃんやっていいよ	unsure	unsure	0.421	0.027	Kawahira Hijiri
+1:15:31.12	1:15:32.64	mc3	Member	じゃあクリーンホンちゃんでお願いします	Kuriyama Rina	medium	0.64	0.184	Ito Yueru
+1:15:34.40	1:15:36.06	mc3	Kuriyama Rina	なんでゆうかを仮定して	unsure	unsure	0.242	0.027	Sakamoto Rino
+1:15:36.06	1:15:38.40	mc3	Member	ちょっとそれはデシャオロ時期だよ	unsure	unsure	0.288	0.007	Ishibashi Ibuki
+1:15:38.40	1:15:40.02	mc3	Member	だっていいよってゆうかを	unsure	unsure	0.232	0.002	Izawa Miyu
+1:15:40.02	1:15:44.88	mc3	Sakamoto Rino	クリーナーあゆう子ね	Sakamoto Rino	medium	0.632	0.117	Tanaka Iori
+1:15:44.88	1:15:46.50	mc3	Member	ゆうかだと思って	unsure	unsure	0.501	0.041	Ishibashi Ibuki
+1:15:46.50	1:15:47.54	mc3	Member	なんでね	unsure	unsure	0.294	0.006	Kawahira Hijiri
+1:15:58.79	1:16:00.21	mc3	Member	たんたんたんたんたん	unsure	unsure	0.218	0.039	Shibui Mina
+1:16:01.33	1:16:01.83	mc3	Member	せーの	unsure	unsure	0.241	0.033	Akiyoshi Yuka
+1:16:01.83	1:16:02.79	mc3	Crowd	ゆー	unsure	unsure	0.305	0.121	Kitagawa Hiiro
+1:16:02.79	1:16:08.59	mc3	Member	ゆーじゃないのにそんなドヤ顔で	unsure	unsure	0.462	0.012	Jitoe Nene
+1:16:09.99	1:16:15.43	mc3	Kuriyama Rina	立てることないよあんまり	Kuriyama Rina	medium	0.624	0.213	Morisaki Saaya
+1:16:15.95	1:16:17.13	mc3	Member	椅子にも座りたいよね	unsure	unsure	0.48	0.012	Ito Yueru
+1:16:17.13	1:16:18.23	mc3	Member	座りたかった本当は	unsure	unsure	0.2	0.039	Ichimura Airi
+1:16:18.23	1:16:19.89	mc3	Ichimura Airi	ゆえるちゃんもいい気持ちではないだろう	Ichimura Airi	medium	0.68	0.173	Kuriyama Rina
+1:16:19.89	1:16:21.77	mc3	Ichimura Airi	多分きっと	Ichimura Airi	medium	0.487	0.292	Kuriyama Rina
+1:16:23.79	1:16:24.43	mc3	Member	お願いしますね	unsure	unsure	0.264	0.077	Tanaka Iori
+1:16:24.89	1:16:25.75	mc3	Ichimura Airi	拡散希望です	Ichimura Airi	medium	0.575	0.128	Ishibashi Ibuki
+1:16:29.95	1:16:34.55	mc3	Eguchi Kokoha	初めてユニットを今回させていただいて、「明日のためにキスを!	Eguchi Kokoha	medium	0.795	0.292	Izawa Miyu
+1:16:34.55	1:16:38.31	mc3	Eguchi Kokoha	」っていう曲をさせていただいたんですけど、	Eguchi Kokoha	medium	0.791	0.26	Izawa Miyu
+1:16:39.49	1:16:40.55	mc3	Eguchi Kokoha	曲中に、	unsure	unsure	0.536	0.038	Eguchi Kokoha
+1:16:40.55	1:16:44.57	mc3	Eguchi Kokoha	アスファルトの上ふたりの鍵がひとつになる時計	Eguchi Kokoha	medium	0.741	0.345	Izawa Miyu
+1:16:44.57	1:16:47.71	mc3	Eguchi Kokoha	っていう歌詞があるじゃないですか。	Eguchi Kokoha	medium	0.742	0.281	Izawa Miyu
+1:16:47.81	1:16:50.65	mc3	Eguchi Kokoha	私ずっとこのユニットするまでOKかと思ってて、	Eguchi Kokoha	medium	0.721	0.318	Izawa Miyu
+1:16:50.79	1:16:54.87	mc3	Eguchi Kokoha	OKかと思ってたんですよ。	Eguchi Kokoha	medium	0.442	0.246	Kitagawa Hiiro
+1:16:54.87	1:16:57.81	mc3	Eguchi Kokoha	だから今日はこのユニットに来て これを知れてよかったなって思いました	Eguchi Kokoha	medium	0.705	0.255	Akiyoshi Yuka
+1:16:59.43	1:17:02.19	mc3	Jitoe Nene	あったよね なんかあきちゃんが ポケモンって叫んでるみたいな	Jitoe Nene	medium	0.851	0.192	Sakamoto Rino
+1:17:02.85	1:17:04.39	mc3	Member	おー ポケモン	unsure	unsure	0.219	0.053	Kitagawa Hiiro
+1:17:04.39	1:17:06.92	mc3	Sakamoto Rino	おー ポケモンってめっちゃリハ顔してたよね	Sakamoto Rino	medium	0.548	0.112	Ito Yueru
+1:17:07.00	1:17:08.00	mc3	Member	絶対言う	unsure	unsure	0.22	0.015	Kawahira Hijiri
+1:17:08.59	1:17:10.79	mc3	Jitoe Nene	私さ 今日リハしてて気づいたんだけど	Jitoe Nene	medium	0.841	0.24	Sakamoto Rino
+1:17:10.79	1:17:14.35	mc3	Jitoe Nene	あきちゃんがリハから すごく気合が入っていて	Jitoe Nene	medium	0.812	0.231	Tanaka Iori
+1:17:15.09	1:17:17.75	mc3	Jitoe Nene	なんかステージリハしたら ファンの人いないのに	Jitoe Nene	medium	0.86	0.271	Sakamoto Rino
+1:17:17.75	1:17:18.93	mc3	Jitoe Nene	多分ファンの人が見えてたんですよ	Jitoe Nene	medium	0.836	0.26	Sakamoto Rino
+1:17:20.63	1:17:24.69	mc3	Jitoe Nene	多分昔絶対にここでレ	Jitoe Nene	medium	0.638	0.123	Sakamoto Rino
+1:17:24.69	1:17:28.45	mc3	Jitoe Nene	ッスンしてたんだろうなっていうお箱の癖が出ちゃってて	Jitoe Nene	medium	0.817	0.259	Sakamoto Rino
+1:17:29.19	1:17:30.07	mc3	Jitoe Nene	なんてね	Jitoe Nene	medium	0.563	0.205	Ichimura Airi
+1:17:31.98	1:17:37.78	mc3	Member	あの悲鳴はやめてあげて	unsure	unsure	0.145	0.033	Sakamoto Rino
+1:17:37.92	1:17:40.32	mc3	Member	全然なくてかっこいいってことだよね	unsure	unsure	0.197	0.007	Kuriyama Rina
+1:17:43.57	1:17:44.97	mc3	Ichimura Airi	絶対にかわいそう	Ichimura Airi	medium	0.455	0.217	Jitoe Nene
+1:17:46.01	1:17:47.17	mc3	Member	リハでやってた	unsure	unsure	0.213	0.047	Izawa Miyu
+1:17:47.17	1:17:51.35	mc3	Jitoe Nene	ここにいてここだと見えててもうバーン	Jitoe Nene	medium	0.706	0.152	Sakamoto Rino
+1:17:52.39	1:17:53.67	mc3	Member	プロシステムですね	unsure	unsure	0.242	0.039	Ishibashi Ibuki
+1:17:54.87	1:17:56.43	mc3	Kawahira Hijiri	キャプテンは違います	Kawahira Hijiri	medium	0.509	0.066	Morisaki Saaya
+1:17:57.55	1:17:59.81	mc3	Jitoe Nene	リセットにかける気持ちもやっぱ違うし	Jitoe Nene	medium	0.627	0.081	Sakamoto Rino
+1:18:00.79	1:18:02.13	mc3	Jitoe Nene	だから私もやってみた	Jitoe Nene	medium	0.442	0.149	Sakamoto Rino
+1:18:05.26	1:18:06.52	mc3	Kawahira Hijiri	私それ見た今さ	Kawahira Hijiri	medium	0.46	0.097	Morisaki Saaya
+1:18:06.52	1:18:09.73	mc3	Member	アキちゃんのとこバンってやったら本当にアキちゃん	unsure	unsure	0.563	0.014	Sakamoto Rino
+1:18:13.38	1:18:14.76	mc3	Member	後ろにいて2人がやるから	unsure	unsure	0.3	0.001	Akiyoshi Yuka
+1:18:14.76	1:18:16.48	mc3	Jitoe Nene	私フリー間違えて覚えてたんだ	Jitoe Nene	medium	0.448	0.054	Kawahira Hijiri
+1:18:17.62	1:18:19.02	mc3	Kawahira Hijiri	オリジナルだったんで	Kawahira Hijiri	medium	0.464	0.078	Izawa Miyu
+1:18:19.02	1:18:21.66	mc3	Jitoe Nene	アキちゃんのオリジナルを真似してみました	Jitoe Nene	medium	0.734	0.151	Sakamoto Rino
+1:18:22.64	1:18:24.18	mc3	Sakamoto Rino	喜んでみんなでこうやって	Sakamoto Rino	medium	0.403	0.113	Kitagawa Hiiro
+1:18:25.58	1:18:28.04	mc3	Member	やりたいやりたい	unsure	unsure	0.221	0.059	Sakamoto Rino
+1:18:28.04	1:18:29.78	mc3	Member	キャプテンが泣きますよ	unsure	unsure	0.347	0.029	Kawahira Hijiri
+1:18:30.46	1:18:33.32	mc3	Member	キャプテンはあやちゃんのお箱だからね	unsure	unsure	0.476	0.011	Sakamoto Rino
+1:18:33.32	1:18:35.78	mc3	Tanaka Iori	楽しそう	Tanaka Iori	medium	0.471	0.052	Sakamoto Rino
+1:18:36.16	1:18:37.38	mc3	Member	超楽しかった	unsure	unsure	0.306	0.008	Sakamoto Rino
+1:18:37.38	1:18:40.16	mc3	Ichimura Airi	結構気合入ってますもんね	Ichimura Airi	medium	0.684	0.243	Kuriyama Rina
+1:18:40.74	1:18:42.48	mc3	Ichimura Airi	ドクグモとかやっぱ	Ichimura Airi	medium	0.633	0.128	Jitoe Nene
+1:18:42.94	1:18:43.70	mc3	Member	すごいね	unsure	unsure	0.361	0.024	Ichimura Airi
+1:18:43.70	1:18:46.02	mc3	Ichimura Airi	あきさんの1世から始まるから	Ichimura Airi	medium	0.783	0.215	Kuriyama Rina
+1:18:47.42	1:18:48.50	mc3	Ichimura Airi	すごいですよね	Ichimura Airi	medium	0.563	0.189	Kuriyama Rina
+1:18:49.06	1:18:50.68	mc3	Member	ここの差す感じが	unsure	unsure	0.151	0.038	Ishibashi Ibuki
+1:18:50.68	1:18:52.44	mc3	Member	でもさ、坂本里奈ちゃん	Sakamoto Rino	medium	0.458	0.064	Tanaka Iori
+1:18:52.44	1:18:53.36	mc3	Jitoe Nene	すごい気に入ってない?	Jitoe Nene	medium	0.434	0.072	Kawahira Hijiri
+1:18:53.68	1:18:56.10	mc3	Member	見たことないくらい練習してた	unsure	unsure	0.364	0.037	Morisaki Saaya
+1:18:56.88	1:18:57.70	mc3	Sakamoto Rino	どこどこ?	Ichimura Airi	medium	0.442	0.193	Kuriyama Rina
+1:18:57.82	1:19:00.06	mc3	Sakamoto Rino	どこどこ?いっぱい話してください	unsure	unsure	0.4	0.024	Tanaka Iori
+1:19:00.68	1:19:01.78	mc3	Member	しないからさ	unsure	unsure	0.182	0.038	Izawa Miyu
+1:19:01.78	1:19:02.84	mc3	Member	リハの時とか	unsure	unsure	0.134	0.012	Kuriyama Rina
+1:19:02.84	1:19:05.48	mc3	Jitoe Nene	リハの時とか、自分が呼ばれてない時とかも、	Jitoe Nene	medium	0.69	0.122	Sakamoto Rino
+1:19:05.58	1:19:07.04	mc3	Jitoe Nene	なんかあそこ辺に立って、	Jitoe Nene	medium	0.607	0.147	Kawahira Hijiri
+1:19:07.12	1:19:09.22	mc3	Jitoe Nene	ずっとこの毒蜘蛛のここずっといるんですよ。	Jitoe Nene	medium	0.525	0.061	Akiyoshi Yuka
+1:19:10.60	1:19:13.12	mc3	Sakamoto Rino	ここばっかね、実はそういうとこあるんですよ。	Sakamoto Rino	medium	0.466	0.199	Ito Yueru
+1:19:14.32	1:19:16.64	mc3	Ichimura Airi	いつもがやらなすぎなだけなんですよ。	Ichimura Airi	medium	0.727	0.321	Jitoe Nene
+1:19:17.26	1:19:19.10	mc3	Sakamoto Rino	ちょっと頑張ったら褒めてくれないかな。	unsure	unsure	0.367	0.001	Sakamoto Rino
+1:19:19.56	1:19:22.32	mc3	Shibui Mina	じゃあみんなで夜公演をパンしましょうね。	Shibui Mina	medium	0.713	0.197	Kawahira Hijiri
+1:19:23.02	1:19:24.66	mc3	Member	ということで、後半組どうぞ!	unsure	unsure	0.47	0.037	Izawa Miyu
+1:19:30.00	1:19:31.42	mc3	Crowd	イエーイ	unsure	unsure	0.252	0.117	Kitagawa Hiiro
+1:19:32.32	1:19:35.32	mc3	Kitagawa Hiiro	はい、今半はこのメンバーでお話ししていきたいと思います	Kitagawa Hiiro	medium	0.798	0.207	Sakamoto Rino
+1:19:35.36	1:19:36.56	mc3	All	はーい	unsure	unsure	0.122	0.019	Takemoto Kurumi
+1:19:38.07	1:19:38.43	mc3	Member	ありがとうございます。	unsure	unsure	0.263	0.048	Takemoto Kurumi
+1:19:38.43	1:19:38.79	mc3	Kitagawa Hiiro	ありがとうございます	unsure	unsure	0.443	0.17	Ito Yueru
+1:19:40.39	1:19:42.73	mc3	Kitagawa Hiiro	じゃあリセット公演初めての	Kitagawa Hiiro	medium	0.813	0.324	Akiyoshi Yuka
+1:19:43.21	1:19:43.59	mc3	Kitagawa Hiiro	ザワ	unsure	unsure	0.348	0.119	Sakamoto Rino
+1:19:44.95	1:19:45.67	mc3	Izawa Miyu	私は	unsure	unsure	0.349	0.004	Toyonaga Aki
+1:19:45.67	1:19:46.39	mc3	Izawa Miyu	ありがとうございます	unsure	unsure	0.501	0.043	Kuriyama Rina
+1:19:48.05	1:19:49.05	mc3	Izawa Miyu	初めてなので	Izawa Miyu	medium	0.678	0.152	Kawahira Hijiri
+1:19:49.05	1:19:52.15	mc3	Izawa Miyu	アキさんが練習にたくさん付き合ってくださいまして	Izawa Miyu	medium	0.77	0.176	Tanaka Iori
+1:19:52.71	1:19:54.29	mc3	Izawa Miyu	一昨日ぐらいに	Izawa Miyu	medium	0.737	0.296	Tanaka Iori
+1:19:54.29	1:19:56.09	mc3	Izawa Miyu	劇場のステージで	Izawa Miyu	medium	0.736	0.256	Tanaka Iori
+1:19:56.47	1:19:58.05	mc3	Izawa Miyu	練習した時にアキさんが	Izawa Miyu	medium	0.768	0.177	Tanaka Iori
+1:19:58.05	1:19:59.63	mc3	Izawa Miyu	お仕事終わりに見るよって言って	Izawa Miyu	medium	0.765	0.169	Kawahira Hijiri
+1:19:59.63	1:20:00.77	mc3	Izawa Miyu	見てくださってたんですよ	Izawa Miyu	medium	0.714	0.287	Tanaka Iori
+1:20:00.77	1:20:03.13	mc3	Izawa Miyu	でもお仕事続きだったので	Izawa Miyu	medium	0.817	0.239	Tanaka Iori
+1:20:03.13	1:20:04.63	mc3	Izawa Miyu	アキさんは疲れてらっしゃって	Izawa Miyu	medium	0.749	0.217	Tanaka Iori
+1:20:05.33	1:20:06.85	mc3	Izawa Miyu	この後の	Izawa Miyu	medium	0.72	0.208	Morisaki Saaya
+1:20:06.85	1:20:09.25	mc3	Izawa Miyu	アルカモナの曲の	Izawa Miyu	medium	0.699	0.189	Kawahira Hijiri
+1:20:09.25	1:20:12.49	mc3	Izawa Miyu	鐘が鳴る系の激しめの曲	Izawa Miyu	medium	0.646	0.052	Kawahira Hijiri
+1:20:12.49	1:20:15.03	mc3	Member	言った方がいいまであるよ	unsure	unsure	0.503	0.037	Kawahira Hijiri
+1:20:15.03	1:20:17.85	mc3	Izawa Miyu	その曲で秋田が寝始めちゃって	Izawa Miyu	medium	0.698	0.16	Kawahira Hijiri
+1:20:18.47	1:20:20.81	mc3	Izawa Miyu	まさかその曲で寝始め	Izawa Miyu	medium	0.666	0.056	Kawahira Hijiri
+1:20:20.81	1:20:23.37	mc3	Izawa Miyu	このジグソーパズルとかは	Izawa Miyu	medium	0.755	0.231	Kawahira Hijiri
+1:20:23.37	1:20:24.85	mc3	Izawa Miyu	結構眠れそうだな	Izawa Miyu	medium	0.762	0.22	Kawahira Hijiri
+1:20:26.24	1:20:30.33	mc3	Member	それはあるかもしれない	unsure	unsure	0.36	0.085	Takemoto Kurumi
+1:20:30.33	1:20:31.45	mc3	Member	あるかもしれないけど	unsure	unsure	0.263	0.053	Takemoto Kurumi
+1:20:31.45	1:20:36.67	mc3	Izawa Miyu	ゆったりした曲調だと寝るのあるのかなと思ったんですけど	Izawa Miyu	medium	0.804	0.214	Kuriyama Rina
+1:20:36.67	1:20:39.91	mc3	Izawa Miyu	あきさん激しい目の曲で寝始めちゃって	Izawa Miyu	medium	0.707	0.116	Kuriyama Rina
+1:20:40.35	1:20:41.41	mc3	Izawa Miyu	びっくりしました	Izawa Miyu	medium	0.689	0.185	Kuriyama Rina
+1:20:41.41	1:20:43.17	mc3	Toyonaga Aki	結構ね	Toyonaga Aki	medium	0.547	0.103	Kitagawa Hiiro
+1:20:43.17	1:20:46.81	mc3	Toyonaga Aki	元気系続きなコーナーで	Toyonaga Aki	medium	0.836	0.453	Akiyoshi Yuka
+1:20:46.81	1:20:48.43	mc3	Toyonaga Aki	やばいかもこれちょっと	Toyonaga Aki	medium	0.793	0.307	Izawa Miyu
+1:20:48.43	1:20:50.87	mc3	Toyonaga Aki	もう寝るかもって思ってたんだけど	Toyonaga Aki	medium	0.784	0.362	Akiyoshi Yuka
+1:20:50.87	1:20:51.97	mc3	Toyonaga Aki	ヒーローも一緒だったから	Toyonaga Aki	medium	0.567	0.22	Akiyoshi Yuka
+1:20:51.97	1:20:53.91	mc3	Toyonaga Aki	ヒーローが見てくれてるし	Toyonaga Aki	medium	0.636	0.287	Izawa Miyu
+1:20:53.91	1:20:55.45	mc3	Toyonaga Aki	座はこの間できてたし	Toyonaga Aki	medium	0.597	0.289	Akiyoshi Yuka
+1:20:55.45	1:20:59.09	mc3	Toyonaga Aki	いやでもさすがにこの次の激しい曲で寝らんやろって寝てた	Toyonaga Aki	medium	0.865	0.433	Akiyoshi Yuka
+1:20:59.87	1:21:02.19	mc3	Toyonaga Aki	気づいたらここで二人に見られてた	Toyonaga Aki	medium	0.649	0.274	Akiyoshi Yuka
+1:21:02.91	1:21:03.51	mc3	Kitagawa Hiiro	寝ててね	unsure	unsure	0.425	0.126	Ito Yueru
+1:21:03.51	1:21:05.71	mc3	Toyonaga Aki	そのぐらいもう聞きなじみがね	Toyonaga Aki	medium	0.715	0.378	Izawa Miyu
+1:21:05.71	1:21:06.75	mc3	Toyonaga Aki	あるんですよね	Toyonaga Aki	medium	0.534	0.265	Tanaka Iori
+1:21:07.89	1:21:11.39	mc3	Akiyoshi Yuka	ユニット曲も後輩のやってるのとか見てて	Akiyoshi Yuka	medium	0.774	0.298	Ichimura Airi
+1:21:11.39	1:21:14.67	mc3	Akiyoshi Yuka	あきちゃんが制服レジスタンスをずっと教えてたんですよ後輩に	Akiyoshi Yuka	medium	0.736	0.301	Ito Yueru
+1:21:15.21	1:21:16.51	mc3	Member	で二人で教えてて	unsure	unsure	0.454	0.024	Kuriyama Rina
+1:21:16.51	1:21:18.41	mc3	Akiyoshi Yuka	うちらめっちゃやってたよねって言ったら	Akiyoshi Yuka	medium	0.602	0.205	Kitagawa Hiiro
+1:21:18.41	1:21:20.87	mc3	Akiyoshi Yuka	あきちゃん私一回しか出たことないよねって言って	Akiyoshi Yuka	medium	0.637	0.265	Ito Yueru
+1:21:21.43	1:21:23.87	mc3	Akiyoshi Yuka	一回しか出たことないのに後輩にめっちゃ教えてた	Akiyoshi Yuka	medium	0.729	0.334	Ito Yueru
+1:21:24.57	1:21:29.55	mc3	Toyonaga Aki	私いつ来てもいいなと思って3年目ぐらいから毎日練習してたんだけど	Toyonaga Aki	medium	0.852	0.416	Akiyoshi Yuka
+1:21:30.17	1:21:32.05	mc3	Toyonaga Aki	最後の最後まで来なかったから	Toyonaga Aki	medium	0.614	0.319	Akiyoshi Yuka
+1:21:32.05	1:21:36.89	mc3	Ishibashi Ibuki	でもアキちゃんのすごいところはこのリハ期間とかも	Ishibashi Ibuki	medium	0.765	0.152	Morisaki Saaya
+1:21:37.27	1:21:41.07	mc3	Ishibashi Ibuki	いや確かフリールの時はこうだって気がするってのを覚えてる	Ishibashi Ibuki	medium	0.64	0.13	Jitoe Nene
+1:21:41.07	1:21:42.83	mc3	Member	全部覚えてる	unsure	unsure	0.322	0.019	Jitoe Nene
+1:21:42.83	1:21:45.49	mc3	Toyonaga Aki	でも合ってたかどうか話は別なんだけど	Toyonaga Aki	medium	0.719	0.282	Izawa Miyu
+1:21:46.85	1:21:51.19	mc3	Toyonaga Aki	でもさ本当にさやっぱあの時のメンバーでやってるとさ	Toyonaga Aki	medium	0.861	0.319	Akiyoshi Yuka
+1:21:51.85	1:21:54.65	mc3	Toyonaga Aki	リハVがそもそも古いわけですよ	Toyonaga Aki	medium	0.665	0.217	Akiyoshi Yuka
+1:21:55.19	1:21:57.65	mc3	Akiyoshi Yuka	ドット絵みたいな画素なんですよ	Akiyoshi Yuka	medium	0.616	0.411	Toyonaga Aki
+1:21:58.17	1:21:59.27	mc3	Akiyoshi Yuka	全然見えないみたいな	Akiyoshi Yuka	medium	0.607	0.236	Sakamoto Rino
+1:21:59.27	1:22:01.99	mc3	Toyonaga Aki	最初のやつ見て揃えよって言ったけど	Toyonaga Aki	medium	0.766	0.299	Ito Yueru
+1:22:01.99	1:22:03.49	mc3	Member	分かんないよね	unsure	unsure	0.371	0.092	Kitagawa Hiiro
+1:22:04.07	1:22:04.97	mc3	Member	画素だよね	unsure	unsure	0.441	0.031	Ito Yueru
+1:22:04.97	1:22:06.49	mc3	Akiyoshi Yuka	画素がちょっと足りないよね	Akiyoshi Yuka	medium	0.566	0.142	Toyonaga Aki
+1:22:07.72	1:22:08.82	mc3	Member	画素がね	unsure	unsure	0.363	0.046	Morisaki Saaya
+1:22:09.38	1:22:10.30	mc3	Toyonaga Aki	そうなんだよ	Toyonaga Aki	medium	0.633	0.363	Eguchi Kokoha
+1:22:11.14	1:22:13.86	mc3	Akiyoshi Yuka	あとホワイトデー庭のアウトロで	Akiyoshi Yuka	medium	0.73	0.281	Kitagawa Hiiro
+1:22:14.68	1:22:17.76	mc3	Akiyoshi Yuka	センターにいる子の功労やるみたいなのが	Akiyoshi Yuka	medium	0.811	0.335	Jitoe Nene
+1:22:17.76	1:22:19.04	mc3	Akiyoshi Yuka	実はあったんですよ	Akiyoshi Yuka	medium	0.607	0.175	Kawahira Hijiri
+1:22:19.48	1:22:24.54	mc3	Toyonaga Aki	みんな結構あの言おうと思ってぐらいまで言った気配はしたんだけど	Toyonaga Aki	medium	0.781	0.275	Akiyoshi Yuka
+1:22:24.54	1:22:25.46	mc3	Member	最初は	unsure	unsure	0.394	0.026	Izawa Miyu
+1:22:26.00	1:22:28.44	mc3	Akiyoshi Yuka	最初の頃はなこちゃんがここに立ってて、アウトロで	Akiyoshi Yuka	medium	0.724	0.325	Kitagawa Hiiro
+1:22:28.80	1:22:33.62	mc3	Akiyoshi Yuka	てんてんてんって鳴るときに、なーこちゃーんっていうやつで	Akiyoshi Yuka	medium	0.793	0.322	Jitoe Nene
+1:22:33.62	1:22:36.36	mc3	Akiyoshi Yuka	今日は本当はゆえるだったんですけど	Akiyoshi Yuka	medium	0.552	0.132	Toyonaga Aki
+1:22:36.36	1:22:38.46	mc3	Toyonaga Aki	ウチらさ、リハンときはさ、これさ	Toyonaga Aki	medium	0.559	0.183	Tanaka Iori
+1:22:38.46	1:22:41.24	mc3	Member	ゆえるって呼ばれるでねーって言ってたら	unsure	unsure	0.411	0.015	Izawa Miyu
+1:22:41.24	1:22:42.66	mc3	Member	シーンだったけど	unsure	unsure	0.322	0.038	Akiyoshi Yuka
+1:22:42.66	1:22:44.92	mc3	Member	そう、リファイブルですからね	unsure	unsure	0.297	0.042	Akiyoshi Yuka
+1:22:46.16	1:22:48.16	mc3	Toyonaga Aki	よかったね、夜公演もあってね	Toyonaga Aki	medium	0.647	0.205	Akiyoshi Yuka
+1:22:48.52	1:22:51.34	mc3	Ito Yueru	よかった、みんな覚えててね	Ito Yueru	medium	0.588	0.206	Akiyoshi Yuka
+1:22:52.58	1:22:54.00	mc3	Toyonaga Aki	ちゃんと広めてくださいね	Toyonaga Aki	medium	0.689	0.246	Sakamoto Rino
+1:22:54.00	1:22:56.34	mc3	Toyonaga Aki	出た瞬間にゆえるって呼ばないといけないって	Toyonaga Aki	medium	0.729	0.18	Akiyoshi Yuka
+1:22:58.85	1:22:59.95	mc3	Ito Yueru	それは言わなくていい	Ito Yueru	medium	0.517	0.147	Ichimura Airi
+1:22:59.95	1:23:01.35	mc3	Ito Yueru	言ってください	Ito Yueru	medium	0.407	0.09	Tanaka Iori
+1:23:03.03	1:23:04.93	mc3	Akiyoshi Yuka	ゆえるって言えるじゃんねって	Akiyoshi Yuka	medium	0.567	0.326	Ichimura Airi
+1:23:05.79	1:23:07.01	mc3	Akiyoshi Yuka	自声であきちゃんが言ってきました	Akiyoshi Yuka	medium	0.459	0.185	Kuriyama Rina
+1:23:07.01	1:23:09.61	mc3	Toyonaga Aki	マイク通したらゆえるに怒られるかなと思って	Toyonaga Aki	medium	0.616	0.144	Akiyoshi Yuka
+1:23:09.61	1:23:09.92	mc3	Toyonaga Aki	言わなかったんだけど	unsure	unsure	0.163	0.008	Ishibashi Ibuki
+1:23:10.00	1:23:11.36	mc3	Member	いいのよ、いいのよ	unsure	unsure	0.28	0.036	Ito Yueru
+1:23:11.71	1:23:13.13	mc3	Toyonaga Aki	ごめん中盤でさ	Toyonaga Aki	medium	0.549	0.069	Kawahira Hijiri
+1:23:13.13	1:23:15.01	mc3	Toyonaga Aki	うちら話尽くしちゃったからさ	Toyonaga Aki	medium	0.585	0.243	Akiyoshi Yuka
+1:23:15.53	1:23:17.45	mc3	Toyonaga Aki	一旦落ち着いたところあるよね	Toyonaga Aki	medium	0.611	0.074	Akiyoshi Yuka
+1:23:19.09	1:23:21.67	mc3	Kitagawa Hiiro	私いいですか話したいことがあるんですけど	Kitagawa Hiiro	medium	0.758	0.341	Akiyoshi Yuka
+1:23:21.69	1:23:26.45	mc3	Kitagawa Hiiro	今日リバイバル公演でやっぱりメンバーも結構みんな気合が入ってるじゃないですか	Kitagawa Hiiro	medium	0.88	0.375	Sakamoto Rino
+1:23:26.45	1:23:29.71	mc3	Kitagawa Hiiro	今日朝から結構リハーサルしてたんですけど	Kitagawa Hiiro	medium	0.879	0.272	Ito Yueru
+1:23:29.71	1:23:35.21	mc3	Kitagawa Hiiro	リハ終わりにちょうどお腹すくタイミングでみんなお腹すいたなって話してたんですよ	Kitagawa Hiiro	medium	0.919	0.32	Sakamoto Rino
+1:23:35.21	1:23:38.41	mc3	Kitagawa Hiiro	そしたら秋代さんがパッて振り返ってくださって	Kitagawa Hiiro	medium	0.792	0.304	Akiyoshi Yuka
+1:23:38.41	1:23:41.25	mc3	Kitagawa Hiiro	今お腹すいたって言ったの誰?って言い始めて	Kitagawa Hiiro	medium	0.793	0.312	Sakamoto Rino
+1:23:41.73	1:23:45.49	mc3	Kitagawa Hiiro	何かお腹すいたってあんまり言っちゃいけなかったのかなって思いながら	Kitagawa Hiiro	medium	0.743	0.266	Jitoe Nene
+1:23:45.49	1:23:47.05	mc3	Kitagawa Hiiro	なんか言いましたみたいな	Kitagawa Hiiro	medium	0.778	0.335	Sakamoto Rino
+1:23:47.05	1:23:48.11	mc3	Kitagawa Hiiro	なんか言いましたよみたいな	Kitagawa Hiiro	medium	0.614	0.263	Ito Yueru
+1:23:48.11	1:23:52.71	mc3	Kitagawa Hiiro	ねた今日お菓子持ってきてるけどこれなら あのこれで良ければ食べるって	Kitagawa Hiiro	medium	0.795	0.243	Akiyoshi Yuka
+1:23:54.57	1:23:57.99	mc3	Akiyoshi Yuka	みんなで食べようと思ったのに何個怪物を 見るか	Akiyoshi Yuka	medium	0.727	0.324	Kitagawa Hiiro
+1:23:57.99	1:24:01.85	mc3	Akiyoshi Yuka	さあが食べれば恐	unsure	unsure	0.263	0.014	Akiyoshi Yuka
+1:24:01.85	1:24:06.41	mc3	Akiyoshi Yuka	れられてるんだっけ一番 実家やってるよまさかだったからねびっくり	Akiyoshi Yuka	medium	0.475	0.05	Ito Yueru
+1:24:06.41	1:24:11.67	mc3	Akiyoshi Yuka	そう食べいいって言ってそうねー昔遠足の 前日くらいなんかワクワクしてたんかな	Kitagawa Hiiro	medium	0.606	0.071	Akiyoshi Yuka
+1:24:11.67	1:24:12.49	mc3	Akiyoshi Yuka	みたいなかん	Kitagawa Hiiro	medium	0.575	0.177	Akiyoshi Yuka
+1:24:13.41	1:24:15.09	mc3	Akiyoshi Yuka	みんなで食べ合って思ったんです	Akiyoshi Yuka	medium	0.418	0.119	Kitagawa Hiiro
+1:24:15.09	1:24:16.35	mc3	Toyonaga Aki	でもそんなヒールもだって	Toyonaga Aki	medium	0.631	0.11	Tanaka Iori
+1:24:16.35	1:24:17.92	mc3	Toyonaga Aki	今日おじいちゃんと同じ髪型してるんですよ	Toyonaga Aki	medium	0.704	0.164	Akiyoshi Yuka
+1:24:18.00	1:24:18.98	mc3	Crowd	よっしゃー!	unsure	unsure	0.221	0.002	Morisaki Saaya
+1:24:20.07	1:24:21.43	mc3	Member	一番リバリバリしてる	unsure	unsure	0.16	0.008	Ichimura Airi
+1:24:22.50	1:24:24.22	mc3	Kitagawa Hiiro	ずっとこれが決まった時から	unsure	unsure	0.447	0.046	Tanaka Iori
+1:24:24.22	1:24:25.72	mc3	Kitagawa Hiiro	1回目は決めてるんです	Toyonaga Aki	medium	0.719	0.349	Akiyoshi Yuka
+1:24:26.00	1:24:27.84	mc3	Kitagawa Hiiro	ジーナさんのポニーするって決めてるんです	Toyonaga Aki	medium	0.601	0.2	Izawa Miyu
+1:24:29.46	1:24:30.78	mc3	Kitagawa Hiiro	ちょっと恥ずかしいんですけど	Kitagawa Hiiro	medium	0.816	0.32	Ito Yueru
+1:24:30.78	1:24:32.62	mc3	Kitagawa Hiiro	ジーナさんって片方の	Kitagawa Hiiro	medium	0.796	0.229	Akiyoshi Yuka
+1:24:32.62	1:24:33.86	mc3	Kitagawa Hiiro	なんですかゆうきさん	unsure	unsure	0.479	0.045	Akiyoshi Yuka
+1:24:34.38	1:24:35.48	mc3	Akiyoshi Yuka	ごめんなさい言ってください	Ishibashi Ibuki	medium	0.649	0.163	Tanaka Iori
+1:24:35.48	1:24:40.38	mc3	Kitagawa Hiiro	ジーナさんって片方の触覚のイメージがあったので	Kitagawa Hiiro	medium	0.836	0.283	Akiyoshi Yuka
+1:24:41.12	1:24:43.88	mc3	Kitagawa Hiiro	今日さっきメイクしてる時に自分でこっち切りました	Kitagawa Hiiro	medium	0.786	0.291	Jitoe Nene
+1:24:45.22	1:24:45.86	mc3	Member	切った	unsure	unsure	0.134	0.032	Kitagawa Hiiro
+1:24:45.86	1:24:48.64	mc3	Kitagawa Hiiro	切って片方の触覚長くして	Kitagawa Hiiro	medium	0.709	0.195	Akiyoshi Yuka
+1:24:49.66	1:24:51.26	mc3	Toyonaga Aki	最高の一致活じゃん	Toyonaga Aki	medium	0.658	0.185	Tanaka Iori
+1:24:52.24	1:24:54.32	mc3	Toyonaga Aki	だってずっと聖地巡礼してるんでしょ	Toyonaga Aki	medium	0.559	0.177	Kawahira Hijiri
+1:24:54.32	1:24:54.92	mc3	Member	そうなんでしょ	unsure	unsure	0.252	0.031	Akiyoshi Yuka
+1:24:54.92	1:24:58.58	mc3	Member	昨日も	unsure	unsure	0.444	0.015	Kitagawa Hiiro
+1:24:58.58	1:25:01.70	mc3	Ishibashi Ibuki	寝る前にね、	Ishibashi Ibuki	medium	0.712	0.309	Morisaki Saaya
+1:25:01.82	1:25:04.60	mc3	Ishibashi Ibuki	このリセット公演のDMMが配信されてるじゃないですか。	Ishibashi Ibuki	medium	0.836	0.253	Morisaki Saaya
+1:25:04.66	1:25:05.66	mc3	Ishibashi Ibuki	それを見ながら	Ishibashi Ibuki	medium	0.49	0.055	Jitoe Nene
+1:25:06.22	1:25:10.32	mc3	Toyonaga Aki	ニヤニヤしてんの?お泊りしてたっていうのを1個挟んでもらっていい?	Toyonaga Aki	medium	0.715	0.241	Akiyoshi Yuka
+1:25:11.12	1:25:13.60	mc3	Ishibashi Ibuki	2日間連続でお泊りしてたんですよ。	Ishibashi Ibuki	medium	0.727	0.127	Morisaki Saaya
+1:25:13.92	1:25:18.00	mc3	Ishibashi Ibuki	そしたらニヤニヤしながらなんかめっちゃ笑ってると思ったら	Ishibashi Ibuki	medium	0.737	0.181	Takemoto Kurumi
+1:25:18.00	1:25:20.16	mc3	Member	明日これやるんですって言って	unsure	unsure	0.419	0.034	Takemoto Kurumi
+1:25:20.16	1:25:22.00	mc3	Ishibashi Ibuki	めちゃくちゃ髪型見せてきて	Ishibashi Ibuki	medium	0.694	0.164	Morisaki Saaya
+1:25:22.68	1:25:23.80	mc3	Ishibashi Ibuki	自慢気にね	Ishibashi Ibuki	medium	0.407	0.071	Kuriyama Rina
+1:25:23.80	1:25:25.12	mc3	Ishibashi Ibuki	そうかわいいね	Ishibashi Ibuki	medium	0.537	0.059	Tanaka Iori
+1:25:25.84	1:25:28.08	mc3	Kitagawa Hiiro	そういうリバイバルの仕方もあります	Kitagawa Hiiro	medium	0.704	0.242	Akiyoshi Yuka
+1:25:28.82	1:25:29.64	mc3	Izawa Miyu	最高です	Izawa Miyu	medium	0.429	0.073	Shibui Mina
+1:25:29.64	1:25:32.54	mc3	Kitagawa Hiiro	じゃあ秋吉さんにお渡ししていいですか	Kitagawa Hiiro	medium	0.66	0.295	Akiyoshi Yuka
+1:25:32.54	1:25:33.18	mc3	Akiyoshi Yuka	はい	unsure	unsure	0.186	0.021	Ichimura Airi
+1:25:34.60	1:25:35.52	mc3	Akiyoshi Yuka	こんな感じだったっけ	Akiyoshi Yuka	medium	0.518	0.17	Ichimura Airi
+1:25:36.08	1:25:36.94	mc3	Member	ドキドキするよね	unsure	unsure	0.395	0.015	Akiyoshi Yuka
+1:25:36.94	1:25:38.04	mc3	Akiyoshi Yuka	リコピとかがよくやってた	Akiyoshi Yuka	medium	0.507	0.171	Toyonaga Aki
+1:25:38.04	1:25:41.72	mc3	Akiyoshi Yuka	はい次が最後の曲になります	Akiyoshi Yuka	medium	0.733	0.362	Ito Yueru
+1:25:44.85	1:25:45.53	mc3	Akiyoshi Yuka	ごめんなさい	unsure	unsure	0.584	0.328	Takemoto Kurumi
+1:25:46.93	1:25:47.85	mc3	Akiyoshi Yuka	ってのをずっとやってた	Akiyoshi Yuka	medium	0.543	0.166	Kitagawa Hiiro
+1:25:49.76	1:25:50.72	mc3	Akiyoshi Yuka	それでは最後の曲	Akiyoshi Yuka	medium	0.546	0.147	Toyonaga Aki
+1:25:50.72	1:25:52.14	mc3	Akiyoshi Yuka	心を込めて歌います	Akiyoshi Yuka	medium	0.63	0.233	Kawahira Hijiri
+1:25:52.14	1:25:53.06	mc3	Akiyoshi Yuka	聞いてください	Akiyoshi Yuka	medium	0.543	0.165	Kuriyama Rina
+1:25:54.19	1:25:55.41	mc3	Akiyoshi Yuka	ジグソーパズル48	Takemoto Kurumi	medium	0.547	0.128	Jitoe Nene
+1:34:39.94	1:34:42.48	encore_call	Fan	よっしゃ! アンコール行くぞー!	unsure	unsure	0.144	0.038	Ito Yueru
+1:46:38.05	1:46:40.45	mc4	Toyonaga Aki	アンコール曲2曲続けて 聴いていただきました	Toyonaga Aki	medium	0.693	0.231	Izawa Miyu
+1:46:40.45	1:46:42.29	mc4	Toyonaga Aki	アンコール ありがとうございます	Toyonaga Aki	medium	0.612	0.343	Izawa Miyu
+1:46:43.31	1:46:43.63	mc4	All	ありがとうございます	unsure	unsure	0.162	0.013	Kuriyama Rina
+1:46:50.57	1:46:52.37	mc4	Toyonaga Aki	ここでは公演の感想を聞く前に	Toyonaga Aki	medium	0.788	0.323	Sakamoto Rino
+1:46:52.37	1:46:53.27	mc4	Toyonaga Aki	サーヤごめんね	Toyonaga Aki	medium	0.538	0.152	Kitagawa Hiiro
+1:46:53.27	1:46:53.83	mc4	Kitagawa Hiiro	すいません	unsure	unsure	0.386	0.101	Morisaki Saaya
+1:46:54.35	1:46:55.69	mc4	Member	あれは指立ちだったの?	unsure	unsure	0.336	0.066	Shibui Mina
+1:46:55.83	1:46:55.97	mc4	Member	大丈夫?	unsure	unsure	0.086	0.002	Ishibashi Ibuki
+1:46:56.23	1:46:58.33	mc4	Toyonaga Aki	右頬殴られたの殴り返したら	Toyonaga Aki	medium	0.701	0.238	Ito Yueru
+1:46:58.33	1:46:59.99	mc4	Toyonaga Aki	サーヤのマイク殴っちゃった	Toyonaga Aki	medium	0.73	0.343	Akiyoshi Yuka
+1:47:03.36	1:47:04.80	mc4	Toyonaga Aki	音響さんもごめんなさい	Toyonaga Aki	medium	0.467	0.152	Akiyoshi Yuka
+1:47:04.80	1:47:06.42	mc4	Member	すいません	unsure	unsure	0.364	0.007	Ito Yueru
+1:47:06.42	1:47:08.20	mc4	Toyonaga Aki	夜公演は気をつけたいと思います	Toyonaga Aki	medium	0.593	0.165	Ito Yueru
+1:47:08.20	1:47:08.86	mc4	Member	気をつけて	unsure	unsure	0.236	0.029	Kitagawa Hiiro
+1:47:08.86	1:47:09.84	mc4	Member	というわけで	unsure	unsure	0.425	0.002	Toyonaga Aki
+1:47:09.84	1:47:12.72	mc4	Toyonaga Aki	お昼公演の感想を聞いていきたいと思うんですけれども	Toyonaga Aki	medium	0.83	0.293	Ito Yueru
+1:47:12.72	1:47:13.36	mc4	Toyonaga Aki	りなち	unsure	unsure	0.562	0.253	Izawa Miyu
+1:47:13.36	1:47:17.92	mc4	Kuriyama Rina	はいあの私さっきのユニットMCでどうしてもちょっと話したかったことがあったんですけど	Kuriyama Rina	medium	0.835	0.355	Ito Yueru
+1:47:18.36	1:47:21.20	mc4	Kuriyama Rina	時間の関係で話さなかったのでここで話すんですけど	Kuriyama Rina	medium	0.81	0.307	Ichimura Airi
+1:47:21.62	1:47:26.10	mc4	Kuriyama Rina	あの私ゆえるさんが卒業発表してもうすぐ卒業公演じゃないですか	Kuriyama Rina	medium	0.844	0.243	Ichimura Airi
+1:47:26.46	1:47:30.30	mc4	Kuriyama Rina	でやっぱこういう旧チームHとか結構言ってくれるし	Kuriyama Rina	medium	0.757	0.122	Ichimura Airi
+1:47:30.30	1:47:35.22	mc4	Kuriyama Rina	リセットをみんなでやろうって言うから絶対に私は卒業公演に呼ばれるもんだと思って	Kuriyama Rina	medium	0.839	0.198	Ichimura Airi
+1:47:36.12	1:47:42.20	mc4	Kuriyama Rina	結構まあ見送る準備というか卒業公演に向けての心をちょっとずつ決めてたんですけど	Kuriyama Rina	medium	0.894	0.274	Ichimura Airi
+1:47:42.72	1:47:46.10	mc4	Kuriyama Rina	なんかあのメンバー発表された私入ってなくて	Kuriyama Rina	medium	0.793	0.18	Ichimura Airi
+1:47:47.56	1:47:52.44	mc4	Kuriyama Rina	それを本人に言うとやっぱどうしてもちょっと角が立つというか	Kuriyama Rina	medium	0.755	0.209	Morisaki Saaya
+1:47:52.86	1:47:55.44	mc4	Kuriyama Rina	なんかちょっとあれかなと思ってずっと心に秘めて	Kuriyama Rina	medium	0.752	0.247	Morisaki Saaya
+1:47:55.44	1:47:57.48	mc4	Kuriyama Rina	でもちょっと寂しかったんですよ出たいなって	Kuriyama Rina	medium	0.766	0.191	Ichimura Airi
+1:47:57.48	1:48:00.70	mc4	Kuriyama Rina	ちょっと思ってたけどたまたまこの前の	Kuriyama Rina	medium	0.718	0.213	Ichimura Airi
+1:48:01.86	1:48:06.18	mc4	Kuriyama Rina	酒上の時にメイクしてたら席が近くだったから	Kuriyama Rina	medium	0.799	0.245	Ichimura Airi
+1:48:06.18	1:48:07.88	mc4	Kuriyama Rina	たまたまその話になったから	Kuriyama Rina	medium	0.693	0.271	Ichimura Airi
+1:48:07.88	1:48:11.42	mc4	Kuriyama Rina	ゆえるさんの出業会にちょっと出たかったなみたいなのを言ったら	Kuriyama Rina	medium	0.767	0.232	Ichimura Airi
+1:48:11.96	1:48:13.76	mc4	Kuriyama Rina	ゆえるさんとりのが必死に	Kuriyama Rina	medium	0.706	0.18	Ichimura Airi
+1:48:13.76	1:48:15.52	mc4	Kuriyama Rina	いやずっと悩んでたんだよ	Kuriyama Rina	medium	0.622	0.203	Ichimura Airi
+1:48:16.40	1:48:17.20	mc4	Ito Yueru	悩んでたよ	Ito Yueru	medium	0.498	0.141	Akiyoshi Yuka
+1:48:17.20	1:48:18.62	mc4	Ito Yueru	出てほしいなって思ったけど	Ito Yueru	medium	0.63	0.237	Jitoe Nene
+1:48:18.62	1:48:21.06	mc4	Ito Yueru	人が足りなさすぎて出てほしい人がいっぱいいて	Ito Yueru	medium	0.743	0.143	Sakamoto Rino
+1:48:21.06	1:48:21.78	mc4	Ito Yueru	そうで	unsure	unsure	0.347	0.003	Sakamoto Rino
+1:48:23.98	1:48:25.98	mc4	Kuriyama Rina	今まで私いっぱいケーキとか作ったじゃん	Kuriyama Rina	medium	0.773	0.194	Ichimura Airi
+1:48:26.00	1:48:29.70	mc4	Member	ないですかそこ全然引き下がらないじゃん そこ	unsure	unsure	0.63	0.05	Ito Yueru
+1:48:30.66	1:48:34.96	mc4	Kuriyama Rina	どうしてもいいだからそうだからわーやっぱいいときばっか呼び上がってみたいな	Kuriyama Rina	medium	0.761	0.208	Akiyoshi Yuka
+1:48:35.18	1:48:37.82	mc4	Sakamoto Rino	でもなクリーナに悩んだ理由があって	Sakamoto Rino	medium	0.567	0.182	Jitoe Nene
+1:48:37.82	1:48:44.26	mc4	Sakamoto Rino	クリーナにしようかな森崎ちゃんにしようかなとか悩んでて でもあのクリーナにする理由はケーキ食べたいから	Sakamoto Rino	medium	0.813	0.216	Jitoe Nene
+1:48:45.36	1:48:47.34	mc4	Kuriyama Rina	だから結局ケーキじゃねーかと思って	Kuriyama Rina	medium	0.586	0.169	Morisaki Saaya
+1:48:49.34	1:48:52.30	mc4	Akiyoshi Yuka	クリアマさんはもう見送る気持ちは 今日完結させていただいて	Akiyoshi Yuka	medium	0.794	0.352	Toyonaga Aki
+1:48:52.74	1:48:53.94	mc4	Toyonaga Aki	一週間早めに	Toyonaga Aki	medium	0.439	0.157	Ito Yueru
+1:48:53.94	1:48:55.54	mc4	Ichimura Airi	一足先に	Ichimura Airi	medium	0.596	0.227	Kuriyama Rina
+1:48:55.54	1:48:56.80	mc4	Ito Yueru	喜ぶ声もあるからね	unsure	unsure	0.397	0.107	Kitagawa Hiiro
+1:48:57.56	1:48:59.28	mc4	Kuriyama Rina	今日でありがとうございました	Kuriyama Rina	medium	0.729	0.178	Ichimura Airi
+1:49:01.42	1:49:02.30	mc4	Ito Yueru	悲しいな	unsure	unsure	0.226	0.004	Sakamoto Rino
+1:49:02.30	1:49:02.80	mc4	Member	急に	unsure	unsure	0.092	0.012	Takemoto Kurumi
+1:49:04.26	1:49:05.48	mc4	Toyonaga Aki	弁解はありますか?	unsure	unsure	0.39	0.115	Sakamoto Rino
+1:49:05.68	1:49:06.90	mc4	Ito Yueru	本当に迷って	Ito Yueru	medium	0.605	0.145	Morisaki Saaya
+1:49:06.90	1:49:09.76	mc4	Ito Yueru	めっちゃ迷ったんよ	Ito Yueru	medium	0.495	0.087	Sakamoto Rino
+1:49:09.76	1:49:12.22	mc4	Ito Yueru	本当に迷って迷って	Ito Yueru	medium	0.671	0.176	Akiyoshi Yuka
+1:49:13.62	1:49:14.44	mc4	Ito Yueru	森崎ちゃんに	unsure	unsure	0.223	0.165	Sakamoto Rino
+1:49:17.96	1:49:19.92	mc4	Kuriyama Rina	その外れ方が一番つらい	Kuriyama Rina	medium	0.612	0.226	Ito Yueru
+1:49:20.38	1:49:23.24	mc4	Toyonaga Aki	今日いっぱい思い出作る予定だからね	Toyonaga Aki	medium	0.507	0.123	Eguchi Kokoha
+1:49:24.07	1:49:24.95	mc4	Toyonaga Aki	大丈夫そうかな?	Toyonaga Aki	medium	0.467	0.2	Akiyoshi Yuka
+1:49:25.03	1:49:25.71	mc4	Kuriyama Rina	大丈夫ですOK	unsure	unsure	0.572	0.135	Ito Yueru
+1:49:25.71	1:49:27.35	mc4	Toyonaga Aki	元気にあと1曲頑張れるかな?	Toyonaga Aki	medium	0.586	0.13	Izawa Miyu
+1:49:27.67	1:49:29.87	mc4	Kuriyama Rina	ちょうどいい感じの曲なんで次	Kuriyama Rina	medium	0.581	0.097	Ito Yueru
+1:49:30.73	1:49:32.15	mc4	Member	思いがこもってるね	unsure	unsure	0.42	0.028	Akiyoshi Yuka
+1:49:33.24	1:49:35.02	mc4	Member	そしてゆかちゃんどうでしたか?	unsure	unsure	0.454	0.001	Kuriyama Rina
+1:49:35.80	1:49:36.52	mc4	Akiyoshi Yuka	楽しい	Akiyoshi Yuka	medium	0.576	0.249	Toyonaga Aki
+1:49:37.78	1:49:42.30	mc4	Toyonaga Aki	ゆかちゃんが楽しいとみんな嬉しいですからね	Toyonaga Aki	medium	0.702	0.242	Izawa Miyu
+1:49:44.22	1:49:48.18	mc4	Akiyoshi Yuka	私と栗奈ちゃんはチームKIVに引っ越しましたので	Akiyoshi Yuka	medium	0.816	0.408	Kitagawa Hiiro
+1:49:50.76	1:49:52.66	mc4	Toyonaga Aki	普通のことで引っ越したんだよね。	Toyonaga Aki	medium	0.592	0.18	Akiyoshi Yuka
+1:49:52.74	1:49:58.54	mc4	Akiyoshi Yuka	引っ越しましたしましたので、こうやってまた集まれたのがすごい嬉しいし、	Akiyoshi Yuka	medium	0.869	0.392	Ito Yueru
+1:49:58.76	1:50:04.20	mc4	Akiyoshi Yuka	そしてこのみんなとこのメンバーでできたのがすごい嬉しくて幸せでした。	Akiyoshi Yuka	medium	0.819	0.309	Kawahira Hijiri
+1:50:05.32	1:50:10.06	mc4	Akiyoshi Yuka	全然あの時より年齢も重ねてるわけじゃないですか。	Akiyoshi Yuka	medium	0.799	0.386	Kitagawa Hiiro
+1:50:10.48	1:50:12.18	mc4	Akiyoshi Yuka	あきちゃんとかも若干争うって。	Akiyoshi Yuka	medium	0.576	0.262	Kawahira Hijiri
+1:50:13.94	1:50:15.02	mc4	Toyonaga Aki	今年争わなきゃ。	Toyonaga Aki	medium	0.47	0.132	Takemoto Kurumi
+1:50:15.62	1:50:16.52	mc4	Toyonaga Aki	お前もな。	unsure	unsure	0.228	0.073	Kitagawa Hiiro
+1:50:16.70	1:50:17.36	mc4	Akiyoshi Yuka	飲んでー!	unsure	unsure	0.122	0.066	Ito Yueru
+1:50:18.96	1:50:21.68	mc4	Akiyoshi Yuka	そうなんです だから ちょっと大丈夫かな みたいな	Akiyoshi Yuka	medium	0.583	0.241	Kawahira Hijiri
+1:50:21.68	1:50:23.90	mc4	Akiyoshi Yuka	気持ちはすごいあるんだけど 大丈夫かなって思ってたけど	Akiyoshi Yuka	medium	0.742	0.323	Kawahira Hijiri
+1:50:23.90	1:50:25.28	mc4	Akiyoshi Yuka	全然いけるね	Akiyoshi Yuka	medium	0.422	0.127	Kitagawa Hiiro
+1:50:26.62	1:50:28.50	mc4	Akiyoshi Yuka	なので元気いっぱい	Akiyoshi Yuka	medium	0.557	0.189	Toyonaga Aki
+1:50:29.30	1:50:30.72	mc4	Akiyoshi Yuka	夜公演も	Akiyoshi Yuka	medium	0.675	0.267	Morisaki Saaya
+1:50:30.72	1:50:31.98	mc4	Akiyoshi Yuka	そして昼公演の後ちょっと	Akiyoshi Yuka	medium	0.61	0.29	Kitagawa Hiiro
+1:50:31.98	1:50:33.74	mc4	Akiyoshi Yuka	元気いっぱい頑張りたいと思います	Akiyoshi Yuka	medium	0.66	0.317	Kuriyama Rina
+1:50:33.74	1:50:34.46	mc4	Akiyoshi Yuka	今日はありがとうございました	Akiyoshi Yuka	medium	0.57	0.231	Toyonaga Aki
+1:50:40.74	1:50:42.92	mc4	Toyonaga Aki	まさかこうしてリバイバルを	Toyonaga Aki	medium	0.775	0.257	Kuriyama Rina
+1:50:42.92	1:50:44.94	mc4	Toyonaga Aki	ユエルの卒業を機にという形で	Toyonaga Aki	medium	0.772	0.253	Kuriyama Rina
+1:50:45.56	1:50:47.18	mc4	Toyonaga Aki	5人でまだいるうちに	Toyonaga Aki	medium	0.804	0.358	Izawa Miyu
+1:50:47.18	1:50:48.74	mc4	Toyonaga Aki	できたことも嬉しいですし	Toyonaga Aki	medium	0.741	0.253	Izawa Miyu
+1:50:48.74	1:50:51.86	mc4	Toyonaga Aki	ありがたいことに昼夜と開催させていただけて	Toyonaga Aki	medium	0.785	0.298	Ito Yueru
+1:50:51.86	1:50:54.00	mc4	Toyonaga Aki	それでも申し訳ないことに	Toyonaga Aki	medium	0.736	0.288	Izawa Miyu
+1:50:54.00	1:50:55.52	mc4	Toyonaga Aki	落選の方が出てしまうくらい	Toyonaga Aki	medium	0.683	0.241	Izawa Miyu
+1:50:55.52	1:50:57.12	mc4	Toyonaga Aki	リセットを楽しみにしているという	Toyonaga Aki	medium	0.724	0.31	Akiyoshi Yuka
+1:50:57.12	1:50:58.72	mc4	Toyonaga Aki	声をすごくいただきました	Toyonaga Aki	medium	0.711	0.172	Akiyoshi Yuka
+1:50:58.72	1:51:01.10	mc4	Toyonaga Aki	すごく嬉しいなと思いますし	Toyonaga Aki	medium	0.751	0.331	Izawa Miyu
+1:51:01.10	1:51:03.12	mc4	Toyonaga Aki	あの時いたメンバーとかは	Toyonaga Aki	medium	0.827	0.345	Izawa Miyu
+1:51:03.12	1:51:04.78	mc4	Toyonaga Aki	初日から比べたらほとんど	Toyonaga Aki	medium	0.766	0.333	Izawa Miyu
+1:51:04.78	1:51:06.24	mc4	Toyonaga Aki	もう卒業しちゃったり	Toyonaga Aki	medium	0.785	0.343	Akiyoshi Yuka
+1:51:06.24	1:51:07.18	mc4	Toyonaga Aki	メンバー変わってるけど	Toyonaga Aki	medium	0.633	0.347	Izawa Miyu
+1:51:07.18	1:51:09.18	mc4	Toyonaga Aki	こうして今いるメンバーと	Toyonaga Aki	medium	0.756	0.333	Izawa Miyu
+1:51:09.18	1:51:11.74	mc4	Toyonaga Aki	またこの思い出を重ねられたことが	Toyonaga Aki	medium	0.771	0.348	Izawa Miyu
+1:51:11.74	1:51:13.38	mc4	Toyonaga Aki	すごく嬉しく思いますし	Toyonaga Aki	medium	0.694	0.292	Izawa Miyu
+1:51:13.38	1:51:16.40	mc4	Toyonaga Aki	青春楽は皆さんのコール聞けなかったので	Toyonaga Aki	medium	0.823	0.344	Izawa Miyu
+1:51:16.40	1:51:19.24	mc4	Toyonaga Aki	なんか進化版の青春楽だと思って	Toyonaga Aki	medium	0.809	0.33	Izawa Miyu
+1:51:19.24	1:51:21.30	mc4	Toyonaga Aki	今日の1日私はちょっと過ごしてるんですけど	Toyonaga Aki	medium	0.647	0.214	Akiyoshi Yuka
+1:51:21.30	1:51:23.68	mc4	Toyonaga Aki	皆さんの声がすごくまた	Toyonaga Aki	medium	0.77	0.381	Ito Yueru
+1:51:23.68	1:51:25.44	mc4	Toyonaga Aki	大切な思い出になりました	Toyonaga Aki	medium	0.715	0.346	Izawa Miyu
+1:51:25.44	1:51:26.62	mc4	Toyonaga Aki	本当にありがとうございました	Toyonaga Aki	medium	0.604	0.253	Izawa Miyu
+1:51:27.74	1:51:30.02	mc4	Toyonaga Aki	それでは最後の曲聴いてください	Toyonaga Aki	medium	0.682	0.309	Akiyoshi Yuka
+1:51:30.72	1:51:31.50	mc4	Toyonaga Aki	引っ越しました	Toyonaga Aki	medium	0.551	0.211	Izawa Miyu
+1:56:33.20	1:56:35.38	close	Ito Yueru	本日はご来場いただきありがとうございました	Ito Yueru	medium	0.734	0.156	Sakamoto Rino
+1:56:36.96	1:56:37.28	close	All	ありがとうございました	unsure	unsure	0.24	0.006	Shibui Mina
+1:56:45.75	1:56:48.29	close	Ito Yueru	この後は私たちが感謝の気持ちを込めまして	Ito Yueru	medium	0.745	0.123	Morisaki Saaya
+1:56:48.29	1:56:50.17	close	Ito Yueru	皆様をお見送りさせていただきます	Ito Yueru	medium	0.69	0.146	Ishibashi Ibuki
+1:56:50.17	1:56:53.03	close	Ito Yueru	係の方のご案内があるまでその場でお待ちください	Ito Yueru	medium	0.782	0.192	Morisaki Saaya
+1:56:53.63	1:56:55.11	close	Ito Yueru	それでは最後の挨拶をしましょう	Ito Yueru	medium	0.807	0.174	Morisaki Saaya
+1:59:27.06	1:59:30.76	end_greetings	Toyonaga Aki	夜の配信も見てね	Toyonaga Aki	medium	0.481	0.181	Izawa Miyu
+1:59:42.61	1:59:44.03	outro	All	公演終わりました	unsure	unsure	0.423	0.04	Kawahira Hijiri
+1:59:48.01	1:59:49.85	outro	Toyonaga Aki	まずはお昼どうでしたか?	Toyonaga Aki	medium	0.498	0.104	Tanaka Iori
+1:59:50.19	1:59:51.31	outro	Member	楽しかったです	unsure	unsure	0.357	0.075	Izawa Miyu
+1:59:51.31	1:59:51.81	outro	Member	最高	unsure	unsure	0.161	0.037	Eguchi Kokoha
+1:59:54.67	1:59:56.39	outro	Toyonaga Aki	じゃあ今日アンダーデビューの	Toyonaga Aki	medium	0.553	0.074	Kawahira Hijiri
+1:59:56.39	1:59:56.85	outro	Member	沢ちゃん	unsure	unsure	0.303	0.001	Izawa Miyu
+1:59:57.83	1:59:58.25	outro	Izawa Miyu	ありがとうございます	unsure	unsure	0.171	0.023	Kuriyama Rina
+1:59:59.57	2:00:02.57	outro	Izawa Miyu	すごくリハーサルもたくさん付き合ってくださって	unsure	unsure	0.543	0.032	Tanaka Iori
+2:00:02.57	2:00:04.47	outro	Izawa Miyu	すごく優しいですし	unsure	unsure	0.488	0.031	Izawa Miyu
+2:00:04.47	2:00:05.77	outro	Izawa Miyu	とっても楽しかったです	unsure	unsure	0.481	0.027	Kawahira Hijiri
+2:00:05.77	2:00:06.27	outro	Izawa Miyu	ありがとうございます	unsure	unsure	0.157	0.039	Ishibashi Ibuki
+2:00:07.07	2:00:10.25	outro	Kuriyama Rina	アンダーコメント	Kuriyama Rina	medium	0.411	0.145	Kawahira Hijiri
+2:00:10.25	2:00:11.63	outro	Member	可愛すぎ	unsure	unsure	0.213	0.057	Toyonaga Aki
+2:00:12.70	2:00:13.98	outro	Member	どうでしたかゆかちゃん	unsure	unsure	0.316	0.044	Kuriyama Rina
+2:00:14.60	2:00:15.20	outro	Akiyoshi Yuka	最高!	unsure	unsure	0.206	0.052	Toyonaga Aki
+2:00:16.38	2:00:17.32	outro	Akiyoshi Yuka	楽しかったよ。	unsure	unsure	0.167	0.04	Takemoto Kurumi
+2:00:17.40	2:00:17.92	outro	Member	赤ちゃん?	unsure	unsure	0.218	0.027	Shibui Mina
+2:00:19.04	2:00:20.06	outro	Akiyoshi Yuka	なんか楽しい。	unsure	unsure	0.303	0.047	Kitagawa Hiiro
+2:00:20.94	2:00:23.12	outro	Akiyoshi Yuka	KIVの声、今可愛い感じだけど、	Akiyoshi Yuka	medium	0.574	0.271	Kitagawa Hiiro
+2:00:23.68	2:00:26.16	outro	Akiyoshi Yuka	こういう夢の鐘みたいなのを久しぶりにして、	Akiyoshi Yuka	medium	0.638	0.226	Ichimura Airi
+2:00:26.82	2:00:28.50	outro	Akiyoshi Yuka	なんか不思議な感じだった、逆に。	Akiyoshi Yuka	medium	0.604	0.277	Ichimura Airi
+2:00:28.66	2:00:29.44	outro	Member	確かにね。	unsure	unsure	0.167	0.035	Kitagawa Hiiro
+2:00:29.70	2:00:32.68	outro	Toyonaga Aki	逆にAHであんなにウッホみたいなの元気ないけど。	Toyonaga Aki	medium	0.521	0.141	Akiyoshi Yuka
+2:00:32.72	2:00:33.36	outro	Member	いや、そしたら無いね。	unsure	unsure	0.216	0.028	Ito Yueru
+2:00:35.22	2:00:37.02	outro	Akiyoshi Yuka	なんか田島メルの顔が浮かんだ。	Akiyoshi Yuka	medium	0.52	0.261	Toyonaga Aki
+2:00:37.42	2:00:38.18	outro	Member	分かる。	unsure	unsure	0.157	0.008	Shibui Mina
+2:00:38.38	2:00:39.26	outro	Sakamoto Rino	僕もそうか?	Sakamoto Rino	medium	0.4	0.106	Tanaka Iori
+2:00:39.66	2:00:40.58	outro	Member	分かる分かる。	unsure	unsure	0.039	0.009	Toyonaga Aki
+2:00:41.56	2:00:42.74	outro	Toyonaga Aki	懐かしい顔もね。	Toyonaga Aki	medium	0.477	0.09	Akiyoshi Yuka
+2:00:43.16	2:00:47.80	outro	Toyonaga Aki	でもさ、これ見てる、このコメント聞いてる頃にはさ、終わってるんだと思うんだよね。	Toyonaga Aki	medium	0.568	0.115	Ito Yueru
+2:00:48.06	2:00:48.18	outro	Member	そっか。	unsure	unsure	0.115	0.004	Kitagawa Hiiro
+2:00:50.70	2:00:53.96	outro	Toyonaga Aki	夜公演も頑張るので、夜公演のアーカイブも見てください。	Toyonaga Aki	medium	0.592	0.211	Ito Yueru
+2:00:54.22	2:00:54.78	outro	Member	見てください。	unsure	unsure	0.205	0.046	Kitagawa Hiiro
+2:00:55.22	2:00:57.22	outro	Member	私たちは夜公演頑張ります。	unsure	unsure	0.453	0.02	Toyonaga Aki
+2:00:57.32	2:00:57.98	outro	All	頑張ります。	unsure	unsure	0.194	0.082	Akiyoshi Yuka
+2:00:59.96	2:01:04.66	outro	Toyonaga Aki	では、次回の夜公演もお楽しみに。	Toyonaga Aki	medium	0.571	0.095	Izawa Miyu
+2:01:05.70	2:01:06.24	outro	All	バイバイ。	unsure	unsure	0.046	0.003	Kuriyama Rina

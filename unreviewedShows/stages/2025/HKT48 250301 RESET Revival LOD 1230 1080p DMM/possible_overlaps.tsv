@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:18:08.40	0:18:12.62	intro	Everyone told me to recreate opening day, so	みんなが初日の再現してほしいって言うから	Toyonaga Aki	medium	?			0:18:08.40	0.999	2.1434	0.581730			e17_flag	overlap
+0:18:13.06	0:18:16.32	intro	By the way, at what point did it fly off?	ちなみにどの段階で飛んだんですか?	Kuriyama Rina	medium	?			0:18:13.06	0.977	1.6569	0.509198			e17_flag	overlap
+0:34:23.36	0:34:26.86	intro	today I want to deliver a\Nheartfelt song for Waka-nyan!	今日は若にゃんに向けたしなつくしの歌を届けていきたいなと思います	Akiyoshi Yuka	medium	?			0:34:23.63	0.975	1.6048	0.509999			e17_flag	overlap
+0:59:43.34	0:59:46.82	mc2	We'll be down to four...	4人になっちゃう	Member	unsure	?			0:59:43.34	0.982	2.7199	0.471754			e17_flag	overlap
+1:00:23.02	1:00:28.06	mc2	I thought, "Someone who's graduating\Nreally has incredible resolve!"	なんか辞める人の覚悟すごいんだなって思った	Toyonaga Aki	medium	?			1:00:23.02	0.99	2.9740	0.516913			e17_flag	overlap
+1:14:47.62	1:14:51.84	mc3	Hey, for the evening show, there's\Nsomething we want you to do!	ちょっとさ夜はね 夜やって欲しいことがあって	Jitoe Nene	medium	?			1:14:48.72	0.984	2.5686	0.480356			e17_flag	overlap
+1:14:56.46	1:15:00.18	mc3	so I was shocked when it went dead silent just now!	っていうやつが今スイントしててびっくりした	Member	unsure	?			1:14:56.95	0.979	1.7804	0.499792			e17_flag	overlap
+1:15:05.22	1:15:09.36	mc3	Probably not many people won tickets to both\Nmatinee and evening, though—maybe they're watching!	多分昼夜当たってる人あんまいないんですか見てるかも	Ichimura Airi	medium	?			1:15:05.22	0.983	1.4578	0.616470			e17_flag	overlap
+1:15:11.56	1:15:15.22	mc3	We'd love for everyone here\Nright now to spread the word!	今いる人たちが噂広めてくださった 言って欲しい	Jitoe Nene	medium	?			1:15:11.56	0.986	1.8583	0.525957			e17_flag	overlap
+1:15:15.74	1:15:20.24	mc3	If you run into them in the lobby—it'll\Nprobably be Yueru at the evening show too.	ロビーとかであったらね 多分夜もゆえるだと思うから	Jitoe Nene	medium	?			1:15:15.74	0.981	1.4979	0.561504			e17_flag	overlap
+1:15:40.02	1:15:44.88	mc3	Kurina—uh, Yueru, right!	クリーナーあゆう子ね	Sakamoto Rino	medium	?			1:15:40.02	0.994	2.4483	0.553576			e17_flag	overlap
+1:16:02.79	1:16:08.59	mc3	Making such a smug face when you're not even Yueru!	ゆーじゃないのにそんなドヤ顔で	Member	unsure	?			1:16:05.08	0.985	1.9723	0.514921			e17_flag	overlap
+1:16:09.99	1:16:15.43	mc3	You rarely get to stand there, after all!	立てることないよあんまり	Kuriyama Rina	medium	?			1:16:09.99	0.993	1.7742	0.609637			e17_flag	overlap
+1:16:29.95	1:16:34.55	mc3	I got to do a unit for the first time\Nthis show—"Ashita no Tame ni Kiss wo"	初めてユニットを今回させていただいて、「明日のためにキスを!	Eguchi Kokoha	medium	?			1:16:29.95	0.989	1.6884	0.603344			e17_flag	overlap
+1:16:50.79	1:16:54.87	mc3	I really thought it was "OK"!	OKかと思ってたんですよ。	Eguchi Kokoha	medium	?			1:16:50.91	0.998	2.3222	0.574733			e17_flag	overlap
+1:17:04.39	1:17:06.92	mc3	She was totally making her\Nrehearsal face going "Oh, Pokemon!"	おー ポケモンってめっちゃリハ顔してたよね	Sakamoto Rino	medium	?			1:17:04.39	0.98	1.7031	0.514564			e17_flag	overlap
+1:17:47.17	1:17:51.35	mc3	Standing right here, seeing\Nthem right there, going "Bang!"	ここにいてここだと見えててもうバーン	Jitoe Nene	medium	?			1:17:47.29	0.997	1.7798	0.678291			e17_flag	overlap
+1:18:06.52	1:18:09.73	mc3	When I went "Bang!" at\NAki-chan's spot, Aki-chan really—	アキちゃんのとこバンってやったら本当にアキちゃん	Member	unsure	?			1:18:06.52	0.976	1.2556	0.608353			e17_flag	overlap
+1:19:10.60	1:19:13.12	mc3	I actually have a diligent side like that!	ここばっかね、実はそういうとこあるんですよ。	Sakamoto Rino	medium	?			1:19:10.60	0.987	1.7773	0.565070			e17_flag	overlap
+1:20:12.49	1:20:15.03	mc3	You might as well just say the title!	言った方がいいまであるよ	Member	unsure	?			1:20:12.49	0.978	1.6266	0.516342			e17_flag	overlap
+1:20:26.24	1:20:30.33	mc3	I could see that happening!	それはあるかもしれない	Member	unsure	?			1:20:26.24	0.988	2.2189	0.526159			e17_flag	overlap
+1:23:57.99	1:24:01.85	mc3	Like, "Go ahead and eat!"—	さあが食べれば恐	Akiyoshi Yuka	unsure	?			1:23:58.26	0.995	1.6376	0.700772			e17_flag	overlap
+1:24:01.85	1:24:06.41	mc3	Wait, am I really feared that much?! It\Ncaught us off guard, so we were surprised!	れられてるんだっけ一番 実家やってるよまさかだったからねびっくり	Akiyoshi Yuka	medium	?			1:24:02.51	0.996	1.8790	0.595468			e17_flag	overlap
+1:24:06.41	1:24:11.67	mc3	Yeah, I said "Go ahead!"—I guess I was excited\Nlike it was the night before a field trip!	そう食べいいって言ってそうねー昔遠足の 前日くらいなんかワクワクしてたんかな	Akiyoshi Yuka	medium	?			1:24:06.41	1.0	2.9543	0.568458			e17_flag	overlap
+1:48:26.00	1:48:29.70	mc4	You're not backing down on that at all!	ないですかそこ全然引き下がらないじゃん そこ	Member	unsure	?			1:48:26.48	0.992	2.5241	0.543772			e17_flag	overlap
