@@ -21,6 +21,12 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:03:18.50	0:03:20.42	opening_act	Yamakawa Maria	メリークリスマス!	unsure	unsure	0.501	0.218	Tsurukawa Nachi
 0:04:20.06	0:04:24.70	opening_act	Tsurukawa Nachi	チームKIV、ここにだって天使はいる公演、始まりまーす!	Tsurukawa Nachi	medium	0.638	0.133	Yamakawa Maria
 0:04:29.18	0:04:30.38	opening_act	All	チェックしてね!	unsure	unsure	0.42	0.137	Yamakawa Maria
+0:13:13.44	0:13:16.80	radio_name	Takemoto Kurumi	はーい、今日の担当は竹本くるみでーす	Takemoto Kurumi	medium	0.625	0.241	Yasui Hina
+0:13:17.64	0:13:19.34	radio_name	Takemoto Kurumi	ラジオネーム、マシャさん	unsure	unsure	0.405	0.086	Yasui Hina
+0:13:19.34	0:13:23.88	radio_name	Takemoto Kurumi	久しぶりのココテン、楽しいココテン公演が最高のプレゼントです	Takemoto Kurumi	medium	0.733	0.289	Imamura Maria
+0:13:24.28	0:13:26.36	radio_name	Takemoto Kurumi	今日も最高に盛り上がっていきましょう	Takemoto Kurumi	medium	0.513	0.156	Imamura Maria
+0:13:26.68	0:13:30.72	radio_name	Takemoto Kurumi	私たちが最高のプレゼントになれるように一生懸命頑張ります	Takemoto Kurumi	medium	0.607	0.239	Imamura Maria
+0:13:30.72	0:13:32.52	radio_name	Takemoto Kurumi	メリークリスマス	unsure	unsure	0.277	0.009	Takemoto Kurumi
 0:22:19.08	0:22:21.02	intro	Takemoto Kurumi	みなさんこんばんは!HKT48	Takemoto Kurumi	medium	0.562	0.205	Eguchi Kokoha
 0:22:21.02	0:22:23.24	intro	Takemoto Kurumi	チームKIVです!	Takemoto Kurumi	medium	0.411	0.146	Yasui Hina
 0:22:28.04	0:22:31.46	intro	Takemoto Kurumi	HKT48チームKIVここに立て天使はいる公園	Takemoto Kurumi	medium	0.669	0.242	Tanaka Iori
@@ -76,12 +82,12 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:25:01.96	0:25:02.62	intro	Akiyoshi Yuka	ありがとうございます	unsure	unsure	0.428	0.183	Ishii Ayane
 0:25:02.62	0:25:06.26	intro	Akiyoshi Yuka	お芝居とギターが大好きなゆかちゃん子卓球しゅうかです	Akiyoshi Yuka	medium	0.807	0.196	Ishii Ayane
 0:25:06.26	0:25:07.22	intro	Crowd	ゆかちゃーん	unsure	unsure	0.18	0.045	Izawa Miyu
-0:25:07.22	0:25:07.82	intro	Member	ありがとうございます	unsure	unsure	0.09	0.006	Kuriyama Rina
+0:25:11.15	0:25:12.15	intro	Member	ありがとうございます	unsure	unsure	0.355	0.014	Imamura Maria
 0:25:12.95	0:25:17.47	intro	Akiyoshi Yuka	今日は特別な日ということでトナカイヘアをしてみたんですけどどうですか	Akiyoshi Yuka	medium	0.86	0.316	Ishii Ayane
 0:25:17.47	0:25:18.15	intro	Member	どうですか	unsure	unsure	0.174	0.017	Takemoto Kurumi
 0:25:18.15	0:25:19.05	intro	Crowd	素晴らしい	unsure	unsure	0.213	0.023	Fukui Karen
 0:25:19.05	0:25:19.51	intro	Crowd	わー	unsure	unsure	0.168	0.021	Nagano Rara
-0:25:20.79	0:25:21.19	intro	Member	ありがとうございます	unsure	unsure	0.183	0.005	Akiyoshi Yuka
+0:25:19.51	0:25:19.95	intro	Member	ありがとうございます	unsure	unsure	0.118	0.016	Nagano Rara
 0:25:21.83	0:25:25.05	intro	Akiyoshi Yuka	この後ねかっこいい曲とかもあるかもしれないんですけど	Akiyoshi Yuka	medium	0.802	0.337	Ijima Riria
 0:25:25.47	0:25:26.69	intro	Akiyoshi Yuka	全部これでいくので	Akiyoshi Yuka	medium	0.6	0.152	Ishii Ayane
 0:25:26.69	0:25:27.27	intro	Member	はい	unsure	unsure	0.399	0.089	Takemoto Kurumi
@@ -97,7 +103,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:25:55.35	0:26:01.08	intro	Kuriyama Rina	大分県といえば温泉しいたけなしかボス	Kuriyama Rina	medium	0.829	0.246	Izawa Miyu
 0:26:01.08	0:26:03.44	intro	Kuriyama Rina	大分県出身25歳の栗山りなです	Kuriyama Rina	medium	0.875	0.237	Imamura Maria
 0:26:03.44	0:26:04.06	intro	Crowd	りなちゃん	unsure	unsure	0.465	0.048	Fukui Karen
-0:26:04.84	0:26:05.16	intro	Member	ありがとうございます	unsure	unsure	0.048	0.023	Takemoto Kurumi
+0:26:08.35	0:26:08.90	intro	Member	ありがとうございます	unsure	unsure	0.512	0.138	Yasui Hina
 0:26:09.68	0:26:11.84	intro	Kuriyama Rina	私はやっぱりお金が欲しいんですけど	Kuriyama Rina	medium	0.863	0.336	Imamura Maria
 0:26:12.58	0:26:14.06	intro	Kuriyama Rina	なぜかというと	Kuriyama Rina	medium	0.664	0.221	Izawa Miyu
 0:26:15.14	0:26:18.10	intro	Kuriyama Rina	今はやっぱり後輩に対して先輩風を吹かせたいので	Kuriyama Rina	medium	0.796	0.3	Imamura Maria
@@ -158,7 +164,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:28:39.66	0:28:41.12	intro	Oba Risaki	と捕まえた	Oba Risaki	medium	0.799	0.211	Ijima Riria
 0:28:42.72	0:28:43.04	intro	Member	ありがとうございます	unsure	unsure	0.246	0.026	Oba Risaki
 0:28:43.62	0:28:45.28	intro	Oba Risaki	21歳の青葉りさきです	Oba Risaki	medium	0.82	0.197	Tachibana Kokoro
-0:28:46.52	0:28:46.84	intro	Member	ありがとうございます	unsure	unsure	0.117	0.028	Takemoto Kurumi
+0:28:46.52	0:28:46.84	intro	Crowd	りさき!	unsure	unsure	0.117	0.028	Takemoto Kurumi
 0:28:49.92	0:28:50.28	intro	Member	ありがとうございます。	unsure	unsure	0.273	0.037	Yasui Hina
 0:28:51.14	0:28:54.28	intro	Oba Risaki	私が今サンタさんに一番欲しいものは、	Oba Risaki	medium	0.902	0.251	Ijima Riria
 0:28:54.28	0:28:56.52	intro	Oba Risaki	めっちゃトッピングしたマーラータンなんですけど、	Oba Risaki	medium	0.842	0.277	Ijima Riria
@@ -225,9 +231,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:32:10.54	0:32:12.40	intro	Eguchi Kokoha	いつでもここで待ってるけん	Eguchi Kokoha	medium	0.719	0.197	Izawa Miyu
 0:32:12.40	0:32:13.70	intro	Eguchi Kokoha	ここんとこに歩み込んで	Eguchi Kokoha	medium	0.668	0.23	Izawa Miyu
 0:32:13.70	0:32:14.82	intro	Eguchi Kokoha	長崎県出身	Eguchi Kokoha	medium	0.552	0.2	Izawa Miyu
-0:32:15.00	0:32:17.00	intro	Eguchi Kokoha	29歳のくーちゃんこと江口心々華です	Eguchi Kokoha	medium	0.764	0.242	Imamura Maria
+0:32:15.00	0:32:17.00	intro	Eguchi Kokoha	19歳のくーちゃんこと江口心々華です	Eguchi Kokoha	medium	0.764	0.242	Imamura Maria
 0:32:17.00	0:32:17.52	intro	Crowd	ココちゃん	unsure	unsure	0.455	0.144	Kuriyama Rina
-0:32:17.98	0:32:18.38	intro	Member	ありがとうございます	unsure	unsure	0.072	0.01	Nagano Rara
+0:32:21.00	0:32:21.90	intro	Member	ありがとうございます	unsure	unsure	0.539	0.084	Izawa Miyu
 0:32:22.50	0:32:24.86	intro	Eguchi Kokoha	私がサンタさんに欲しいものは	Eguchi Kokoha	medium	0.804	0.287	Izawa Miyu
 0:32:24.86	0:32:27.48	intro	Eguchi Kokoha	英語力が欲しいんですけど	Eguchi Kokoha	medium	0.779	0.189	Izawa Miyu
 0:32:27.48	0:32:29.64	intro	Eguchi Kokoha	結構英語が	Eguchi Kokoha	medium	0.549	0.089	Imamura Maria
@@ -287,11 +293,11 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:34:47.86	0:34:51.34	intro	Nagano Rara	ララのダンスは100%	Nagano Rara	medium	0.759	0.268	Eura Yuka
 0:34:51.34	0:34:53.14	intro	Nagano Rara	200%	Nagano Rara	medium	0.745	0.302	Eura Yuka
 0:34:53.66	0:34:54.74	intro	Crowd	ララパーセント	unsure	unsure	0.58	0.148	Eura Yuka
-0:34:54.74	0:34:55.50	intro	Member	ありがとうございます	unsure	unsure	0.129	0.039	Eura Yuka
+0:34:55.55	0:34:56.60	intro	Member	ありがとうございます	unsure	unsure	0.217	0.016	Eura Yuka
 0:34:56.94	0:34:59.22	intro	Nagano Rara	長崎県出身16歳	Nagano Rara	medium	0.845	0.301	Eura Yuka
 0:34:59.22	0:35:00.62	intro	Nagano Rara	ララパこと長野ララです	Nagano Rara	medium	0.737	0.169	Eura Yuka
 0:35:00.62	0:35:01.50	intro	Nagano Rara	よろしくお願いします	unsure	unsure	0.675	0.144	Eura Yuka
-0:35:02.42	0:35:02.84	intro	Member	ありがとうございます	unsure	unsure	0.075	0.009	Akiyoshi Yuka
+0:35:01.55	0:35:01.92	intro	Member	ありがとうございます	unsure	unsure	0.099	0.008	Takemoto Kurumi
 0:35:06.92	0:35:09.66	intro	Nagano Rara	私が今サンタさんに欲しいものなんですけど	Nagano Rara	medium	0.875	0.399	Eura Yuka
 0:35:10.08	0:35:11.28	intro	Nagano Rara	歯なんですけど	Nagano Rara	medium	0.795	0.333	Eura Yuka
 0:35:12.78	0:35:13.72	intro	Member	トゥース?	unsure	unsure	0.324	0.006	Oba Risaki
@@ -662,7 +668,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 1:27:03.08	1:27:03.44	mc3	Member	ありがとうございます	unsure	unsure	0.304	0.014	Fukui Karen
 1:27:04.82	1:27:06.74	mc3	Imamura Maria	それでは最後の曲聴いてください	Imamura Maria	medium	0.744	0.122	Izawa Miyu
 1:27:08.00	1:27:08.60	mc3	All	佐藤バレリーナ	unsure	unsure	0.533	0.016	Izawa Miyu
-1:42:38.98	1:42:39.96	mc4	Yasui Hina	聞いていただきました。	Yasui Hina	medium	0.723	0.166	Eura Yuka
+1:37:54.66	1:37:58.64	jounetsu_highway	Takemoto Kurumi	プレゼントが欲しい人はメリクリとコールしてください	Takemoto Kurumi	medium	0.61	0.253	Yasui Hina
+1:37:59.14	1:37:59.82	jounetsu_highway	Member	いきますよ	unsure	unsure	0.234	0.009	Takemoto Kurumi
+1:42:37.80	1:42:39.96	mc4	Yasui Hina	情熱ハイウェイを聞いていただきました。	Yasui Hina	medium	0.809	0.141	Eura Yuka
 1:42:40.04	1:42:41.12	mc4	Yasui Hina	アンコールありがとうございます。	Yasui Hina	medium	0.527	0.065	Eura Yuka
 1:42:42.10	1:42:43.76	mc4	All	ありがとうございまーす。	unsure	unsure	0.043	0.014	Yasui Hina
 1:42:47.88	1:42:48.58	mc4	All	ありがとうございました	unsure	unsure	0.143	0.008	Fukui Karen
@@ -962,7 +970,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:05:25.00	2:05:26.10	mc5	Kuriyama Rina	もうちょっと分かりやすいやつ	Kuriyama Rina	medium	0.524	0.203	Imamura Maria
 2:05:26.10	2:05:30.30	mc5	Kuriyama Rina	じゃあ裏でダジャレにするか迷ってた	Kuriyama Rina	medium	0.632	0.068	Izawa Miyu
 2:05:30.30	2:05:30.68	mc5	Kuriyama Rina	ザワ	unsure	unsure	0.359	0.11	Izawa Miyu
-2:05:32.80	2:05:33.88	mc5	Member	昨日のパトゥー	unsure	unsure	0.175	0.005	Ishii Ayane
+2:05:32.80	2:05:33.88	mc5	Akiyoshi Yuka	キラーパス	unsure	unsure	0.175	0.005	Ishii Ayane
 2:05:33.96	2:05:34.82	mc5	Member	ちょっと待って	unsure	unsure	0.161	0.021	Izawa Miyu
 2:05:39.98	2:05:42.22	mc5	Izawa Miyu	こんなに美味しいご飯いっぱいくれると	Izawa Miyu	medium	0.608	0.174	Ishii Ayane
 2:05:42.84	2:05:44.16	mc5	Izawa Miyu	いやー、ちょっと嬉しいな	Izawa Miyu	medium	0.429	0.117	Kuriyama Rina
@@ -1067,7 +1075,6 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:14:21.50	2:14:23.60	mc6	Takemoto Kurumi	最強アイドルよろしく!	Takemoto Kurumi	medium	0.581	0.115	Eura Yuka
 2:17:26.06	2:17:29.56	close	Imamura Maria	本日はご来場いただきまして本当にありがとうございました	Imamura Maria	medium	0.74	0.151	Izawa Miyu
 2:17:30.98	2:17:31.34	close	All	ありがとうございました	unsure	unsure	0.366	0.047	Fukui Karen
-2:17:36.32	2:17:37.46	close	All	ありがとうございました	unsure	unsure	0.113	0.071	Fukui Karen
 2:17:42.91	2:17:46.45	close	Imamura Maria	今日は私たちが感謝の気持ちを込めましてお見送りさせていただきます	Imamura Maria	medium	0.696	0.142	Izawa Miyu
 2:17:46.45	2:17:49.51	close	Imamura Maria	係の方のご案内があるまでその場でお待ちください	Imamura Maria	medium	0.777	0.13	Izawa Miyu
 2:17:50.09	2:17:51.91	close	Imamura Maria	そして今日はクリスマスイブということで	Imamura Maria	medium	0.761	0.127	Izawa Miyu
@@ -1105,7 +1112,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:22:08.77	2:22:14.79	outro	Eguchi Kokoha	すごい賑やかな警報でね	Eguchi Kokoha	medium	0.701	0.215	Izawa Miyu
 2:22:14.79	2:22:17.51	outro	Eguchi Kokoha	すごい楽しい時間を過ごしたなって思います	Eguchi Kokoha	medium	0.668	0.287	Morisaki Saaya
 2:22:17.51	2:22:19.77	outro	Eguchi Kokoha	次の公演は明日ですかね?	Eguchi Kokoha	medium	0.675	0.239	Izawa Miyu
-2:22:19.79	2:22:20.75	outro	Member	1月	unsure	unsure	0.3	0.049	Fukui Karen
-2:22:20.75	2:22:23.33	outro	Eguchi Kokoha	目撃者公演もぜひ見てください	Eguchi Kokoha	medium	0.71	0.176	Izawa Miyu
+2:22:19.95	2:22:20.42	outro	Izawa Miyu	ない、Hが	unsure	unsure	0.149	0.011	Ijima Riria
+2:22:20.50	2:22:20.70	outro	Member	H?	unsure	unsure	0.099	0.006	Takemoto Kurumi
+2:22:20.75	2:22:21.12	outro	Member	Hが	unsure	unsure	0.098	0.016	Fukui Karen
+2:22:21.12	2:22:23.33	outro	Eguchi Kokoha	目撃者公演もぜひ見てください	Eguchi Kokoha	medium	0.728	0.16	Izawa Miyu
 2:22:23.33	2:22:25.01	outro	Eguchi Kokoha	ということでありがとうございました	unsure	unsure	0.339	0.112	Imamura Maria
 2:22:26.03	2:22:26.43	outro	All	ありがとうございました	unsure	unsure	0.139	0.004	Nagano Rara

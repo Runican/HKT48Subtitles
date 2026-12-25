@@ -34,6 +34,12 @@ Dialogue: 0,0:03:17.58,0:03:18.50,Default,Yamakawa Maria,0,0,60,,Ready, and—!
 Dialogue: 0,0:03:18.50,0:03:20.42,Default,Yamakawa Maria,0,0,60,,Merry Christmas!!
 Dialogue: 0,0:04:20.06,0:04:24.70,Default,Tsurukawa Nachi,0,0,60,,Team KIV's Kokoten show is about to begin!
 Dialogue: 0,0:04:29.18,0:04:30.38,Default,All,0,0,60,,Please check it out!
+Dialogue: 0,0:13:13.44,0:13:16.80,Default,Takemoto Kurumi,0,0,60,,Hi! Today's DJ is Takemoto Kurumi!
+Dialogue: 0,0:13:17.64,0:13:19.34,Default,Takemoto Kurumi,0,0,60,,From radio name "Masha-san":
+Dialogue: 0,0:13:19.34,0:13:23.88,Default,Takemoto Kurumi,0,0,60,,"It's been a while—a fun Kokoten show is the best present!
+Dialogue: 0,0:13:24.28,0:13:26.36,Default,Takemoto Kurumi,0,0,60,,Let's get really hyped again today!
+Dialogue: 0,0:13:26.68,0:13:30.72,Default,Takemoto Kurumi,0,0,60,,We'll do our very best so we can be the best present!"
+Dialogue: 0,0:13:30.72,0:13:32.52,Default,Takemoto Kurumi,0,0,60,,Merry Christmas!
 Dialogue: 0,0:22:19.08,0:22:21.02,Default,Takemoto Kurumi,0,0,60,,Good evening, everyone! We are HKT48
 Dialogue: 0,0:22:21.02,0:22:23.24,Default,Takemoto Kurumi,0,0,60,,Team KIV!
 Dialogue: 0,0:22:28.04,0:22:31.46,Default,Takemoto Kurumi,0,0,60,,HKT48 Team KIV's Kokoten—
@@ -89,12 +95,12 @@ Dialogue: 0,0:24:59.83,0:25:01.41,Default,Crowd,0,0,60,,I want to be!
 Dialogue: 0,0:25:01.96,0:25:02.62,Default,Akiyoshi Yuka,0,0,60,,Thank you!
 Dialogue: 0,0:25:02.62,0:25:06.26,Default,Akiyoshi Yuka,0,0,60,,I love acting and guitar—I'm Akiyoshi Yuka, aka Yuka-chan!
 Dialogue: 0,0:25:06.26,0:25:07.22,Default,Crowd,0,0,60,,Yuka-chan!
-Dialogue: 0,0:25:07.22,0:25:07.82,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:25:11.15,0:25:12.15,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:25:12.95,0:25:17.47,Default,Akiyoshi Yuka,0,0,60,,Since today's a special day, I tried doing reindeer hair—what do you think?
 Dialogue: 0,0:25:17.47,0:25:18.15,Default,Member,0,0,60,,How is it?
 Dialogue: 0,0:25:18.15,0:25:19.05,Default,Crowd,0,0,60,,Wonderful!
 Dialogue: 0,0:25:19.05,0:25:19.51,Default,Crowd,0,0,60,,Ooh!
-Dialogue: 0,0:25:20.79,0:25:21.19,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:25:19.51,0:25:19.95,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:25:21.83,0:25:25.05,Default,Akiyoshi Yuka,0,0,60,,We might have some cool songs coming up later,
 Dialogue: 0,0:25:25.47,0:25:26.69,Default,Akiyoshi Yuka,0,0,60,,but I'm doing all of them like this,
 Dialogue: 0,0:25:26.69,0:25:27.27,Default,Member,0,0,60,,so yeah!
@@ -110,7 +116,7 @@ Dialogue: 0,0:25:53.89,0:25:54.21,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:25:55.35,0:26:01.08,Default,Kuriyama Rina,0,0,60,,Speaking of Oita Prefecture: hot springs, shiitake, pears, and kabosu!
 Dialogue: 0,0:26:01.08,0:26:03.44,Default,Kuriyama Rina,0,0,60,,From Oita Prefecture, 25 years old, I'm Kuriyama Rina!
 Dialogue: 0,0:26:03.44,0:26:04.06,Default,Crowd,0,0,60,,Rina-chan!
-Dialogue: 0,0:26:04.84,0:26:05.16,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:26:08.35,0:26:08.90,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:26:09.68,0:26:11.84,Default,Kuriyama Rina,0,0,60,,What I want is definitely money.
 Dialogue: 0,0:26:12.58,0:26:14.06,Default,Kuriyama Rina,0,0,60,,And the reason why is,
 Dialogue: 0,0:26:15.14,0:26:18.10,Default,Kuriyama Rina,0,0,60,,right now I really want to act like a cool senior to the younger members,
@@ -171,7 +177,7 @@ Dialogue: 0,0:28:36.44,0:28:38.24,Default,Member,0,0,60,,Good night!
 Dialogue: 0,0:28:39.66,0:28:41.12,Default,Oba Risaki,0,0,60,,Caught your hearts!
 Dialogue: 0,0:28:42.72,0:28:43.04,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:28:43.62,0:28:45.28,Default,Oba Risaki,0,0,60,,21 years old, I'm Oba Risaki!
-Dialogue: 0,0:28:46.52,0:28:46.84,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:28:46.52,0:28:46.84,Default,Crowd,0,0,60,,Risaki!
 Dialogue: 0,0:28:49.92,0:28:50.28,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:28:51.14,0:28:54.28,Default,Oba Risaki,0,0,60,,What I want most from Santa right now is
 Dialogue: 0,0:28:54.28,0:28:56.52,Default,Oba Risaki,0,0,60,,malatang loaded with tons of toppings!
@@ -238,9 +244,9 @@ Dialogue: 0,0:32:10.14,0:32:10.54,Default,Eguchi Kokoha,0,0,60,,Thank you!
 Dialogue: 0,0:32:10.54,0:32:12.40,Default,Eguchi Kokoha,0,0,60,,I'm always waiting right here,
 Dialogue: 0,0:32:12.40,0:32:13.70,Default,Eguchi Kokoha,0,0,60,,so come see Koko!
 Dialogue: 0,0:32:13.70,0:32:14.82,Default,Eguchi Kokoha,0,0,60,,From Nagasaki Prefecture,
-Dialogue: 0,0:32:15.00,0:32:17.00,Default,Eguchi Kokoha,0,0,60,,I'm Eguchi Kokoha, aka Koko-chan!
+Dialogue: 0,0:32:15.00,0:32:17.00,Default,Eguchi Kokoha,0,0,60,,I'm 19-year-old Eguchi Kokoha, aka Koko-chan!
 Dialogue: 0,0:32:17.00,0:32:17.52,Default,Crowd,0,0,60,,Koko-chan!
-Dialogue: 0,0:32:17.98,0:32:18.38,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:32:21.00,0:32:21.90,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:32:22.50,0:32:24.86,Default,Eguchi Kokoha,0,0,60,,What I want from Santa is
 Dialogue: 0,0:32:24.86,0:32:27.48,Default,Eguchi Kokoha,0,0,60,,English skills!
 Dialogue: 0,0:32:27.48,0:32:29.64,Default,Eguchi Kokoha,0,0,60,,I'm pretty bad at English,
@@ -300,11 +306,11 @@ Dialogue: 0,0:34:45.39,0:34:47.04,Default,Nagano Rara,0,0,60,,What percent is yo
 Dialogue: 0,0:34:47.86,0:34:51.34,Default,Nagano Rara,0,0,60,,Rara's dancing is 100%?
 Dialogue: 0,0:34:51.34,0:34:53.14,Default,Nagano Rara,0,0,60,,200%?
 Dialogue: 0,0:34:53.66,0:34:54.74,Default,Crowd,0,0,60,,Rara percent!
-Dialogue: 0,0:34:54.74,0:34:55.50,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:34:55.55,0:34:56.60,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:34:56.94,0:34:59.22,Default,Nagano Rara,0,0,60,,From Nagasaki Prefecture, 16 years old,
 Dialogue: 0,0:34:59.22,0:35:00.62,Default,Nagano Rara,0,0,60,,I'm Nagano Rara, aka Rara-pa!
 Dialogue: 0,0:35:00.62,0:35:01.50,Default,Nagano Rara,0,0,60,,Nice to meet you!
-Dialogue: 0,0:35:02.42,0:35:02.84,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:35:01.55,0:35:01.92,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,0:35:06.92,0:35:09.66,Default,Nagano Rara,0,0,60,,What I want from Santa right now is...
 Dialogue: 0,0:35:10.08,0:35:11.28,Default,Nagano Rara,0,0,60,,a tooth!
 Dialogue: 0,0:35:12.78,0:35:13.72,Default,Member,0,0,60,,A tooth?
@@ -675,7 +681,9 @@ Dialogue: 0,1:26:58.11,1:27:00.09,Default,Izawa Miyu,0,0,60,,up next is our fina
 Dialogue: 0,1:27:03.08,1:27:03.44,Default,Member,0,0,60,,Thank you!
 Dialogue: 0,1:27:04.82,1:27:06.74,Default,Imamura Maria,0,0,60,,Now please listen to our final song.
 Dialogue: 0,1:27:08.00,1:27:08.60,Default,All,0,0,60,,Doga to Ballerina.
-Dialogue: 0,1:42:38.98,1:42:39.96,Default,Yasui Hina,0,0,60,,...we brought you those songs.
+Dialogue: 0,1:37:54.66,1:37:58.64,Default,Takemoto Kurumi,0,0,60,,If you want a present, please call out "Merry Christmas"!
+Dialogue: 0,1:37:59.14,1:37:59.82,Default,Member,0,0,60,,Here we go!
+Dialogue: 0,1:42:37.80,1:42:39.96,Default,Yasui Hina,0,0,60,,You just heard "Jounetsu Highway."
 Dialogue: 0,1:42:40.04,1:42:41.12,Default,Yasui Hina,0,0,60,,Thank you for the encore!
 Dialogue: 0,1:42:42.10,1:42:43.76,Default,All,0,0,60,,Thank you!
 Dialogue: 0,1:42:47.88,1:42:48.58,Default,All,0,0,60,,Thank you!
@@ -975,7 +983,7 @@ Dialogue: 0,2:05:21.14,2:05:22.04,Default,Tanaka Iori,0,0,60,,Her eye hurts!
 Dialogue: 0,2:05:25.00,2:05:26.10,Default,Kuriyama Rina,0,0,60,,Something a bit easier to follow!
 Dialogue: 0,2:05:26.10,2:05:30.30,Default,Kuriyama Rina,0,0,60,,Okay, next up—she was debating backstage whether to do a pun—
 Dialogue: 0,2:05:30.30,2:05:30.68,Default,Kuriyama Rina,0,0,60,,Zawa!
-Dialogue: 0,2:05:32.80,2:05:33.88,Default,Member,0,0,60,,Yesterday's...?
+Dialogue: 0,2:05:32.80,2:05:33.88,Default,Akiyoshi Yuka,0,0,60,,Killer pass!
 Dialogue: 0,2:05:33.96,2:05:34.82,Default,Member,0,0,60,,Wait a sec!
 Dialogue: 0,2:05:39.98,2:05:42.22,Default,Izawa Miyu,0,0,60,,You're giving me all this delicious food?
 Dialogue: 0,2:05:42.84,2:05:44.16,Default,Izawa Miyu,0,0,60,,Aww, I'm kinda happy!
@@ -1080,7 +1088,6 @@ Dialogue: 0,2:14:20.46,2:14:21.50,Default,Member,0,0,60,,Please listen.
 Dialogue: 0,2:14:21.50,2:14:23.60,Default,Takemoto Kurumi,0,0,60,,Saikyo Idol Yoroshiku!
 Dialogue: 0,2:17:26.06,2:17:29.56,Default,Imamura Maria,0,0,60,,Thank you so much for coming today!
 Dialogue: 0,2:17:30.98,2:17:31.34,Default,All,0,0,60,,Thank you!
-Dialogue: 0,2:17:36.32,2:17:37.46,Default,All,0,0,60,,Thank you!
 Dialogue: 0,2:17:42.91,2:17:46.45,Default,Imamura Maria,0,0,60,,Today, to express our gratitude, we will be seeing you off at the exit.
 Dialogue: 0,2:17:46.45,2:17:49.51,Default,Imamura Maria,0,0,60,,Please remain seated until the staff guides you out.
 Dialogue: 0,2:17:50.09,2:17:51.91,Default,Imamura Maria,0,0,60,,Also, since today is Christmas Eve,
@@ -1118,7 +1125,9 @@ Dialogue: 0,2:22:06.71,2:22:08.77,Default,Member,0,0,60,,Makes no sense, though!
 Dialogue: 0,2:22:08.77,2:22:14.79,Default,Eguchi Kokoha,0,0,60,,With such a lively Team KIV,
 Dialogue: 0,2:22:14.79,2:22:17.51,Default,Eguchi Kokoha,0,0,60,,I feel like we spent a really fun time together.
 Dialogue: 0,2:22:17.51,2:22:19.77,Default,Eguchi Kokoha,0,0,60,,Is the next show tomorrow?
-Dialogue: 0,2:22:19.79,2:22:20.75,Default,Member,0,0,60,,January?
-Dialogue: 0,2:22:20.75,2:22:23.33,Default,Eguchi Kokoha,0,0,60,,Please watch the Mokugekisha show too!
+Dialogue: 0,2:22:19.95,2:22:20.42,Default,Izawa Miyu,0,0,60,,No, it's Team H's.
+Dialogue: 0,2:22:20.50,2:22:20.70,Default,Member,0,0,60,,H?
+Dialogue: 0,2:22:20.75,2:22:21.12,Default,Member,0,0,60,,Team H's.
+Dialogue: 0,2:22:21.12,2:22:23.33,Default,Eguchi Kokoha,0,0,60,,Please watch the Mokugekisha show too!
 Dialogue: 0,2:22:23.33,2:22:25.01,Default,Eguchi Kokoha,0,0,60,,And with that, thank you very much!
 Dialogue: 0,2:22:26.03,2:22:26.43,Default,All,0,0,60,,Thank you!
