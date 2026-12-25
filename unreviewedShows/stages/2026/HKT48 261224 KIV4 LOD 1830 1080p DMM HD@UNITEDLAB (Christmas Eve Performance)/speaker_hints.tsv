@@ -87,7 +87,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:25:17.47	0:25:18.15	intro	Member	どうですか	unsure	unsure	0.174	0.017	Takemoto Kurumi
 0:25:18.15	0:25:19.05	intro	Crowd	素晴らしい	unsure	unsure	0.213	0.023	Fukui Karen
 0:25:19.05	0:25:19.51	intro	Crowd	わー	unsure	unsure	0.168	0.021	Nagano Rara
-0:25:19.51	0:25:19.95	intro	Member	ありがとうございます	unsure	unsure	0.118	0.016	Nagano Rara
+0:25:20.79	0:25:21.75	intro	Member	ありがとうございます	unsure	unsure	0.42	0.052	Ishii Ayane
 0:25:21.83	0:25:25.05	intro	Akiyoshi Yuka	この後ねかっこいい曲とかもあるかもしれないんですけど	Akiyoshi Yuka	medium	0.802	0.337	Ijima Riria
 0:25:25.47	0:25:26.69	intro	Akiyoshi Yuka	全部これでいくので	Akiyoshi Yuka	medium	0.6	0.152	Ishii Ayane
 0:25:26.69	0:25:27.27	intro	Member	はい	unsure	unsure	0.399	0.089	Takemoto Kurumi

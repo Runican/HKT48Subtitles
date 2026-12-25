@@ -1,6 +1,6 @@
-# Speaker notes — 261224 KIV4 Kokoten Christmas Eve, v02 remap (unreviewed)
+# Speaker notes — 261224 KIV4 Kokoten Christmas Eve, v03 remap (unreviewed)
 
-Matched to `versions/v02.ass` (sha256 2baa88c2…) and `versions/v02_cues.json` (sha256 6989dcb8…), 1,119 cues.
+Matched to `versions/v03.ass` (sha256 1d01d023…) and `versions/v03_cues.json` (sha256 ec14e13a…), 1,119 cues. Only change from v02: cue 88 (Akiyoshi's thank-you after "Wonderful!") restored from `0:25:19.51–0:25:19.95` to `0:25:20.79–0:25:21.75` (0.96 s, `Member`), re-embedded from raw `original.wav` (top-1 Akiyoshi Yuka, top-2 Ishii Ayane, cos 0.420, margin 0.052, stays `unsure` — pure cheer).
 Hints were carried from `speaker_hints_review_fullname_v01.tsv` (v01, 1,110 cues) and the new or
 re-timed cues were re-embedded from raw `original.wav` (never dns64) with WeSpeaker ResNet293-LM.
 Centroids are the same as in the v01 remap: 16 main-cast same-show intro seeds, reproduced exactly
@@ -40,7 +40,7 @@ scored against the 16 main cast, not the guests.
 | 0:13:26.68 | 0:13:30.72 | 4.04 | added | Takemoto Kurumi | 私たちが最高のプレゼントになれるように一生懸命頑張ります | Takemoto Kurumi | Imamura Maria | 0.607 | 0.239 | medium Takemoto Kurumi |
 | 0:13:30.72 | 0:13:32.52 | 1.80 | added | Takemoto Kurumi | メリークリスマス | Ishii Ayane | Takemoto Kurumi | 0.277 | 0.009 | unsure |
 | 0:25:11.15 | 0:25:12.15 | 1.00 | shifted | Member | ありがとうございます | Ishii Ayane | Imamura Maria | 0.355 | 0.014 | unsure (cheer) |
-| 0:25:19.51 | 0:25:19.95 | 0.44 | shifted | Member | ありがとうございます | Takemoto Kurumi | Nagano Rara | 0.118 | 0.016 | unsure (cheer, short) |
+| 0:25:20.79 | 0:25:21.75 | 0.96 | shifted (v03) | Member | ありがとうございます | Akiyoshi Yuka | Ishii Ayane | 0.420 | 0.052 | unsure (cheer) |
 | 0:26:08.35 | 0:26:08.90 | 0.55 | shifted | Member | ありがとうございます | Kuriyama Rina | Yasui Hina | 0.512 | 0.138 | unsure (cheer, short) |
 | 0:32:21.00 | 0:32:21.90 | 0.90 | shifted | Member | ありがとうございます | Eguchi Kokoha | Izawa Miyu | 0.539 | 0.084 | unsure (cheer) |
 | 0:34:55.55 | 0:34:56.60 | 1.05 | shifted | Member | ありがとうございます | Nagano Rara | Eura Yuka | 0.217 | 0.016 | unsure (cheer) |
@@ -61,7 +61,7 @@ Lines Subtitleist asked about:
 
 ## v02 hint counts
 
-- `speaker_hints_review_fullname_v02.tsv`: 1,119 rows, 10 columns. 725 medium, 394 unsure, 0 high.
+- `speaker_hints_review_fullname_v03.tsv`: 1,119 rows, 10 columns. 725 medium, 394 unsure, 0 high.
 - Against the v02 speaker: agrees 720, unsure 394, medium disagreements 5 (4 named lines, 1 `Member` line).
 - By segment (medium/unsure): opening_act 7/15, radio_name 4/2, intro 321/118, u1_mc 4/2, u2_sketch 3/0,
   mc2 92/66, mc3 29/6, jounetsu_highway 1/1, mc4 97/38, mc5 140/120, mc6 6/2, close 8/4,
@@ -88,7 +88,7 @@ one to trust unless a review says otherwise.
 
 ## Overlaps
 
-`possible_overlaps_v02.tsv`: 25 flags, 18-column layout, `second_voice` = `?` and `change_time` filled and
+`possible_overlaps_v03.tsv`: 25 flags, 18-column layout, `second_voice` = `?` and `change_time` filled and
 inside the cue on every row. No flagged cue was deleted, shifted, or re-texted in v02, so the file is
 byte-identical to `possible_overlaps_v01.tsv` (sha256 e199755d…).
 
