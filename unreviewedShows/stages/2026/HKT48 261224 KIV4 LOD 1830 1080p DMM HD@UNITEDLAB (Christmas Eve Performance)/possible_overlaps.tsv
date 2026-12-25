@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:23:33.25	0:23:35.37	intro	A banana on Christmas?	クリスマスにバナナ	Akiyoshi Yuka	medium	?			0:23:33.25	0.989	1.5502	0.488096			e17_flag	overlap
+0:24:15.24	0:24:18.75	intro	Thank you both!	2人もありがとう	Member	unsure	?			0:24:15.83	0.986	1.0401	0.601558			e17_flag	overlap
+0:24:44.40	0:24:47.39	intro	"What you want from Santa!"	アンタさんからもらいたいものです	Takemoto Kurumi	medium	?			0:24:44.40	0.981	1.0264	0.549452			e17_flag	overlap
+0:25:35.45	0:25:38.25	intro	new theater!	欲しいですね。	Akiyoshi Yuka	medium	?			0:25:35.45	0.984	2.0779	0.446330			e17_flag	overlap
+0:25:55.35	0:26:01.08	intro	Speaking of Oita Prefecture: hot springs, shiitake, pears, and kabosu!	大分県といえば温泉しいたけなしかボス	Kuriyama Rina	medium	?			0:25:55.35	0.99	1.1902	0.562116			e17_flag	overlap
+0:27:14.16	0:27:17.24	intro	I do want the new theater too, though!	進撃者は欲しいんですけど	Takemoto Kurumi	medium	?			0:27:14.16	0.982	1.6938	0.449222			e17_flag	overlap
+0:30:54.51	0:31:00.81	intro	I really did! And Team KIV has lots of 7th-gen girls too, so I want to hang out with them!	思う 頑張ったんですよなので警報にもねいっぱい7期生ちゃんいるので遊びに行きたいなと思います	Tachibana Kokoro	medium	?			0:30:54.54	0.995	1.1932	0.648175			e17_flag	overlap
+0:35:55.59	0:35:58.50	intro	My mom has mine too!	私のお母さん	Imamura Maria	unsure	?			0:35:55.69	0.983	1.2946	0.481136			e17_flag	overlap
+1:06:16.24	1:06:18.18	mc2	A brand-new position!	新しいポジションで	Member	unsure	?			1:06:16.63	0.98	1.2112	0.472432			e17_flag	overlap
+1:08:00.82	1:08:05.62	mc2	and Yuka-chan played the sleeping girl!	で、ゆかちゃんが寝てる女の子を演じてたんですけど	Tachibana Kokoro	medium	?			1:08:00.82	0.996	1.4201	0.570543			e17_flag	overlap
+1:08:18.90	1:08:21.04	mc2	"What on earth were you guys doing?"	あなたたちは何してたん?って	Tachibana Kokoro	medium	?			1:08:18.90	0.986	1.0924	0.555162			e17_flag	overlap
+1:08:57.59	1:08:59.99	mc2	Kuriyama Troupe!	栗奈は劇団	Oba Risaki	medium	?			1:08:57.59	0.994	1.5507	0.532268			e17_flag	overlap
+1:09:00.79	1:09:05.17	mc2	You two might end up doing it too if you're paired with Kurina-san.	2人もね、栗奈さんと一緒になったらね、やるかもしれないから。	Tachibana Kokoro	medium	?			1:09:00.79	1.0	2.2903	0.712008			e17_flag	overlap
+1:09:51.34	1:09:56.94	mc2	I have a story about Riria that I thought was super cute!	私、リリアの話があって、すごくめちゃくちゃ可愛いなと思った話があるんですけど、	Ishii Ayane	medium	?			1:09:51.65	0.998	1.7155	0.671816			e17_flag	overlap
+1:10:39.05	1:10:41.81	mc2	Her voice is a little under the weather today.	今日声がちょっと不調なんだよね	Yasui Hina	medium	?			1:10:39.05	0.979	1.2450	0.458418			e17_flag	overlap
+1:11:14.85	1:11:18.81	mc2	Makes you want to give her a present, doesn't it?	プレゼントあげたくなるよね	Ishii Ayane	medium	?			1:11:14.85	0.988	1.5776	0.475366			e17_flag	overlap
+1:11:52.51	1:11:56.67	mc2	Since I was little, I was told you don't get Christmas presents unless you're good.	今頃から言われてたのは、いい子にしてないとクリスマスプレゼントできないんだよね	Ishii Ayane	medium	?			1:11:52.71	0.987	1.7575	0.457408			e17_flag	overlap
+1:42:57.83	1:43:04.25	mc4	I got to perform a new position in Zipper!	私、ジッパー王のシンポジをさせていただきました。	Izawa Miyu	medium	?			1:42:57.83	0.995	1.5945	0.525982			e17_flag	overlap
+1:48:55.32	1:48:58.86	mc4	Like the max was 11—stubbornness max 11—	マックスが11みたいな頑固さマックス11で	Tanaka Iori	medium	?			1:48:55.32	0.991	2.1563	0.458460			e17_flag	overlap
+2:01:28.68	2:01:33.35	mc5	And with that, since we're still going,	ということで、やっぱりこのままあると思って、	Member	unsure	?			2:01:28.75	0.978	0.9940	0.537909			e17_flag	overlap
+2:01:40.54	2:01:44.94	mc5	No, wait, I already did it in Oita!	いや違う、大分でやったんですよ。	Imamura Maria	medium	?			2:01:40.54	0.999	2.1204	0.613397			e17_flag	overlap
+2:04:59.13	2:05:03.24	mc5	They actually changed it for that!	そんな変えてきた	Member	unsure	?			2:04:59.13	0.992	2.1725	0.463159			e17_flag	overlap
+2:21:16.28	2:21:19.08	outro	Have a wonderful Christmas!	クリスマス素敵に過ごしてね	All	unsure	?			2:21:16.59	0.985	1.2434	0.494403			e17_flag	overlap
+2:21:54.62	2:21:58.14	outro	I thought Rara-pa's was super funny!	すごい奈良っぱのがすごい面白かったなって思います	Eguchi Kokoha	medium	?			2:21:56.73	0.993	1.1345	0.623154			e17_flag	overlap
+2:22:08.77	2:22:14.79	outro	With such a lively Team KIV,	すごい賑やかな警報でね	Eguchi Kokoha	medium	?			2:22:08.77	0.997	3.0819	0.561612			e17_flag	overlap
