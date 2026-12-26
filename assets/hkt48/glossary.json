@@ -6870,7 +6870,23 @@
       "locked": false,
       "updated": "2026-12-03T13:10:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "song-christmas-ga-ippai",
+      "ja": [
+        "クリスマスがいっぱい"
+      ],
+      "en": "Christmas ga Ippai",
+      "en_full": "Christmas ga Ippai (AKB48)",
+      "type": "song",
+      "team": "",
+      "reject": [],
+      "note": "AKB48 Christmas song (Team K version recorded); distinct from 「とっておきクリスマス」. Keep the song title in romaji.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-26T12:14:00+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-24T22:57:00+01:00"
+  "updated": "2026-12-26T12:14:00+01:00"
 }

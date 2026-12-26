@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:22:56.01	0:22:59.65	intro	Photographer and fairies, please!	カメラマンさんと妖精さんお願いします	Ryuto Ayane	medium	?			0:22:56.89	0.978	1.3592	0.543087			e17_flag	overlap
+0:31:51.86	0:31:54.96	intro	I really want pizza,	ピッツァが欲しくて	Toyonaga Aki	medium	?			0:31:52.51	0.981	1.9379	0.460867			e17_flag	overlap
+1:04:16.42	1:04:21.42	mc2	At karaoke, I made Merry Christmas balloons and stuff,	私はカラオケでメリークリスマス風船とか作って	Matsunaga Yui	medium	?			1:04:16.69	0.986	1.4329	0.608888			e17_flag	overlap
+1:04:35.50	1:04:40.48	mc2	Speaking of which, I saw something amazing.	でもなんかそれで言ったら私すごいのを見て	Ryuto Ayane	medium	?			1:04:35.50	0.993	2.3871	0.498893			e17_flag	overlap
+1:20:59.42	1:21:03.82	mc3	A toy... I asked for a toy.	あのおもちゃをねちょっとおもちゃを	Shibui Mina	medium	?			1:20:59.42	0.985	2.6521	0.451036			e17_flag	overlap
+1:21:11.24	1:21:14.80	mc3	It's because I'm not a good girl. I'm really sorry!	いい子じゃないからだよ すいません本当に	Shibui Mina	medium	?			1:21:11.24	0.998	2.1271	0.635414			e17_flag	overlap
+1:23:22.87	1:23:26.41	mc3	It reminds me of my self-introduction.	なんか自己紹介を思い出す	Yamauchi Yuna	medium	?			1:23:22.87	0.983	2.1320	0.454749			e17_flag	overlap
+1:23:29.73	1:23:33.17	mc3	It's not because we're doing a collaboration with them or anything.	コラボさせていただいてるからとかではなく	Ichimura Airi	medium	?			1:23:29.73	0.994	2.3160	0.511282			e17_flag	overlap
+1:23:57.08	1:24:01.56	mc3	Right now, quite a few of us members are working as store managers for a day.	今ね、一日店長を結構みんなメンバーがやってるんですけど	Yamauchi Yuna	medium	?			1:23:57.08	0.995	2.5168	0.529894			e17_flag	overlap
+1:25:04.70	1:25:10.20	mc3	But I think it's the fans' fault for not looking at me kindly!	でもファンの人がそこは優しい目で見てくれなかったのが悪いと思う	Yamauchi Yuna	medium	?			1:25:04.70	0.987	1.6952	0.509691			e17_flag	overlap
+1:25:20.23	1:25:24.17	mc3	I really thought the fans were so kind.	ファンの方優しいなってすごい思ったんですけど	Ichimura Airi	medium	?			1:25:20.23	0.979	1.5415	0.491342			e17_flag	overlap
+1:27:07.82	1:27:13.40	mc3	So I asked Sae-chan if she could lend me her hat.	ちょっと帽子貸してくれ、みたいな感じで、紗英ちゃんにね、ちょっと言ってたのよ。	Ichimura Airi	medium	?			1:27:09.03	0.992	1.9041	0.550587			e17_flag	overlap
+1:27:41.53	1:27:45.45	mc3	And I'd even hidden myself under a hat!	帽子までしっかり隠してたんだけど。	Ichimura Airi	medium	?			1:27:41.53	0.982	2.5193	0.442515			e17_flag	overlap
+1:28:14.73	1:28:20.83	mc3	I'm such a pitiful person! Everyone, they might be selling chicken at FamilyMart today,	すごい可哀想な人だよね 皆さん今日ねチキンとかファミマンでもし売られてるかもしれない	Ichimura Airi	medium	?			1:28:15.04	0.999	2.1879	0.623878			e17_flag	overlap
+1:28:23.11	1:28:27.09	mc3	so I'd love for you to buy some on your way home!	ちょっと買って帰っていただきたいなと思います	Member	unsure	?			1:28:24.04	0.99	2.1619	0.495307			e17_flag	overlap
+1:59:48.08	1:59:54.04	christmas_mc	Santa really did deliver your present, didn't he?	ちょっと ちょっと あの サンタさんがしっかりね 届けてくれたんだね	Ichimura Airi	medium	?			1:59:48.08	0.989	3.7743	0.457568			e17_flag	overlap
+2:00:46.14	2:00:48.38	christmas_mc	I want to know, I want to know!	知りたい知りたい	Ichimura Airi	medium	?			2:00:46.14	0.98	1.6470	0.471399			e17_flag	overlap
+2:00:59.66	2:01:02.00	christmas_mc	First of all, how old are you, Amiyun-chan?	あみゆんちゃんはまず何歳?	Yanase Reia	medium	?			2:00:59.66	0.988	1.6805	0.513918			e17_flag	overlap
+2:02:08.71	2:02:13.80	christmas_mc	He might start pestering you for New Year's money too!	それはちょっとお年玉もねだられる可能性があるね	Ichimura Airi	medium	?			2:02:09.25	0.991	1.6759	0.698564			e17_flag	overlap
+2:03:12.26	2:03:15.07	christmas_mc	Aki-chan doesn't have bangs,	あきちゃん前髪がないから	Ichimura Airi	unsure	?			2:03:12.26	0.984	1.7713	0.493425			e17_flag	overlap
+2:03:27.11	2:03:30.97	christmas_mc	We're the graduation reindeer...	私たち、卒業トナカイという事なんですけど	Kurihara Sae	medium	?			2:03:29.44	0.978	1.2698	0.656420			e17_flag	overlap
+2:03:58.39	2:04:03.40	christmas_mc	I did say that! I didn't...	これは言ってたの私はない	Kurihara Sae	medium	?			2:03:58.39	0.993	2.7404	0.483785			e17_flag	overlap
+2:12:12.13	2:12:13.61	outro	It's been a fun three months, everyone!	楽しい3ヶ月だもん、みんな	Shibui Mina	medium	?			2:12:12.13	1.0	2.6173	0.587571			e17_flag	overlap
+2:13:34.00	2:13:40.02	outro	And during the send-off, when I said thank you, people were lined up...	で、お見送りしてるときにね、ありがとうございましたって言ったら並んでたんですけど	Toyonaga Aki	medium	?			2:13:34.00	0.997	2.0877	0.586213			e17_flag	overlap
+2:13:48.08	2:13:53.02	outro	If we do have regrets, I thought the two of us could come back next year just to deliver pizza!	もし悔いてたら2人で来年ピザだけ届けに来ればいいなと思って	Toyonaga Aki	medium	?			2:13:48.08	0.996	2.0144	0.587735			e17_flag	overlap
