@@ -31,3 +31,8 @@
 - 2:08:28.64 thank-you extended to 2:08:30.10 to cover the voiced tail.
 - Pass H: reviewed the full translated cue list in story order. No audio listening was available to this pass; timing checks used ASR word timestamps and voicing.
 - Staged uncommitted. Next: send versions/v01.ass and versions/v01_cues.json to Diarizer for remap_v0x.
+
+## v02 review fixes (2026-12-26)
+- Applied all 12 user chat review items with subs apply-review from v01, preserving v01 metadata (review/build_v02.py). 1,071 cues.
+- Evidence: crops/v02_review.json, crops/v02_review_tight.json, crops/v02_qwen.txt. Postmortem in POSTMORTEM.md.
+- Gate PASS: 0 overlaps, 0 LEADs, 0 speech holes, 0 glossary rejects. Promoted locally; not committed or pushed. Timing and JA changed, so v02.ass + v02_cues.json need Diarizer remap_v0x.

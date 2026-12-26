@@ -153,7 +153,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:29:30.80	0:29:32.45	intro	Member	一緒じゃない?	unsure	unsure	0.429	0.094	Kitagawa Hiiro
 0:29:34.16	0:29:35.50	intro	Toyonaga Aki	表紙がねあるやん	Toyonaga Aki	medium	0.588	0.086	Ryuto Ayane
 0:29:35.50	0:29:40.48	intro	Ryuto Ayane	すごく悩んだんですけどセクシーな方に	Ryuto Ayane	medium	0.827	0.333	Ishikawa Amiyu
-0:29:41.54	0:29:44.24	intro	Member	デーちゃんもね	unsure	unsure	0.296	0.066	Ishikawa Amiyu
+0:29:41.54	0:29:44.24	intro	Member	出た、もうね	unsure	unsure	0.296	0.066	Ishikawa Amiyu
 0:29:44.24	0:29:45.48	intro	Ichimura Airi	好きなんだよね	Ichimura Airi	medium	0.415	0.096	Ishikawa Amiyu
 0:29:45.48	0:29:46.90	intro	Ryuto Ayane	楽しみです	Ryuto Ayane	medium	0.581	0.352	Izawa Miyu
 0:29:48.00	0:29:51.08	intro	Kurihara Sae	なので皆さんゲットしてぜひ幸せになってください	Kurihara Sae	medium	0.875	0.333	Nakano Minami
@@ -164,7 +164,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:30:02.51	0:30:05.19	intro	Ichimura Airi	神奈川県出身愛知こと市村愛里です	Ichimura Airi	medium	0.847	0.271	Fujino Kokoha
 0:30:05.19	0:30:06.25	intro	Crowd	愛知さん	unsure	unsure	0.146	0.042	Ryuto Ayane
 0:30:10.11	0:30:14.07	intro	Ichimura Airi	私もセクシーな方ちょっと欲しいなとは思ってるんですけれども	Ichimura Airi	medium	0.869	0.345	Fujino Kokoha
-0:30:15.02	0:30:16.66	intro	Ichimura Airi	すごい似合い似合いしてる。	Ichimura Airi	medium	0.633	0.263	Nakano Minami
+0:30:15.02	0:30:16.66	intro	Ichimura Airi	すごいニヤニヤして…	Ichimura Airi	medium	0.633	0.263	Nakano Minami
 0:30:16.66	0:30:20.76	intro	Ichimura Airi	ですけど、皆さんとやっぱファンの方と	Ichimura Airi	medium	0.854	0.421	Fuchigami Mai
 0:30:20.76	0:30:24.30	intro	Ichimura Airi	話す時間がちょっと欲しいなっていう。	Ichimura Airi	medium	0.802	0.326	Kitagawa Hiiro
 0:30:24.72	0:30:26.37	intro	Yamauchi Yuna	またやろうとしてるな。	Yamauchi Yuna	medium	0.432	0.149	Yanase Reia
@@ -324,7 +324,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:37:12.51	0:37:12.97	intro	Shibui Mina	すいません、はい	unsure	unsure	0.435	0.162	Ikuno Rina
 0:37:12.97	0:37:14.27	intro	Member	はい、じゃあ、キャッ	unsure	unsure	0.338	0.022	Izawa Miyu
 0:37:14.27	0:37:15.89	intro	Member	キャッ	unsure	unsure	0.361	0.059	Matsunaga Yui
-0:37:15.89	0:37:16.91	intro	Member	あー、すごい	unsure	unsure	0.381	0.01	Ichimura Airi
+0:37:15.89	0:37:16.91	intro	Member	あ、渋井！	unsure	unsure	0.381	0.01	Ichimura Airi
 0:37:16.91	0:37:18.95	intro	Kurihara Sae	すいません、すいません、ちょっと変に入っちゃった	Kurihara Sae	medium	0.411	0.054	Shibui Mina
 0:37:18.95	0:37:19.87	intro	Member	いや、おいしいですよね	unsure	unsure	0.283	0.014	Ishikawa Amiyu
 0:37:19.87	0:37:22.95	intro	Ishikawa Amiyu	あの、なんだっけ、えっと	Ishikawa Amiyu	medium	0.715	0.29	Ichimura Airi
@@ -415,7 +415,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:41:24.57	0:41:24.93	intro	Crowd	南!	unsure	unsure	0.221	0.005	Kitagawa Hiiro
 0:41:25.75	0:41:27.01	intro	Nakano Minami	部屋探しは?	Nakano Minami	medium	0.68	0.235	Kitagawa Hiiro
 0:41:27.09	0:41:27.86	intro	Crowd	南向き!	unsure	unsure	0.105	0.002	Ichimura Airi
-0:41:28.17	0:41:29.31	intro	Nakano Minami	早く探しは?	Nakano Minami	medium	0.578	0.177	Kurihara Sae
+0:41:28.17	0:41:29.31	intro	Nakano Minami	かわいい子探しは?	Nakano Minami	medium	0.578	0.177	Kurihara Sae
 0:41:29.39	0:41:30.21	intro	Crowd	南西!	unsure	unsure	0.143	0.013	Izawa Miyu
 0:41:30.93	0:41:31.52	intro	Member	ありがとうございます	unsure	unsure	0.513	0.1	Fuchigami Mai
 0:41:31.73	0:41:34.51	intro	Nakano Minami	博多の南十字星、みーなこと中野南実です	Nakano Minami	medium	0.819	0.199	Kurihara Sae
@@ -606,7 +606,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 1:22:30.88	1:22:33.72	mc3	Shibui Mina	はい、続いては後半組に回したいと思います	Shibui Mina	medium	0.611	0.217	Izawa Miyu
 1:22:33.72	1:22:34.76	mc3	Member	どうぞ	unsure	unsure	0.498	0.04	Ryuto Ayane
 1:22:34.76	1:22:40.56	mc3	Member	後半組はこのメンバーで話していきたいと思いますが	unsure	unsure	0.092	0.007	Izawa Miyu
-1:22:45.20	1:22:46.96	mc3	Yamauchi Yuna	わざとらしい出方	Yamauchi Yuna	medium	0.431	0.136	Kitagawa Hiiro
+1:22:45.20	1:22:46.96	mc3	Yamauchi Yuna	わざとらしいでかっ！	Yamauchi Yuna	medium	0.431	0.136	Kitagawa Hiiro
 1:22:47.40	1:22:50.75	mc3	Ikuno Rina	後半組はこのメンバーでお話ししていきたいと思います	Ikuno Rina	medium	0.77	0.374	Kitagawa Hiiro
 1:22:50.99	1:22:51.58	mc3	Member	よろしくお願いします	unsure	unsure	0.279	0.081	Ryuto Ayane
 1:22:52.99	1:22:55.35	mc3	Ichimura Airi	クリスマスですからね	Ichimura Airi	medium	0.685	0.305	Fuchigami Mai
@@ -726,7 +726,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 1:28:31.39	1:28:32.92	mc3	Ikuno Rina	皆さん出てきてください	Ikuno Rina	medium	0.726	0.268	Fujino Kokoha
 1:28:40.55	1:28:41.61	mc3	Ikuno Rina	それでは聴いてください	Ikuno Rina	medium	0.682	0.238	Nakano Minami
 1:28:41.61	1:28:42.71	mc3	Ikuno Rina	命の意味	Ikuno Rina	medium	0.67	0.157	Fujino Kokoha
-1:35:55.62	1:35:58.24	encore_speech	Member	やったー!タイムパーティー行くぞー!	unsure	unsure	0.182	0.034	Yamauchi Yuna
+1:35:55.62	1:35:58.24	encore_speech	Member	よっしゃー！アンコール行くぞー！	unsure	unsure	0.182	0.034	Yamauchi Yuna
 1:49:12.50	1:49:13.97	mc4	Member	アンコールありがとうございます	unsure	unsure	0.34	0.063	Yamauchi Yuna
 1:49:20.78	1:49:24.92	mc4	Toyonaga Aki	アイムクライング、ずっとずっと、2曲続けて聴いていただきましたが	Toyonaga Aki	medium	0.817	0.31	Izawa Miyu
 1:49:25.27	1:49:28.65	mc4	Toyonaga Aki	ここでは公演の感想を聞いていきたいと思いますが、	Toyonaga Aki	medium	0.869	0.363	Izawa Miyu
@@ -772,8 +772,8 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 1:51:28.54	1:51:29.13	mc4	Member	パイオニア	unsure	unsure	0.258	0.021	Toyonaga Aki
 1:55:21.95	1:55:23.77	christmas_mc	Toyonaga Aki	みなさん、本日はありがとうございました。	Toyonaga Aki	medium	0.603	0.145	Izawa Miyu
 1:55:24.37	1:55:25.55	christmas_mc	Member	ありがとうございました。	unsure	unsure	0.308	0.058	Izawa Miyu
-1:55:30.47	1:55:31.97	christmas_mc	Member	ちゃんとやりたい	unsure	unsure	0.172	0.007	Izawa Miyu
-1:55:32.17	1:55:34.92	christmas_mc	Member	ちゃんとやりたい	unsure	unsure	0.168	0.0	Ryuto Ayane
+1:55:30.47	1:55:31.97	christmas_mc	Member	待って！待って待って	unsure	unsure	0.172	0.007	Izawa Miyu
+1:55:32.17	1:55:34.92	christmas_mc	Member	ちょっと待った！	unsure	unsure	0.168	0.0	Ryuto Ayane
 1:55:36.50	1:55:38.12	christmas_mc	Toyonaga Aki	今日は何の日ですか?	Toyonaga Aki	medium	0.567	0.123	Izawa Miyu
 1:55:38.56	1:55:39.60	christmas_mc	Toyonaga Aki	せーの	Toyonaga Aki	medium	0.427	0.158	Yanase Reia
 1:55:39.60	1:55:41.06	christmas_mc	Crowd	クリスマス	unsure	unsure	0.33	0.103	Toyonaga Aki
@@ -801,9 +801,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 1:56:43.62	1:56:45.33	christmas_mc	Member	起きれないよ	unsure	unsure	0.313	0.012	Toyonaga Aki
 1:56:45.90	1:56:47.10	christmas_mc	Member	それはどういうことかな	unsure	unsure	0.351	0.003	Nakano Minami
 1:56:48.52	1:56:50.14	christmas_mc	Member	自分で繋げてるやん	unsure	unsure	0.38	0.092	Nakano Minami
-1:56:50.14	1:56:52.62	christmas_mc	Fuchigami Mai	しみきちゃんは寝らい寝の楽しみでね	Fuchigami Mai	medium	0.596	0.167	Fujino Kokoha
+1:56:50.14	1:56:52.62	christmas_mc	Fuchigami Mai	新劇場ね、来年楽しみだね	Fuchigami Mai	medium	0.596	0.167	Fujino Kokoha
 1:56:52.62	1:56:53.08	christmas_mc	Member	確かに	unsure	unsure	0.237	0.049	Nakano Minami
-1:56:54.42	1:56:56.42	christmas_mc	Fuchigami Mai	ちょっとイカナンバー却下されたんですけど	Fuchigami Mai	medium	0.592	0.113	Nakano Minami
+1:56:54.42	1:56:56.42	christmas_mc	Fuchigami Mai	まあ、ちょっと、いかんわ、却下されるんですけど	Fuchigami Mai	medium	0.592	0.113	Nakano Minami
 1:56:57.12	1:56:59.54	christmas_mc	Toyonaga Aki	絶対途中からめっちゃ暑いよとか言い出すけど	Toyonaga Aki	medium	0.51	0.218	Izawa Miyu
 1:56:59.54	1:57:00.72	christmas_mc	Ikuno Rina	寝りそうだよ	Ikuno Rina	medium	0.442	0.078	Nakano Minami
 1:57:02.24	1:57:06.38	christmas_mc	Shibui Mina	でも毎年なんか誰かいろいろ変身して動物になってる人もいるじゃないですか	Shibui Mina	medium	0.877	0.351	Matsunaga Yui
@@ -916,13 +916,13 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:01:25.64	2:01:28.08	christmas_mc	Ichimura Airi	もうサンタさんがちょっと来なくなっちゃって	Ichimura Airi	medium	0.775	0.318	Fujino Kokoha
 2:01:28.88	2:01:30.26	christmas_mc	Ichimura Airi	誰にあげたの?	Ichimura Airi	medium	0.634	0.257	Kitagawa Hiiro
 2:01:30.34	2:01:31.46	christmas_mc	Ishikawa Amiyu	弟に	Ishikawa Amiyu	medium	0.549	0.136	Kitagawa Hiiro
-2:01:32.34	2:01:34.44	christmas_mc	Member	もう本当にいいお姉ちゃんだわ	unsure	unsure	0.396	0.088	Ryuto Ayane
+2:01:32.34	2:01:34.44	christmas_mc	Ishikawa Amiyu	もう本当にいいお姉ちゃんだわ	unsure	unsure	0.396	0.088	Ryuto Ayane
 2:01:36.80	2:01:38.04	christmas_mc	Yanase Reia	いいお姉ちゃん	unsure	unsure	0.397	0.121	Yoshida Mei
 2:01:38.04	2:01:41.33	christmas_mc	Ichimura Airi	自主的にあげたのか	Ichimura Airi	medium	0.81	0.376	Ishikawa Amiyu
 2:01:41.33	2:01:42.97	christmas_mc	Ichimura Airi	いやそれが違くて	Ichimura Airi	medium	0.591	0.143	Fujino Kokoha
 2:01:42.97	2:01:47.15	christmas_mc	Ishikawa Amiyu	クリスマスプレゼントあみゆんはこれねって言われたんですよ	Ishikawa Amiyu	medium	0.789	0.337	Matsunaga Yui
 2:01:47.15	2:01:48.41	christmas_mc	Ichimura Airi	弟からねだられた	Ichimura Airi	medium	0.51	0.219	Ishikawa Amiyu
-2:01:48.41	2:01:52.51	christmas_mc	Ishikawa Amiyu	あのお姉ちゃん私弟弟でその弟の	Ishikawa Amiyu	medium	0.79	0.368	Fujino Kokoha
+2:01:48.41	2:01:52.51	christmas_mc	Ishikawa Amiyu	私、あの、お姉ちゃん、私、弟、弟で。その弟の…	Ishikawa Amiyu	medium	0.79	0.368	Fujino Kokoha
 2:01:52.51	2:01:56.05	christmas_mc	Ishikawa Amiyu	上の方の弟がその大きいお姉ちゃんの方にも	Ishikawa Amiyu	medium	0.86	0.348	Ryuto Ayane
 2:01:56.05	2:02:00.01	christmas_mc	Ishikawa Amiyu	じゃああなたはこれであみゆんはこっちでって言ってきて	Ishikawa Amiyu	medium	0.55	0.234	Ryuto Ayane
 2:02:00.79	2:02:05.01	christmas_mc	Ichimura Airi	であげたのか欲しいものをちゃんと買ってあげたんだ	Ichimura Airi	medium	0.742	0.263	Ishikawa Amiyu
@@ -955,8 +955,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:03:00.97	2:03:01.41	christmas_mc	Member	あれ?	unsure	unsure	0.195	0.012	Ichimura Airi
 2:03:02.97	2:03:04.81	christmas_mc	Ryuto Ayane	トナカイさん2人?	Ryuto Ayane	medium	0.473	0.058	Ishikawa Amiyu
 2:03:04.91	2:03:05.30	christmas_mc	Ichimura Airi	あれ?	unsure	unsure	0.267	0.103	Nakano Minami
-2:03:06.24	2:03:08.32	christmas_mc	Ichimura Airi	さえちゃんオシャレに効かない	Ichimura Airi	medium	0.675	0.205	Fujino Kokoha
-2:03:08.32	2:03:10.34	christmas_mc	Member	ちょっと違う	unsure	unsure	0.328	0.082	Nakano Minami
+2:03:05.92	2:03:06.56	christmas_mc	Shibui Mina	なんか違う	unsure	unsure	0.22	0.022	Ryuto Ayane
+2:03:06.64	2:03:08.70	christmas_mc	Ichimura Airi	じゃあ、さえちゃん、おしゃれに効かないすぎだね	Ichimura Airi	medium	0.637	0.259	Ishikawa Amiyu
+2:03:08.78	2:03:10.34	christmas_mc	Member	ちょっと違う	unsure	unsure	0.386	0.137	Nakano Minami
 2:03:10.34	2:03:12.26	christmas_mc	Member	俺Y	unsure	unsure	0.365	0.054	Ishikawa Amiyu
 2:03:12.26	2:03:15.07	christmas_mc	Ichimura Airi	あきちゃん前髪がないから	unsure	unsure	0.2	0.019	Yamauchi Yuna
 2:03:15.07	2:03:16.73	christmas_mc	Ichimura Airi	ないからもうぴったり	Ichimura Airi	medium	0.617	0.269	Fujino Kokoha
@@ -987,7 +988,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 2:07:57.80	2:08:00.90	sendoff	Toyonaga Aki	はい、というわけでクリスマスがいっぱいを披露させていただきましたが、	Toyonaga Aki	medium	0.595	0.123	Fuchigami Mai
 2:08:00.92	2:08:02.94	sendoff	Toyonaga Aki	みなさん楽しんでいただけましたか?	Toyonaga Aki	medium	0.533	0.122	Ryuto Ayane
 2:08:05.58	2:08:06.70	sendoff	Toyonaga Aki	ありがとうございます	unsure	unsure	0.537	0.204	Yanase Reia
-2:08:08.80	2:08:11.22	sendoff	Toyonaga Aki	案の定さ、もうこうすれば	Toyonaga Aki	medium	0.47	0.191	Fuchigami Mai
+2:08:08.80	2:08:11.22	sendoff	Toyonaga Aki	ねえ、案の定さ、もうこうしさえの…	Toyonaga Aki	medium	0.47	0.191	Fuchigami Mai
 2:08:11.22	2:08:13.20	sendoff	Member	なんでね	unsure	unsure	0.362	0.049	Ishikawa Amiyu
 2:08:13.28	2:08:16.44	sendoff	Toyonaga Aki	皆さんぜひアーカイブでもチェックしてみてください。お願いします。	Toyonaga Aki	medium	0.794	0.359	Izawa Miyu
 2:08:16.52	2:08:17.11	sendoff	Member	お願いします。	unsure	unsure	0.442	0.066	Ichimura Airi

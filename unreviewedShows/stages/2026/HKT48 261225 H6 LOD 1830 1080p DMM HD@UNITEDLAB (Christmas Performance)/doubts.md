@@ -1,9 +1,6 @@
-# 261225 H6 Mokugekisha — doubts (v01)
+# 261225 H6 Mokugekisha — doubts (v02)
 
-- **0:29:41** — "De-chan too..." ASR heard デーちゃんもね; the name is unclear.
-- **1:22:45** — Yamauchi: "What an over-the-top entrance!" ASR alternatives were わざとらしい出方 and わざとらしいでかい.
-- **1:35:55** — Encore hype call: "Yay! Let's go to the time party!" Separated vocals gave タイムパーティー, while the raw crop heard アンコール行くぞー ("Let's go, encore!").
-- **1:55:30–1:55:32** — "I want to do it properly!" (twice). The other ASR pass heard ちょっと待って ("Wait a moment").
-- **1:56:50–1:56:54** — Fuchigami's lines about looking forward to next year and her rejected idea. The ASR passes disagree, so the wording is uncertain.
-- **2:03:06–2:03:16** — Ichimura's line to Sae-chan ("don't ask about fashion!") and the following "Me, Y..." fragment. The ASR passes disagree; the recovered 2:03:12 line about Aki-chan's bangs is based on the confirmation crops.
-- **2:08:08** — Toyonaga: "Just as I thought, if we do it like this..." ASR also heard アンドジョーさん もうこうすると; the meaning is unclear.
+- **1:22:45** — Yamauchi: わざとらしいでかっ！ / "That's ridiculously over-the-top!" Large-v3 and Qwen3-ASR both heard わざとらしいでか; the user heard "wazatorashii de ka du(?)". The final syllable is still unclear.
+- **1:56:54** — Fuchigami: まあ、ちょっと、いかんわ、却下されるんですけど / "Well, that's a bit much; it'll get rejected, though." The user heard "ma chotto ikaramba(?) kyakka sareru desu ke do"; large-v3 heard イカナンパは / イカナンバ and Qwen3-ASR heard いかんは. The word before 却下 is unclear; it could refer to the 床暖房 (underfloor heating) under discussion.
+- **2:03:06** — Ichimura: じゃあ、さえちゃん、おしゃれに効かないすぎだね / "Then, Sae-chan, that's really not doing much for your style, is it?" The user and large-v3 agree on the sound "kikanai sugi", but the meaning of おしゃれに効かない is unclear. An earlier crop heard おしゃれに着構えすぎだ.
+- **2:08:08** — Toyonaga: ねえ、案の定さ、もうこうしさえの… / "See? Just as I thought, even when I do this..." The user heard "ne anno jou sa, mou kou shi(?) saeno(?)" while Toyonaga showed how her reindeer hat moves; large-v3 heard もうこうすると, and Qwen3-ASR heard もうコス. The ending remains unclear.
