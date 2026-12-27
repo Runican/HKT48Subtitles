@@ -85,3 +85,17 @@
   - 1:10:06.38-1:10:06.74 -> 1:10:06.89-1:10:08.07 (thankyou-fix MOVED)
 - Stopped before commit/push as instructed. v01.ass + v01_cues.json need Diarizer remap_v0x. Nothing copied to the repo; repo still only has Loremaster's staged lore.md, glossary.json, sources note.
 - Published speaker_hints.tsv will need current_tag refreshed to the v01 speaker names (Diarizer's file still has pre-hint Member tags).
+
+## v02 — user review round
+- Built directly from v01 with `logs/assemble_v02.py`: 903 → 916 cues (13 added, 22 modified, 881 unchanged). Untouched ASS lines are byte-identical. `idx` and `cue_id` are renumbered sequentially to match the v02 ASS.
+- Evidence: `crops/v02_review.json` (13 windows) and `crops/v02_review_extra.json` (2 tighter windows), faster-whisper large-v3, T0.0 + T0.4, VAD off, word timestamps. Raw crops recovered all three missing spans; no vocal separation was needed.
+- Resolved by the user (subtitle text already matched, left unchanged): 0:06:38 City Joho Fukuoka; 0:15:29 Takapi-san. Previous doubts and notes: `logs/v01_doubts.md`, `logs/v01_NOTES.md`.
+- Ishii Ayane: catchphrase restored as call-and-response. Her third beat changes every show, so this show's third beat follows the user's ear and this show's crop; it does not need a Loremaster check. English keeps the locked glossary spelling "Ayane iro".
+- 2:12:11: 「いとをかし」 is classical Japanese, Eguchi Kokoha's callback to the encore time-travel MC at 1:51:04, continued by かたじけない. Kept "How utterly charming!".
+- 0:38:24: user asked "Tanaka Yuri?"; left as v01 and added to doubts because the crops disagree.
+- 1:37:15–1:38:01: the nine encore-break announcement cues are now Crowd, per the user's reply to that doubt.
+- Speaker tags on new cues are based on context: opening-act dialogue, Ishii's call-and-response, and Takemoto Kurumi continuing the final-song introduction. v02 needs Diarizer `remap_v0x` with both `versions/v02.ass` and `versions/v02_cues.json`.
+- `allow_gaps_v02.json`: v02-specific copy with the opening-song gap ending at 0:05:08.84 and the final-song gap starting at 2:04:07.90. Original segment definitions and ASR files are unchanged.
+- Gate: `subs gate v02 --earlystart --promote` → PASS; 916 cues, 0 overlaps, 0 LEADs, 0 empty EN, 0 glossary rejects. Gated `versions/v02.ass` directly, without a pre-onset pass, to preserve existing timings.
+- Diff: `logs/cues_diff_v01_v02.txt` → 26 changes (11 JA, 2 time+JA, 13 added). Full diff including speaker and English changes: `logs/v02_full_diff.txt`. Postmortem: `POSTMORTEM.md`.
+- No git or HKT48Subtitles changes.
