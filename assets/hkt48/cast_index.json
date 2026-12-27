@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-31T19:55:00+01:00",
+  "updated": "2026-12-27T18:14:53+01:00",
   "members": [
     {
       "id": "yasui-hina",
@@ -44,7 +44,8 @@
       ],
       "shows": [],
       "status": "active",
-      "source": "https://www.hkt48.jp/profile/118"
+      "source": "https://www.hkt48.jp/profile/118",
+      "note": "Activities on hiatus as of official news on 2026-12-18. https://www.hkt48.jp/news/2026/12/11397"
     },
     {
       "id": "yoshida-mei",
@@ -54,7 +55,7 @@
         "Mei-mei",
         "めいめい"
       ],
-      "team": "kenkyuusei",
+      "team": "H",
       "gen": "7th",
       "lookalikes": [],
       "shows": [
@@ -80,7 +81,7 @@
         "Saka Agari"
       ],
       "status": "active",
-      "source": "https://akb48-blog.net/hkt48member-7kisei/",
+      "source": "https://www.hkt48.jp/profile/119",
       "note": "Catchphrase あやねいろ / Ayane iro — never Ayane-ira."
     },
     {
@@ -91,7 +92,7 @@
         "Amiyun",
         "あみゆん"
       ],
-      "team": "kenkyuusei",
+      "team": "H",
       "gen": "7th",
       "lookalikes": [],
       "shows": [
@@ -110,7 +111,7 @@
         "みーな",
         "ミナミ"
       ],
-      "team": "kenkyuusei",
+      "team": "H",
       "gen": "7th",
       "lookalikes": [],
       "shows": [
@@ -469,16 +470,284 @@
         "Yuu-chan",
         "ゆうちゃん"
       ],
-      "team": "kenkyuusei",
+      "team": null,
       "gen": "7th",
       "lookalikes": [],
       "shows": [
         "Ramune",
         "Saka Agari"
       ],
+      "status": "graduate",
+      "source": "https://www.hkt48.jp/news/2026/11/11379",
+      "note": "出身福岡県. Official nick ゆうちゃん. 100円／くれくれ catch locked. Withdrew from activities (活動辞退); activity ended 2026-11-30."
+    },
+    {
+      "id": "ikuno-rina",
+      "en_full": "Ikuno Rina",
+      "ja": "生野莉奈",
+      "nicks": [
+        "生野ちゃん"
+      ],
+      "team": "H",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
       "status": "active",
-      "source": "https://www.hkt48.jp/profile/124",
-      "note": "出身福岡県. Official nick ゆうちゃん. 100円／くれくれ catch locked."
+      "source": "https://www.hkt48.jp/profile/100",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "ishimatsu-yuina",
+      "en_full": "Ishimatsu Yuina",
+      "ja": "石松結菜",
+      "nicks": [
+        "ゆいちゃん"
+      ],
+      "team": "H",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/102",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "ichimura-airi",
+      "en_full": "Ichimura Airi",
+      "ja": "市村愛里",
+      "nicks": [
+        "あいちー"
+      ],
+      "team": "H",
+      "gen": "5th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/79",
+      "note": "出身神奈川県."
+    },
+    {
+      "id": "kurihara-sae",
+      "en_full": "Kurihara Sae",
+      "ja": "栗原紗英",
+      "nicks": [
+        "さえちゃん"
+      ],
+      "team": "H",
+      "gen": "3rd",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/46",
+      "note": "出身福岡県. Graduation announced 2026-10-31; graduation performance planned 2027-04-29; activity ends 2027-05-02. https://www.hkt48.jp/news/2026/11/11375"
+    },
+    {
+      "id": "shibui-mina",
+      "en_full": "Shibui Mina",
+      "ja": "渋井美奈",
+      "nicks": [
+        "しぶいちゃん"
+      ],
+      "team": "H",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/109",
+      "note": "出身東京都."
+    },
+    {
+      "id": "toyonaga-aki",
+      "en_full": "Toyonaga Aki",
+      "ja": "豊永阿紀",
+      "nicks": [
+        "あきちゃん"
+      ],
+      "team": "H",
+      "gen": "4th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/67",
+      "note": "出身福岡県. Team H captain. Graduation announced 2026-12-23; activity to end around summer 2027, exact date TBD. https://www.hkt48.jp/news/2026/12/11403"
+    },
+    {
+      "id": "fuchigami-mai",
+      "en_full": "Fuchigami Mai",
+      "ja": "渕上舞",
+      "nicks": [
+        "まいちゃん"
+      ],
+      "team": "H",
+      "gen": "2nd",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/42",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "yanase-reia",
+      "en_full": "Yanase Reia",
+      "ja": "梁瀬鈴雅",
+      "nicks": [
+        "れいあ"
+      ],
+      "team": "H",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/117",
+      "note": "出身神奈川県."
+    },
+    {
+      "id": "yamauchi-yuna",
+      "en_full": "Yamauchi Yuna",
+      "ja": "山内祐奈",
+      "nicks": [
+        "ゆうな"
+      ],
+      "team": "H",
+      "gen": "3rd",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/52",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "akiyoshi-yuka",
+      "en_full": "Akiyoshi Yuka",
+      "ja": "秋吉優花",
+      "nicks": [
+        "ゆかちゃん"
+      ],
+      "team": "KIV",
+      "gen": "2nd",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/23",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "izawa-miyu",
+      "en_full": "Izawa Miyu",
+      "ja": "井澤美優",
+      "nicks": [
+        "ざわちゃん"
+      ],
+      "team": "KIV",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/101",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "imamura-maria",
+      "en_full": "Imamura Maria",
+      "ja": "今村麻莉愛",
+      "nicks": [
+        "まーさん"
+      ],
+      "team": "KIV",
+      "gen": "draft-2nd",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/56",
+      "note": "出身群馬県. Team KIV captain."
+    },
+    {
+      "id": "oba-risaki",
+      "en_full": "Oba Risaki",
+      "ja": "大庭凜咲",
+      "nicks": [
+        "りちゃき"
+      ],
+      "team": "KIV",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/106",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "kuriyama-rina",
+      "en_full": "Kuriyama Rina",
+      "ja": "栗山梨奈",
+      "nicks": [
+        "くりなちゃん"
+      ],
+      "team": "KIV",
+      "gen": "5th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/84",
+      "note": "出身大分県."
+    },
+    {
+      "id": "takemoto-kurumi",
+      "en_full": "Takemoto Kurumi",
+      "ja": "竹本くるみ",
+      "nicks": [
+        "くるたん"
+      ],
+      "team": "KIV",
+      "gen": "5th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/87",
+      "note": "出身東京都."
+    },
+    {
+      "id": "tachibana-kokoro",
+      "en_full": "Tachibana Kokoro",
+      "ja": "立花心良",
+      "nicks": [
+        "ここっぺ"
+      ],
+      "team": "KIV",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/110",
+      "note": "出身福岡県."
+    },
+    {
+      "id": "fukui-karen",
+      "en_full": "Fukui Karen",
+      "ja": "福井可憐",
+      "nicks": [
+        "かれんれん"
+      ],
+      "team": "KIV",
+      "gen": "6th",
+      "lookalikes": [],
+      "shows": [],
+      "status": "active",
+      "source": "https://www.hkt48.jp/profile/111",
+      "note": "出身長崎県."
+    },
+    {
+      "id": "ishibashi-ibuki",
+      "en_full": "Ishibashi Ibuki",
+      "ja": "石橋颯",
+      "nicks": [],
+      "team": null,
+      "gen": null,
+      "lookalikes": [],
+      "shows": [],
+      "status": "graduate",
+      "source": "https://www.hkt48.jp/news/2026/11/11367",
+      "note": "Former Team H member. Graduation performance and activity ended 2026-11-03."
     }
   ]
 }

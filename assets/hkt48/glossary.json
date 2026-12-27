@@ -147,7 +147,7 @@
         "Yui-chan as default for Yuina"
       ],
       "note": "Ishimatsu Yuina (石松結菜). Spoken ゆいな → EN **Yuina** / Yuina-san / Yuina-chan. ≠ Yamauchi Yuuna (ゆうな). Whisper often emits ゆうな/ゆういな/Yuna — verify per beat; never global-replace. Default ASS nick: Yuina (not Yui-chan unless that nick is actually spoken). Catch: yuina-niko-catch (困り顔/タレ目/いつもニコニコ). Age floats with DOB 2012-01-28. Official profile index lists her under Team H as of 2026-11.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
@@ -232,7 +232,7 @@
         "沙耶ちゃん when さえちゃん spoken"
       ],
       "note": "Kurihara Sae (さえ). Whisper often writes さあやさん for さえさん. ≠ Morisaki Saaya. Lock from ear; Sae-san / Sae-chan as spoken. Whisper trap: Sayashi/鞘師さん ← さえさん; EN **Sae-san** when さえさん spoken. Sae≠Saaya. Team H on mobile profile/46 (3rd gen). No long theater catch stack — intros are often name-line only. Graduation announced 2026-10-31 at the Team H 目撃者 show (hkt48.jp/news/2026/10/11365); activity ends ~spring 2027, exact date TBD. Pair name さえミリー = Sae + Yamashita Emiri (see saemiri-duo); ASR 'Sayumiri'. Speaker hint 250322: she called herself an 'auntie fan' of りのえる / ひじちー and told the album story. ASR 栗原沙耶 / 沙耶ちゃんこと is 紗英 / さえちゃん; no long theater catch stack is published. Nickname さえオンニ / さえおんに (\"Sae-onni\") used by Ryuto Ayane and accepted by Sae herself (confirmed via @Ryuchan63 X post 2026-12-24 and 2026-12-12 radio talk); ASR may write サエオンに.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-24T22:57:00+01:00",
       "updated_by": "verifier"
@@ -329,7 +329,7 @@
         "inventing rest date from ASR alone"
       ],
       "note": "2nd gen, Team H; official nick まいちゃん (profile/42); DOB 1996-09-21 (so 30 from 2026-09-21). Had a full activity rest from 2025-05 (hkt48.jp/news/2025/05/10570); back on Team H casts by 2026-10.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-11-04T11:30:00+01:00",
       "updated_by": "verifier"
@@ -357,7 +357,7 @@
         "Yanase Rea"
       ],
       "note": "ASR often れいや→Reiya; lock Reia (Yanase Reia). Reject Reiya / Rea. Catch: reia-princess-catch (清く正しく美しく／令和のレイア姫). Official profile index lists her under Team H as of 2026-11.",
-      "confidence": "confirmed",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-11-12T23:20:00+01:00",
       "updated_by": "verifier"
@@ -384,7 +384,7 @@
         "ゆいな"
       ],
       "note": "Yamauchi Yuna / EN nick **Yuuna** (official ゆうな / ゆーな). 3rd gen (2013-11). Team TII 2016-03 to the 2022-10 class change, Team H from 2023-02 (hkt48.jp/profile/ and 48pedia). ≠ Ishimatsu Yuina. Same show may contain both; lock per beat from cast+ear. Reject collapsing to bare Yuna in ASS. No distinctive published catch found (48pedia only has a name-line, still citing TII; age floats).",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-11-12T16:45:00+01:00",
       "updated_by": "verifier"
@@ -405,7 +405,7 @@
       "team": "KIV",
       "reject": [],
       "note": "2nd gen (2012-09); official nick ゆかちゃん (profile/23). Spoken ゆかたん common. Theater catch this era: yukatan-yasashii-hana-catch LOCKED (博多に咲く優しい花 — not みかん-lead). Same-gen rest talk with まいさん → Fuchigami Mai. Portrait-cookie ASR trap → yuka-nigaoe-cookie-asr-trap. Team KIV since the 2023 team change (48pedia; listed on the official 2025-04 Team KIV stage cast).",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-10-24T15:11:08+02:00",
       "updated_by": "verifier"
@@ -673,7 +673,7 @@
       "team": null,
       "reject": [],
       "note": "Official nick ねねちゃん; 4th gen, ex-Team KIV, Miyazaki. Graduated 2026-03-08 (48pedia), so ねねさん in later junior MC is a past-tense mention of her. Catch on 48pedia: 私にハートを奪われたあなたは私をあなたの地頭へ（任命！）してください — early form; later live catch not locked.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-10-31T21:15:00+01:00",
       "updated_by": "verifier",
@@ -1492,7 +1492,7 @@
       "en_full": "7th generation (nanaki)",
       "type": "jargon",
       "note": "ASR 七木/ナナキ = 七期 members, not a person named Nanaki (prior clip lesson) ASS EN for gen shorthand ななき/七期 → **7th gen** — never person-name Nanaki. Exception: locked spoken collective nick **nanaki-chan** (see nanaki-chan-handoff) stays nanaki-chan.",
-      "confidence": "provisional",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-10-02T23:25:41+02:00",
       "updated_by": "subtitler",
@@ -2684,7 +2684,7 @@
         "Rokki (as member name)"
       ],
       "note": "ロッキー／ろっきー = 六期生 collective. ASS EN always Nth gen / 6th gen(s) — not Rokky/Rokki even for “Rokky pose”. Same pattern for nanaki→7th gen. Source: sources/rokky-rokki-6th-gen.md",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-10-07T10:00:00+02:00",
       "updated_by": "verifier",
@@ -2705,7 +2705,7 @@
       "en_full": "Fukuoka-area nickname for chironomid/midge swarms over people's heads (not literal brain-eaters); cf 頭虫. Everyday slang like アホ虫 stays ASS-only — not a glossary lock.",
       "type": "dialect",
       "locked": false,
-      "confidence": "high",
+      "confidence": "provisional",
       "reject": [],
       "note": "Confirmed via dialect writeups / 月曜から夜ふかし feature. ASS: romaji + short gloss. Do not promote everyday JA (e.g. アホ虫, 村民) into glossary — gloss those in ASS only. This entry is the dialect insect nickname only; left unlocked.",
       "updated": "2026-10-02T23:25:41+02:00",
@@ -3484,7 +3484,7 @@
         "Fukui Karen for ひじり"
       ],
       "note": "Ex-HKT48 5th gen (Team H, profile/82; nick ヒジリン per 48pedia citing the official profile); announced 2024-12-17 at the 目撃者 show (official 2024/12/10229), graduation show 2025-03-22 17:00, activity ended that day (official 2025/03/10459); joined Hirata Office voice-actor section 2025-04. Okinawa (Miyakojima). Catch: see hijiri-hijiki-catch (PROV). Later ひじり mentions by peers are usually off-stage — confirm by context/ear. Exception: OG guest appearances confirmed by a source (e.g. the 5th-gen OG guests at Ishibashi Ibuki's 2026-11-03 graduation show, see sources) may be speaker-tagged.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-02T17:00:00+01:00",
       "updated_by": "verifier"
@@ -3594,7 +3594,7 @@
         "on-stage speaker tag after her 2025-01-27 graduation"
       ],
       "note": "Ex-HKT48 6th gen, Team H; official nick ななちゃん; graduated 2025-01-27 (48pedia). Same gen as Izawa Miyu and Kitagawa Hiiro (sang as a unit with them). A peer's ななかちゃん off-stage mention after early 2025 is probably her, but that mapping is unconfirmed. EN as spoken (Nanaka-chan). Graduation announced 2024-10-18 at a Team H show (fan recap; Hijiri stood 4th from her on stage left). Peers say 最上ちゃん / ななちゃん; ASR 'Mogami-chan' = 最上ちゃん = her (PROV-strong). Speaker hint 250322: Jitoe Nene told this story.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -4508,7 +4508,7 @@
       "team": null,
       "reject": [],
       "note": "Ex-member (graduated 2022); center of Cinderella Nante Inai (14th-single coupling). Alumni are talked about by first name plus san.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-10-24T15:11:08+02:00",
       "updated_by": "verifier"
@@ -6547,7 +6547,7 @@
       "team": "H",
       "reject": [],
       "note": "Heard at her 2025-03-22 graduation show (self-intro, then the 2018 debut intro reenacted in the graduation block): 栄養満点の食べものと言えばひじき。元気満点の南国娘と言えば～？(ひじりー！)。ありがとうございます。沖縄県から飛んできました、二十歳、チームHの川平聖です。 2018-11-26 debut original (akb48memo ear-copy): 私が「南国娘といえば？」と言ったら「ひじり」と言ってください。…沖縄県から飛んできました、14歳 中学2年生のひじりんこと川平聖です。お願いします。 Age/school slot changes per era (○○歳 / 14歳中2 / 二十歳＋チームH). Crowd answers ひじりー. ASR trap ひじき/ひじり. Any ad-lib after ありがとうございます is ear-only.",
-      "confidence": "confirmed",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier",
@@ -6571,7 +6571,7 @@
         "Sakamoto Erena for えるたん/ゆえる"
       ],
       "note": "Ex-HKT48 Draft 3rd gen, Team H; official nick ゆえる (48pedia citing the official profile); announced 2024-12-05, graduated 2025-03-08 (48pedia). Absent from later casts; peer mentions are off-stage. A fan thread wrote えるたん for her (PROV) — not Sakamoto Erena (えれなたん). ASR trap: 'Rieru-chan' = ゆえる(ちゃん) (250322: Rino made her graduation album; fan recap 'ゆえるのときが初めて'). Pair name りのえる = Rino + Yueru (see rinoeru-duo).",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier",
@@ -6672,7 +6672,7 @@
       "team": null,
       "reject": [],
       "note": "Ex-HKT48 1st gen (graduated 2021-05-29; 48pedia). Official nick まどか; まどちゃん / まーちゃん used by peers. Team Blue (博多なないろ) 1st period only. Mention only in 2025 shows (e.g. Aki's Team Blue list at the 2025-03-22 Hijiri show: 'Mado-chan').",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6694,7 +6694,7 @@
         "Kudo Riko (STU48, りこち)"
       ],
       "note": "Ex-HKT48 2nd gen, Team H (graduated 2022-12-05; 48pedia). Official nick りこぴ. In 250322 Hijiri show, 'Rikopi-san found the lost retainer' (Yamauchi's skit story) = her (PROV-strong; only りこぴ in HKT; ear).",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6713,7 +6713,7 @@
         "Sayumiri"
       ],
       "note": "Duo name of Kurihara Sae and Yamashita Emiri (AKB48LOVER 2022 Niigata trip show / Yoka×Yoka stream). ASR 'Sayumiri' ← さえミリー. Spoken as one name, EN Saemiri-san.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6732,7 +6732,7 @@
         "Rino Eru as two separate guests"
       ],
       "note": "Duo name of Sakamoto Rino and Ito Yueru (close friends; Rino's 2024-11 letter; Yueru graduated 2025-03-08). Fan recap of 250322 writes りのえるさん. Pair talk: 250322 Hiiro 'Rinoeru-san matched Hijiro'.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6752,7 +6752,7 @@
       "team": "H",
       "reject": [],
       "note": "Pair names from the 2025-03-22 graduation show: ヒジロー = Kawahira Hijiri + Kitagawa Hiiro (matched by Rinoeru); ひじちー = Hijiri + Ichimura Airi (Aichi); fan song 'ひじちーForever' (Aichi's talk). Fan recap spelling; ear for long vowel.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6775,8 +6775,8 @@
         "tandy",
         "Nankuru nice"
       ],
-      "note": "Hijiri is from Miyakojima: たんでぃがーたんでぃ (Miyako-ふつ, thank you); ハイサイ (Okinawan hello, also in her official farewell message); なんくるないさー (it'll work out). 250322 greeting chain (haisai → tandigatandi → nankurunaisa) is followed by a jokey 'just lining up Okinawan words' tease — fan recap attributes it to Sakamoto Rino (PROV-strong, ear/diarizer). Hijiri says tandigatandi in the final greeting. Shisa (シーサー) T-shirt story: 'nankurunaisa' shirt worn by Aichi, mistaken for the Okinawan newcomer by 5th gen.",
-      "confidence": "confirmed",
+      "note": "Hijiri is from Miyakojima: たんでぃがーたんでぃ (Miyako-ふつ, thank you); ハイサイ (Okinawan hello, also in her official farewell message); なんくるないさー (it'll work out). 250322 greeting chain (haisai → tandigatandi → nankurunaisa) is followed by a jokey 'just lining up Okinawan words' tease — fan recap attributes it to Sakamoto Rino (PROV-strong, ear/speaker diarization). Hijiri says tandigatandi in the final greeting. Shisa (シーサー) T-shirt story: 'nankurunaisa' shirt worn by Aichi, mistaken for the Okinawan newcomer by 5th gen.",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6792,7 +6792,7 @@
       "team": null,
       "reject": [],
       "note": "Song from the 'Hakata Legend' show; at the 2021 10th-anniversary special show Murashige Anna did a pictogram parody with Imada Mina, Akiyoshi Yuka, Kawahira Hijiri (Nishinippon). 250322 talk: 'deer (Sento-kun) … Tengoku Yarou … white tights' refers to this.",
-      "confidence": "high",
+      "confidence": "locked",
       "locked": true,
       "updated": "2026-12-02T19:30:00+01:00",
       "updated_by": "verifier"
@@ -6813,7 +6813,7 @@
       "team": "KKS",
       "reject": [],
       "note": "Kure Yuna's signature: くれくれ call, wand-wave 魔法 and pose; fans/members copy it. Bits: ちょいくれ = a little dose of kure; くれNo.1 = title she gave a favourite (fan recap). Pose = 'Kure-kure pose'.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-03T13:10:00+01:00",
       "updated_by": "verifier"
@@ -6829,7 +6829,7 @@
       "team": "KKS",
       "reject": [],
       "note": "Kure Yuna's formal business-keigo greeting (fan recap quotes it verbatim; members tease it, e.g. on her X videos). Keep one consistent EN across cues so the callback lands.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-03T13:10:00+01:00",
       "updated_by": "verifier"
@@ -6847,7 +6847,7 @@
       "team": "",
       "reject": [],
       "note": "Theater call shouted when the MC announces the last song. Subtitle as a short exclamation (Wait a minute!). ASR may turn it into 終わったー / 待ったー mush.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-03T13:10:00+01:00",
       "updated_by": "verifier"
@@ -6866,7 +6866,7 @@
       "team": "",
       "reject": [],
       "note": "Fan slang for liking everyone equally; a member may say it about someone who says 'I love you all'. Gloss once if the joke needs it.",
-      "confidence": "confirmed",
+      "confidence": "provisional",
       "locked": false,
       "updated": "2026-12-03T13:10:00+01:00",
       "updated_by": "verifier"
