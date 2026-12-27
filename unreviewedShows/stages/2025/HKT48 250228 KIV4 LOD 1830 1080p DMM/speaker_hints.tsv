@@ -1,0 +1,930 @@
+start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner_up
+0:08:43.48	0:08:46.54	radio_name	Sakamoto Erena	今日のお便りはエレさんが読みます	Sakamoto Erena	medium	0.602	0.065	Jitoe Nene
+0:08:47.62	0:08:51.36	radio_name	Member	ラジオネーム大阪のターさんからもらいました	unsure	unsure	0.481	0.04	Sakamoto Erena
+0:08:51.36	0:08:56.28	radio_name	Member	この2月末をもってHKT劇場初観覧13周年を迎えました	unsure	unsure	0.644	0.042	Akiyoshi Yuka
+0:08:56.98	0:08:59.62	radio_name	Sakamoto Erena	ここに天使がいる限り輝い続けます	Sakamoto Erena	medium	0.547	0.06	Jitoe Nene
+0:09:29.38	0:09:31.96	radio_name	Member	みなさん2月ラスト一緒にウェーブお願いします	unsure	unsure	0.388	0.068	Izawa Miyu
+0:09:32.30	0:09:32.94	radio_name	Member	せーの!	unsure	unsure	0.188	0.03	Fukui Karen
+0:17:45.33	0:17:46.41	intro	Crowd	イエーイ	unsure	unsure	0.296	0.002	Ihara Hanna
+0:17:51.21	0:17:53.31	intro	Jitoe Nene	皆さんこんばんはHKT48	Jitoe Nene	medium	0.747	0.236	Tachibana Kokoro
+0:17:54.25	0:17:55.61	intro	All	チームKIVです	unsure	unsure	0.426	0.1	Morisaki Saaya
+0:18:01.87	0:18:04.69	intro	Jitoe Nene	チームKIVここにだって天使はいる公演が始まりました	Jitoe Nene	medium	0.724	0.107	Tachibana Kokoro
+0:18:04.69	0:18:07.79	intro	Jitoe Nene	まず最初に青い月が見てるからレディオネーム	Jitoe Nene	medium	0.757	0.133	Tachibana Kokoro
+0:18:07.79	0:18:10.87	intro	Jitoe Nene	ここにだって天使はいるカトレアの花を見るたびに思い出す	Jitoe Nene	medium	0.826	0.145	Tachibana Kokoro
+0:18:10.87	0:18:12.59	intro	Jitoe Nene	ゆきゆき続けて聞いていただきましたが	Jitoe Nene	medium	0.77	0.129	Tachibana Kokoro
+0:18:12.59	0:18:14.17	intro	Jitoe Nene	皆さん盛り上がってますか	Jitoe Nene	medium	0.61	0.151	Ouchi Rinka
+0:18:16.96	0:18:17.40	intro	Member	ありがとうございます	unsure	unsure	0.203	0.035	Oba Risaki
+0:18:18.76	0:18:20.18	intro	Jitoe Nene	それでは写真を撮りましょう	Jitoe Nene	medium	0.609	0.079	Tachibana Kokoro
+0:18:20.18	0:18:20.88	intro	Crowd	はーい	unsure	unsure	0.183	0.005	Imamura Maria
+0:18:22.56	0:18:23.62	intro	Member	今日暑いですね	unsure	unsure	0.608	0.016	Izawa Miyu
+0:18:23.62	0:18:24.08	intro	Member	暖かいですね	unsure	unsure	0.312	0.059	Oba Risaki
+0:18:33.66	0:18:34.78	intro	Jitoe Nene	何しましょう	Jitoe Nene	medium	0.588	0.071	Tachibana Kokoro
+0:18:36.60	0:18:38.34	intro	Morisaki Saaya	2月ラストですよ	Morisaki Saaya	medium	0.554	0.125	Tanaka Iori
+0:18:39.06	0:18:39.78	intro	Member	にー	unsure	unsure	0.157	0.025	Sakamoto Erena
+0:18:49.30	0:18:50.38	intro	Member	なんかないかな	unsure	unsure	0.491	0.044	Jitoe Nene
+0:18:51.61	0:18:52.15	intro	Member	にー	unsure	unsure	0.389	0.075	Tanaka Iori
+0:18:55.50	0:18:56.22	intro	Akiyoshi Yuka	にこにこ	Akiyoshi Yuka	medium	0.439	0.062	Sakamoto Erena
+0:19:07.58	0:19:09.70	intro	Jitoe Nene	初心に帰って警報にしますか	Jitoe Nene	medium	0.775	0.166	Sakamoto Erena
+0:19:09.74	0:19:10.26	intro	Member	はい	unsure	unsure	0.306	0.007	Yasui Hina
+0:19:16.76	0:19:17.12	intro	Member	ありがとうございます	unsure	unsure	0.229	0.019	Morisaki Saaya
+0:19:22.00	0:19:25.02	intro	Jitoe Nene	今撮った写真は終演後にロビーにて販売されますので	Jitoe Nene	medium	0.836	0.155	Tachibana Kokoro
+0:19:25.02	0:19:27.46	intro	Jitoe Nene	ぜひお立ち寄りください	Jitoe Nene	medium	0.818	0.151	Tachibana Kokoro
+0:19:27.46	0:19:28.50	intro	Jitoe Nene	よろしくお願いします	unsure	unsure	0.661	0.142	Tachibana Kokoro
+0:19:29.40	0:19:30.12	intro	Member	よろしくお願いします	unsure	unsure	0.218	0.051	Morisaki Saaya
+0:19:35.82	0:19:38.02	intro	Jitoe Nene	ここからは一人ずつ自己紹介をさせてください	Jitoe Nene	medium	0.751	0.125	Tachibana Kokoro
+0:19:38.38	0:19:39.50	intro	Jitoe Nene	今日のお題は	Jitoe Nene	medium	0.627	0.217	Sakamoto Erena
+0:19:40.00	0:19:44.10	intro	Jitoe Nene	今年の2月はどういったフェブラリーだった?です	Jitoe Nene	medium	0.876	0.294	Tachibana Kokoro
+0:19:45.31	0:19:46.79	intro	Jitoe Nene	じゃあキヨシさんからお願いします	Jitoe Nene	medium	0.562	0.109	Tachibana Kokoro
+0:19:47.41	0:19:50.41	intro	Akiyoshi Yuka	はい、私がなりたいって言ったらなりたいって言ってください	Akiyoshi Yuka	medium	0.748	0.191	Sakamoto Erena
+0:19:50.41	0:19:50.97	intro	Member	お願いします	unsure	unsure	0.317	0.034	Takemoto Kurumi
+0:19:51.75	0:19:52.47	intro	Crowd	はーい	unsure	unsure	0.045	0.04	Imamura Maria
+0:19:53.31	0:19:56.53	intro	Akiyoshi Yuka	はい、博多に咲く優しい花になりたーい	Akiyoshi Yuka	medium	0.526	0.067	Ihara Hanna
+0:19:56.62	0:19:58.44	intro	Crowd	なりたーい	unsure	unsure	0.205	0.041	Oba Risaki
+0:19:59.82	0:20:00.18	intro	Member	ありがとうございます	unsure	unsure	0.193	0.001	Akiyoshi Yuka
+0:20:00.66	0:20:04.06	intro	Akiyoshi Yuka	お芝居とギターが大好きなゆかちゃんこと秋吉優花です	Akiyoshi Yuka	medium	0.802	0.273	Ihara Hanna
+0:20:04.06	0:20:04.82	intro	Crowd	ゆかちゃん	unsure	unsure	0.321	0.027	Ouchi Rinka
+0:20:08.76	0:20:09.12	intro	Member	ありがとうございます	unsure	unsure	0.141	0.059	Imamura Maria
+0:20:09.86	0:20:10.22	intro	Member	ありがとうございます	unsure	unsure	0.284	0.021	Akiyoshi Yuka
+0:20:11.18	0:20:14.94	intro	Akiyoshi Yuka	私の今年の2月はどういったフェブラリーだったっていうのは	Akiyoshi Yuka	medium	0.876	0.328	Ihara Hanna
+0:20:14.94	0:20:17.88	intro	Akiyoshi Yuka	終わったり始まったりっていうことなんですけど	Akiyoshi Yuka	medium	0.847	0.226	Sakamoto Erena
+0:20:17.88	0:20:22.74	intro	Akiyoshi Yuka	昨日そこのマークイズでやってたアップアップというラジオが	Akiyoshi Yuka	medium	0.862	0.402	Sakamoto Erena
+0:20:22.74	0:20:24.74	intro	Akiyoshi Yuka	最終回を迎えたんです	Akiyoshi Yuka	medium	0.76	0.182	Sakamoto Erena
+0:20:24.74	0:20:25.94	intro	Akiyoshi Yuka	お疲れ様でした	Akiyoshi Yuka	medium	0.587	0.113	Sakamoto Erena
+0:20:25.94	0:20:27.06	intro	Member	お疲れ様です	unsure	unsure	0.331	0.08	Imamura Maria
+0:20:28.43	0:20:29.47	intro	Akiyoshi Yuka	そうなんですよ	Akiyoshi Yuka	medium	0.609	0.156	Ihara Hanna
+0:20:29.99	0:20:33.31	intro	Akiyoshi Yuka	4時間毎週公開生放送してて	Akiyoshi Yuka	medium	0.825	0.348	Sakamoto Erena
+0:20:34.87	0:20:39.59	intro	Akiyoshi Yuka	最後は結構大家族みたいな感じで楽しくやったりとか	Akiyoshi Yuka	medium	0.889	0.29	Sakamoto Erena
+0:20:39.59	0:20:41.85	intro	Akiyoshi Yuka	ハニーさんっていう相方の	Akiyoshi Yuka	medium	0.81	0.379	Ihara Hanna
+0:20:41.85	0:20:43.61	intro	Akiyoshi Yuka	なんか大きい人と一緒にずっと	Akiyoshi Yuka	medium	0.759	0.371	Ihara Hanna
+0:20:43.61	0:20:45.55	intro	Akiyoshi Yuka	4時間やってたんですけど	Akiyoshi Yuka	medium	0.768	0.327	Ihara Hanna
+0:20:45.89	0:20:47.95	intro	Akiyoshi Yuka	最終回はめっちゃ泣いてらっしゃって	Akiyoshi Yuka	medium	0.815	0.266	Sakamoto Erena
+0:20:47.95	0:20:49.39	intro	Akiyoshi Yuka	まだラジコで聞けるので	Akiyoshi Yuka	medium	0.814	0.433	Sakamoto Erena
+0:20:49.39	0:20:51.27	intro	Akiyoshi Yuka	よかったら聞いてほしいなって思うんですけど	Akiyoshi Yuka	medium	0.826	0.341	Ihara Hanna
+0:20:51.65	0:20:52.83	intro	Akiyoshi Yuka	始まったことが	Akiyoshi Yuka	medium	0.719	0.244	Sakamoto Erena
+0:20:53.23	0:20:54.79	intro	Akiyoshi Yuka	サブスクを始めました	Akiyoshi Yuka	medium	0.688	0.183	Takemoto Kurumi
+0:20:55.27	0:20:56.25	intro	Akiyoshi Yuka	っていうことなんです	Akiyoshi Yuka	medium	0.555	0.175	Sakamoto Erena
+0:20:56.25	0:20:57.39	intro	Akiyoshi Yuka	サブスクは	Akiyoshi Yuka	medium	0.443	0.168	Ihara Hanna
+0:21:00.09	0:21:00.91	intro	Member	でそれも	unsure	unsure	0.396	0.092	Sakamoto Erena
+0:21:00.91	0:21:02.37	intro	Akiyoshi Yuka	昨日だったので	Akiyoshi Yuka	medium	0.71	0.377	Takemoto Kurumi
+0:21:02.87	0:21:05.21	intro	Akiyoshi Yuka	ラジオは終わってサブスクは始まったんですけど	Akiyoshi Yuka	medium	0.817	0.356	Sakamoto Erena
+0:21:05.73	0:21:07.31	intro	Akiyoshi Yuka	TNCで福岡に	Akiyoshi Yuka	medium	0.742	0.309	Sakamoto Erena
+0:21:07.31	0:21:09.29	intro	Akiyoshi Yuka	音楽番組を作りたいっていう番組やってて	Akiyoshi Yuka	medium	0.756	0.328	Sakamoto Erena
+0:21:09.67	0:21:11.57	intro	Akiyoshi Yuka	そこの松熊健太さんと	Akiyoshi Yuka	medium	0.817	0.325	Ihara Hanna
+0:21:11.57	0:21:13.57	intro	Akiyoshi Yuka	おほしん太郎さんとバンドを組みまして	Akiyoshi Yuka	medium	0.763	0.324	Ihara Hanna
+0:21:14.23	0:21:15.59	intro	Akiyoshi Yuka	そのバンドの曲を	Akiyoshi Yuka	medium	0.714	0.343	Sakamoto Erena
+0:21:15.59	0:21:17.15	intro	Akiyoshi Yuka	サブスク開禁したんですよ	Akiyoshi Yuka	medium	0.73	0.366	Sakamoto Erena
+0:21:17.15	0:21:17.45	intro	Member	すごい	unsure	unsure	0.13	0.022	Eguchi Kokoha
+0:21:18.01	0:21:19.39	intro	Sakamoto Erena	聞きました聞きました	Sakamoto Erena	medium	0.426	0.119	Akiyoshi Yuka
+0:21:20.39	0:21:21.81	intro	Sakamoto Erena	ひそかにもう聞きました	Sakamoto Erena	medium	0.548	0.064	Jitoe Nene
+0:21:22.57	0:21:23.65	intro	Akiyoshi Yuka	3曲聞いた	Akiyoshi Yuka	medium	0.558	0.108	Sakamoto Erena
+0:21:23.65	0:21:25.37	intro	Akiyoshi Yuka	そうなんです3曲開禁して	Akiyoshi Yuka	medium	0.823	0.331	Ihara Hanna
+0:21:25.37	0:21:26.63	intro	Akiyoshi Yuka	ギター弾いたりとか	Akiyoshi Yuka	medium	0.683	0.242	Takemoto Kurumi
+0:21:27.25	0:21:28.63	intro	Akiyoshi Yuka	あとは作詞もして	Akiyoshi Yuka	medium	0.69	0.259	Sakamoto Erena
+0:21:28.63	0:21:30.25	intro	Akiyoshi Yuka	バイバイセコーっていう	Akiyoshi Yuka	medium	0.682	0.285	Ihara Hanna
+0:21:31.01	0:21:33.47	intro	Akiyoshi Yuka	自転車を買ってほしいなっていう曲	Akiyoshi Yuka	medium	0.824	0.412	Sakamoto Erena
+0:21:35.01	0:21:36.11	intro	Akiyoshi Yuka	その主曲の	Akiyoshi Yuka	medium	0.573	0.315	Ihara Hanna
+0:21:36.11	0:21:38.25	intro	Akiyoshi Yuka	3曲の中の1個がその曲なんですけど	Akiyoshi Yuka	medium	0.75	0.357	Sakamoto Erena
+0:21:38.69	0:21:39.33	intro	Akiyoshi Yuka	そうなんです	unsure	unsure	0.545	0.198	Ihara Hanna
+0:21:40.00	0:21:42.32	intro	Akiyoshi Yuka	で、そのなんかサビ前の歌詞に	Akiyoshi Yuka	medium	0.83	0.377	Ihara Hanna
+0:21:43.37	0:21:45.11	intro	Akiyoshi Yuka	やっぱ私歩くのが苦手だから	Akiyoshi Yuka	medium	0.801	0.359	Ihara Hanna
+0:21:45.81	0:21:48.91	intro	Akiyoshi Yuka	なんか、いのただたかってすごいなみたいな歌詞を	Akiyoshi Yuka	medium	0.845	0.363	Sakamoto Erena
+0:21:49.35	0:21:52.45	intro	Akiyoshi Yuka	ちょっと入れたのがポイントなのでよかったら聴いてみてくださいね	Akiyoshi Yuka	medium	0.721	0.259	Sakamoto Erena
+0:21:52.89	0:21:54.77	intro	Akiyoshi Yuka	今日は一日よろしくお願いしまーす	Akiyoshi Yuka	medium	0.572	0.167	Eguchi Kokoha
+0:21:54.77	0:21:55.87	intro	Crowd	イェーイ	unsure	unsure	0.139	0.066	Takemoto Kurumi
+0:21:59.45	0:22:02.37	intro	Eguchi Kokoha	はい、みんなココのことを探してくださーい	Eguchi Kokoha	medium	0.86	0.377	Izawa Miyu
+0:22:02.37	0:22:04.57	intro	Crowd	ココにいるー?	unsure	unsure	0.338	0.113	Takemoto Kurumi
+0:22:04.57	0:22:05.42	intro	Eguchi Kokoha	ここだよ	unsure	unsure	0.204	0.024	Tanaka Iori
+0:22:07.23	0:22:07.59	intro	Eguchi Kokoha	ありがとうございます	unsure	unsure	0.428	0.116	Imamura Maria
+0:22:07.99	0:22:10.19	intro	Eguchi Kokoha	いつでもココで待ってるけんココのとこに	Eguchi Kokoha	medium	0.719	0.217	Fukui Karen
+0:22:10.19	0:22:10.97	intro	Eguchi Kokoha	会いにこんね	Eguchi Kokoha	medium	0.601	0.255	Imamura Maria
+0:22:10.97	0:22:14.89	intro	Eguchi Kokoha	長崎県出身高校2年生17歳のここちゃんこと江口心々華です	Eguchi Kokoha	medium	0.818	0.3	Izawa Miyu
+0:22:14.89	0:22:15.85	intro	Crowd	ココちゃん	unsure	unsure	0.463	0.027	Morisaki Saaya
+0:22:18.64	0:22:19.04	intro	Member	ありがとうございます	unsure	unsure	0.191	0.027	Eguchi Kokoha
+0:22:19.88	0:22:20.28	intro	Eguchi Kokoha	ありがとうございます	unsure	unsure	0.567	0.207	Sakamoto Erena
+0:22:20.74	0:22:23.20	intro	Eguchi Kokoha	私の2月のそういうこと	Eguchi Kokoha	medium	0.872	0.469	Izawa Miyu
+0:22:23.20	0:22:25.36	intro	Eguchi Kokoha	フェブラリーだったなってことは	Eguchi Kokoha	medium	0.813	0.356	Izawa Miyu
+0:22:25.92	0:22:27.36	intro	Eguchi Kokoha	ん?あってます?	Eguchi Kokoha	medium	0.524	0.319	Sakamoto Erena
+0:22:28.18	0:22:29.14	intro	Member	どういった	unsure	unsure	0.331	0.075	Tachibana Kokoro
+0:22:29.14	0:22:30.82	intro	Eguchi Kokoha	どういったフェブラリーだったか	Eguchi Kokoha	medium	0.662	0.275	Sakamoto Erena
+0:22:30.82	0:22:33.68	intro	Eguchi Kokoha	私最近ラーメンにハマってて	Eguchi Kokoha	medium	0.896	0.493	Oba Risaki
+0:22:33.68	0:22:36.48	intro	Eguchi Kokoha	2月すごい食べたなって思ったんですよ	Eguchi Kokoha	medium	0.878	0.428	Izawa Miyu
+0:22:36.48	0:22:36.94	intro	Eguchi Kokoha	ラーメンを	unsure	unsure	0.487	0.298	Imamura Maria
+0:22:36.94	0:22:39.80	intro	Eguchi Kokoha	写真いつも撮るんですよラーメン食べるときに	Eguchi Kokoha	medium	0.866	0.475	Sakamoto Erena
+0:22:39.80	0:22:41.08	intro	Eguchi Kokoha	だから何杯	Eguchi Kokoha	medium	0.842	0.41	Yasui Hina
+0:22:41.08	0:22:43.74	intro	Eguchi Kokoha	何杯食べたんだろうと思ったら	Eguchi Kokoha	medium	0.824	0.448	Izawa Miyu
+0:22:43.74	0:22:44.78	intro	Eguchi Kokoha	7杯食べてて	Eguchi Kokoha	medium	0.786	0.367	Sakamoto Erena
+0:22:44.78	0:22:47.90	intro	Eguchi Kokoha	4日に1回食べてるんだって思ったんですけど	Eguchi Kokoha	medium	0.817	0.417	Izawa Miyu
+0:22:48.34	0:22:50.24	intro	Eguchi Kokoha	とあるラーメン屋さんにいた時に	Eguchi Kokoha	medium	0.849	0.382	Yasui Hina
+0:22:50.24	0:22:52.74	intro	Eguchi Kokoha	学生ラーメンっていうラーメンがあって	Eguchi Kokoha	medium	0.788	0.461	Sakamoto Erena
+0:22:52.74	0:22:54.28	intro	Eguchi Kokoha	学生証を見せたら	Eguchi Kokoha	medium	0.804	0.327	Yasui Hina
+0:22:54.66	0:22:57.22	intro	Eguchi Kokoha	ちょっと割引できるよっていうラーメンがあったので	Eguchi Kokoha	medium	0.849	0.484	Sakamoto Erena
+0:22:57.22	0:22:58.50	intro	Eguchi Kokoha	私学生なんですよ	Eguchi Kokoha	medium	0.819	0.444	Oba Risaki
+0:22:58.50	0:22:59.88	intro	Eguchi Kokoha	だから頼んだんですね	Eguchi Kokoha	medium	0.818	0.469	Yasui Hina
+0:23:00.38	0:23:02.40	intro	Eguchi Kokoha	美味しいなって思いながら食べてたら	Eguchi Kokoha	medium	0.864	0.409	Izawa Miyu
+0:23:02.78	0:23:04.88	intro	Eguchi Kokoha	レジの方の店員さんが	Eguchi Kokoha	medium	0.882	0.459	Yasui Hina
+0:23:04.88	0:23:07.80	intro	Eguchi Kokoha	学生証を見せてくださいっていう声が聞こえて	Eguchi Kokoha	medium	0.866	0.407	Izawa Miyu
+0:23:08.22	0:23:10.66	intro	Eguchi Kokoha	その方も学生なんだって思ってたら	Eguchi Kokoha	medium	0.866	0.497	Yasui Hina
+0:23:10.66	0:23:14.84	intro	Eguchi Kokoha	私学生証見せてくださいって言われてないよって思ったんですよ	Eguchi Kokoha	medium	0.724	0.228	Sakamoto Erena
+0:23:14.84	0:23:18.42	intro	Eguchi Kokoha	私見せなくても学生って思われたってことじゃないですか	Eguchi Kokoha	medium	0.706	0.197	Tachibana Kokoro
+0:23:18.42	0:23:20.96	intro	Eguchi Kokoha	だからちょっと子供っぽかったのかなって思ったんですけど	Eguchi Kokoha	medium	0.801	0.469	Sakamoto Erena
+0:23:21.34	0:23:23.74	intro	Eguchi Kokoha	まあなんかちょっと面白かったなっていう話です	Eguchi Kokoha	medium	0.882	0.521	Sakamoto Erena
+0:23:23.74	0:23:25.54	intro	Eguchi Kokoha	はい今日11よろしくお願いします	Eguchi Kokoha	medium	0.709	0.253	Izawa Miyu
+0:23:30.18	0:23:32.76	intro	Jitoe Nene	はい宮崎県出身チームKIVの地頭江ねねです	Jitoe Nene	medium	0.839	0.123	Tachibana Kokoro
+0:23:32.76	0:23:33.70	intro	Crowd	ねねちゃん	unsure	unsure	0.428	0.006	Fukui Karen
+0:23:35.95	0:23:36.31	intro	Member	ありがとうございます	unsure	unsure	0.16	0.014	Sakamoto Erena
+0:23:37.39	0:23:39.47	intro	Jitoe Nene	えっと私の今年の2月は	Jitoe Nene	medium	0.765	0.198	Sakamoto Erena
+0:23:40.00	0:23:41.52	intro	Jitoe Nene	豪華弁当フェブラリーなんですけど	Jitoe Nene	medium	0.873	0.254	Sakamoto Erena
+0:23:42.12	0:23:43.30	intro	Jitoe Nene	もうそうなんですよ	Jitoe Nene	medium	0.587	0.159	Sakamoto Erena
+0:23:43.30	0:23:45.74	intro	Jitoe Nene	もう本当に今年の1月に	Jitoe Nene	medium	0.84	0.253	Tachibana Kokoro
+0:23:46.42	0:23:48.72	intro	Jitoe Nene	HKT48ガラガラ大会で	Jitoe Nene	medium	0.774	0.195	Tachibana Kokoro
+0:23:48.72	0:23:51.14	intro	Jitoe Nene	豪華弁当の権利をいただいてから	Jitoe Nene	medium	0.877	0.24	Sakamoto Erena
+0:23:51.78	0:23:54.64	intro	Jitoe Nene	2月フェブラリーはKIVにとって	Jitoe Nene	medium	0.857	0.283	Tachibana Kokoro
+0:23:54.64	0:23:56.70	intro	Jitoe Nene	アニバーサリーフェブラリーなので	Jitoe Nene	medium	0.864	0.299	Tachibana Kokoro
+0:23:57.06	0:23:59.04	intro	Jitoe Nene	どうしても2月に使いたくて	Jitoe Nene	medium	0.829	0.255	Tachibana Kokoro
+0:23:59.04	0:24:01.96	intro	Jitoe Nene	でも2月がすごい生誕祭が多いのと	Jitoe Nene	medium	0.847	0.256	Tachibana Kokoro
+0:24:01.96	0:24:04.02	intro	Jitoe Nene	なかなか全員が集まらなくて	Jitoe Nene	medium	0.776	0.238	Sakamoto Erena
+0:24:04.02	0:24:06.24	intro	Jitoe Nene	どうしようどうしようって思ってた日に	Jitoe Nene	medium	0.851	0.247	Sakamoto Erena
+0:24:06.66	0:24:08.90	intro	Jitoe Nene	今日が一番ぴったりじゃないかと思って	Jitoe Nene	medium	0.725	0.21	Sakamoto Erena
+0:24:08.90	0:24:12.32	intro	Jitoe Nene	実は今日豪華弁当を執行してまいりました	Jitoe Nene	medium	0.787	0.241	Sakamoto Erena
+0:24:15.64	0:24:16.44	intro	Member	そうなんです	unsure	unsure	0.261	0.012	Takemoto Kurumi
+0:24:17.42	0:24:19.44	intro	Jitoe Nene	今日は本当に豪華弁当で	Jitoe Nene	medium	0.701	0.186	Tachibana Kokoro
+0:24:19.44	0:24:22.30	intro	Jitoe Nene	お弁当が来る前からみんながソワソワしていて	Jitoe Nene	medium	0.883	0.198	Tachibana Kokoro
+0:24:22.30	0:24:24.06	intro	Jitoe Nene	お弁当が来たら	Jitoe Nene	medium	0.658	0.165	Tachibana Kokoro
+0:24:24.06	0:24:27.33	intro	Jitoe Nene	お弁当が来たよーみたいな豪快みたいなのが出てて	Jitoe Nene	medium	0.75	0.252	Tachibana Kokoro
+0:24:27.95	0:24:29.95	intro	Jitoe Nene	それでお弁当なんですけど	Jitoe Nene	medium	0.743	0.209	Sakamoto Erena
+0:24:29.95	0:24:31.33	intro	Jitoe Nene	ここだけの話	Jitoe Nene	medium	0.803	0.239	Tachibana Kokoro
+0:24:31.79	0:24:35.67	intro	Jitoe Nene	一人30円くらいかかってるんですよ	Jitoe Nene	medium	0.75	0.178	Tachibana Kokoro
+0:24:36.17	0:24:38.47	intro	Jitoe Nene	本当の豪華弁当で そうなんです	Jitoe Nene	medium	0.772	0.227	Sakamoto Erena
+0:24:38.47	0:24:39.43	intro	Member	ちとえさんありがとうございます	unsure	unsure	0.456	0.009	Akiyoshi Yuka
+0:24:39.95	0:24:40.57	intro	Member	どういたしまして	unsure	unsure	0.451	0.034	Ihara Hanna
+0:24:40.57	0:24:42.83	intro	Jitoe Nene	私は一言も出してないんですけど	Jitoe Nene	medium	0.709	0.234	Sakamoto Erena
+0:24:42.83	0:24:43.51	intro	Jitoe Nene	そうなんですよ	unsure	unsure	0.631	0.143	Sakamoto Erena
+0:24:43.51	0:24:45.75	intro	Jitoe Nene	やっぱりHKTのお弁当っていうのは	Jitoe Nene	medium	0.856	0.254	Tachibana Kokoro
+0:24:46.19	0:24:48.13	intro	Jitoe Nene	基本茶色いというのが	Jitoe Nene	medium	0.802	0.258	Tachibana Kokoro
+0:24:48.13	0:24:50.47	intro	Jitoe Nene	やっぱり本当に毎日茶色だったんですよ	Jitoe Nene	medium	0.807	0.284	Morisaki Saaya
+0:24:50.47	0:24:53.35	intro	Jitoe Nene	なのに今日はお弁当を開いたら	Jitoe Nene	medium	0.832	0.3	Sakamoto Erena
+0:24:53.35	0:24:55.55	intro	Jitoe Nene	赤身のお肉がたくさん入っていたり	Jitoe Nene	medium	0.814	0.242	Sakamoto Erena
+0:24:55.55	0:24:58.59	intro	Jitoe Nene	ウニやイクラが散らばっていたり	Jitoe Nene	medium	0.83	0.275	Sakamoto Erena
+0:24:58.59	0:25:01.51	intro	Jitoe Nene	もうすごい夢のようなフーブラリーだなと思いました	Jitoe Nene	medium	0.815	0.298	Sakamoto Erena
+0:25:01.51	0:25:02.97	intro	Jitoe Nene	今日一日よろしくお願いします	Jitoe Nene	medium	0.749	0.113	Tachibana Kokoro
+0:25:07.11	0:25:11.01	intro	Sakamoto Erena	はいHKT48チームKIVのエレタンこと坂本エレナです	Sakamoto Erena	medium	0.785	0.158	Jitoe Nene
+0:25:11.01	0:25:12.55	intro	Crowd	エレタン	unsure	unsure	0.326	0.046	Oba Risaki
+0:25:14.88	0:25:15.76	intro	Member	ありがとうございます	unsure	unsure	0.331	0.059	Ihara Hanna
+0:25:16.62	0:25:21.98	intro	Sakamoto Erena	私は本当に最後っていうのが一番多かった2月だったなと思うんですけど	Sakamoto Erena	medium	0.926	0.356	Jitoe Nene
+0:25:21.98	0:25:24.96	intro	Sakamoto Erena	最後のハイタッチ会だったりとか	Sakamoto Erena	medium	0.853	0.301	Jitoe Nene
+0:25:24.96	0:25:27.74	intro	Sakamoto Erena	最後のファイナリストライブだったりとか	Sakamoto Erena	medium	0.86	0.26	Jitoe Nene
+0:25:27.74	0:25:30.26	intro	Sakamoto Erena	最後のオンラインお話し会だったりとか	Sakamoto Erena	medium	0.85	0.292	Jitoe Nene
+0:25:30.26	0:25:36.56	intro	Sakamoto Erena	本当にこの2月で私もうすぐ卒業するんだっていう実感が湧いた月だったなと思うんですけど	Sakamoto Erena	medium	0.932	0.265	Jitoe Nene
+0:25:36.56	0:25:39.82	intro	Sakamoto Erena	後輩とかが逆にご飯に行きましょうって	Sakamoto Erena	medium	0.865	0.266	Jitoe Nene
+0:25:40.00	0:25:42.78	intro	Sakamoto Erena	誘ってくれたりとか一番結構多かった月で	Sakamoto Erena	medium	0.794	0.277	Jitoe Nene
+0:25:42.78	0:25:45.94	intro	Sakamoto Erena	なんかたくさんみんなが誘ってくれるのが嬉しかったりしたので	Sakamoto Erena	medium	0.845	0.178	Jitoe Nene
+0:25:45.94	0:25:47.86	intro	Sakamoto Erena	もっともっと残りの2ヶ月は	Sakamoto Erena	medium	0.841	0.316	Jitoe Nene
+0:25:47.86	0:25:48.92	intro	Sakamoto Erena	先輩とか	Sakamoto Erena	medium	0.686	0.226	Eguchi Kokoha
+0:25:48.92	0:25:50.20	intro	Sakamoto Erena	先輩そうですね	Sakamoto Erena	medium	0.71	0.171	Jitoe Nene
+0:25:50.20	0:25:51.82	intro	Sakamoto Erena	先輩のほうが少ない	Sakamoto Erena	medium	0.612	0.129	Jitoe Nene
+0:25:53.48	0:25:54.56	intro	Member	先輩ほうが	unsure	unsure	0.374	0.04	Akiyoshi Yuka
+0:25:54.56	0:25:56.14	intro	Sakamoto Erena	先輩とか	Sakamoto Erena	medium	0.43	0.127	Eguchi Kokoha
+0:25:56.14	0:25:56.74	intro	Akiyoshi Yuka	私ってこと?	unsure	unsure	0.427	0.128	Sakamoto Erena
+0:25:58.32	0:26:00.58	intro	Sakamoto Erena	私とニノニに行ったりとか	Sakamoto Erena	medium	0.75	0.143	Tachibana Kokoro
+0:26:00.58	0:26:01.78	intro	Sakamoto Erena	みんなとね	Sakamoto Erena	medium	0.711	0.22	Eguchi Kokoha
+0:26:01.78	0:26:04.64	intro	Sakamoto Erena	もっともっと思い出を作っていきたいなと思いました	Sakamoto Erena	medium	0.831	0.212	Jitoe Nene
+0:26:04.64	0:26:05.54	intro	Sakamoto Erena	今日はよろしくお願いします	Sakamoto Erena	medium	0.576	0.169	Tanaka Iori
+0:26:06.14	0:26:07.42	intro	Crowd	イエーイ	unsure	unsure	0.323	0.16	Tanaka Iori
+0:26:10.49	0:26:12.05	intro	Fukui Karen	天使な小悪魔と言ったら	Fukui Karen	medium	0.846	0.323	Morisaki Saaya
+0:26:12.55	0:26:13.71	intro	Crowd	カレンです	unsure	unsure	0.377	0.098	Yasui Hina
+0:26:13.71	0:26:16.54	intro	Fukui Karen	あなたの天使になりたいちゃん	Fukui Karen	medium	0.795	0.334	Morisaki Saaya
+0:26:18.30	0:26:18.84	intro	Fukui Karen	ありがとうございます	unsure	unsure	0.622	0.195	Morisaki Saaya
+0:26:18.84	0:26:21.96	intro	Fukui Karen	三崎県出身高校3年生18歳カレンです	Fukui Karen	medium	0.711	0.289	Eguchi Kokoha
+0:26:22.78	0:26:23.84	intro	Member	カレンです	unsure	unsure	0.317	0.027	Eguchi Kokoha
+0:26:27.06	0:26:27.46	intro	Member	ありがとうございます	unsure	unsure	0.199	0.063	Eguchi Kokoha
+0:26:28.54	0:26:31.34	intro	Fukui Karen	私は夢のフェブラリーなんですけど	Fukui Karen	medium	0.861	0.394	Yasui Hina
+0:26:32.68	0:26:36.74	intro	Fukui Karen	2月にディズニーランド	Fukui Karen	medium	0.9	0.396	Yasui Hina
+0:26:36.74	0:26:39.20	intro	Fukui Karen	に初めて行ったんですよ	Fukui Karen	medium	0.859	0.413	Yasui Hina
+0:26:39.20	0:26:42.70	intro	Fukui Karen	それでディズニーランドに行った次の日から	Fukui Karen	medium	0.867	0.336	Yasui Hina
+0:26:42.70	0:26:44.68	intro	Fukui Karen	ずっとディズニーランドが抜けなくて	Fukui Karen	medium	0.82	0.287	Yasui Hina
+0:26:44.68	0:26:49.84	intro	Fukui Karen	なんか昨日も昨日はディズニーシーに行った夢を見たんですよ	Fukui Karen	medium	0.868	0.361	Yasui Hina
+0:26:50.38	0:26:53.90	intro	Fukui Karen	なのでちょっとまだまだ夢を感じていきたいなと思います	Fukui Karen	medium	0.898	0.39	Yasui Hina
+0:26:53.90	0:26:55.58	intro	Fukui Karen	今日はいちいちよろしくお願いします	Fukui Karen	medium	0.841	0.24	Morisaki Saaya
+0:26:55.96	0:26:57.94	intro	Crowd	イエーイ	unsure	unsure	0.065	0.033	Sakamoto Erena
+0:27:00.98	0:27:03.14	intro	Yasui Hina	はい2月9日肉の日生まれ牛タン	Yasui Hina	medium	0.805	0.367	Fukui Karen
+0:27:03.14	0:27:04.36	intro	Yasui Hina	豚タン	Yasui Hina	medium	0.589	0.177	Oba Risaki
+0:27:04.36	0:27:05.62	intro	Crowd	ひなたーん	unsure	unsure	0.215	0.005	Yasui Hina
+0:27:06.42	0:27:06.94	intro	Member	ありがとうございます	unsure	unsure	0.313	0.075	Oba Risaki
+0:27:06.94	0:27:08.96	intro	Yasui Hina	チャームポイントは明るく元気なところ	Yasui Hina	medium	0.771	0.285	Oba Risaki
+0:27:08.96	0:27:12.00	intro	Yasui Hina	肉大好き福岡県出身中学2年生14歳	Yasui Hina	medium	0.836	0.228	Fukui Karen
+0:27:12.00	0:27:13.32	intro	Yasui Hina	チームKIVのやすひなです	Yasui Hina	medium	0.839	0.39	Ihara Hanna
+0:27:13.32	0:27:14.78	intro	Crowd	ひなたーん	unsure	unsure	0.461	0.066	Morisaki Saaya
+0:27:17.01	0:27:17.37	intro	Member	ありがとうございます	unsure	unsure	0.155	0.008	Yasui Hina
+0:27:17.37	0:27:17.91	intro	Member	ありがとうございます	unsure	unsure	0.202	0.074	Yasui Hina
+0:27:17.91	0:27:21.87	intro	Yasui Hina	ひなが2月はどういうフェブラリーっていうのは	Yasui Hina	medium	0.901	0.378	Fukui Karen
+0:27:22.49	0:27:26.31	intro	Yasui Hina	ひなはフェブラリーって言葉最近知ったので	Yasui Hina	medium	0.836	0.315	Ihara Hanna
+0:27:26.31	0:27:28.13	intro	Yasui Hina	あまりよく分かってないんですけど	Yasui Hina	medium	0.79	0.281	Ihara Hanna
+0:27:28.13	0:27:29.65	intro	Yasui Hina	2月らしいので	Yasui Hina	medium	0.801	0.402	Oba Risaki
+0:27:30.23	0:27:31.99	intro	Yasui Hina	2月は誕生日があって	Yasui Hina	medium	0.887	0.356	Ihara Hanna
+0:27:31.99	0:27:35.67	intro	Yasui Hina	先日はんちゃんとみかんちゃんのひなでご飯に行ったんですけど	Yasui Hina	medium	0.915	0.37	Ihara Hanna
+0:27:35.67	0:27:37.67	intro	Yasui Hina	その時にプレゼントも	Yasui Hina	medium	0.85	0.277	Ouchi Rinka
+0:27:38.45	0:27:39.47	intro	Yasui Hina	なんていうのね	Yasui Hina	medium	0.689	0.252	Ouchi Rinka
+0:27:40.00	0:27:43.06	intro	Yasui Hina	誕生日プレゼントも用意してくださっていて	Yasui Hina	medium	0.853	0.254	Tanaka Iori
+0:27:43.06	0:27:45.02	intro	Yasui Hina	すごく幸せなフェベラリーでした	Yasui Hina	medium	0.836	0.279	Oba Risaki
+0:27:45.02	0:27:46.94	intro	Yasui Hina	今日一日よろしくお願いします	Yasui Hina	medium	0.84	0.385	Fukui Karen
+0:27:46.94	0:27:49.26	intro	Crowd	イエーイ	unsure	unsure	0.357	0.077	Ouchi Rinka
+0:27:52.02	0:27:54.52	intro	Morisaki Saaya	皆さん一緒に手拍子とコールお願いします	Morisaki Saaya	medium	0.752	0.291	Ihara Hanna
+0:27:56.16	0:27:58.51	intro	Morisaki Saaya	せーのがさんはい	Morisaki Saaya	medium	0.546	0.132	Oba Risaki
+0:28:00.12	0:28:01.32	intro	Morisaki Saaya	今日も冴えてる?	Morisaki Saaya	medium	0.645	0.234	Ihara Hanna
+0:28:01.73	0:28:03.05	intro	Morisaki Saaya	脳内彩る	Morisaki Saaya	medium	0.421	0.147	Izawa Miyu
+0:28:03.55	0:28:05.31	intro	Morisaki Saaya	ここ天公演よろしくね	Morisaki Saaya	medium	0.649	0.206	Fukui Karen
+0:28:05.32	0:28:06.92	intro	Crowd	うーさあや	unsure	unsure	0.297	0.015	Oba Risaki
+0:28:06.98	0:28:07.82	intro	Member	ありがとうございます	unsure	unsure	0.044	0.014	Kuriyama Rina
+0:28:08.69	0:28:09.81	intro	Morisaki Saaya	熊本県出身	Morisaki Saaya	medium	0.688	0.152	Izawa Miyu
+0:28:09.81	0:28:12.83	intro	Morisaki Saaya	20歳チームKIVの森﨑冴彩です	Morisaki Saaya	medium	0.812	0.262	Ihara Hanna
+0:28:12.83	0:28:13.61	intro	Crowd	サーヤ	unsure	unsure	0.398	0.144	Morisaki Saaya
+0:28:15.90	0:28:16.66	intro	Member	ありがとうございます	unsure	unsure	0.077	0.049	Kuriyama Rina
+0:28:19.42	0:28:21.41	intro	Morisaki Saaya	私はですね	Morisaki Saaya	medium	0.795	0.301	Ihara Hanna
+0:28:21.41	0:28:24.47	intro	Morisaki Saaya	なんか最近ですね	Morisaki Saaya	medium	0.787	0.286	Ihara Hanna
+0:28:24.47	0:28:25.97	intro	Morisaki Saaya	なんか小さなこと	Morisaki Saaya	medium	0.784	0.276	Izawa Miyu
+0:28:25.97	0:28:28.65	intro	Morisaki Saaya	嬉しいな楽しいなって思うことって	Morisaki Saaya	medium	0.864	0.312	Ihara Hanna
+0:28:28.65	0:28:30.31	intro	Morisaki Saaya	皆さん結構あると思うんですけど	Morisaki Saaya	medium	0.784	0.216	Izawa Miyu
+0:28:30.31	0:28:32.45	intro	Morisaki Saaya	私何でもかんでも	Morisaki Saaya	medium	0.762	0.251	Ihara Hanna
+0:28:32.45	0:28:34.87	intro	Morisaki Saaya	なんか幸せって思うんですよ	Morisaki Saaya	medium	0.725	0.231	Izawa Miyu
+0:28:34.87	0:28:35.51	intro	Morisaki Saaya	最近ね	unsure	unsure	0.529	0.14	Tanaka Iori
+0:28:35.51	0:28:36.11	intro	Morisaki Saaya	で	unsure	unsure	0.591	0.248	Izawa Miyu
+0:28:37.65	0:28:39.65	intro	Morisaki Saaya	先輩とご飯に行ったり	Morisaki Saaya	medium	0.8	0.234	Ihara Hanna
+0:28:39.65	0:28:40.95	intro	Morisaki Saaya	あと今月は	Morisaki Saaya	medium	0.691	0.195	Tanaka Iori
+0:28:40.95	0:28:41.33	intro	Morisaki Saaya	あと	unsure	unsure	0.33	0.151	Ihara Hanna
+0:28:41.33	0:28:43.31	intro	Morisaki Saaya	生誕祭があったり	Morisaki Saaya	medium	0.842	0.271	Ihara Hanna
+0:28:43.31	0:28:44.39	intro	Morisaki Saaya	あとは	Morisaki Saaya	medium	0.636	0.198	Jitoe Nene
+0:28:44.39	0:28:45.57	intro	Morisaki Saaya	いろいろ	Morisaki Saaya	medium	0.61	0.156	Kuriyama Rina
+0:28:45.57	0:28:46.37	intro	Member	そう	unsure	unsure	0.398	0.0	Morisaki Saaya
+0:28:46.37	0:28:47.77	intro	Morisaki Saaya	4日	Morisaki Saaya	medium	0.619	0.155	Jitoe Nene
+0:28:47.77	0:28:48.93	intro	Morisaki Saaya	4日連続	Morisaki Saaya	medium	0.641	0.234	Jitoe Nene
+0:28:48.93	0:28:50.49	intro	Morisaki Saaya	公園とかもあと	Morisaki Saaya	medium	0.698	0.225	Jitoe Nene
+0:28:51.09	0:28:53.99	intro	Morisaki Saaya	きついなって思うと思うんですけど	Morisaki Saaya	medium	0.702	0.229	Ihara Hanna
+0:28:53.99	0:28:55.87	intro	Morisaki Saaya	でもそれ一つ一つも	Morisaki Saaya	medium	0.679	0.275	Izawa Miyu
+0:28:55.87	0:28:57.13	intro	Morisaki Saaya	幸せで	Morisaki Saaya	medium	0.772	0.295	Jitoe Nene
+0:28:57.13	0:28:58.43	intro	Morisaki Saaya	でなんかね	Morisaki Saaya	medium	0.736	0.227	Jitoe Nene
+0:28:58.91	0:29:00.09	intro	Member	聞いて聞いて	unsure	unsure	0.468	0.02	Yasui Hina
+0:29:00.09	0:29:02.09	intro	Morisaki Saaya	幸せすぎて	Morisaki Saaya	medium	0.639	0.132	Tanaka Iori
+0:29:02.97	0:29:04.85	intro	Morisaki Saaya	やばいって思ったことがあって	Morisaki Saaya	medium	0.669	0.2	Izawa Miyu
+0:29:04.85	0:29:08.28	intro	Morisaki Saaya	なんか車両に乗ってたんですよ	Morisaki Saaya	medium	0.802	0.302	Ihara Hanna
+0:29:08.28	0:29:09.80	intro	Morisaki Saaya	で着いたら	Morisaki Saaya	medium	0.559	0.167	Kuriyama Rina
+0:29:09.80	0:29:12.06	intro	Morisaki Saaya	ここどこみたいなことがあって	Morisaki Saaya	medium	0.759	0.276	Ihara Hanna
+0:29:12.06	0:29:14.02	intro	Morisaki Saaya	私タイムスリップしたって	Morisaki Saaya	medium	0.66	0.183	Jitoe Nene
+0:29:14.02	0:29:15.70	intro	Morisaki Saaya	思ってやばくて	Morisaki Saaya	medium	0.707	0.181	Jitoe Nene
+0:29:15.70	0:29:18.78	intro	Morisaki Saaya	本当に幸せは感じすぎないように	Morisaki Saaya	medium	0.869	0.308	Izawa Miyu
+0:29:18.78	0:29:22.76	intro	Morisaki Saaya	本当に本当に本当に気を引き締めてこれからも過ごして	Morisaki Saaya	medium	0.853	0.247	Izawa Miyu
+0:29:22.76	0:29:25.96	intro	Takemoto Kurumi	いきたいなってあれだよね 社交に行っちゃってたんだよね	Takemoto Kurumi	medium	0.666	0.082	Ouchi Rinka
+0:29:25.96	0:29:32.16	intro	Morisaki Saaya	そうなんですよねはいもうね気を引き締めて過ごしていきたいなって思います	Morisaki Saaya	medium	0.84	0.243	Tanaka Iori
+0:29:33.28	0:29:34.98	intro	Morisaki Saaya	今日もいちいちよろしくお願いします	Morisaki Saaya	medium	0.617	0.185	Tanaka Iori
+0:29:42.22	0:29:44.74	intro	Oba Risaki	私がマイクを向けたら梨咲ってお願いします	Oba Risaki	medium	0.752	0.158	Ihara Hanna
+0:29:44.74	0:29:45.90	intro	Crowd	はーい	unsure	unsure	0.55	0.144	Izawa Miyu
+0:29:46.38	0:29:49.70	intro	Oba Risaki	朝から夜までりさきでいっぱいにしたいちゃん	Oba Risaki	medium	0.811	0.304	Ihara Hanna
+0:29:49.70	0:29:50.72	intro	Oba Risaki	おはよう	Oba Risaki	medium	0.578	0.268	Yasui Hina
+0:29:50.72	0:29:51.46	intro	Crowd	りさき	unsure	unsure	0.27	0.022	Morisaki Saaya
+0:29:51.84	0:29:52.90	intro	Oba Risaki	おやすみ	Oba Risaki	medium	0.649	0.198	Tachibana Kokoro
+0:29:52.90	0:29:53.52	intro	Crowd	りさき	unsure	unsure	0.257	0.063	Sakamoto Erena
+0:29:54.12	0:29:55.74	intro	Oba Risaki	みんなのハートをつかまえた	Oba Risaki	medium	0.881	0.346	Yasui Hina
+0:29:55.74	0:29:56.84	intro	Oba Risaki	つかまった	Oba Risaki	medium	0.484	0.121	Ihara Hanna
+0:29:56.84	0:29:57.66	intro	Member	ありがとうございます	unsure	unsure	0.228	0.058	Morisaki Saaya
+0:29:58.33	0:30:00.21	intro	Oba Risaki	19歳の大庭凜咲です	Oba Risaki	medium	0.849	0.232	Yasui Hina
+0:30:00.21	0:30:00.91	intro	Crowd	梨咲	unsure	unsure	0.287	0.053	Morisaki Saaya
+0:30:05.12	0:30:06.05	intro	Oba Risaki	ありがとうございます	unsure	unsure	0.714	0.269	Jitoe Nene
+0:30:06.28	0:30:09.52	intro	Oba Risaki	私は整ったフェブラリーだったんですけど	Oba Risaki	medium	0.845	0.291	Ihara Hanna
+0:30:09.52	0:30:12.80	intro	Oba Risaki	私整ってみたいなーってずっと思ってて	Oba Risaki	medium	0.83	0.313	Jitoe Nene
+0:30:13.22	0:30:16.12	intro	Oba Risaki	それでカレンレンと一緒にサウナに行ったんですね	Oba Risaki	medium	0.841	0.321	Ihara Hanna
+0:30:16.12	0:30:18.80	intro	Oba Risaki	そしたらすっごく暑くなって	Oba Risaki	medium	0.756	0.325	Yasui Hina
+0:30:18.80	0:30:21.98	intro	Oba Risaki	多分これが整ったんだなってことがわかったので	Oba Risaki	medium	0.807	0.298	Tachibana Kokoro
+0:30:21.98	0:30:24.26	intro	Oba Risaki	今日はその気持ちで頑張ります	Oba Risaki	medium	0.851	0.263	Yasui Hina
+0:30:24.26	0:30:25.26	intro	Oba Risaki	よろしくお願いします	unsure	unsure	0.639	0.269	Tachibana Kokoro
+0:30:26.04	0:30:28.02	intro	Crowd	イエーイ	unsure	unsure	0.094	0.056	Akiyoshi Yuka
+0:30:29.93	0:30:32.63	intro	Izawa Miyu	はい私がマイクを向けたらふって言ってください	Izawa Miyu	medium	0.858	0.355	Morisaki Saaya
+0:30:32.63	0:30:33.21	intro	Izawa Miyu	お願いします	unsure	unsure	0.509	0.299	Kuriyama Rina
+0:30:34.03	0:30:34.79	intro	Crowd	はーい	unsure	unsure	0.068	0.004	Kuriyama Rina
+0:30:34.79	0:30:36.77	intro	Izawa Miyu	はいほんわかスマイル担当	Izawa Miyu	medium	0.832	0.323	Morisaki Saaya
+0:30:36.77	0:30:39.51	intro	Izawa Miyu	今日という一日を永遠の一日に変えてみせるけん	Izawa Miyu	medium	0.784	0.395	Eguchi Kokoha
+0:30:39.60	0:30:40.90	intro	Crowd	ふー	unsure	unsure	0.118	0.034	Oba Risaki
+0:30:40.98	0:30:41.36	intro	Member	ありがとうございます	unsure	unsure	0.056	0.013	Oba Risaki
+0:30:42.08	0:30:46.54	intro	Izawa Miyu	福岡県出身夏生まれの18歳高校3年生の伊沢美優です	Izawa Miyu	medium	0.802	0.418	Eguchi Kokoha
+0:30:46.54	0:30:47.88	intro	Crowd	美優ちゃんだ	unsure	unsure	0.486	0.084	Tanaka Iori
+0:30:52.17	0:30:56.07	intro	Izawa Miyu	ありがとうございますはい私の今月のフェブラリーの出来	Izawa Miyu	medium	0.876	0.342	Morisaki Saaya
+0:30:56.07	0:31:00.07	intro	Izawa Miyu	事は先輩方とご飯に行かせていただけた年	Izawa Miyu	medium	0.863	0.229	Morisaki Saaya
+0:31:00.07	0:31:02.25	intro	Izawa Miyu	2月だったなって思ってて	Izawa Miyu	medium	0.86	0.326	Morisaki Saaya
+0:31:02.25	0:31:06.21	intro	Izawa Miyu	あのくるみさんとご飯に行かせていただいたりくりなさんとご飯	Izawa Miyu	medium	0.908	0.3	Morisaki Saaya
+0:31:06.21	0:31:10.47	intro	Izawa Miyu	に行かせていただいたりあとエリナさんとつい先日ご飯に行ったんですけれども	Izawa Miyu	medium	0.908	0.279	Morisaki Saaya
+0:31:10.47	0:31:14.19	intro	Izawa Miyu	あのご飯をご馳走してくださいまして	Izawa Miyu	medium	0.858	0.288	Morisaki Saaya
+0:31:14.19	0:31:15.55	intro	Imamura Maria	マリアも行った	Imamura Maria	medium	0.576	0.146	Ouchi Rinka
+0:31:16.21	0:31:20.14	intro	Izawa Miyu	すいませんマリアさんと行って	Izawa Miyu	medium	0.505	0.094	Oba Risaki
+0:31:20.14	0:31:20.56	intro	Member	行ったね	unsure	unsure	0.132	0.002	Imamura Maria
+0:31:22.54	0:31:25.84	intro	Izawa Miyu	つい先日エレナさんとご飯に行きまして	Izawa Miyu	medium	0.878	0.37	Morisaki Saaya
+0:31:26.44	0:31:28.72	intro	Izawa Miyu	ご飯をご馳走してくださったので	Izawa Miyu	medium	0.832	0.313	Morisaki Saaya
+0:31:29.70	0:31:31.68	intro	Izawa Miyu	ほんの気持ちなんですけど	Izawa Miyu	medium	0.876	0.367	Morisaki Saaya
+0:31:31.68	0:31:33.02	intro	Izawa Miyu	お返しがしたくて	Izawa Miyu	medium	0.793	0.319	Morisaki Saaya
+0:31:33.02	0:31:34.76	intro	Izawa Miyu	帰り道でコンビニに寄って	Izawa Miyu	medium	0.778	0.348	Imamura Maria
+0:31:34.76	0:31:36.50	intro	Izawa Miyu	好きなものを買ってください	Izawa Miyu	medium	0.852	0.34	Imamura Maria
+0:31:36.50	0:31:38.44	intro	Izawa Miyu	みたいな感じで言ったんですけど	Izawa Miyu	medium	0.848	0.405	Imamura Maria
+0:31:39.16	0:31:39.92	intro	Izawa Miyu	歴代の	Izawa Miyu	medium	0.759	0.254	Kuriyama Rina
+0:31:40.00	0:31:44.74	intro	Izawa Miyu	一緒にご飯に行った先輩方はグミとかアイスとかを選ばれる方が多くて	Izawa Miyu	medium	0.896	0.296	Morisaki Saaya
+0:31:44.74	0:31:48.80	intro	Izawa Miyu	エルナさんはアポロチョコとキムチを	Izawa Miyu	medium	0.871	0.334	Imamura Maria
+0:31:49.84	0:31:52.68	intro	Izawa Miyu	ご飯を食べた後に締めのキムチみたいな感じで	Izawa Miyu	medium	0.826	0.277	Imamura Maria
+0:31:52.68	0:31:55.70	intro	Izawa Miyu	キムチをカゴに入れてくださって	Izawa Miyu	medium	0.841	0.239	Imamura Maria
+0:31:55.70	0:31:59.56	intro	Izawa Miyu	すごく素敵な先輩だなと思いました	Izawa Miyu	medium	0.837	0.291	Imamura Maria
+0:31:59.56	0:32:01.42	intro	Izawa Miyu	今日も一日よろしくお願いします	Izawa Miyu	medium	0.771	0.345	Eguchi Kokoha
+0:32:05.81	0:32:07.83	intro	Ouchi Rinka	私がリンリンって言ったらリンカートお願いします	Ouchi Rinka	medium	0.819	0.418	Kuriyama Rina
+0:32:07.83	0:32:07.97	intro	Member	お願いします	unsure	unsure	0.097	0.014	Akiyoshi Yuka
+0:32:09.45	0:32:10.51	intro	Ouchi Rinka	りんりん	Ouchi Rinka	medium	0.57	0.146	Yasui Hina
+0:32:10.64	0:32:11.34	intro	Crowd	りんか	unsure	unsure	0.258	0.007	Tanaka Iori
+0:32:11.73	0:32:13.74	intro	Ouchi Rinka	少しのことからコツコツと	Ouchi Rinka	medium	0.769	0.247	Morisaki Saaya
+0:32:13.74	0:32:15.40	intro	Ouchi Rinka	明るい笑顔と元気いっぱいで	Ouchi Rinka	medium	0.788	0.395	Tanaka Iori
+0:32:15.40	0:32:16.58	intro	Ouchi Rinka	みんなを虜にするぞ	Ouchi Rinka	medium	0.816	0.324	Yasui Hina
+0:32:16.58	0:32:19.06	intro	Ouchi Rinka	チャームポイントはキラキラしている大きな目	Ouchi Rinka	medium	0.812	0.368	Yasui Hina
+0:32:19.06	0:32:21.74	intro	Ouchi Rinka	兵庫県出身高校2年生17歳の	Ouchi Rinka	medium	0.882	0.399	Tanaka Iori
+0:32:21.74	0:32:22.58	intro	Ouchi Rinka	おうちりんかです	Ouchi Rinka	medium	0.761	0.359	Yasui Hina
+0:32:22.58	0:32:23.72	intro	Crowd	りんかー	unsure	unsure	0.47	0.1	Fukui Karen
+0:32:27.21	0:32:27.57	intro	Member	ありがとうございます	unsure	unsure	0.17	0.091	Izawa Miyu
+0:32:29.11	0:32:29.83	intro	Ouchi Rinka	私は	Ouchi Rinka	medium	0.636	0.198	Oba Risaki
+0:32:30.71	0:32:32.19	intro	Ouchi Rinka	私の2月は	Ouchi Rinka	medium	0.711	0.226	Tanaka Iori
+0:32:32.81	0:32:34.83	intro	Ouchi Rinka	いろんなメンバーの方と	Ouchi Rinka	medium	0.851	0.339	Kuriyama Rina
+0:32:34.83	0:32:36.53	intro	Ouchi Rinka	ご飯に行けたことなんですけど	Ouchi Rinka	medium	0.738	0.219	Kuriyama Rina
+0:32:36.97	0:32:41.75	intro	Ouchi Rinka	私は伊織さんと2月は一緒にカフェに行ったりとかしましたよね	Ouchi Rinka	medium	0.9	0.326	Tanaka Iori
+0:32:43.41	0:32:47.43	intro	Ouchi Rinka	あと後輩の片平沙羅ちゃんとも後輩に行って	Ouchi Rinka	medium	0.864	0.319	Tanaka Iori
+0:32:47.43	0:32:50.69	intro	Ouchi Rinka	私はちょっとかっこよく奢ってみたりとかして	Ouchi Rinka	medium	0.77	0.178	Tanaka Iori
+0:32:53.41	0:32:56.43	intro	Ouchi Rinka	江口子母ちゃんとはディズニーランドにも行きまして	Ouchi Rinka	medium	0.872	0.361	Tanaka Iori
+0:32:56.95	0:32:59.01	intro	Ouchi Rinka	すごい充実した2月だったと思うので	Ouchi Rinka	medium	0.778	0.26	Kuriyama Rina
+0:32:59.01	0:33:01.17	intro	Ouchi Rinka	引き続きフェブラリーに引き続き	Ouchi Rinka	medium	0.776	0.306	Kuriyama Rina
+0:33:01.17	0:33:03.09	intro	Ouchi Rinka	マーチもマーチで楽しみます	Ouchi Rinka	medium	0.731	0.325	Tanaka Iori
+0:33:03.59	0:33:05.01	intro	Ouchi Rinka	今日は一日よろしくお願いします	Ouchi Rinka	medium	0.485	0.198	Ihara Hanna
+0:33:05.01	0:33:05.61	intro	Member	お願いします	unsure	unsure	0.065	0.004	Takemoto Kurumi
+0:33:10.10	0:33:11.66	intro	Ihara Hanna	はい私がマイクを向けたら	Ihara Hanna	medium	0.809	0.312	Morisaki Saaya
+0:33:11.66	0:33:12.96	intro	Ihara Hanna	はんちゃかちゃんってお願いします	Ihara Hanna	medium	0.837	0.195	Morisaki Saaya
+0:33:13.50	0:33:14.38	intro	Crowd	はーい	unsure	unsure	0.056	0.029	Akiyoshi Yuka
+0:33:14.94	0:33:17.04	intro	Ihara Hanna	絆で繋いだみーんなの愛	Ihara Hanna	medium	0.815	0.232	Fukui Karen
+0:33:17.04	0:33:19.18	intro	Crowd	はんちゃかちゃーん	unsure	unsure	0.285	0.02	Fukui Karen
+0:33:19.73	0:33:21.99	intro	Ihara Hanna	いただきました大分県出身	Ihara Hanna	medium	0.826	0.242	Yasui Hina
+0:33:21.99	0:33:24.21	intro	Ihara Hanna	中学2年生14歳になりました	Ihara Hanna	medium	0.808	0.28	Morisaki Saaya
+0:33:24.21	0:33:26.41	intro	Ihara Hanna	いはらはんなですはんちゃんって呼んでください	Ihara Hanna	medium	0.904	0.25	Morisaki Saaya
+0:33:26.41	0:33:27.29	intro	Ihara Hanna	よろしくお願いします	unsure	unsure	0.776	0.16	Yasui Hina
+0:33:27.29	0:33:28.87	intro	Crowd	はんちゃんちゃーん	unsure	unsure	0.563	0.025	Morisaki Saaya
+0:33:32.48	0:33:32.92	intro	Ihara Hanna	ありがとうございます	unsure	unsure	0.478	0.11	Ouchi Rinka
+0:33:34.70	0:33:35.52	intro	Ihara Hanna	えっと	Ihara Hanna	medium	0.702	0.215	Morisaki Saaya
+0:33:37.04	0:33:38.80	intro	Takemoto Kurumi	気にしないでくださいどうぞ	Takemoto Kurumi	medium	0.561	0.14	Akiyoshi Yuka
+0:33:38.80	0:33:39.74	intro	Ihara Hanna	私の	Ihara Hanna	medium	0.67	0.203	Jitoe Nene
+0:33:40.00	0:33:44.54	intro	Ihara Hanna	フェブラリーはいろんな言葉を生み出したなって思ったんですけど	Ihara Hanna	medium	0.851	0.351	Akiyoshi Yuka
+0:33:44.54	0:33:48.18	intro	Ihara Hanna	最近ではくるみさんの生誕祭の時に	Ihara Hanna	medium	0.903	0.327	Morisaki Saaya
+0:33:48.18	0:33:50.50	intro	Ihara Hanna	くるみの心ガッチャガッチャとか	Ihara Hanna	medium	0.704	0.171	Akiyoshi Yuka
+0:33:51.00	0:33:53.82	intro	Ihara Hanna	いろんな言葉を生み出せたので	Ihara Hanna	medium	0.831	0.256	Morisaki Saaya
+0:33:53.82	0:33:57.82	intro	Ihara Hanna	マーチもいろんな言葉を頭の中	Ihara Hanna	medium	0.833	0.329	Morisaki Saaya
+0:33:57.82	0:34:00.58	intro	Ihara Hanna	でパッて生み出したいなって思います	Ihara Hanna	medium	0.805	0.343	Oba Risaki
+0:34:00.58	0:34:02.62	intro	Ihara Hanna	14歳も頑張りますよろしくお願いします	Ihara Hanna	medium	0.69	0.236	Oba Risaki
+0:34:03.20	0:34:05.30	intro	Crowd	イェーイ	unsure	unsure	0.173	0.026	Oba Risaki
+0:34:08.38	0:34:10.56	intro	Tachibana Kokoro	ラシグマイクを向けたらコロッてお願いします	Tachibana Kokoro	medium	0.804	0.281	Tanaka Iori
+0:34:10.56	0:34:10.64	intro	Member	お願いします	unsure	unsure			
+0:34:12.58	0:34:14.24	intro	Tachibana Kokoro	はい、みんなのこころにいつも	Tachibana Kokoro	medium	0.794	0.214	Jitoe Nene
+0:34:14.86	0:34:15.48	intro	Crowd	こころ	unsure	unsure	0.222	0.017	Yasui Hina
+0:34:16.42	0:34:18.30	intro	Tachibana Kokoro	この笑顔でみんなのこころに元気を	Tachibana Kokoro	medium	0.848	0.332	Sakamoto Erena
+0:34:18.72	0:34:19.26	intro	Crowd	チャージ	unsure	unsure	0.067	0.004	Kuriyama Rina
+0:34:20.12	0:34:21.18	intro	Tachibana Kokoro	沢山の笑顔を届けます。	Tachibana Kokoro	medium	0.793	0.301	Tanaka Iori
+0:34:21.24	0:34:24.90	intro	Tachibana Kokoro	小垣県出身、中学3年生、15歳、ここっぺこと立花心良です	Tachibana Kokoro	medium	0.874	0.257	Jitoe Nene
+0:34:25.34	0:34:25.98	intro	Crowd	こころ	unsure	unsure	0.393	0.153	Sakamoto Erena
+0:34:27.98	0:34:28.30	intro	Member	ありがとうございます	unsure	unsure	0.105	0.001	Akiyoshi Yuka
+0:34:30.02	0:34:33.24	intro	Tachibana Kokoro	はい、私は思い出のフェブラリーなんですけど	Tachibana Kokoro	medium	0.828	0.231	Sakamoto Erena
+0:34:33.76	0:34:36.16	intro	Tachibana Kokoro	もうすぐ私卒業なんですよ、中学校	Tachibana Kokoro	medium	0.763	0.217	Jitoe Nene
+0:34:36.16	0:34:40.50	intro	Tachibana Kokoro	それで2月のうちに友達といっぱい遊びたいなと思って	Tachibana Kokoro	medium	0.9	0.237	Jitoe Nene
+0:34:40.50	0:34:45.96	intro	Tachibana Kokoro	学校の休み時間に友達とやりたいことリストっていうのを作ったんですよ	Tachibana Kokoro	medium	0.913	0.298	Jitoe Nene
+0:34:47.00	0:34:49.38	intro	Tachibana Kokoro	それでやりたいことリストを作ってたんですけど	Tachibana Kokoro	medium	0.849	0.215	Jitoe Nene
+0:34:49.80	0:34:52.30	intro	Tachibana Kokoro	全部私のやりたいことを一方的に書いちゃって	Tachibana Kokoro	medium	0.846	0.209	Jitoe Nene
+0:34:52.30	0:34:56.76	intro	Tachibana Kokoro	友達に私の意見何も入れないやみたいな感じで怒られちゃったので	Tachibana Kokoro	medium	0.92	0.249	Jitoe Nene
+0:34:57.26	0:35:00.38	intro	Tachibana Kokoro	友達の意見も入れつつ残りの生活楽しみたいと思います	Tachibana Kokoro	medium	0.87	0.239	Jitoe Nene
+0:35:00.38	0:35:02.30	intro	Tachibana Kokoro	今日も一日よろしくお願いします	Tachibana Kokoro	medium	0.839	0.261	Jitoe Nene
+0:35:02.80	0:35:04.62	intro	Crowd	イェーイ	unsure	unsure	0.106	0.05	Kuriyama Rina
+0:35:06.78	0:35:08.64	intro	Takemoto Kurumi	あなたのハートをくるみたい	Takemoto Kurumi	medium	0.66	0.24	Oba Risaki
+0:35:09.90	0:35:10.30	intro	Member	ありがとうございます	unsure	unsure	0.077	0.019	Oba Risaki
+0:35:10.69	0:35:12.79	intro	Takemoto Kurumi	くるたんこと竹本くるみです	Takemoto Kurumi	medium	0.77	0.321	Fukui Karen
+0:35:12.79	0:35:14.39	intro	Crowd	くるたーん	unsure	unsure	0.27	0.023	Fukui Karen
+0:35:17.10	0:35:17.50	intro	Member	ありがとうございます	unsure	unsure	0.34	0.008	Yasui Hina
+0:35:18.34	0:35:20.26	intro	Takemoto Kurumi	はい私のフェブラリーは	Takemoto Kurumi	medium	0.781	0.403	Akiyoshi Yuka
+0:35:20.26	0:35:21.72	intro	Takemoto Kurumi	困惑フェブラリー	Takemoto Kurumi	medium	0.643	0.266	Yasui Hina
+0:35:22.90	0:35:23.70	intro	Member	すごいね	unsure	unsure	0.116	0.012	Izawa Miyu
+0:35:23.70	0:35:25.46	intro	Takemoto Kurumi	なんかやっぱり	Takemoto Kurumi	medium	0.766	0.397	Imamura Maria
+0:35:26.44	0:35:28.26	intro	Takemoto Kurumi	今回の自己紹介とか見て	Takemoto Kurumi	medium	0.847	0.471	Tanaka Iori
+0:35:28.26	0:35:31.80	intro	Takemoto Kurumi	後輩がねすごい不思議な子が多いじゃないですか	Takemoto Kurumi	medium	0.789	0.411	Tanaka Iori
+0:35:32.76	0:35:37.78	intro	Takemoto Kurumi	でなんか結構さあやとご飯に結構行かせていただいた時とか	Takemoto Kurumi	medium	0.894	0.432	Akiyoshi Yuka
+0:35:37.78	0:35:39.84	intro	Takemoto Kurumi	あとなんかいぶきの家	Takemoto Kurumi	medium	0.798	0.43	Yasui Hina
+0:35:40.00	0:35:42.62	intro	Takemoto Kurumi	さあやとちょっと訪問したときに	Takemoto Kurumi	medium	0.796	0.385	Akiyoshi Yuka
+0:35:42.62	0:35:44.00	intro	Takemoto Kurumi	いぶきが急にお風呂入って	Takemoto Kurumi	medium	0.757	0.346	Tanaka Iori
+0:35:44.00	0:35:46.28	intro	Takemoto Kurumi	さあやと二人っきりに急になって	Takemoto Kurumi	medium	0.718	0.365	Akiyoshi Yuka
+0:35:46.28	0:35:50.04	intro	Takemoto Kurumi	ちょっと独特の世界観を味わったりだとか	Takemoto Kurumi	medium	0.843	0.411	Tanaka Iori
+0:35:50.64	0:35:51.56	intro	Takemoto Kurumi	なんかさっきとか	Takemoto Kurumi	medium	0.692	0.248	Jitoe Nene
+0:35:52.08	0:35:54.26	intro	Takemoto Kurumi	なんかマーチを楽しみます	Takemoto Kurumi	medium	0.85	0.41	Akiyoshi Yuka
+0:35:54.26	0:35:55.28	intro	Takemoto Kurumi	3月じゃないですか	Takemoto Kurumi	medium	0.694	0.364	Akiyoshi Yuka
+0:35:55.28	0:35:56.58	intro	Takemoto Kurumi	3月のこと言ってるんですけど	Takemoto Kurumi	medium	0.549	0.255	Akiyoshi Yuka
+0:35:56.58	0:35:58.64	intro	Takemoto Kurumi	なんかすごいりちゃきとかが	Takemoto Kurumi	medium	0.804	0.41	Tanaka Iori
+0:35:58.64	0:36:00.98	intro	Takemoto Kurumi	パンチねパンチみたいな	Takemoto Kurumi	medium	0.678	0.407	Akiyoshi Yuka
+0:36:00.98	0:36:04.24	intro	Takemoto Kurumi	なんか何を言ってるのかちょっとよくわからないので	Takemoto Kurumi	medium	0.771	0.363	Akiyoshi Yuka
+0:36:05.36	0:36:07.30	intro	Takemoto Kurumi	なんかもうガチャガチャされるし	Takemoto Kurumi	medium	0.778	0.436	Akiyoshi Yuka
+0:36:09.50	0:36:11.52	intro	Takemoto Kurumi	すごい困惑してるんですけど	Takemoto Kurumi	medium	0.848	0.385	Akiyoshi Yuka
+0:36:11.52	0:36:14.52	intro	Takemoto Kurumi	でもそんな警報も大好きだなって思いました	Takemoto Kurumi	medium	0.768	0.342	Tanaka Iori
+0:36:14.52	0:36:17.12	intro	Takemoto Kurumi	3月も不思議な警報を楽しみたいと思います	Takemoto Kurumi	medium	0.718	0.362	Tanaka Iori
+0:36:17.12	0:36:18.54	intro	Takemoto Kurumi	今日はよろしくお願いします	Takemoto Kurumi	medium	0.643	0.234	Imamura Maria
+0:36:22.52	0:36:24.08	intro	Imamura Maria	群馬県出身の21歳	Imamura Maria	medium	0.698	0.335	Izawa Miyu
+0:36:24.08	0:36:25.88	intro	Imamura Maria	チームKIVの今村真莉愛です	Imamura Maria	medium	0.822	0.352	Izawa Miyu
+0:36:28.98	0:36:29.32	intro	Member	ありがとうございます	unsure	unsure	0.105	0.024	Akiyoshi Yuka
+0:36:31.38	0:36:33.52	intro	Imamura Maria	私は2月はいろんな人に会えて	Imamura Maria	medium	0.906	0.337	Kuriyama Rina
+0:36:34.12	0:36:36.32	intro	Imamura Maria	ビビアンと花ちゃんと集まれたりとか	Imamura Maria	medium	0.891	0.363	Kuriyama Rina
+0:36:36.32	0:36:39.24	intro	Imamura Maria	10人ぐらいの卒業生でご飯を食べたり	Imamura Maria	medium	0.878	0.284	Ouchi Rinka
+0:36:39.24	0:36:43.48	intro	Imamura Maria	あと小学生ぶりにお友達とご飯に行ったりしたんですよ群馬県で	Imamura Maria	medium	0.907	0.333	Kuriyama Rina
+0:36:43.48	0:36:45.20	intro	Imamura Maria	なのでいっぱいご飯に行ったので	Imamura Maria	medium	0.862	0.408	Kuriyama Rina
+0:36:45.20	0:36:47.08	intro	Imamura Maria	出費が多いフェブラリーだったので	Imamura Maria	medium	0.887	0.325	Kuriyama Rina
+0:36:47.08	0:36:48.78	intro	Imamura Maria	3月は節約頑張りたいと思います	Imamura Maria	medium	0.857	0.304	Kuriyama Rina
+0:36:48.78	0:36:50.32	intro	Imamura Maria	はい今一日よろしくお願いします	Imamura Maria	medium	0.639	0.186	Izawa Miyu
+0:36:51.00	0:36:53.33	intro	Crowd	イエーイ	unsure	unsure	0.061	0.003	Oba Risaki
+0:36:53.33	0:36:58.70	intro	Kuriyama Rina	はい大分県といえば温泉椎茸なしかボス大分県出身24歳の栗山里奈です	Kuriyama Rina	medium	0.798	0.238	Izawa Miyu
+0:36:58.70	0:37:00.26	intro	Crowd	里奈ちゃーん	unsure	unsure	0.276	0.023	Tanaka Iori
+0:37:02.74	0:37:03.06	intro	Kuriyama Rina	ありがとうございます	unsure	unsure	0.21	0.118	Imamura Maria
+0:37:04.48	0:37:07.28	intro	Kuriyama Rina	私はなんだろうって思ったんですけど	Kuriyama Rina	medium	0.826	0.347	Ouchi Rinka
+0:37:07.28	0:37:09.14	intro	Kuriyama Rina	考え込みフェブラリーで	Kuriyama Rina	medium	0.795	0.332	Ouchi Rinka
+0:37:09.62	0:37:12.40	intro	Kuriyama Rina	ちょこちょこ私はネガティブになる時が来るんですけど	Kuriyama Rina	medium	0.904	0.325	Imamura Maria
+0:37:12.98	0:37:14.88	intro	Kuriyama Rina	それが今月ちょっと来たのと	Kuriyama Rina	medium	0.84	0.398	Ouchi Rinka
+0:37:15.40	0:37:19.36	intro	Kuriyama Rina	あと自分の年齢を改めて考えてみた時に	Kuriyama Rina	medium	0.901	0.374	Imamura Maria
+0:37:19.36	0:37:21.70	intro	Kuriyama Rina	私今年25歳になるんだ	Kuriyama Rina	medium	0.782	0.321	Ouchi Rinka
+0:37:21.70	0:37:23.16	intro	Kuriyama Rina	あらさあやんって思って	Kuriyama Rina	medium	0.721	0.194	Izawa Miyu
+0:37:24.10	0:37:27.74	intro	Kuriyama Rina	ちょっと自分自身思い描いてた25歳ではない	Kuriyama Rina	medium	0.866	0.372	Imamura Maria
+0:37:27.74	0:37:30.24	intro	Kuriyama Rina	自分が思ってた25歳より	Kuriyama Rina	medium	0.827	0.3	Imamura Maria
+0:37:30.24	0:37:32.62	intro	Kuriyama Rina	まだ自分の精神年齢が若すぎて	Kuriyama Rina	medium	0.799	0.38	Imamura Maria
+0:37:33.06	0:37:35.42	intro	Kuriyama Rina	本当に25歳になるのかなっていうのを	Kuriyama Rina	medium	0.848	0.418	Ouchi Rinka
+0:37:35.42	0:37:36.52	intro	Kuriyama Rina	すごい考えたんですけど	Kuriyama Rina	medium	0.836	0.354	Imamura Maria
+0:37:36.52	0:37:38.98	intro	Kuriyama Rina	まあでもまだまだ25歳アイドル頑張りたいと思います	Kuriyama Rina	medium	0.792	0.18	Imamura Maria
+0:37:38.98	0:37:39.74	intro	Kuriyama Rina	よろしくお願いします	unsure	unsure	0.657	0.218	Izawa Miyu
+0:37:40.62	0:37:41.62	intro	Crowd	イエーイ	unsure	unsure	0.243	0.018	Fukui Karen
+0:37:44.09	0:37:46.89	intro	Tanaka Iori	はい誕生日は8月31日野菜の日	Tanaka Iori	medium	0.798	0.206	Morisaki Saaya
+0:37:46.89	0:37:48.11	intro	Tanaka Iori	だご好きなもんはきゅうりばい	Tanaka Iori	medium	0.763	0.257	Morisaki Saaya
+0:37:48.11	0:37:50.05	intro	Tanaka Iori	熊本県出身の田中イオリです	Tanaka Iori	medium	0.791	0.187	Fukui Karen
+0:37:50.05	0:37:51.13	intro	Crowd	よりさーん	unsure	unsure	0.322	0.007	Morisaki Saaya
+0:37:53.89	0:37:54.21	intro	Member	ありがとうございます	unsure	unsure	0.283	0.036	Akiyoshi Yuka
+0:37:54.95	0:37:55.27	intro	Member	ありがとうございます	unsure	unsure	0.325	0.045	Tanaka Iori
+0:37:55.73	0:37:58.83	intro	Tanaka Iori	私は2月すごいウッキウキな2月だったんですけど	Tanaka Iori	medium	0.835	0.272	Morisaki Saaya
+0:37:58.83	0:38:02.51	intro	Tanaka Iori	私あのお正月自分の誕生日と並ぶぐらい	Tanaka Iori	medium	0.883	0.323	Tachibana Kokoro
+0:38:02.51	0:38:04.31	intro	Tanaka Iori	えあのえほうめきが大好きなんですよ	Tanaka Iori	medium	0.772	0.355	Ouchi Rinka
+0:38:04.31	0:38:06.47	intro	Tanaka Iori	ってことは節分がもうすごくすごく	Tanaka Iori	medium	0.703	0.26	Eguchi Kokoha
+0:38:06.47	0:38:09.47	intro	Tanaka Iori	私1年のイベントの中でも結構上位に入るぐらい	Tanaka Iori	medium	0.853	0.278	Jitoe Nene
+0:38:09.47	0:38:10.03	intro	Tanaka Iori	大好きで	unsure	unsure	0.485	0.059	Sakamoto Erena
+0:38:10.03	0:38:10.57	intro	Member	珍しい	unsure	unsure	0.188	0.059	Eguchi Kokoha
+0:38:11.13	0:38:11.85	intro	Member	珍しくない	unsure	unsure	0.057	0.035	Imamura Maria
+0:38:11.85	0:38:12.71	intro	Member	珍しいよ	unsure	unsure	0.126	0.034	Takemoto Kurumi
+0:38:12.71	0:38:14.73	intro	Tanaka Iori	私、恵方巻きが本当に大好きで、	Tanaka Iori	medium	0.786	0.305	Yasui Hina
+0:38:14.75	0:38:19.81	intro	Tanaka Iori	1月ぐらいから恵方巻き食べることをワクワクしながら2月を待ってたんで、	Tanaka Iori	medium	0.827	0.285	Jitoe Nene
+0:38:19.93	0:38:21.43	intro	Tanaka Iori	終わっちゃったんですけど、	Tanaka Iori	medium	0.646	0.248	Yasui Hina
+0:38:21.53	0:38:25.71	intro	Tanaka Iori	美味しく恵方巻きを2本いただけたので、大満足できたので、	Tanaka Iori	medium	0.865	0.33	Tachibana Kokoro
+0:38:25.77	0:38:27.33	intro	Tanaka Iori	また来年楽しみにしたいなと思います。	Tanaka Iori	medium	0.725	0.193	Tachibana Kokoro
+0:38:27.63	0:38:28.99	intro	Tanaka Iori	今日は一日よろしくお願いします。	Tanaka Iori	medium	0.691	0.263	Izawa Miyu
+0:38:29.55	0:38:31.23	intro	Crowd	イェーイ!	unsure	unsure	0.128	0.01	Takemoto Kurumi
+0:38:32.57	0:38:35.91	intro	Imamura Maria	HKT48チームKIV、ここにだって天使はいる公園、	Imamura Maria	medium	0.839	0.305	Izawa Miyu
+0:38:35.97	0:38:37.27	intro	Imamura Maria	以上のメンバーでお送りいたします。	Imamura Maria	medium	0.75	0.29	Izawa Miyu
+0:38:37.77	0:38:39.97	intro	Imamura Maria	皆さん、まだまだ大きな声出せますか?	Imamura Maria	medium	0.706	0.195	Izawa Miyu
+0:38:43.37	0:38:45.13	intro	Imamura Maria	マーチマーチで頑張れますか	Imamura Maria	medium	0.612	0.317	Izawa Miyu
+0:38:47.63	0:38:48.21	intro	Member	ありがとうございます	unsure	unsure	0.284	0.017	Morisaki Saaya
+0:38:48.67	0:38:50.43	intro	Imamura Maria	その調子で最後まで盛り上がってください	Imamura Maria	medium	0.731	0.206	Izawa Miyu
+0:38:50.43	0:38:52.41	intro	Imamura Maria	続いては様々なユニットの登場です	Imamura Maria	medium	0.793	0.234	Izawa Miyu
+0:38:52.41	0:38:53.55	intro	Imamura Maria	まずはこのユニットから	Imamura Maria	medium	0.733	0.248	Ouchi Rinka
+0:43:49.83	0:43:50.49	u1_mc	Jitoe Nene	ありがとうございます	unsure	unsure	0.421	0.131	Sakamoto Erena
+0:43:50.65	0:43:51.67	u1_mc	Jitoe Nene	ありがとうございます	unsure	unsure	0.367	0.142	Sakamoto Erena
+0:43:54.14	0:43:56.50	u1_mc	Jitoe Nene	続いてはこちらの曲です どうぞ	Jitoe Nene	medium	0.747	0.151	Tachibana Kokoro
+0:48:28.44	0:48:29.94	u2_mc	Akiyoshi Yuka	47番さんに一言	Akiyoshi Yuka	medium	0.584	0.101	Sakamoto Erena
+0:48:29.94	0:48:31.42	u2_mc	Akiyoshi Yuka	どこ?47番	Akiyoshi Yuka	medium	0.594	0.237	Takemoto Kurumi
+0:48:31.42	0:48:33.18	u2_mc	Akiyoshi Yuka	素敵なメガネですね	Akiyoshi Yuka	medium	0.675	0.368	Morisaki Saaya
+1:01:10.68	1:01:12.86	mc2	Yasui Hina	夢のデッドボディー何度も狙え	Yasui Hina	medium	0.818	0.324	Fukui Karen
+1:01:12.86	1:01:15.58	mc2	Yasui Hina	おNEWの上履きこの世界が雪の中に埋もれる前に	Yasui Hina	medium	0.752	0.287	Oba Risaki
+1:01:15.58	1:01:18.22	mc2	Yasui Hina	ジッパー5曲続けて聴いていただきましたが	Yasui Hina	medium	0.798	0.15	Fukui Karen
+1:01:18.22	1:01:20.54	mc2	Yasui Hina	皆さんと盛り上がってますか?	Yasui Hina	medium	0.8	0.319	Fukui Karen
+1:01:23.36	1:01:23.72	mc2	Member	ありがとうございます	unsure	unsure	0.095	0.02	Takemoto Kurumi
+1:01:24.80	1:01:26.78	mc2	Yasui Hina	今日はある企画を持ってきました	Yasui Hina	medium	0.764	0.228	Oba Risaki
+1:01:26.78	1:01:27.74	mc2	Yasui Hina	じゃあごコッペ	Yasui Hina	medium	0.606	0.115	Fukui Karen
+1:01:28.48	1:01:29.32	mc2	Tachibana Kokoro	はい、今日は	Tachibana Kokoro	medium	0.588	0.116	Kuriyama Rina
+1:01:30.04	1:01:32.14	mc2	Tachibana Kokoro	今日はこの5人のメンバーが	Tachibana Kokoro	medium	0.719	0.201	Jitoe Nene
+1:01:32.52	1:01:35.00	mc2	Tachibana Kokoro	HKT48のメンバーの中で	Tachibana Kokoro	medium	0.791	0.244	Jitoe Nene
+1:01:35.00	1:01:40.18	mc2	Tachibana Kokoro	何担当なのかを他のメンバーから聞いて	Tachibana Kokoro	medium	0.758	0.225	Jitoe Nene
+1:01:40.18	1:01:46.22	mc2	Tachibana Kokoro	そして右隣の人が何担当かをちょっと言っていきたいなって思うんですけど	Tachibana Kokoro	medium	0.849	0.241	Sakamoto Erena
+1:01:46.22	1:01:50.50	mc2	Tachibana Kokoro	カレンレイはだからはんちゃんがこのメンバーの中で何担当か	Tachibana Kokoro	medium	0.81	0.283	Tanaka Iori
+1:01:51.46	1:01:54.48	mc2	Tachibana Kokoro	印象を言ってほしいなって	Tachibana Kokoro	medium	0.578	0.133	Sakamoto Erena
+1:01:55.78	1:01:56.18	mc2	Member	そうですね	unsure	unsure	0.358	0.002	Jitoe Nene
+1:01:57.44	1:01:58.54	mc2	Member	もう言っていいの?	unsure	unsure	0.4	0.011	Ouchi Rinka
+1:01:58.60	1:01:58.86	mc2	Member	いいよいいよ	unsure	unsure	0.143	0.052	Sakamoto Erena
+1:01:58.86	1:01:59.46	mc2	Member	じゃあはんちゃん	unsure	unsure	0.359	0.068	Tanaka Iori
+1:02:00.18	1:02:01.14	mc2	Fukui Karen	私はんちゃん?	Fukui Karen	medium	0.57	0.243	Eguchi Kokoha
+1:02:01.42	1:02:04.58	mc2	Fukui Karen	でも結構はんちゃんっぽいやつありますよね	Fukui Karen	medium	0.818	0.273	Yasui Hina
+1:02:04.58	1:02:08.80	mc2	Fukui Karen	はんちゃんといえば○○って結構思いつくんですけど	Fukui Karen	medium	0.69	0.198	Yasui Hina
+1:02:09.72	1:02:11.08	mc2	Member	大眉担当、	unsure	unsure	0.506	0.042	Ihara Hanna
+1:02:11.24	1:02:12.12	mc2	Member	そう、おんまゆ担当	unsure	unsure	0.367	0.002	Yasui Hina
+1:02:12.56	1:02:17.72	mc2	Fukui Karen	モノマネ担当、	Fukui Karen	medium	0.65	0.188	Yasui Hina
+1:02:17.92	1:02:19.18	mc2	Member	ガチャガチャ担当	unsure	unsure	0.462	0.004	Fukui Karen
+1:02:19.18	1:02:20.22	mc2	Member	いっぱいありますね	unsure	unsure	0.275	0.041	Eguchi Kokoha
+1:02:20.22	1:02:21.74	mc2	Member	いろいろありました	unsure	unsure	0.311	0.009	Tachibana Kokoro
+1:02:21.74	1:02:23.30	mc2	Morisaki Saaya	なんかいいな	Morisaki Saaya	medium	0.591	0.128	Ihara Hanna
+1:02:23.30	1:02:26.66	mc2	Tachibana Kokoro	はんちゃんまた短くなったね	Tachibana Kokoro	medium	0.719	0.24	Jitoe Nene
+1:02:26.66	1:02:29.54	mc2	Ihara Hanna	切りましたね	Ihara Hanna	medium	0.571	0.088	Morisaki Saaya
+1:02:29.54	1:02:31.26	mc2	Ihara Hanna	でも結構いい感じの長さ	Ihara Hanna	medium	0.702	0.211	Akiyoshi Yuka
+1:02:31.26	1:02:32.16	mc2	Member	かわいい	unsure	unsure	0.428	0.036	Sakamoto Erena
+1:02:32.16	1:02:35.12	mc2	Member	ほほぴょんさん前は短かったんだけど	unsure	unsure	0.583	0.021	Ihara Hanna
+1:02:36.24	1:02:37.78	mc2	Tachibana Kokoro	14歳になりましたしね	Tachibana Kokoro	medium	0.683	0.221	Jitoe Nene
+1:02:38.22	1:02:39.36	mc2	Member	おめでとう	unsure	unsure	0.315	0.05	Tanaka Iori
+1:02:39.98	1:02:40.36	mc2	Member	ありがとうございます	unsure	unsure	0.124	0.01	Fukui Karen
+1:02:40.98	1:02:41.82	mc2	Member	かわいい	unsure	unsure	0.37	0.0	Sakamoto Erena
+1:02:41.82	1:02:42.46	mc2	Member	ありがとうございます	unsure	unsure	0.429	0.005	Tachibana Kokoro
+1:02:42.55	1:02:44.54	mc2	Ihara Hanna	ありがとうございます、ありがとう頑張ります	Ihara Hanna	medium	0.739	0.291	Akiyoshi Yuka
+1:02:45.10	1:02:46.26	mc2	Fukui Karen	昨日だもんね	Fukui Karen	medium	0.578	0.092	Yasui Hina
+1:02:46.26	1:02:48.02	mc2	Fukui Karen	でも今日もらってたねケーキ	Fukui Karen	medium	0.78	0.268	Yasui Hina
+1:02:48.02	1:02:49.58	mc2	Ihara Hanna	そうなんですよスタッフさんがね	Ihara Hanna	medium	0.718	0.21	Morisaki Saaya
+1:02:49.58	1:02:53.20	mc2	Ihara Hanna	今日の朝に予約してくださったらしくて	Ihara Hanna	medium	0.784	0.208	Akiyoshi Yuka
+1:02:53.90	1:02:55.40	mc2	Ihara Hanna	ケーキをいただいたんですよ	Ihara Hanna	medium	0.776	0.249	Akiyoshi Yuka
+1:02:55.40	1:02:57.90	mc2	Member	誰が持ってきたの?	unsure	unsure	0.627	0.006	Yasui Hina
+1:02:58.70	1:02:59.54	mc2	Ihara Hanna	ひなたんです	Ihara Hanna	medium	0.567	0.18	Fukui Karen
+1:03:01.71	1:03:04.15	mc2	Member	ひなたん、耳めっちゃ赤くない?	unsure	unsure	0.539	0.028	Tanaka Iori
+1:03:04.53	1:03:04.89	mc2	Member	大丈夫?	unsure	unsure	0.166	0.041	Takemoto Kurumi
+1:03:05.57	1:03:07.67	mc2	Ihara Hanna	めっちゃ赤くなってる	Ihara Hanna	medium	0.443	0.05	Fukui Karen
+1:03:07.67	1:03:10.59	mc2	Tachibana Kokoro	はんちゃんにケーキあげる前、もうずっとそわそわしてね	Tachibana Kokoro	medium	0.742	0.243	Tanaka Iori
+1:03:10.59	1:03:12.37	mc2	Tachibana Kokoro	楽屋中歩き回ってたの、ひなたん	Tachibana Kokoro	medium	0.666	0.165	Jitoe Nene
+1:03:12.37	1:03:12.77	mc2	Member	嬉しい	unsure	unsure	0.084	0.007	Takemoto Kurumi
+1:03:13.19	1:03:14.33	mc2	Member	緊張してたね	unsure	unsure	0.252	0.001	Morisaki Saaya
+1:03:14.33	1:03:15.31	mc2	Tachibana Kokoro	緊張してたのかな	Tachibana Kokoro	medium	0.583	0.092	Jitoe Nene
+1:03:15.31	1:03:15.99	mc2	Member	美味しくいただきます	unsure	unsure	0.33	0.096	Akiyoshi Yuka
+1:03:15.99	1:03:16.89	mc2	Member	嬉しいです	unsure	unsure	0.362	0.014	Ihara Hanna
+1:03:16.89	1:03:18.03	mc2	Ihara Hanna	じゃあ、私ひなたんですよね	Ihara Hanna	medium	0.733	0.301	Takemoto Kurumi
+1:03:18.03	1:03:22.25	mc2	Ihara Hanna	ひなたん、え、待って、えっと、牛タントとか	Ihara Hanna	medium	0.756	0.26	Akiyoshi Yuka
+1:03:23.05	1:03:23.69	mc2	Member	やっぱり	unsure	unsure	0.247	0.018	Sakamoto Erena
+1:03:24.65	1:03:26.15	mc2	Ihara Hanna	お肉好きって言ってた	Ihara Hanna	medium	0.412	0.098	Morisaki Saaya
+1:03:26.15	1:03:27.49	mc2	Ihara Hanna	お肉タント	Ihara Hanna	medium	0.706	0.206	Fukui Karen
+1:03:27.49	1:03:29.45	mc2	Ihara Hanna	お肉タントと、なんか、ご飯	Ihara Hanna	medium	0.706	0.303	Morisaki Saaya
+1:03:29.45	1:03:30.45	mc2	Ihara Hanna	ごはん、ごはん好きだから	Ihara Hanna	medium	0.61	0.096	Akiyoshi Yuka
+1:03:30.99	1:03:31.85	mc2	Member	適当だよね	unsure	unsure	0.302	0.076	Ihara Hanna
+1:03:33.03	1:03:34.79	mc2	Ihara Hanna	適当じゃない、ちゃんと考えて	Ihara Hanna	medium	0.597	0.096	Tachibana Kokoro
+1:03:35.31	1:03:37.31	mc2	Ihara Hanna	でもなんか甘え上手じゃないですかやっぱり	Ihara Hanna	medium	0.811	0.361	Akiyoshi Yuka
+1:03:37.77	1:03:38.71	mc2	Ihara Hanna	甘え上手	Ihara Hanna	medium	0.641	0.205	Akiyoshi Yuka
+1:03:38.71	1:03:39.81	mc2	Member	そうね	unsure	unsure	0.154	0.008	Yasui Hina
+1:03:40.71	1:03:43.69	mc2	Ihara Hanna	妹的な存在だなって	Ihara Hanna	medium	0.636	0.189	Akiyoshi Yuka
+1:03:43.69	1:03:44.45	mc2	Ihara Hanna	思ってる	Ihara Hanna	medium	0.516	0.193	Akiyoshi Yuka
+1:03:44.45	1:03:46.41	mc2	Yasui Hina	なるほどね、そうなんだ	Yasui Hina	medium	0.5	0.221	Eguchi Kokoha
+1:03:47.99	1:03:48.79	mc2	Member	そうなんです	unsure	unsure	0.371	0.074	Fukui Karen
+1:03:48.79	1:03:50.19	mc2	Tachibana Kokoro	はんちゃんとひなた同い年?	Tachibana Kokoro	medium	0.596	0.166	Sakamoto Erena
+1:03:50.43	1:03:51.75	mc2	Member	同い年なんだ	unsure	unsure	0.355	0.045	Fukui Karen
+1:03:51.75	1:03:54.17	mc2	Tachibana Kokoro	なんかね、ひなたの方が幼く見えるね	Tachibana Kokoro	medium	0.713	0.17	Jitoe Nene
+1:03:54.17	1:03:54.61	mc2	Member	そうなんです	unsure	unsure	0.143	0.003	Fukui Karen
+1:03:54.61	1:03:55.47	mc2	Member	そう見える	unsure	unsure	0.223	0.015	Fukui Karen
+1:03:56.43	1:03:58.65	mc2	Member	同い年なのよ	unsure	unsure	0.348	0.017	Tanaka Iori
+1:03:58.65	1:03:59.61	mc2	Yasui Hina	よく言われます	Yasui Hina	medium	0.624	0.228	Oba Risaki
+1:04:02.03	1:04:03.85	mc2	Yasui Hina	次ひながさあちゃん	Yasui Hina	medium	0.645	0.186	Ihara Hanna
+1:04:03.85	1:04:08.02	mc2	Yasui Hina	なんかいっぱいあるな	Yasui Hina	medium	0.628	0.179	Ouchi Rinka
+1:04:09.26	1:04:10.14	mc2	Yasui Hina	なんか話	Yasui Hina	medium	0.516	0.126	Eguchi Kokoha
+1:04:11.62	1:04:13.30	mc2	Yasui Hina	話が通じなくて	Yasui Hina	medium	0.807	0.343	Tanaka Iori
+1:04:13.30	1:04:15.68	mc2	Yasui Hina	場を盛り上げてくれたりする	Yasui Hina	medium	0.728	0.214	Ihara Hanna
+1:04:15.68	1:04:16.42	mc2	Yasui Hina	担当かな	Yasui Hina	medium	0.581	0.217	Ihara Hanna
+1:04:16.42	1:04:18.66	mc2	Member	通じないのに盛り上げてくれるの	unsure	unsure	0.555	0.003	Yasui Hina
+1:04:19.14	1:04:20.18	mc2	Member	あれちょっとね	unsure	unsure	0.487	0.05	Sakamoto Erena
+1:04:20.18	1:04:22.26	mc2	Member	思ったのと違う	unsure	unsure	0.439	0.003	Ouchi Rinka
+1:04:22.90	1:04:24.14	mc2	Yasui Hina	そう、かわいい	Yasui Hina	medium	0.54	0.051	Fukui Karen
+1:04:24.14	1:04:26.86	mc2	Ihara Hanna	で、さやちゃんのエピソードがあって	Ihara Hanna	medium	0.704	0.159	Yasui Hina
+1:04:27.48	1:04:30.74	mc2	Ihara Hanna	前にさやちゃんと二人でホテルに泊まってて	Ihara Hanna	medium	0.723	0.267	Akiyoshi Yuka
+1:04:31.18	1:04:33.02	mc2	Ihara Hanna	やっぱホテルってスリッパあるじゃないですか	Ihara Hanna	medium	0.762	0.282	Akiyoshi Yuka
+1:04:33.02	1:04:34.48	mc2	Ihara Hanna	履き替えるときはね	Ihara Hanna	medium	0.485	0.098	Akiyoshi Yuka
+1:04:34.88	1:04:36.22	mc2	Ihara Hanna	で、スリッパがあって	Ihara Hanna	medium	0.784	0.263	Morisaki Saaya
+1:04:36.76	1:04:38.32	mc2	Ihara Hanna	チェックアウトするよって言って	Ihara Hanna	medium	0.695	0.25	Morisaki Saaya
+1:04:38.32	1:04:40.34	mc2	Ihara Hanna	ギリギリ前ね、10時チェックアウトで	Ihara Hanna	medium	0.782	0.269	Akiyoshi Yuka
+1:04:40.34	1:04:43.08	mc2	Ihara Hanna	もう9時59分までガーって走ってて	Ihara Hanna	medium	0.751	0.236	Morisaki Saaya
+1:04:43.08	1:04:45.44	mc2	Ihara Hanna	そしたらあれ?みたいな足元見たら	Ihara Hanna	medium	0.785	0.249	Morisaki Saaya
+1:04:45.44	1:04:47.30	mc2	Ihara Hanna	さやちゃんスリッパで出てきてるみたいな	Ihara Hanna	medium	0.523	0.062	Tanaka Iori
+1:04:47.30	1:04:48.24	mc2	Member	あーちゃん	unsure	unsure	0.205	0.052	Izawa Miyu
+1:04:48.24	1:04:49.66	mc2	Member	そんなことあったっけ?	unsure	unsure	0.396	0.034	Tachibana Kokoro
+1:04:49.66	1:04:52.68	mc2	Ihara Hanna	そうなんですよ、部屋出てきて	Ihara Hanna	medium	0.636	0.274	Tanaka Iori
+1:04:52.68	1:04:54.12	mc2	Ihara Hanna	さやちゃんスリッパ当てたら	Ihara Hanna	medium	0.668	0.184	Morisaki Saaya
+1:04:54.12	1:04:55.06	mc2	Ihara Hanna	ほえ?みたいな	Ihara Hanna	medium	0.661	0.283	Oba Risaki
+1:04:55.06	1:04:56.98	mc2	Ihara Hanna	ほえじゃないよみたいな	Ihara Hanna	medium	0.652	0.125	Oba Risaki
+1:04:56.98	1:04:57.94	mc2	Tachibana Kokoro	マイペースですからね	Tachibana Kokoro	medium	0.499	0.063	Sakamoto Erena
+1:04:57.94	1:04:59.02	mc2	Ihara Hanna	マイペースだったから	Ihara Hanna	medium	0.631	0.19	Morisaki Saaya
+1:04:59.02	1:04:59.98	mc2	Ihara Hanna	マイペースでもあるな	Ihara Hanna	medium	0.564	0.236	Akiyoshi Yuka
+1:05:00.00	1:05:01.40	mc2	Yasui Hina	確かに確かにね	Yasui Hina	medium	0.598	0.141	Ihara Hanna
+1:05:01.40	1:05:06.66	mc2	Morisaki Saaya	いやあの6期生とか先輩方本当に頼りになる方いっぱいですから	Morisaki Saaya	medium	0.796	0.216	Tachibana Kokoro
+1:05:07.24	1:05:09.24	mc2	Morisaki Saaya	あのーこんななっちゃいますよね	Morisaki Saaya	medium	0.777	0.135	Tanaka Iori
+1:05:09.24	1:05:10.06	mc2	Member	確かに	unsure	unsure	0.273	0.044	Ouchi Rinka
+1:05:11.20	1:05:15.80	mc2	Fukui Karen	彼もなんか結構しっかりしてない感じだったんですよHKT入る前は	Fukui Karen	medium	0.792	0.203	Yasui Hina
+1:05:15.80	1:05:20.64	mc2	Fukui Karen	でもなんかHKT入って沢ちゃんと触れ合っていくたびに結構しっかりしていって	Fukui Karen	medium	0.754	0.112	Tanaka Iori
+1:05:22.32	1:05:23.36	mc2	Member	いいことじゃん	unsure	unsure	0.242	0.017	Oba Risaki
+1:05:23.36	1:05:24.52	mc2	Member	良かったね沢ちゃん	unsure	unsure	0.369	0.002	Tachibana Kokoro
+1:05:24.52	1:05:26.20	mc2	Member	育成できてるじゃん	unsure	unsure	0.532	0.044	Tanaka Iori
+1:05:26.20	1:05:29.56	mc2	Tachibana Kokoro	ダメよそんな風に考えちゃダメよ沢ちゃん	Tachibana Kokoro	medium	0.75	0.175	Jitoe Nene
+1:05:30.12	1:05:33.42	mc2	Morisaki Saaya	てことで次私ココッペですね	Morisaki Saaya	medium	0.714	0.193	Tanaka Iori
+1:05:34.62	1:05:37.24	mc2	Morisaki Saaya	やっぱり皆さん思いつくもの	Morisaki Saaya	medium	0.681	0.143	Izawa Miyu
+1:05:37.24	1:05:39.41	mc2	Morisaki Saaya	ウィーナー	Morisaki Saaya	medium	0.654	0.163	Fukui Karen
+1:05:40.67	1:05:42.71	mc2	Member	絶対言うと思ったよ母ちゃん	unsure	unsure	0.338	0.04	Ouchi Rinka
+1:05:42.71	1:05:45.39	mc2	Morisaki Saaya	いやほんとにこのねビキビキダンスね	Morisaki Saaya	medium	0.688	0.248	Tanaka Iori
+1:05:45.39	1:05:49.21	mc2	Morisaki Saaya	ココッペだからこそねこんな盛り上がってるってことでね	Morisaki Saaya	medium	0.701	0.117	Tanaka Iori
+1:05:49.21	1:05:53.19	mc2	Morisaki Saaya	もうみんな踊ってますからこれからもずっとやってください	Morisaki Saaya	medium	0.75	0.086	Tanaka Iori
+1:05:53.19	1:05:54.47	mc2	Tachibana Kokoro	そうなんだありがとうございます	Tachibana Kokoro	medium	0.523	0.133	Tanaka Iori
+1:05:56.65	1:05:58.99	mc2	Tachibana Kokoro	じゃあ私カレンレンか	unsure	unsure	0.469	0.044	Jitoe Nene
+1:05:58.99	1:06:05.05	mc2	Tachibana Kokoro	カレンレンは私意外と頭いい担当だと思うんですよ	Tachibana Kokoro	medium	0.748	0.109	Sakamoto Erena
+1:06:05.05	1:06:09.69	mc2	Tachibana Kokoro	カレンレンね私が知らないような言葉いっぱい知ってるんですよ	Tachibana Kokoro	medium	0.633	0.061	Tanaka Iori
+1:06:09.69	1:06:10.23	mc2	Member	そうだよね	unsure	unsure	0.379	0.04	Morisaki Saaya
+1:06:10.23	1:06:11.73	mc2	Member	結構物知りで	unsure	unsure	0.334	0.007	Eguchi Kokoha
+1:06:11.73	1:06:14.21	mc2	Fukui Karen	逆に知らなすぎるんだと思うんだけど	Fukui Karen	medium	0.745	0.199	Morisaki Saaya
+1:06:14.21	1:06:15.03	mc2	Tachibana Kokoro	うわぁちょっと	Tachibana Kokoro	medium	0.49	0.168	Ouchi Rinka
+1:06:15.03	1:06:17.61	mc2	Fukui Karen	結構常識あるよね結構	Fukui Karen	medium	0.569	0.101	Tanaka Iori
+1:06:17.61	1:06:21.91	mc2	Tachibana Kokoro	そう結構カレンレンね難しい言葉日頃から日常で使ったりとか	Tachibana Kokoro	medium	0.701	0.175	Jitoe Nene
+1:06:21.91	1:06:23.31	mc2	Tachibana Kokoro	字も綺麗だし	Tachibana Kokoro	medium	0.574	0.11	Jitoe Nene
+1:06:23.31	1:06:24.11	mc2	Ihara Hanna	めっちゃ綺麗	Ihara Hanna	medium	0.48	0.167	Morisaki Saaya
+1:06:24.11	1:06:27.61	mc2	Tachibana Kokoro	カレンレン意外と頭いい担当だと思う	Tachibana Kokoro	medium	0.744	0.131	Jitoe Nene
+1:06:28.23	1:06:29.13	mc2	Tachibana Kokoro	頭痛うなと思った	Tachibana Kokoro	medium	0.663	0.182	Jitoe Nene
+1:06:29.13	1:06:30.35	mc2	Member	意外とね	unsure	unsure	0.515	0.011	Ihara Hanna
+1:06:30.35	1:06:32.93	mc2	Fukui Karen	じゃあ頭いい担当やっていいですか	Fukui Karen	medium	0.69	0.19	Tanaka Iori
+1:06:32.93	1:06:33.89	mc2	Member	やっていってください	unsure	unsure	0.339	0.043	Eguchi Kokoha
+1:06:34.37	1:06:34.77	mc2	Member	ありがとうございます	unsure	unsure	0.297	0.021	Yasui Hina
+1:06:36.81	1:06:38.05	mc2	Fukui Karen	決まりましたね	Fukui Karen	medium	0.677	0.185	Yasui Hina
+1:06:38.05	1:06:41.47	mc2	Tachibana Kokoro	みんなこの担当で頑張っていきましょうね	Tachibana Kokoro	medium	0.762	0.226	Jitoe Nene
+1:06:41.47	1:06:41.99	mc2	Yasui Hina	そうだね	unsure	unsure	0.475	0.137	Ihara Hanna
+1:06:44.05	1:06:46.75	mc2	Yasui Hina	チームKIVここにだって天使はいる公演	Yasui Hina	medium	0.762	0.298	Oba Risaki
+1:06:46.75	1:06:47.69	mc2	Yasui Hina	まだまだ続きます	Yasui Hina	medium	0.792	0.282	Fukui Karen
+1:06:47.69	1:06:50.77	mc2	Yasui Hina	皆さんまだまだ盛り上がる準備できてますか	Yasui Hina	medium	0.688	0.146	Eguchi Kokoha
+1:06:50.77	1:06:52.81	mc2	Crowd	イエーイ	unsure	unsure	0.18	0.003	Yasui Hina
+1:06:54.12	1:06:54.76	mc2	Yasui Hina	ありがとうございます	unsure	unsure	0.306	0.108	Imamura Maria
+1:06:54.76	1:06:56.94	mc2	Yasui Hina	続いてはこちらの曲からです	Yasui Hina	medium	0.862	0.293	Oba Risaki
+1:06:56.94	1:06:57.54	mc2	Member	どうぞ	unsure	unsure	0.481	0.031	Morisaki Saaya
+1:06:57.54	1:06:57.80	mc2	Member	またね。	unsure	unsure	0.103	0.008	Ihara Hanna
+1:19:32.31	1:19:35.85	mc3	Imamura Maria	初めての星100年先でもリボンなんて似合わない	Imamura Maria	medium	0.889	0.287	Izawa Miyu
+1:19:35.85	1:19:37.77	mc3	Imamura Maria	3曲続けて聴いていただきました	Imamura Maria	medium	0.794	0.273	Izawa Miyu
+1:19:37.77	1:19:39.99	mc3	Imamura Maria	ここでは感想を聞いていきたいと思います	Imamura Maria	medium	0.799	0.156	Izawa Miyu
+1:19:39.99	1:19:41.73	mc3	Member	なんかザワザワしてなかった	unsure	unsure	0.635	0.044	Imamura Maria
+1:19:41.73	1:19:42.35	mc3	Member	思いました	unsure	unsure	0.245	0.05	Akiyoshi Yuka
+1:19:42.35	1:19:44.59	mc3	Jitoe Nene	ちょっとなんかちょっとそうなんですよ	Jitoe Nene	medium	0.575	0.185	Morisaki Saaya
+1:19:44.59	1:19:49.05	mc3	Jitoe Nene	神手側でちょっとあのポンポンが1個足りない事件がありそうなんですよ	Jitoe Nene	medium	0.888	0.18	Tachibana Kokoro
+1:19:49.05	1:19:49.59	mc3	Member	みんなで	unsure	unsure	0.239	0.011	Jitoe Nene
+1:19:49.59	1:19:50.63	mc3	Imamura Maria	無事できました?	Imamura Maria	medium	0.69	0.294	Fukui Karen
+1:19:50.81	1:19:52.37	mc3	Jitoe Nene	みんなで譲り合って	Jitoe Nene	medium	0.641	0.123	Tachibana Kokoro
+1:19:52.37	1:19:54.23	mc3	Jitoe Nene	エルタンさんまでリレーが回りました	Jitoe Nene	medium	0.608	0.1	Sakamoto Erena
+1:19:54.23	1:19:56.07	mc3	Sakamoto Erena	びっくりした初日以来負かったの初めて	Sakamoto Erena	medium	0.681	0.094	Jitoe Nene
+1:19:56.99	1:19:58.77	mc3	Member	一回もなかったことないのに	unsure	unsure	0.413	0.002	Sakamoto Erena
+1:19:58.77	1:19:59.33	mc3	Imamura Maria	よかったです	unsure	unsure	0.564	0.163	Izawa Miyu
+1:19:59.33	1:20:00.15	mc3	Sakamoto Erena	よかったです	Sakamoto Erena	medium	0.564	0.065	Jitoe Nene
+1:20:00.15	1:20:01.53	mc3	Imamura Maria	じゃあサーちゃんどうでしたか?	Imamura Maria	medium	0.749	0.229	Kuriyama Rina
+1:20:01.53	1:20:02.79	mc3	Morisaki Saaya	あ、はい	unsure	unsure	0.378	0.132	Kuriyama Rina
+1:20:05.50	1:20:08.70	mc3	Morisaki Saaya	本日は劇場にお越し下さり	Morisaki Saaya	medium	0.79	0.273	Ihara Hanna
+1:20:08.70	1:20:10.22	mc3	Sakamoto Erena	やばい長いスピーチが始まりそう	Sakamoto Erena	medium	0.583	0.193	Akiyoshi Yuka
+1:20:11.06	1:20:11.78	mc3	Member	なんですか	unsure	unsure	0.436	0.011	Oba Risaki
+1:20:11.78	1:20:14.28	mc3	Morisaki Saaya	配信をご覧下さりありがとうございます	Morisaki Saaya	medium	0.71	0.185	Ihara Hanna
+1:20:21.08	1:20:24.66	mc3	Morisaki Saaya	今月2月も色々なサッカー狩りだったり	Morisaki Saaya	medium	0.773	0.214	Fukui Karen
+1:20:24.66	1:20:26.50	mc3	Morisaki Saaya	目撃者だったりココテンだったり	Morisaki Saaya	medium	0.725	0.189	Ihara Hanna
+1:20:26.50	1:20:30.02	mc3	Morisaki Saaya	あと研究生公演だったり色々な公演がありまして	Morisaki Saaya	medium	0.826	0.225	Izawa Miyu
+1:20:31.28	1:20:35.66	mc3	Morisaki Saaya	こうして2月ラストにもココテンで締めくくれるということで	Morisaki Saaya	medium	0.814	0.211	Tanaka Iori
+1:20:35.66	1:20:38.16	mc3	Morisaki Saaya	ということで私たちもすごく嬉しく思っております	Morisaki Saaya	medium	0.747	0.17	Tanaka Iori
+1:20:40.12	1:20:40.86	mc3	Morisaki Saaya	なんですか	Morisaki Saaya	medium	0.544	0.074	Ouchi Rinka
+1:20:40.86	1:20:41.78	mc3	Member	大丈夫ですよ全然	unsure	unsure	0.322	0.039	Sakamoto Erena
+1:20:41.78	1:20:45.22	mc3	Morisaki Saaya	皆さんこれからもたくさん劇場に遊びに来て	Morisaki Saaya	medium	0.808	0.251	Tanaka Iori
+1:20:45.22	1:20:49.18	mc3	Morisaki Saaya	配信もご覧になってたくさん楽しんでください	Morisaki Saaya	medium	0.785	0.255	Ihara Hanna
+1:20:49.18	1:20:50.90	mc3	Morisaki Saaya	今日は一日ありがとうございました	Morisaki Saaya	medium	0.733	0.173	Fukui Karen
+1:20:56.37	1:20:59.41	mc3	Imamura Maria	研究生公演は2月は多分やってなかったのかな	Imamura Maria	medium	0.778	0.25	Kuriyama Rina
+1:20:59.41	1:21:00.35	mc3	Member	そうですよね	unsure	unsure	0.387	0.007	Ihara Hanna
+1:21:00.35	1:21:01.45	mc3	Member	ちょっと思いました	unsure	unsure	0.341	0.012	Morisaki Saaya
+1:21:01.45	1:21:07.25	mc3	Morisaki Saaya	でもでもでも高上がりで研究生もたくさん出演されたのでね	Morisaki Saaya	medium	0.802	0.18	Izawa Miyu
+1:21:07.25	1:21:08.39	mc3	Member	はいそうです	unsure	unsure	0.34	0.057	Tachibana Kokoro
+1:21:09.31	1:21:10.87	mc3	Imamura Maria	3月もぜひいっぱい来てください	Imamura Maria	medium	0.732	0.224	Izawa Miyu
+1:21:10.87	1:21:12.39	mc3	Imamura Maria	それでは最後の曲になります	Imamura Maria	medium	0.819	0.272	Izawa Miyu
+1:21:15.14	1:21:16.04	mc3	Imamura Maria	それでは聴いてください	Imamura Maria	medium	0.64	0.073	Izawa Miyu
+1:21:16.04	1:21:17.28	mc3	Imamura Maria	ドガとバレリーナ	Imamura Maria	medium	0.784	0.147	Izawa Miyu
+1:31:40.90	1:31:42.06	encore_call	Member	アンコールありがとうございます!	unsure	unsure	0.241	0.034	Ouchi Rinka
+1:31:42.72	1:31:45.00	encore_call	Jitoe Nene	もっともっと大きな声で一気に呼びよー!	Jitoe Nene	medium	0.52	0.087	Morisaki Saaya
+1:31:45.34	1:31:46.18	encore_call	Member	せーの!	unsure	unsure	0.289	0.046	Takemoto Kurumi
+1:36:20.14	1:36:22.24	mc4	Fukui Karen	情熱ハイウェイを聴いていただきました	Fukui Karen	medium	0.773	0.251	Morisaki Saaya
+1:36:22.24	1:36:23.44	mc4	Fukui Karen	アンコールありがとうございます	Fukui Karen	medium	0.544	0.158	Oba Risaki
+1:36:24.56	1:36:24.96	mc4	Member	ありがとうございます	unsure	unsure	0.121	0.002	Ouchi Rinka
+1:36:31.22	1:36:34.64	mc4	Fukui Karen	はい前半MCはこのメンバーでお話ししていきたいと思うんですけど	Fukui Karen	medium	0.84	0.316	Yasui Hina
+1:36:34.64	1:36:37.00	mc4	Fukui Karen	何かお話ししたい方いますか	Fukui Karen	medium	0.833	0.265	Yasui Hina
+1:36:37.54	1:36:37.94	mc4	Member	はい	unsure	unsure	0.164	0.026	Takemoto Kurumi
+1:36:37.94	1:36:38.78	mc4	Ouchi Rinka	はいりんか	Ouchi Rinka	medium	0.47	0.138	Tanaka Iori
+1:36:38.78	1:36:40.74	mc4	Ouchi Rinka	はい私は最近	Ouchi Rinka	medium	0.685	0.186	Izawa Miyu
+1:36:41.38	1:36:42.26	mc4	Ouchi Rinka	自己紹介	Ouchi Rinka	medium	0.547	0.124	Kuriyama Rina
+1:36:42.26	1:36:43.84	mc4	Ouchi Rinka	最近というか今年になってから	Ouchi Rinka	medium	0.77	0.207	Kuriyama Rina
+1:36:43.84	1:36:46.08	mc4	Ouchi Rinka	自己紹介MCでちょっと	Ouchi Rinka	medium	0.766	0.228	Tanaka Iori
+1:36:46.08	1:36:49.36	mc4	Ouchi Rinka	ダジャレとか面白いこと言うのにハマってるんですよ	Ouchi Rinka	medium	0.794	0.186	Kuriyama Rina
+1:36:49.36	1:36:50.06	mc4	Member	ハマってた	unsure	unsure	0.313	0.019	Takemoto Kurumi
+1:36:50.06	1:36:51.20	mc4	Member	ハマってるんですよ	unsure	unsure	0.29	0.054	Oba Risaki
+1:36:51.20	1:36:55.98	mc4	Ouchi Rinka	で、今日はフェブラリーについてお話ししたじゃないですか、2月について。	Ouchi Rinka	medium	0.845	0.328	Kuriyama Rina
+1:36:56.28	1:36:59.26	mc4	Ouchi Rinka	だからフェブラリーの次は3月でマーチなんですね。	Ouchi Rinka	medium	0.803	0.216	Kuriyama Rina
+1:36:59.54	1:37:05.26	mc4	Ouchi Rinka	だからそれにかけて、マーチもマージで楽しみますって言ったんですよ。	Ouchi Rinka	medium	0.831	0.384	Imamura Maria
+1:37:05.50	1:37:07.86	mc4	Ouchi Rinka	そしたらこんな感じでこうしちゃったんですよ。	Ouchi Rinka	medium	0.597	0.121	Kuriyama Rina
+1:37:08.16	1:37:08.74	mc4	Member	そうなんだ。	unsure	unsure	0.098	0.006	Oba Risaki
+1:37:08.84	1:37:09.28	mc4	Member	そうなんですよ。	unsure	unsure	0.275	0.01	Imamura Maria
+1:37:09.30	1:37:10.34	mc4	Akiyoshi Yuka	こんなに静かだったの?	Akiyoshi Yuka	medium	0.461	0.182	Imamura Maria
+1:37:10.46	1:37:14.80	mc4	Ouchi Rinka	そうなんです。でもそれをいつも考えてくれるのがココッペなんですね。	Ouchi Rinka	medium	0.796	0.243	Tanaka Iori
+1:37:14.94	1:37:15.60	mc4	Member	そうなの?	unsure	unsure	0.226	0.01	Takemoto Kurumi
+1:37:16.04	1:37:18.80	mc4	Ouchi Rinka	だからそう、今日吸ったのはココッペのせいで。	Ouchi Rinka	medium	0.645	0.067	Tanaka Iori
+1:37:18.80	1:37:19.34	mc4	Member	ええ!	unsure	unsure	0.13	0.017	Ouchi Rinka
+1:37:20.44	1:37:23.34	mc4	Tachibana Kokoro	結局考えてあげてるんですよ毎回	Tachibana Kokoro	medium	0.556	0.142	Sakamoto Erena
+1:37:24.04	1:37:27.18	mc4	Fukui Karen	自己紹介MCのお題とかもあるじゃないですか 毎回	Fukui Karen	medium	0.772	0.266	Yasui Hina
+1:37:27.18	1:37:31.08	mc4	Fukui Karen	それも他人のやつを考えてくれるんですよ	Fukui Karen	medium	0.715	0.196	Tanaka Iori
+1:37:31.08	1:37:34.14	mc4	Tachibana Kokoro	それでいつも自分面白くないこと言っちゃってっていう	Tachibana Kokoro	medium	0.733	0.182	Jitoe Nene
+1:37:34.14	1:37:37.52	mc4	Tachibana Kokoro	でもね 考えたやつが笑ってくれたら嬉しいなって	Tachibana Kokoro	medium	0.752	0.18	Sakamoto Erena
+1:37:37.52	1:37:39.00	mc4	Ouchi Rinka	でも今日はあんまりやったな	Ouchi Rinka	medium	0.717	0.207	Yasui Hina
+1:37:39.00	1:37:40.62	mc4	Ouchi Rinka	あんまりやったな	Ouchi Rinka	medium	0.545	0.089	Jitoe Nene
+1:37:41.14	1:37:43.34	mc4	Tachibana Kokoro	何回かね めっちゃ笑ってくれる日があるんだよね	Tachibana Kokoro	medium	0.782	0.239	Jitoe Nene
+1:37:43.34	1:37:43.92	mc4	Member	そうなんですよ	unsure	unsure	0.171	0.008	Imamura Maria
+1:37:43.92	1:37:45.12	mc4	Tachibana Kokoro	今日はちょっとね	Tachibana Kokoro	medium	0.544	0.097	Sakamoto Erena
+1:37:45.12	1:37:46.14	mc4	Jitoe Nene	ここっぺだったんですよ	Jitoe Nene	medium	0.45	0.075	Oba Risaki
+1:37:46.56	1:37:48.44	mc4	Akiyoshi Yuka	自分で言ったらいいじゃんここっぺ	Akiyoshi Yuka	medium	0.404	0.125	Tachibana Kokoro
+1:37:49.28	1:37:50.70	mc4	Member	なんで一回敬意をするの?	unsure	unsure	0.349	0.037	Akiyoshi Yuka
+1:37:50.90	1:37:55.38	mc4	Tachibana Kokoro	リンカが公演始まる前にちょっとなんかやっぱ面白いこと言いたいなみたいな	Tachibana Kokoro	medium	0.852	0.217	Sakamoto Erena
+1:37:55.38	1:37:56.86	mc4	Tachibana Kokoro	コーペない?って言ってくるから	Tachibana Kokoro	medium	0.604	0.226	Sakamoto Erena
+1:37:57.24	1:37:59.50	mc4	Tachibana Kokoro	やっぱ考えているんですけど	Tachibana Kokoro	medium	0.693	0.16	Sakamoto Erena
+1:37:59.98	1:38:01.12	mc4	Tachibana Kokoro	今日はねちょっとあんまり	Tachibana Kokoro	medium	0.723	0.138	Sakamoto Erena
+1:38:01.12	1:38:02.36	mc4	Ouchi Rinka	ちょっとあんまりだったんですけど	Ouchi Rinka	medium	0.519	0.159	Kuriyama Rina
+1:38:02.36	1:38:04.88	mc4	Ouchi Rinka	なんか皆さんも待ってますね提供	Ouchi Rinka	medium	0.775	0.203	Kuriyama Rina
+1:38:04.88	1:38:05.78	mc4	Member	怖いんだけど	unsure	unsure	0.242	0.028	Morisaki Saaya
+1:38:05.78	1:38:07.14	mc4	Member	自分がダジャレ	unsure	unsure	0.435	0.02	Tachibana Kokoro
+1:38:08.08	1:38:09.76	mc4	Member	しかも滑ったら酔われるんでしょ	unsure	unsure	0.258	0.084	Jitoe Nene
+1:38:09.76	1:38:11.78	mc4	Jitoe Nene	考えたのはあの人です	Jitoe Nene	medium	0.591	0.129	Sakamoto Erena
+1:38:13.64	1:38:15.20	mc4	Member	それが最近ハマってます	unsure	unsure	0.55	0.027	Kuriyama Rina
+1:38:15.20	1:38:15.80	mc4	Member	そうなんだ	unsure	unsure	0.376	0.071	Izawa Miyu
+1:38:15.80	1:38:17.54	mc4	Jitoe Nene	なんか最近聞いたのが	Jitoe Nene	medium	0.758	0.126	Tachibana Kokoro
+1:38:17.96	1:38:19.18	mc4	Jitoe Nene	ココッペとか	Jitoe Nene	medium	0.78	0.206	Tachibana Kokoro
+1:38:20.08	1:38:21.28	mc4	Jitoe Nene	りんかちゃんもそうだけど	Jitoe Nene	medium	0.677	0.131	Tachibana Kokoro
+1:38:21.28	1:38:24.04	mc4	Jitoe Nene	六期生がよく面白い話とかネタを	Jitoe Nene	medium	0.856	0.191	Sakamoto Erena
+1:38:24.04	1:38:25.36	mc4	Jitoe Nene	こうやって考えてると	Jitoe Nene	medium	0.633	0.171	Oba Risaki
+1:38:25.92	1:38:28.78	mc4	Jitoe Nene	渾身で出した今日のマジでマーチ	Jitoe Nene	medium	0.811	0.24	Tachibana Kokoro
+1:38:28.78	1:38:31.06	mc4	Jitoe Nene	とかもこういう感じで滑るじゃないですか	Jitoe Nene	medium	0.661	0.207	Sakamoto Erena
+1:38:32.12	1:38:32.52	mc4	Member	でも	unsure	unsure	0.219	0.023	Tanaka Iori
+1:38:32.52	1:38:34.84	mc4	Jitoe Nene	ひなたんが言った言葉が	Jitoe Nene	medium	0.765	0.199	Sakamoto Erena
+1:38:35.24	1:38:36.68	mc4	Jitoe Nene	なんかわけわからないのに	Jitoe Nene	medium	0.578	0.168	Sakamoto Erena
+1:38:36.68	1:38:37.88	mc4	Jitoe Nene	大爆笑が起こると	Jitoe Nene	medium	0.681	0.092	Tachibana Kokoro
+1:38:37.88	1:38:41.00	mc4	Jitoe Nene	私たちはこんなに考えて滑ってるのに	Jitoe Nene	medium	0.799	0.171	Sakamoto Erena
+1:38:41.00	1:38:44.30	mc4	Jitoe Nene	ひなたんの一発で大爆笑が起こるのが悔しいって言ってる	Jitoe Nene	medium	0.814	0.233	Tachibana Kokoro
+1:38:45.20	1:38:46.28	mc4	Ouchi Rinka	ずるいですよね	Ouchi Rinka	medium	0.425	0.068	Imamura Maria
+1:38:46.28	1:38:46.78	mc4	Ouchi Rinka	ずるいよね	unsure	unsure	0.328	0.133	Yasui Hina
+1:38:47.56	1:38:49.06	mc4	Jitoe Nene	天性のものだからね	Jitoe Nene	medium	0.648	0.166	Sakamoto Erena
+1:38:49.06	1:38:54.30	mc4	Yasui Hina	やっぱり年齢が低いからみんな笑ってくれるんですよ	Yasui Hina	medium	0.794	0.347	Eguchi Kokoha
+1:38:54.30	1:38:55.40	mc4	Jitoe Nene	優しくてってこと	Jitoe Nene	medium	0.579	0.071	Sakamoto Erena
+1:38:55.40	1:38:57.38	mc4	Member	ここってあんまり変わらない	unsure	unsure	0.347	0.009	Jitoe Nene
+1:38:58.88	1:39:00.78	mc4	Member	いこさですよいこさ	unsure	unsure	0.264	0.011	Morisaki Saaya
+1:39:02.14	1:39:05.06	mc4	Yasui Hina	やっぱり頑張ろう	Yasui Hina	medium	0.701	0.213	Ouchi Rinka
+1:39:05.92	1:39:07.22	mc4	Jitoe Nene	わかるその気持ち	Jitoe Nene	medium	0.626	0.066	Sakamoto Erena
+1:39:07.22	1:39:09.36	mc4	Jitoe Nene	私も秋吉さんにすごく嫉妬するもん	Jitoe Nene	medium	0.717	0.156	Sakamoto Erena
+1:39:09.36	1:39:11.76	mc4	Jitoe Nene	一言言う言葉が	Jitoe Nene	medium	0.624	0.172	Tachibana Kokoro
+1:39:11.76	1:39:13.68	mc4	Jitoe Nene	すごい羨ましいなって思うこと	Jitoe Nene	medium	0.777	0.108	Sakamoto Erena
+1:39:13.68	1:39:14.28	mc4	Member	いっぱいあります	unsure	unsure	0.46	0.001	Sakamoto Erena
+1:39:14.28	1:39:16.04	mc4	Member	この間のくるたんの	unsure	unsure	0.645	0.028	Sakamoto Erena
+1:39:16.90	1:39:18.64	mc4	Jitoe Nene	ペイペイでお金払ってますって言ったら	Jitoe Nene	medium	0.794	0.173	Sakamoto Erena
+1:39:18.64	1:39:19.50	mc4	Member	クレジット	unsure	unsure	0.524	0.032	Tachibana Kokoro
+1:39:19.50	1:39:19.92	mc4	Member	あ、なんだっけ	unsure	unsure	0.266	0.036	Akiyoshi Yuka
+1:39:19.92	1:39:21.62	mc4	Member	スクラッチ当たるといいねとか	unsure	unsure	0.612	0.003	Tachibana Kokoro
+1:39:21.62	1:39:23.28	mc4	Jitoe Nene	言ってるのがすごい羨ましくて	Jitoe Nene	medium	0.449	0.092	Tachibana Kokoro
+1:39:23.28	1:39:25.40	mc4	Akiyoshi Yuka	そんなところで羨ましがられてた?	Akiyoshi Yuka	medium	0.439	0.064	Takemoto Kurumi
+1:39:25.46	1:39:26.52	mc4	Jitoe Nene	ずるいなって思う時ある	Jitoe Nene	medium	0.443	0.143	Ouchi Rinka
+1:39:26.52	1:39:28.76	mc4	Akiyoshi Yuka	もっとダンスとか歌とかで	Akiyoshi Yuka	medium	0.513	0.222	Ihara Hanna
+1:39:29.42	1:39:30.60	mc4	Akiyoshi Yuka	尊敬してほしいんだけど	unsure	unsure	0.4	0.045	Ihara Hanna
+1:39:30.60	1:39:31.86	mc4	Member	ずるいなって思うんですよ	unsure	unsure	0.495	0.025	Akiyoshi Yuka
+1:39:31.86	1:39:34.56	mc4	Member	スクラッチカードのところで尊敬してくれて	unsure	unsure	0.504	0.001	Akiyoshi Yuka
+1:39:34.56	1:39:35.74	mc4	Jitoe Nene	スクラッチめっちゃ痺れました	Jitoe Nene	medium	0.48	0.099	Tachibana Kokoro
+1:39:37.06	1:39:37.38	mc4	Member	ありがとうございます	unsure	unsure	0.177	0.098	Yasui Hina
+1:39:38.34	1:39:41.40	mc4	Fukui Karen	じゃあこれからも秋吉さんの言葉を楽しみに行きたいと思います	Fukui Karen	medium	0.689	0.214	Tanaka Iori
+1:39:41.78	1:39:43.22	mc4	Fukui Karen	はい次は後半組です	Fukui Karen	medium	0.633	0.21	Tanaka Iori
+1:39:49.57	1:39:52.63	mc4	Eguchi Kokoha	後半組はこのメンバーでお話ししていきたいと思います	Eguchi Kokoha	medium	0.791	0.287	Izawa Miyu
+1:39:55.76	1:39:58.86	mc4	Eguchi Kokoha	はいじゃあ梨咲何かありますか	Eguchi Kokoha	medium	0.623	0.16	Izawa Miyu
+1:39:58.86	1:40:01.66	mc4	Oba Risaki	私は司会のえぐちゃんの話なんですけど	Oba Risaki	medium	0.834	0.305	Yasui Hina
+1:40:02.42	1:40:04.46	mc4	Oba Risaki	私も結構ラーメンが好きで	Oba Risaki	medium	0.732	0.183	Yasui Hina
+1:40:04.46	1:40:07.16	mc4	Oba Risaki	えぐちゃんにおすすめしたんですよね	Oba Risaki	medium	0.572	0.171	Yasui Hina
+1:40:07.16	1:40:08.92	mc4	Oba Risaki	ラーメン行っておいでって	Oba Risaki	medium	0.497	0.161	Morisaki Saaya
+1:40:08.92	1:40:11.20	mc4	Oba Risaki	そしたら普通はお勧めされたら	Oba Risaki	medium	0.777	0.222	Ihara Hanna
+1:40:11.20	1:40:11.82	mc4	Member	一回	unsure	unsure	0.406	0.039	Ihara Hanna
+1:40:12.00	1:40:16.16	mc4	Oba Risaki	ぐらいしか行かないかなって思ったらもう何日も連続で行ってくれて	Oba Risaki	medium	0.743	0.176	Yasui Hina
+1:40:16.46	1:40:20.20	mc4	Eguchi Kokoha	美味しくねーめっちゃハマっちゃうねー	Eguchi Kokoha	medium	0.65	0.321	Oba Risaki
+1:40:20.20	1:40:24.16	mc4	Eguchi Kokoha	リサキ写真とかに送ったりそうそう本当に写真も送ってくれて感	Eguchi Kokoha	medium	0.727	0.276	Izawa Miyu
+1:40:24.16	1:40:28.40	mc4	Eguchi Kokoha	動したよ でもなんかすぐ返信してくれるかなと思ったら3日ぐらい全然返信こなくて	Eguchi Kokoha	medium	0.785	0.336	Izawa Miyu
+1:40:30.34	1:40:36.54	mc4	Oba Risaki	あんまりねLINEを見ないから気づいて3日後に見たらラーメン行ったよって写真が送られてきてて	Oba Risaki	medium	0.84	0.272	Ihara Hanna
+1:40:36.54	1:40:40.08	mc4	Oba Risaki	もうなんていい子なんだと思って大好きです	Oba Risaki	medium	0.666	0.138	Yasui Hina
+1:40:40.08	1:40:40.64	mc4	Member	ありがとう	unsure	unsure	0.016	0.027	Takemoto Kurumi
+1:40:42.34	1:40:45.66	mc4	Morisaki Saaya	ココがラーメン大好きになって困ったことがあって	Morisaki Saaya	medium	0.804	0.225	Fukui Karen
+1:40:48.36	1:40:51.54	mc4	Morisaki Saaya	ラーメンって塩分がすごくてむくむじゃないですか	Morisaki Saaya	medium	0.723	0.201	Tanaka Iori
+1:40:51.98	1:40:55.90	mc4	Morisaki Saaya	なのに私の生誕祭の前の日に誘ってくるんですよ	Morisaki Saaya	medium	0.717	0.197	Tanaka Iori
+1:40:58.12	1:41:00.84	mc4	Member	やめてください	unsure	unsure	0.28	0.02	Eguchi Kokoha
+1:41:02.35	1:41:04.39	mc4	Yasui Hina	わかりました	Yasui Hina	medium	0.446	0.053	Tanaka Iori
+1:41:05.75	1:41:07.27	mc4	Eguchi Kokoha	マリアさんとかありますか?	Eguchi Kokoha	medium	0.762	0.34	Izawa Miyu
+1:41:07.31	1:41:09.65	mc4	Imamura Maria	私はファンの方に謝りたいことがあって	Imamura Maria	medium	0.762	0.142	Ouchi Rinka
+1:41:10.83	1:41:12.71	mc4	Imamura Maria	今日の公演ではないんですけど	Imamura Maria	medium	0.75	0.265	Izawa Miyu
+1:41:12.71	1:41:14.57	mc4	Imamura Maria	私初めての星の2番でね	Imamura Maria	medium	0.825	0.248	Izawa Miyu
+1:41:14.57	1:41:17.29	mc4	Imamura Maria	そこの花道で踊る振りがあるんですよ	Imamura Maria	medium	0.833	0.276	Izawa Miyu
+1:41:17.29	1:41:19.03	mc4	Imamura Maria	こういう振りがあるんですよね	Imamura Maria	medium	0.61	0.166	Izawa Miyu
+1:41:19.73	1:41:22.11	mc4	Imamura Maria	この間私ファンの人の顔の目の前まで	Imamura Maria	medium	0.715	0.297	Kuriyama Rina
+1:41:22.11	1:41:27.96	mc4	Member	ファンの人がうわーってなってしまったから	unsure	unsure	0.403	0.035	Kuriyama Rina
+1:41:27.96	1:41:31.12	mc4	Imamura Maria	私もその振り怖くてめっちゃ控えめにしてるんだけど	Imamura Maria	medium	0.636	0.116	Tanaka Iori
+1:41:31.12	1:41:34.46	mc4	Imamura Maria	花道ってファンの方と近いじゃないですか	Imamura Maria	medium	0.722	0.155	Izawa Miyu
+1:41:35.62	1:41:37.24	mc4	Imamura Maria	もう危うく蹴るとこで	Imamura Maria	medium	0.613	0.163	Kuriyama Rina
+1:41:38.26	1:41:40.26	mc4	Imamura Maria	みんな気をつけてこのフレア	Imamura Maria	medium	0.684	0.258	Izawa Miyu
+1:41:40.26	1:41:43.50	mc4	Eguchi Kokoha	私もめっちゃ汚い話になっちゃうかもしれないんですけど	Eguchi Kokoha	medium	0.798	0.459	Izawa Miyu
+1:41:43.50	1:41:44.96	mc4	Eguchi Kokoha	私結構汗っかきなんですよ	Eguchi Kokoha	medium	0.847	0.411	Izawa Miyu
+1:41:44.96	1:41:47.04	mc4	Eguchi Kokoha	踊りすぎて飛んじゃうときも	Eguchi Kokoha	medium	0.663	0.254	Akiyoshi Yuka
+1:41:47.04	1:41:47.64	mc4	Member	汗が?	unsure	unsure	0.36	0.047	Kuriyama Rina
+1:41:47.76	1:41:49.64	mc4	Eguchi Kokoha	でそしたらペッペッて腹割れました	Eguchi Kokoha	medium	0.592	0.282	Izawa Miyu
+1:41:50.58	1:41:51.62	mc4	Kuriyama Rina	そりゃそうやろ	Kuriyama Rina	medium	0.532	0.12	Morisaki Saaya
+1:41:52.86	1:41:54.62	mc4	Member	逆になんかおーとかなっても嫌じゃない	unsure	unsure	0.41	0.02	Eguchi Kokoha
+1:41:56.22	1:41:57.92	mc4	Member	嬉しがらないとちょっとあれですけどね	unsure	unsure	0.167	0.02	Akiyoshi Yuka
+1:41:57.92	1:41:59.28	mc4	Eguchi Kokoha	なんかちょっと気をつけますごめんなさい	Eguchi Kokoha	medium	0.693	0.266	Oba Risaki
+1:41:59.28	1:42:00.08	mc4	Eguchi Kokoha	近いからね	Eguchi Kokoha	medium	0.685	0.333	Izawa Miyu
+1:42:01.54	1:42:05.04	mc4	Kuriyama Rina	私逆にファンの人にされてすごい嬉しかったことがあって	Kuriyama Rina	medium	0.84	0.244	Ouchi Rinka
+1:42:05.66	1:42:07.78	mc4	Kuriyama Rina	私自称足が短いんですよ	Kuriyama Rina	medium	0.715	0.208	Imamura Maria
+1:42:07.78	1:42:10.14	mc4	Kuriyama Rina	だからファンの人がプレゼントで	Kuriyama Rina	medium	0.743	0.287	Ouchi Rinka
+1:42:12.00	1:42:15.24	mc4	Kuriyama Rina	セットアップのレッスン着みたいなのを 送ってくださったんですよ	Kuriyama Rina	medium	0.782	0.244	Ouchi Rinka
+1:42:15.74	1:42:19.30	mc4	Kuriyama Rina	それでも履いたら結構足長くて	Kuriyama Rina	medium	0.817	0.249	Imamura Maria
+1:42:19.30	1:42:22.36	mc4	Kuriyama Rina	ずるずる引きずる感じだったんですよね	Kuriyama Rina	medium	0.726	0.278	Ouchi Rinka
+1:42:22.84	1:42:28.72	mc4	Kuriyama Rina	2回くらい折ってもちょっと長かったから 配信でくれてありがとうみたいな	Kuriyama Rina	medium	0.808	0.222	Ouchi Rinka
+1:42:28.72	1:42:32.78	mc4	Kuriyama Rina	でもすごい長くて足足りないんだよねって 言われました	Kuriyama Rina	medium	0.819	0.273	Ouchi Rinka
+1:42:32.78	1:42:37.72	mc4	Kuriyama Rina	そしたらファンの人が同じやつのズボンを 裾上げして送ってくれて	Kuriyama Rina	medium	0.747	0.225	Ouchi Rinka
+1:42:37.72	1:42:38.30	mc4	Member	えええぇぇぇぇぇ?	unsure	unsure	0.113	0.047	Oba Risaki
+1:42:39.00	1:42:40.88	mc4	Member	すげぇ 優しい	unsure	unsure	0.101	0.002	Izawa Miyu
+1:42:40.88	1:42:42.52	mc4	Member	そんなことあるんすか 初めて	unsure	unsure	0.209	0.007	Izawa Miyu
+1:42:42.52	1:42:46.86	mc4	Kuriyama Rina	そうで嬉しいと思って履いたらちょっと長かったので今も1回持って使ってます	Kuriyama Rina	medium	0.634	0.241	Izawa Miyu
+1:42:46.86	1:42:48.38	mc4	Member	それでも短いね	unsure	unsure	0.283	0.002	Morisaki Saaya
+1:42:48.38	1:42:49.88	mc4	Kuriyama Rina	それでも足足りなかったです	Kuriyama Rina	medium	0.443	0.148	Ouchi Rinka
+1:42:50.42	1:42:52.12	mc4	Member	でも優しいなと思って	unsure	unsure	0.332	0.004	Ouchi Rinka
+1:42:52.56	1:42:52.96	mc4	Member	優しい	unsure	unsure	0.254	0.096	Fukui Karen
+1:42:52.96	1:42:57.02	mc4	Eguchi Kokoha	皆さん優しいのでこれからも	Eguchi Kokoha	medium	0.713	0.325	Oba Risaki
+1:42:57.02	1:42:59.04	mc4	Kuriyama Rina	大丈夫だと思いますよ	Kuriyama Rina	medium	0.501	0.093	Ouchi Rinka
+1:42:59.04	1:43:02.98	mc4	Eguchi Kokoha	皆さんこれからもメンバーに温かく見守っていただけたら嬉しいなって思います	Eguchi Kokoha	medium	0.848	0.448	Izawa Miyu
+1:43:02.98	1:43:04.88	mc4	Eguchi Kokoha	こんな感じでお話してきたんですけど	Eguchi Kokoha	medium	0.76	0.321	Yasui Hina
+1:43:04.88	1:43:07.06	mc4	Eguchi Kokoha	次で最後の曲になります	Eguchi Kokoha	medium	0.691	0.178	Izawa Miyu
+1:43:07.72	1:43:08.76	mc4	Eguchi Kokoha	あ、間違えました	Eguchi Kokoha	medium	0.512	0.13	Yasui Hina
+1:43:08.76	1:43:10.10	mc4	Eguchi Kokoha	最後は全然	unsure	unsure	0.345	0.186	Takemoto Kurumi
+1:43:10.10	1:43:12.18	mc4	Member	まだあるね	unsure	unsure	0.241	0.016	Izawa Miyu
+1:43:12.18	1:43:13.02	mc4	Member	あるあるある	unsure	unsure	0.359	0.099	Akiyoshi Yuka
+1:43:13.02	1:43:13.96	mc4	Member	分かんないよね	unsure	unsure	0.087	0.024	Akiyoshi Yuka
+1:43:13.96	1:43:14.70	mc4	Member	分かんないよね	unsure	unsure	0.487	0.008	Imamura Maria
+1:43:14.70	1:43:15.40	mc4	Kuriyama Rina	あるか分かんない	unsure	unsure	0.298	0.124	Ihara Hanna
+1:43:15.40	1:43:16.14	mc4	Member	分かんない	unsure	unsure	0.31	0.059	Morisaki Saaya
+1:43:16.14	1:43:17.00	mc4	Member	すいません	unsure	unsure	0.319	0.067	Izawa Miyu
+1:43:17.00	1:43:18.58	mc4	Eguchi Kokoha	ラスパースパート	Eguchi Kokoha	medium	0.537	0.189	Izawa Miyu
+1:43:18.58	1:43:20.46	mc4	Member	皆さん、盛り上がっていく準備できてますか?	unsure	unsure	0.528	0.015	Izawa Miyu
+1:43:23.35	1:43:23.71	mc4	Member	ありがとうございます	unsure	unsure	0.318	0.04	Oba Risaki
+1:43:24.09	1:43:25.71	mc4	Eguchi Kokoha	続いてはこちらの曲です	Eguchi Kokoha	medium	0.665	0.138	Izawa Miyu
+1:43:25.71	1:43:26.35	mc4	Eguchi Kokoha	どうぞ	unsure	unsure	0.434	0.218	Yasui Hina
+1:51:38.59	1:51:41.25	outro	Jitoe Nene	少し苦い人生相談不毛の土地を満開に	Jitoe Nene	medium	0.781	0.126	Tachibana Kokoro
+1:51:41.25	1:51:43.81	outro	Jitoe Nene	2曲続けて聞いていただきましたが	Jitoe Nene	medium	0.75	0.135	Tachibana Kokoro
+1:51:43.81	1:51:44.97	outro	Jitoe Nene	皆さん楽しんでますかー	Jitoe Nene	medium	0.68	0.212	Sakamoto Erena
+1:51:47.59	1:51:47.91	outro	Member	ありがとうございます	unsure	unsure	0.191	0.02	Imamura Maria
+1:51:50.07	1:51:52.13	outro	Jitoe Nene	ちょっと幼虫八幡さんのノリがやすぎて	Jitoe Nene	medium	0.612	0.15	Tachibana Kokoro
+1:51:52.13	1:51:53.63	outro	Member	私たちすごい笑っちゃったんですけど	unsure	unsure	0.611	0.045	Tachibana Kokoro
+1:51:54.17	1:51:55.97	outro	Jitoe Nene	スポットライト浴びた瞬間に	Jitoe Nene	medium	0.665	0.202	Tachibana Kokoro
+1:51:55.97	1:51:57.17	outro	Jitoe Nene	自分の頭を照らして	Jitoe Nene	medium	0.689	0.182	Tachibana Kokoro
+1:51:57.17	1:51:59.15	outro	Member	こっち側をすごく照らしてくださったんですよ	unsure	unsure	0.604	0.016	Jitoe Nene
+1:51:59.15	1:51:59.53	outro	Member	ありがとうございます	unsure	unsure	0.291	0.004	Ihara Hanna
+1:52:00.45	1:52:01.17	outro	Jitoe Nene	面白かった	Jitoe Nene	medium	0.404	0.102	Tanaka Iori
+1:52:01.17	1:52:03.45	outro	Member	すみません私たちすごいヘラヘラしちゃいました	unsure	unsure	0.484	0.036	Jitoe Nene
+1:52:03.45	1:52:03.97	outro	Member	ありがとうございます	unsure	unsure	0.291	0.056	Imamura Maria
+1:52:05.23	1:52:06.45	outro	Jitoe Nene	楽しい時間はあってまで	Jitoe Nene	medium	0.705	0.159	Sakamoto Erena
+1:52:06.45	1:52:08.71	outro	Jitoe Nene	次が本当に最後の曲になります	Jitoe Nene	medium	0.795	0.165	Tachibana Kokoro
+1:52:12.03	1:52:14.09	outro	Imamura Maria	皆さん2月ラストですね	Imamura Maria	medium	0.788	0.19	Izawa Miyu
+1:52:16.38	1:52:17.78	outro	Member	あれ聞こえてた?	unsure	unsure	0.298	0.004	Jitoe Nene
+1:52:18.46	1:52:21.38	outro	Imamura Maria	2月ということはあの曲聴きたい感じですか?	Imamura Maria	medium	0.782	0.268	Izawa Miyu
+1:52:23.68	1:52:25.04	outro	Imamura Maria	声出せますか?	Imamura Maria	medium	0.587	0.142	Izawa Miyu
+1:52:28.66	1:52:29.56	outro	Imamura Maria	言えますか?	Imamura Maria	medium	0.583	0.205	Izawa Miyu
+1:52:32.42	1:52:33.04	outro	Member	それでは聴いてください	unsure	unsure	0.386	0.035	Izawa Miyu
+1:55:53.71	1:55:56.73	sendoff	Imamura Maria	本日はご来場いただきまして本当にありがとうございました	Imamura Maria	medium	0.691	0.089	Izawa Miyu
+1:55:58.25	1:55:59.31	sendoff	Member	ありがとうございました	unsure	unsure	0.303	0.079	Yasui Hina
+1:56:07.14	1:56:11.04	sendoff	Imamura Maria	終演後は私たちが感謝の気持ちを込めましてお見送りさせていただきます	Imamura Maria	medium	0.801	0.304	Izawa Miyu
+1:56:11.04	1:56:13.72	sendoff	Imamura Maria	係の方のご案内があるまでその場でお待ちください	Imamura Maria	medium	0.784	0.266	Izawa Miyu
+1:56:14.50	1:56:15.78	sendoff	Imamura Maria	それでは最後の挨拶をしましょう	Imamura Maria	medium	0.681	0.198	Izawa Miyu
+1:59:04.67	1:59:05.63	post_show	Member	公演終わり!	unsure	unsure	0.245	0.011	Imamura Maria
+1:59:09.06	1:59:10.86	post_show	Imamura Maria	どうでしたか?シンポジー二人	Imamura Maria	medium	0.513	0.175	Akiyoshi Yuka
+1:59:10.86	1:59:12.52	post_show	Sakamoto Erena	あ、シンポジーだった、今日	Sakamoto Erena	medium	0.559	0.146	Tachibana Kokoro
+1:59:12.52	1:59:13.10	post_show	Member	そうだ!	unsure	unsure	0.17	0.022	Oba Risaki
+1:59:13.56	1:59:15.44	post_show	Member	エルザはさ、最近さ	unsure	unsure	0.45	0.044	Oba Risaki
+1:59:15.86	1:59:18.04	post_show	Member	いつも何度も狙えるシンポジーじゃないですか?	unsure	unsure	0.431	0.01	Akiyoshi Yuka
+1:59:18.08	1:59:19.24	post_show	Sakamoto Erena	なんか毎回違う感じ	Sakamoto Erena	medium	0.611	0.213	Akiyoshi Yuka
+1:59:20.38	1:59:22.84	post_show	Member	だから一人で全部やろうとするのかと思ってました	unsure	unsure	0.503	0.035	Tachibana Kokoro
+1:59:22.84	1:59:23.46	post_show	Member	違うよ!	unsure	unsure	0.18	0.029	Izawa Miyu
+1:59:23.50	1:59:26.20	post_show	Member	多分言わないと気づかないシンポジーみたいな	unsure	unsure	0.507	0.013	Akiyoshi Yuka
+1:59:27.26	1:59:29.48	post_show	Sakamoto Erena	今日はビビってるの担当でした	Sakamoto Erena	medium	0.567	0.104	Tachibana Kokoro
+1:59:29.48	1:59:30.72	post_show	Member	おめでとうございます	unsure	unsure	0.438	0.036	Imamura Maria
+1:59:33.12	1:59:36.32	post_show	Izawa Miyu	私はおNEWの青色を始めてしました	Izawa Miyu	medium	0.633	0.06	Tanaka Iori
+1:59:36.70	1:59:40.86	post_show	Izawa Miyu	ああいいねはいありがとうございますそして私ですか	Izawa Miyu	medium	0.543	0.1	Eguchi Kokoha
+1:59:40.98	1:59:46.42	post_show	Jitoe Nene	私はあのシンポジアないんですけどみんなに豪華なお弁当を用意しまーす	Jitoe Nene	medium	0.724	0.221	Sakamoto Erena
+1:59:46.42	1:59:51.62	post_show	Imamura Maria	ありがとう私は今から食べまーす もう早く帰りたいもん	Imamura Maria	medium	0.652	0.258	Kuriyama Rina
+1:59:52.38	1:59:55.98	post_show	Imamura Maria	キャプテン? キャプテンも行かないんですよ	Imamura Maria	medium	0.552	0.092	Jitoe Nene
+1:59:55.98	2:00:00.02	post_show	Imamura Maria	お寿司をとりました そうなんですよちょっ	Imamura Maria	medium	0.63	0.135	Tanaka Iori
+2:00:00.02	2:00:03.48	post_show	Jitoe Nene	と私がどうしても公園の日にお寿司が食べたくて	Jitoe Nene	medium	0.78	0.198	Tachibana Kokoro
+2:00:03.48	2:00:05.44	post_show	Jitoe Nene	だって公園の日にお寿司食べれないじゃん。	Jitoe Nene	medium	0.62	0.2	Sakamoto Erena
+2:00:05.72	2:00:10.00	post_show	Jitoe Nene	だから公園の日にお寿司を食べるっていう特別感が味わいたくて	Jitoe Nene	medium	0.769	0.19	Tachibana Kokoro
+2:00:10.86	2:00:13.22	post_show	Jitoe Nene	ちょっとお寿司を食べたことがない方なんですよね。	Jitoe Nene	medium	0.583	0.109	Sakamoto Erena
+2:00:13.46	2:00:14.44	post_show	Member	そうなんですよ。	unsure	unsure	0.408	0.036	Jitoe Nene
+2:00:14.44	2:00:17.66	post_show	Jitoe Nene	シャリ専門でやらせてもらっている方もいらっしゃったんで	Jitoe Nene	medium	0.639	0.053	Sakamoto Erena
+2:00:17.66	2:00:18.70	post_show	Member	寿司食べたことないの?	unsure	unsure	0.205	0.018	Eguchi Kokoha
+2:00:19.08	2:00:19.72	post_show	Sakamoto Erena	人生で?	unsure	unsure	0.243	0.13	Imamura Maria
+2:00:19.94	2:00:20.44	post_show	Member	ないです。	unsure	unsure	0.144	0.095	Oba Risaki
+2:00:20.60	2:00:21.96	post_show	Jitoe Nene	そうなんですよ。	Jitoe Nene	medium	0.538	0.139	Sakamoto Erena
+2:00:22.56	2:00:23.14	post_show	Member	今日食べた?	unsure	unsure	0.235	0.01	Imamura Maria
+2:00:23.48	2:00:24.30	post_show	Member	今日お肉の	unsure	unsure	0.403	0.034	Izawa Miyu
+2:00:26.02	2:00:27.90	post_show	Jitoe Nene	だからそういう人がいるのを知ってたので	Jitoe Nene	medium	0.616	0.22	Sakamoto Erena
+2:00:27.90	2:00:30.68	post_show	Jitoe Nene	選べるのもちょっと特別感あるけどね	Jitoe Nene	medium	0.751	0.24	Tachibana Kokoro
+2:00:30.68	2:00:31.84	post_show	Member	最高でした	unsure	unsure	0.386	0.075	Fukui Karen
+2:00:31.84	2:00:32.60	post_show	Member	ありがとうございます	unsure	unsure	0.321	0.063	Morisaki Saaya
+2:00:33.44	2:00:34.18	post_show	Member	そして今日は	unsure	unsure	0.203	0.021	Sakamoto Erena
+2:00:34.18	2:00:35.50	post_show	Imamura Maria	2月ラストということで	Imamura Maria	medium	0.691	0.195	Izawa Miyu
+2:00:35.50	2:00:37.54	post_show	Imamura Maria	久々にそういうことフェブラリーを	Imamura Maria	medium	0.749	0.195	Izawa Miyu
+2:00:37.98	2:00:38.36	post_show	Imamura Maria	しました	unsure	unsure	0.094	0.007	Imamura Maria
+2:00:39.26	2:00:40.72	post_show	Imamura Maria	ファンの人もすごいね	Imamura Maria	medium	0.709	0.214	Kuriyama Rina
+2:00:40.72	2:00:44.20	post_show	Member	久しぶりなのに完璧なフォーラム	unsure	unsure	0.602	0.004	Jitoe Nene
+2:00:44.20	2:00:45.66	post_show	Imamura Maria	すごい嬉しかったです	Imamura Maria	medium	0.589	0.129	Akiyoshi Yuka
+2:00:45.66	2:00:46.96	post_show	Imamura Maria	盛り上がってくださってありがとうございました	Imamura Maria	medium	0.636	0.247	Ouchi Rinka
+2:00:48.60	2:00:51.28	post_show	Imamura Maria	ということで3月の警報もよろしくお願いします	Imamura Maria	medium	0.728	0.249	Tanaka Iori
+2:00:52.82	2:00:53.80	post_show	Imamura Maria	また見てね	Imamura Maria	medium	0.523	0.14	Tanaka Iori
+2:00:53.80	2:00:54.00	post_show	Member	ねー	unsure	unsure	0.097	0.024	Sakamoto Erena

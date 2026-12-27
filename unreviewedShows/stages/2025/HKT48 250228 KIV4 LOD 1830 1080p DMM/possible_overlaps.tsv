@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:29:25.96	0:29:32.16	intro	That's right. Yes, I really want to stay focused from now on.	そうなんですよねはいもうね気を引き締めて過ごしていきたいなって思います	Morisaki Saaya	medium	?			0:29:25.96	0.984	2.5730	0.436401			e17_flag	overlap
+0:36:00.98	0:36:04.24	intro	I don't really understand what they're saying,	なんか何を言ってるのかちょっとよくわからないので	Takemoto Kurumi	medium	?			0:36:00.98	0.981	2.1498	0.428939			e17_flag	overlap
+1:01:35.00	1:01:40.18	mc2	will hear from the other members what each of us is known for,	何担当なのかを他のメンバーから聞いて	Tachibana Kokoro	medium	?			1:01:35.27	1.0	2.6990	0.661749			e17_flag	overlap
+1:01:46.22	1:01:50.50	mc2	So, Karen-ren, among these members, what is Han-chan known for?	カレンレイはだからはんちゃんがこのメンバーの中で何担当か	Tachibana Kokoro	medium	?			1:01:46.22	0.974	2.2532	0.390836			e17_flag	overlap
+1:01:51.46	1:01:54.48	mc2	I'd like to hear your impression.	印象を言ってほしいなって	Tachibana Kokoro	medium	?			1:01:51.46	0.989	1.9804	0.515420			e17_flag	overlap
+1:02:12.56	1:02:17.72	mc2	The impressionist!	モノマネ担当、	Fukui Karen	medium	?			1:02:12.56	0.988	2.6499	0.490174			e17_flag	overlap
+1:02:23.30	1:02:26.66	mc2	Han-chan, your hair got shorter again.	はんちゃんまた短くなったね	Tachibana Kokoro	medium	?			1:02:23.30	0.987	1.8577	0.518755			e17_flag	overlap
+1:02:26.66	1:02:29.54	mc2	I cut it, yes.	切りましたね	Ihara Hanna	medium	?			1:02:26.91	0.983	1.7938	0.467618			e17_flag	overlap
+1:02:32.16	1:02:35.12	mc2	But Kokopyon-san, it used to be short before, though...	ほほぴょんさん前は短かったんだけど	Member	unsure	?			1:02:32.16	0.996	1.9508	0.552587			e17_flag	overlap
+1:03:05.57	1:03:07.67	mc2	They've turned really red.	めっちゃ赤くなってる	Ihara Hanna	medium	?			1:03:05.57	0.978	1.5016	0.507330			e17_flag	overlap
+1:04:03.85	1:04:08.02	mc2	There are so many things...	なんかいっぱいあるな	Yasui Hina	medium	?			1:04:03.85	0.975	1.2166	0.570367			e17_flag	overlap
+1:04:49.66	1:04:52.68	mc2	Yes, it did! She came out of the room,	そうなんですよ、部屋出てきて	Ihara Hanna	medium	?			1:04:49.66	0.98	1.8885	0.452932			e17_flag	overlap
+1:05:58.99	1:06:05.05	mc2	I think Karen-ren is known for being surprisingly smart.	カレンレンは私意外と頭いい担当だと思うんですよ	Tachibana Kokoro	medium	?			1:05:59.40	0.991	1.6885	0.586504			e17_flag	overlap
+1:06:05.05	1:06:09.69	mc2	Karen-ren knows lots of words that I don't know.	カレンレンね私が知らないような言葉いっぱい知ってるんですよ	Tachibana Kokoro	medium	?			1:06:05.05	0.99	1.6707	0.619420			e17_flag	overlap
+1:21:01.45	1:21:07.25	mc3	But, but, but lots of trainees appeared in Saka Agari, too!	でもでもでも高上がりで研究生もたくさん出演されたのでね	Morisaki Saaya	medium	?			1:21:01.45	0.992	3.5575	0.475912			e17_flag	overlap
+1:37:20.44	1:37:23.34	mc4	I end up coming up with them for her every time.	結局考えてあげてるんですよ毎回	Tachibana Kokoro	medium	?			1:37:20.69	0.976	1.6803	0.462041			e17_flag	overlap
+1:40:16.46	1:40:20.20	mc4	It was so good, I got totally hooked!	美味しくねーめっちゃハマっちゃうねー	Eguchi Kokoha	medium	?			1:40:16.46	0.986	1.9962	0.472947			e17_flag	overlap
+1:40:20.20	1:40:24.16	mc4	Risaki, I sent you photos and stuff... Yes, really, photos were sent, too, and I was	リサキ写真とかに送ったりそうそう本当に写真も送ってくれて感	Eguchi Kokoha	medium	?			1:40:20.20	0.994	2.0627	0.515637			e17_flag	overlap
+1:41:22.11	1:41:27.96	mc4	and the fan went, "Whoa!" so...	ファンの人がうわーってなってしまったから	Member	unsure	?			1:41:22.11	0.999	2.7184	0.647379			e17_flag	overlap
+1:42:42.52	1:42:46.86	mc4	Yes, I was happy, but when I put them on they were still a little long, so I still fold them once to wear them.	そうで嬉しいと思って履いたらちょっと長かったので今も1回持って使ってます	Kuriyama Rina	medium	?			1:42:42.52	0.982	1.2804	0.689994			e17_flag	overlap
+1:42:52.96	1:42:57.02	mc4	Everyone is so kind, so from now on...	皆さん優しいのでこれからも	Eguchi Kokoha	medium	?			1:42:52.96	0.997	2.0209	0.551731			e17_flag	overlap
+1:59:36.70	1:59:40.86	post_show	Oh, nice! Yes, thank you very much! And now, me?	ああいいねはいありがとうございますそして私ですか	Izawa Miyu	medium	?			1:59:36.70	0.977	1.5081	0.495555			e17_flag	overlap
+1:59:46.42	1:59:51.62	post_show	Thank you! I'm going to eat now. I just want to go home already.	ありがとう私は今から食べまーす もう早く帰りたいもん	Imamura Maria	medium	?			1:59:46.42	0.998	3.1935	0.550004			e17_flag	overlap
+1:59:52.38	1:59:55.98	post_show	The captain? The captain isn't going either.	キャプテン? キャプテンも行かないんですよ	Imamura Maria	medium	?			1:59:52.38	0.985	1.9649	0.461948			e17_flag	overlap
+1:59:55.98	2:00:00.02	post_show	I ordered sushi. That's right, just...	お寿司をとりました そうなんですよちょっ	Imamura Maria	medium	?			1:59:55.98	0.995	1.7576	0.647821			e17_flag	overlap

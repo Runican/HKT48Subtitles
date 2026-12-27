@@ -7040,7 +7040,257 @@
       "locked": true,
       "updated": "2026-12-27T12:20:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "crossfm-upup",
+      "ja": [
+        "UP↑UP↑",
+        "UP!UP!",
+        "アップアップ",
+        "CROSS FM"
+      ],
+      "en": "CROSS FM UP↑UP↑",
+      "en_full": "CROSS FM UP↑UP↑",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "CROSS FM morning radio show; Akiyoshi Yuka co-hosted Thursdays with radio DJ Honey (ハニー) until the final broadcast on 2025-02-27. Not FM FUKUOKA.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "honey-crossfm",
+      "ja": [
+        "ハニー",
+        "ハニーさん"
+      ],
+      "en": "Honey",
+      "en_full": "Honey (CROSS FM radio DJ)",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Fukuoka radio DJ; Akiyoshi Yuka's Thursday co-host on CROSS FM UP↑UP↑.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "fukuoka-ni-ongaku-bangumi",
+      "ja": [
+        "福岡に音楽番組をつくりたい！",
+        "福岡に音楽番組をつくりたい",
+        "FOT"
+      ],
+      "en": "Fukuoka ni Ongaku Bangumi wo Tsukuritai!",
+      "en_full": "Fukuoka ni Ongaku Bangumi wo Tsukuritai! (TNC)",
+      "type": "show",
+      "team": null,
+      "reject": [],
+      "note": "TNC (テレビ西日本) music program hosted by Matsukuma Kenta, Oho Shintarou and Akiyoshi Yuka.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "matsukuma-kenta",
+      "ja": [
+        "松隈ケンタ"
+      ],
+      "en": "Matsukuma Kenta",
+      "en_full": "Matsukuma Kenta",
+      "type": "term",
+      "team": null,
+      "reject": [
+        "松熊健太"
+      ],
+      "note": "Music producer and co-host of TNC 「福岡に音楽番組をつくりたい！」; member of F.O.T. BAND.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "oho-shintarou",
+      "ja": [
+        "おほしんたろう"
+      ],
+      "en": "Oho Shintarou",
+      "en_full": "Oho Shintarou",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Co-host of TNC 「福岡に音楽番組をつくりたい！」; bassist of F.O.T. BAND.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "fot-band",
+      "ja": [
+        "F.O.T. BAND",
+        "F.O.T.BAND",
+        "FOTBAND",
+        "FOT BAND"
+      ],
+      "en": "F.O.T. BAND",
+      "en_full": "F.O.T. BAND",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Band formed by the three hosts of TNC 「福岡に音楽番組をつくりたい！」.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-buy-bicycle",
+      "ja": [
+        "バイバイセコー",
+        "Buy Bicycle"
+      ],
+      "en": "Buy Bicycle",
+      "en_full": "Buy Bicycle (F.O.T. BAND)",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "F.O.T. BAND song written by Akiyoshi Yuka about wanting a bicycle; mentions the cartographer 伊能忠敬 (Ino Tadataka).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "gyozaya-ninoni",
+      "ja": [
+        "弐ノ弐",
+        "餃子屋 弐ノ弐",
+        "ニノニ"
+      ],
+      "en": "Ninoni",
+      "en_full": "Gyoza-ya Ninoni",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Gyoza restaurant chain based in Kumamoto, with branches in Fukuoka and elsewhere.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "tanaka-natsumi",
+      "ja": [
+        "田中菜津美",
+        "なつみかん",
+        "みかんちゃん"
+      ],
+      "en": "Mikan-chan",
+      "en_full": "Tanaka Natsumi",
+      "type": "member",
+      "team": null,
+      "reject": [],
+      "note": "Former HKT48 member; junior members call her みかんちゃん. ≠ Matsuoka Natsumi (松岡菜摘, なっちゃん).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "murakawa-bibian",
+      "ja": [
+        "村川緋杏",
+        "ビビアン",
+        "びびあん",
+        "びびちゃん"
+      ],
+      "en": "Bibian",
+      "en_full": "Murakawa Bibian",
+      "type": "member",
+      "team": null,
+      "reject": [],
+      "note": "Former HKT48 member, draft 2nd gen with Imamura Maria and Matsuoka Hana; later CANDY TUNE.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "matsuoka-hana",
+      "ja": [
+        "松岡はな",
+        "はなちゃん",
+        "花ちゃん"
+      ],
+      "en": "Hana-chan",
+      "en_full": "Matsuoka Hana",
+      "type": "member",
+      "team": null,
+      "reject": [
+        "松岡花 as full name"
+      ],
+      "note": "Former HKT48 member; draft 2nd gen with Imamura Maria and Murakawa Bibian. Official name uses はな; 花ちゃん is a spoken-nickname spelling only. ≠ Matsuoka Natsumi.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "hakata-no-kaori-dance",
+      "ja": [
+        "ハカタノカオリダンス",
+        "ハカタノカオリ",
+        "博多の薫り",
+        "ビキビキダンス"
+      ],
+      "en": "Hakata no Kaori Dance",
+      "en_full": "Hakata no Kaori Dance",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Dance from the 2024 Nihon Shokuhin commercial for 博多の薫り sausages (ウインナー), featuring Ishibashi Ibuki, Takemoto Kurumi and Tachibana Kokoro; jingle includes ビキビキ アラビキ.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-ribbon-nante-niawanai",
+      "ja": [
+        "リボンなんて似合わない"
+      ],
+      "en": "Ribbon Nante Niawanai",
+      "en_full": "Ribbon Nante Niawanai",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "M12 of Team KIV 「ここにだって天使はいる」.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-kono-sekai-ga-yuki-no-naka-ni-umoreru-mae-ni",
+      "ja": [
+        "この世界が雪の中に埋もれる前に"
+      ],
+      "en": "Kono Sekai ga Yuki no Naka ni Umoreru Mae ni",
+      "en_full": "Kono Sekai ga Yuki no Naka ni Umoreru Mae ni",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "M08 unit song of Team KIV 「ここにだって天使はいる」.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T20:33:00+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-27T12:20:00+01:00"
+  "updated": "2026-12-27T20:33:00+01:00"
 }
