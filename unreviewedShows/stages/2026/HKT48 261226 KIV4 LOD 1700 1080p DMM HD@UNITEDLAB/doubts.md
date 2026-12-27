@@ -1,0 +1,34 @@
+# 261226 KIV4 Kokoten — doubts after Pass E
+
+- 0:01:14 — ASR 「店頭及び係員」; translated as the emergency lights turning on (点灯), a homophone.
+- 0:06:12 — Opening-act song tail: crops heard 「(木の)バナナを食べてください」; left out as likely song ending/lyrics.
+- 0:06:38 — City Joho Fukuoka: magazine name is locked, but the spoken wording is provisional because raw ASR was garbled.
+- 0:15:29–0:15:38 — Radio Name listener name is unverified (rendered "Takapi-san"); 「ポール」 read as fan calls, and 0:15:35–0:15:38 crops differ between 選手 and 天使.
+- 0:24:39 — Possible thank-you before the main-show announcement; T0 heard ご清聴ありがとうございました, so not inserted.
+- 0:25:22–0:25:23 — Two likely opening-act guest lines during the photo; left as Member because neither names the speaker.
+- 0:25:33–0:25:35 — 「Vちゃん、こっち?」 and 「2番があれですよね」 are unclear photo-time remarks; translated as heard.
+- 0:26:00 — 「じゃあ、サイア。」 is unknown; rendered "Saia", not assumed to be Saaya.
+- 0:29:57 — Saaya's 「せーのがーさん、はい」 is partly unclear; rendered as a countdown.
+- 0:30:06 — Saaya's third catchphrase beat is provisionally "It's the first snow!"; ASR was unclear.
+- 0:31:00–0:31:02 — Rara's 「県内は何パーセント?」 and the following percentage teasers are uncertain ASR.
+- 0:32:02–0:32:24 — Ishii's "Twenty!" and "I'm Ishii Ayane." are provisional lore readings.
+- 0:35:25 — 「生まれた」 during Ijima's intro doesn't fit the context; translated literally.
+- 0:38:04 — Possible Izawa フゥー beat; T0.4 heard ブー, not inserted.
+- 0:39:21 — Tachibana's name line provisionally rendered as "Koko-ppe, Tachibana Kokoro"; 福岡ぴょこ rejected.
+- 0:40:15 — 「カレー」 after Fukui Karen's intro may be a misheard name call.
+- 0:40:17 — Recovered thank-you; timing based on the voiced run after the cheer.
+- 0:42:04 — 0.08-second 「そう」 was too short for speaker identification; left as Member.
+- 0:44:45–0:45:12 — Imamura's 「キンキン」 and 「学園の時から」 are unclear; tentatively "in recent years" and "backstage".
+- 0:45:55 — 「おやすみ」 in Oba Risaki's catchphrase kept as Diarizer's medium hint, Eguchi Kokoha; could be another member or Oba herself.
+- 1:10:50 — 「雪入れってことですか」 is unclear; tentatively "You mean you landed in the snow?"
+- 1:29:38–1:29:44 — 「警報」 read as Team KIV and 「彼ね」 as Karen; both are tentative.
+- 1:37:15–1:38:01 — Encore announcement: all nine cues are unsure and may be an outside announcer; left as Member (one crowd reply is Crowd).
+- 1:51:38–1:51:41 — 「三浦ちゃん」 provisionally Eura-chan; 「お乳のお化け」 read as ONEW no Uwabaki from context.
+- 1:52:02 — "Akyu-sama" likely refers to Akiyoshi Yuka, but the nickname is unconfirmed.
+- 1:52:11 — 「ついてるもんして」 is garbled; tentative translation follows an alternate crop, 「めっちゃ言ってるもんね」.
+- 1:53:38 — 「彼氏は」 in the conversation about Karen; translated as "She's all or nothing."
+- 1:54:22–1:54:34 — Exchange about Kurina-san receiving the move is fragmentary; wording is uncertain.
+- 2:11:14 — 「麗麗の声」 is unknown (alternate crop 「麗人の声」); rendered "Reirei's voice".
+- 2:11:41 — 「くるちゃんが言ってたことをちょっと今から披露」 is an odd lead-in to Hanna's catchphrase; translated as heard.
+- 2:11:54 — Mocking echo of Hanna's catchphrase kept as Diarizer's medium hint, Takemoto Kurumi.
+- 2:12:11–2:12:30 — 「かたじけない」 is provisional; final post-show section was transcribed only at T0.0 because T0.4 looped.

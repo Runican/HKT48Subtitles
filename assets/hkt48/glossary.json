@@ -6886,7 +6886,161 @@
       "locked": true,
       "updated": "2026-12-26T12:14:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "song-cattleya-no-hana-wo-miru-tabi-ni-omoidasu",
+      "ja": [
+        "カトレアの花を見る度に思い出す",
+        "カトレアの花を見るたびに思い出す",
+        "カトレア"
+      ],
+      "en": "Cattleya no Hana wo Miru Tabi ni Omoidasu",
+      "en_full": "Cattleya no Hana wo Miru Tabi ni Omoidasu (\"Every Time I See a Cattleya Flower, I Remember\")",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "Group song M04 of Team KIV 「ここにだって天使はいる」. Shortened カトレア in stage talk refers to this song.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-100-nen-saki-demo",
+      "ja": [
+        "100年先でも",
+        "百年先でも"
+      ],
+      "en": "100-nen Saki demo",
+      "en_full": "100-nen Saki demo",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "Group song M11 of Team KIV 「ここにだって天使はいる」.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-sukoshi-nigai-jinsei-soudan",
+      "ja": [
+        "少し苦い人生相談"
+      ],
+      "en": "Sukoshi Nigai Jinsei Soudan",
+      "en_full": "Sukoshi Nigai Jinsei Soudan",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "Encore song EN2 of Team KIV 「ここにだって天使はいる」.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-fumou-no-tochi-wo-mankai-ni",
+      "ja": [
+        "不毛の土地を満開に…",
+        "不毛の土地を満開に"
+      ],
+      "en": "Fumou no Tochi wo Mankai ni...",
+      "en_full": "Fumou no Tochi wo Mankai ni...",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "Encore song EN3 of Team KIV 「ここにだって天使はいる」. Official title ends with an ellipsis.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-tonari-no-banana",
+      "ja": [
+        "となりのバナナ",
+        "隣のバナナ"
+      ],
+      "en": "Tonari no Banana",
+      "en_full": "Tonari no Banana",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Song performed as an HKT48 opening act (前座).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "kokoten",
+      "ja": [
+        "ここ天",
+        "ここてん"
+      ],
+      "en": "Kokoten",
+      "en_full": "Kokoten (short for 「ここにだって天使はいる」)",
+      "type": "show",
+      "team": "KIV",
+      "reject": [],
+      "note": "Short name for Team KIV 「ここにだって天使はいる」, also used by official HKT48. See show-tenshi.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "city-joho-fukuoka",
+      "ja": [
+        "シティ情報Fukuoka",
+        "シティ情報ふくおか",
+        "シティ情報福岡"
+      ],
+      "en": "City Joho Fukuoka",
+      "en_full": "City Joho Fukuoka (Fukuoka information magazine)",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Fukuoka information magazine. HKT48 official spelling: シティ情報Fukuoka.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "ex-taishu",
+      "ja": [
+        "EX大衆"
+      ],
+      "en": "EX Taishu",
+      "en_full": "EX Taishu (magazine)",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Magazine that carries HKT48 member serials.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "aatan-quest",
+      "ja": [
+        "あーたんクエスト「ウチだけレベルアップしちゃうけん!!」",
+        "あーたんクエスト",
+        "ウチだけレベルアップしちゃうけん!!"
+      ],
+      "en": "Aa-tan Quest",
+      "en_full": "Aa-tan Quest: Uchi dake Level Up Shichau Ken!!",
+      "type": "term",
+      "team": "KIV",
+      "reject": [],
+      "note": "Ishii Ayane's EX大衆 serial, launched 2026-04-15. けん is dialect for から; official subtitle is しちゃうけん, not させちゃう件.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-27T12:20:00+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-26T12:14:00+01:00"
+  "updated": "2026-12-27T12:20:00+01:00"
 }

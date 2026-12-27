@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:25:12.64	0:25:16.12	intro	Well, maybe not that much. Thank you very much.	じゃあね、あんまりそうじゃないかな。ありがとうございます。	Takemoto Kurumi	medium	?			0:25:14.30	0.983	1.4872	0.437243			e17_flag	overlap
+0:28:04.44	0:28:09.54	intro	Born February 9, Meat Day!	ひなつここのかん肉のひまれん	Yasui Hina	medium	?			0:28:04.59	0.982	0.9174	0.678721			e17_flag	overlap
+0:41:33.86	0:41:38.58	intro	Did everyone notice?	みんな気づきました?	Member	unsure	?			0:41:33.93	0.999	1.8162	0.555852			e17_flag	overlap
+0:46:34.42	0:46:40.06	intro	In 2027, I want to go super viral because I'm a good dancer!	2027年はダンスが上手でめっちゃバズりたいと思います	Oba Risaki	medium	?			0:46:36.78	0.986	1.2524	0.479411			e17_flag	overlap
+1:11:30.21	1:11:33.63	mc2	My best friend had put it in there!	そこに親友が載せてたんですよ	Yasui Hina	medium	?			1:11:30.21	0.992	1.9090	0.464208			e17_flag	overlap
+1:12:58.39	1:13:00.29	mc2	That might actually be pretty noisy.	それはうるさいかもしれんわ	Yasui Hina	medium	?			1:12:58.39	0.981	1.6437	0.431318			e17_flag	overlap
+1:13:12.42	1:13:17.68	mc2	a parent was looking only at me and clapping really hard.	保護者の方がめちゃくちゃ私のことを一人だけ見てめっちゃ拍手してくれて	Ishii Ayane	medium	?			1:13:12.56	0.988	1.2525	0.484856			e17_flag	overlap
+1:13:41.06	1:13:43.81	mc2	They were looking at me with worry, not cheering me on,	応援の目じゃなくて心配の目を向けられたので、	Ishii Ayane	medium	?			1:13:41.06	0.993	1.6701	0.479152			e17_flag	overlap
+1:13:43.81	1:13:47.23	mc2	so that made me want to get faster and faster.	そこでもっともっと早くなりたいなと思います。	Ishii Ayane	medium	?			1:13:43.81	0.987	1.5988	0.442554			e17_flag	overlap
+1:13:50.52	1:13:55.22	mc2	But I still thought it felt nice to be cheered on.	でもなんか応援されるの嬉しいなぁと思って、	Ishii Ayane	medium	?			1:13:50.52	0.998	2.0623	0.516094			e17_flag	overlap
+1:14:31.94	1:14:34.74	mc2	"Now that you mention it, that girl..."	確かにあの娘さん	Nagano Rara	medium	?			1:14:31.94	0.984	1.5448	0.439411			e17_flag	overlap
+1:14:48.73	1:14:54.15	mc2	Yeah, it's amazing. You never know how to answer, right? Like, what's the right thing to say?	ねすごいねあれいつもね回答困るよねなんていうのが正解なんだろうってさ	Tachibana Kokoro	medium	?			1:14:48.73	0.99	3.1266	0.443646			e17_flag	overlap
+1:14:56.59	1:14:59.47	mc2	You do say "I'm home," though.	ただいまーって言うけどね	Member	unsure	?			1:14:56.59	0.994	1.3884	0.510819			e17_flag	overlap
+1:14:59.91	1:15:05.71	mc2	But at times like that, they usually go on to say, "You're always so energetic!" So I skip along and say, "I'm doing great!"	でもそういう時は結構その後にいつも元気ねーって言われるんでスキップしながら元気です	Ishii Ayane	medium	?			1:14:59.91	0.98	1.0259	0.498301			e17_flag	overlap
+1:50:04.16	1:50:09.50	mc4	I think if I went to Edo as I am, I'd be unstoppable.	このまま江戸に行ったら無双できちゃうんじゃないかなって思うので	Izawa Miyu	medium	?			1:50:04.16	0.978	1.1813	0.454047			e17_flag	overlap
+1:50:09.50	1:50:13.18	mc4	So I thought I'd like to go to Edo and shine a little.	江戸に行ってちょっと輝いてみたいなって思ったんですよ	Izawa Miyu	medium	?			1:50:09.50	0.979	1.3051	0.442302			e17_flag	overlap
+1:50:28.96	1:50:32.98	mc4	It's totally a compliment! In those old days,	話でめっちゃ褒め言葉でこのあの昔の時代	Morisaki Saaya	medium	?			1:50:28.96	0.976	1.2248	0.435125			e17_flag	overlap
+1:50:53.32	1:50:58.02	mc4	and they said, "How outrageous! No, you must leave!" that'd be the end for me, right?	なんかけしからんもうだめあなたは去ってくださいとか言われたら終わりじゃないですか	Izawa Miyu	medium	?			1:50:53.32	0.997	2.3237	0.498808			e17_flag	overlap
+1:51:07.66	1:51:10.52	mc4	Okay, so now it's time for the second-half group!	はい、ということで後半組ではこちらでーす	Morisaki Saaya	medium	?			1:51:08.59	0.975	1.2129	0.432477			e17_flag	overlap
+1:54:09.30	1:54:11.82	mc4	Right, Karen-ren's mighty butt.	そう、可憐霊の屈強なお尻ね	Member	unsure	?			1:54:09.30	0.989	1.2268	0.493358			e17_flag	overlap
+1:54:22.90	1:54:25.58	mc4	Kurina-san receives it...	栗奈さんは受け取り	Ihara Hanna	medium	?			1:54:22.90	0.977	1.3721	0.418532			e17_flag	overlap
+1:54:31.83	1:54:34.09	mc4	She always brings it up herself, doesn't she?	自分からね、いつも言ってるもんね	Member	unsure	?			1:54:32.15	0.973	1.3912	0.408030			e17_flag	overlap
+1:54:34.09	1:54:37.55	mc4	I think she really does want to take the hit, but	やっぱり受け止めたいんだなって思うけど	Ihara Hanna	medium	?			1:54:34.09	1.0	1.9925	0.619406			e17_flag	overlap
+2:12:05.38	2:12:08.84	post_show	Koko-chan, if you had to describe the current situation in one phrase, what would it be?	今の状況をココちゃん一言で表すなら何ですか?	Izawa Miyu	medium	?			2:12:05.38	0.991	1.4449	0.484709			e17_flag	overlap
+2:12:24.04	2:12:28.26	post_show	Please look forward to the next show!	次の公演もお楽しみに	Izawa Miyu	medium	?			2:12:24.45	0.996	1.3171	0.547444			e17_flag	overlap
