@@ -5,4 +5,53 @@ PY="${SUBS_PYTHON:-}"
 if [ -z "$PY" ]; then
   if [ -x /workspace/.venv/bin/python3 ]; then PY=/workspace/.venv/bin/python3; else PY=python3; fi
 fi
-PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -m subspipe.cli "$@"
+export PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}"
+exec "$PY" -c '
+import glob, importlib.util, os, runpy, sys
+
+def available(name):
+    try:
+        return importlib.util.find_spec(name) is not None
+    except (ImportError, ValueError):
+        return False
+
+if not available("torch") or not available("denoiser"):
+    ver = f"python{sys.version_info.major}.{sys.version_info.minor}"
+    candidates = ["/workspace/work/_research/thankyou_onset/pydeps"]
+    for root in ("/home/box/shared/diarizer/overlap_sep/.venv_sep",
+                 "/workspace/work/_research/overlap_sep/.venv_sep",
+                 "/workspace/work/.venv_diar_e5",
+                 "/workspace/work/.venv_osd",
+                 "/workspace/lama"):
+        candidates += sorted(glob.glob(f"{root}/lib/{ver}/site-packages"))
+        candidates += sorted(glob.glob(f"{root}/lib64/{ver}/site-packages"))
+    for p in candidates:
+        if not os.path.isdir(p) or p in sys.path:
+            continue
+        needed = [n for n in ("torch", "denoiser") if not available(n)]
+        if not needed:
+            break
+        # Include the denoiser support directory even if torch is the missing piece:
+        # denoiser may depend on packages stored there.
+        provides = any(os.path.isdir(os.path.join(p, n)) for n in needed)
+        if not provides and p != candidates[0]:
+            continue
+        # Append: never shadow the toolkit environment with another venv.
+        sys.path.append(p)
+        old = os.environ.get("PYTHONPATH", "")
+        os.environ["PYTHONPATH"] = old + os.pathsep + p if old else p
+        importlib.invalidate_caches()
+
+if len(sys.argv) > 1 and sys.argv[1] == "check-deps":
+    import argparse
+    ap = argparse.ArgumentParser(prog="subs check-deps", description="Import torch and denoiser (no model loading).")
+    ap.parse_args(sys.argv[2:])
+    import torch
+    import denoiser
+    from denoiser import pretrained
+    print(f"torch {torch.__version__}: {torch.__file__}")
+    print(f"denoiser: {denoiser.__file__}")
+else:
+    sys.argv = ["subspipe.cli"] + sys.argv[1:]
+    runpy.run_module("subspipe.cli", run_name="__main__", alter_sys=True)
+' "$@"
