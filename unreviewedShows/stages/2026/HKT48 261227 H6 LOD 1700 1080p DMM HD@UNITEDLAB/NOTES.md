@@ -62,3 +62,12 @@
 - subs cues-diff versions/v01_pre_diar_cues.json versions/v01_cues.json: **DIFF: 14 changes; cues 898 -> 898 (14 time)**, exit 1. Diarizer remap_v0x is required with both versions/v01.ass and versions/v01_cues.json.
 - Speakers and English are unchanged from Phase 2, retaining its 17 unsure promotions and 17 content overrides. 656 speaker tags differ from the pre-Diarizer cues, and Diarizer's current_tag column differs from v01 on the same 656 cues.
 - No git or HKT48Subtitles changes.
+
+## v02 — user chat review (2026-12-28)
+- Base versions/v01_cues.json. Patched only the flagged cues with review/build_v02.py → versions/v02_cues.json + versions/v02.ass (909 cues). Untouched cues keep v01 times, text and speakers (14 v01 cues changed, all flagged or inside the two named ranges).
+- Whole-show original.wav was absent; rebuilt a timeline wav from segments/*/original.wav at their meta offsets for crops (sha differs from audio.sha256 because song spans are silence and encore_call has no wav). Deleted after crops.
+- Evidence: crops/review_v02.json, review_v02_tight.json, review_v02_b.json, review_v02_c.json, review_v02_d.json, review_v02_vad.json (large-v3 only).
+- allow_gaps_v02.json: old laughter entry 5184.04–5201.99 replaced by 5177.34–5190.66 (laughter/unrecoverable); later part now has recovered cues. init-allow-gaps --check: 0 unresolved holes.
+- Gate: subs gate v02 --earlystart --promote → PASS, exit 0, LEAD 0, 0 overlaps. First run failed on copy-forward because the moved 「はいというわけでね」 (1:53:41.66) lost ritual_ok; restored.
+- subs cues-diff v01 → v02: DIFF 25 changes; 898 → 909 (1 time, 6 ja, 5 time+ja, 12 added, 1 removed). Timing/JA changed → Diarizer remap_v0x needed for v02.
+- Postmortem: POSTMORTEM.md. No git or repo changes.

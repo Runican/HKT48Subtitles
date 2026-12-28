@@ -1,11 +1,9 @@
-# 261227 H6 Mokugekisha — doubts (v01 gated)
+# 261227 H6 Mokugekisha — doubts (v02 gated)
 
 Provisional readings and corrections are reflected in English only. Japanese text remains as in versions/v01_pre_diar_cues.json; 14 cues were retimed in Phase 3 (see NOTES.md). Earlier entries below use their original timestamps.
 
 ## Provisional readings and unclear lines
 - 0:04:28–0:04:40 — Kage-ana speaker is unidentified; both cues left as Member. Tsurukawa Nachi's diagnostic bank match was not used.
-- 0:23:45 — 「マイシャ」 unclear during the photo poses; kept as "Maisha...".
-- 0:24:34 — 「ゆうなおめでとうございます」 kept as "Congratulations, Yuuna!"; reason for the congratulations is unknown. Speaker left as Member.
 - 0:25:06–0:25:18 — Yamauchi's book story: 「紗英ちゃんに読まないですね」, 「絵本だもんねまだ」, 「日本だからね、感想文を送ってあげようかなと」 and closing 「最近一日よろしくお願いします」 are unclear; translated approximately.
 - 0:26:39 — 「あのちょっとまだ大はやめてください」 unclear; rendered "Um, please stop for a moment...".
 - 0:27:13 — Fuchigami's lead-in provisionally 「今日もあなたの夢にお邪魔します」 → "I'll visit your dreams again today" (ASR 「清真あなたの嫁にお邪魔します」). The following Hakata's Sleeping Beauty nickname is locked.
@@ -18,18 +16,14 @@ Provisional readings and corrections are reflected in English only. Japanese tex
 - 0:36:40 — 「キラキラー!よろしくお願いします。」 is one cue attributed to Nakano Minami; the twinkle response would normally be the crowd. Not split, to preserve timings.
 - 1:02:20 — 「もうゆいの悪意があるわ。」 translated as heard ("Yui's got some malice in her now."); may be a mishearing.
 - 1:03:18, 1:03:32 — 「ITさん」 provisionally Aichi-san (Ichimura Airi), whose MC is the topic.
-- 1:16:38 — 「S5をしようという気持ちで」 unclear (alternate crop 「SGOしよう」); rendered generally as the spirit of putting on the show.
 - 1:17:36 — 「レイヤーがねはいあの政治を迎えたしっかり形を迎えております」 provisionally Reia coming of age, based on her next line about turning 20.
 - 1:18:16–1:18:17 — 「めちゃくちゃ悪いんですよね」 translated as heard. 「でもK-1一緒に見てたんですけど」 rendered as watching the race together; the locked glossary lists K-1 as a possible ASR error for Team KIV, which does not fit this horse-racing context. Needs an ear check.
 - 1:19:57 — 「盲面会何しようか」 provisionally 忘年会 → year-end party.
 - 1:21:26 — 「中野美波ちゃん」 rendered Nakano Minami-chan; the preceding cue clearly says 中野南実ちゃん.
 - 1:23:34 — "the Hawks' Kondo's card": only the surname was spoken; full name is probably Kondo Kensuke but was not added.
-- 1:26:14 — 「サイキューさん」 provisionally Aichi-san (Ichimura Airi), referring to the earrings incident.
-- 1:26:18 — 「渋谷」 provisionally Shibui, who apologizes immediately afterward.
+- 1:26:18 — resolved in v02: the line is 「もう渋いちゃんがごめんなさいだもんね」, retimed to 1:26:40.40–1:26:41.99.
 - 1:27:39–1:27:49 — Lateness-joke lines 「すっごい腕組んでるけど、それできない」, 「もう本当に寝てきちゃったよ」 and 「年内もう一回寝起こしないといけないから」 are unclear. 「出番は絶対にやめましょう」 provisionally 寝坊 → oversleeping.
 - 1:35:19 — 「よっしゃアンコール行くぞ」 left as Member; could be a crowd member calling for the encore.
-- 1:46:04 — 「チューブインして」 provisionally 「チューンインして」 → "tune in"; alternate ASR 「充填して」.
-- 1:51:32 — 「A1」 unknown; kept as "A1".
 - 1:52:05 — 「今日おめでたい発表だったから」 translated as heard ("a happy announcement today"); baseline lore records no new announcements.
 - 1:52:53 — 「サヤさんもしかして競馬当たります?」 provisionally Sae-san (Kurihara Sae), who answers next.
 - 1:58:14–1:58:18 — Closing announcement 「皆さんの気持ちを込めて」 rendered as heartfelt gratitude; 「2人の方のご案内」 rendered as two staff members guiding the audience.
@@ -81,3 +75,15 @@ Early-start flags were not auto-fixed. Final gate: 7 early-start flags, 15 STUBs
 - 1:58:13.36 — The closing cue was extended backward because both crops heard 「この後は感謝の気持ちを込めて」. Stored Japanese remains 「皆さんの気持ちを込めて…」; English already conveys the meaning.
 - 2:03:33.36–2:03:35.28 — Crops heard a question (「人形編に来たの?」 / 「みんな勉強編に来たの?」) and 「はい、」 before 「ありがとうございます」; not separately subtitled.
 - 1:26:24.04–1:26:41.99 — Allowed as a laughter gap; one crop temperature produced repeated 「おめでとうございます」, while the other crops heard laughter or nothing.
+
+## v02 review round (user chat, 2026-12-28)
+Resolved by the user's ear: 0:23:45 Mai-chan; 1:16:38 Fujino Kokoha 「すごい」 + Ichimura Airi 「しようという気持ちで」; 1:18:17 Reia 「でもあの競馬はあの一緒に見てたんですけど、動画」; 1:26:14 「あ、いけんだ」 + Ikuno 「そしてあいちーさん、イヤリング気づいてます」; 1:46:04 「最後までチームHで趣味楽しんでいきましょう」; 1:51:32 「今日は…Hのメンバーは…」; 0:23:16.88 second 「難しい」; 0:34:35 「負傷者出る、負傷者」; 1:01:32 「先輩」.
+
+Still open:
+- 1:26:14.62 — someone says "aiken da"; rendered 「あ、いけんだ」 → "Oh, that's no good." large-v3 crops hear 「大変だ！大変だ！」 (T0.0) or 「開けない」 (T0.4). User's wording kept.
+- 1:26:17.34–1:26:30.66 — user says lines are missing in 1:26:17.34–1:26:41.99. From 1:26:30.66 the missing lines were recovered, but this earlier span only yields laughter labels (あははは / 笑い声) or disagreeing stock hallucinations (お疲れ様でした, おめでとうございます, 頑張ってね). Left empty and allowed as a non-speech/laughter hole in allow_gaps_v02.json. Needs the user's ear if words were spoken there.
+- 1:26:30.66 — 「怒ろうとして出てきたら、イヤリングついてる」; one crop hears 「やり口が出てくる」 / 「やりにくい」 instead of 「イヤリングついてる」.
+- 0:24:34.89 — replaced "Congratulations, Yuuna!" with Crowd "Yuuna!" + Yamauchi Yuna "Thank you!". Wide crop supports ゆうな + ありがとうございます; tight crops are unstable, so the split at 0:24:36.02 is approximate.
+- 1:53:27.74–1:53:30.00 — crops give unstable fragments (やることない / 仕方ない / やり方が / 話し方いないことない). No line placed. The うまく/馬 pun itself was not isolated as its own words; the translation note is attached to 1:53:42.95 「うまく締まりましたということで」.
+- 1:53:27.74–1:53:42.95 speakers remain Member (Diarizer unsure).
+- 2:04:12.24 — 「千優ちゃん」 still unknown (question answered, not edited).

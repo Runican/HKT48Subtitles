@@ -5,7 +5,7 @@ cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice
 0:31:53.42	0:31:59.12	intro	She said, "Let's buy a mortar and a mallet and do it." She's that serious. Amazing, right?	薄とキネを買ってやろうって、そのレベルで、すごいよね、	Kurihara Sae	medium	?			0:31:56.32	1.0	2.6164	0.568701			e17_flag	overlap
 0:34:36.64	0:34:40.01	intro	Mei-mei will do her best for everyone, too!	みんなもそうにのためにめいめて頑張るね	Kurihara Sae	medium	?			0:34:36.64	0.994	1.5015	0.647879			e17_flag	overlap
 0:35:45.12	0:35:49.98	intro	Aichi-san, apparently the Boosty app was recently updated!	愛知さん最近ブースティーのアプリが新しくなったらしいですよ	Matsunaga Yui	medium	?			0:35:46.10	0.975	1.3669	0.478401			e17_flag	overlap
-1:01:32.96	1:01:36.57	mc2	and it's a really impressive promotion,	すごい頼もしい宣伝なんですけど、	Matsunaga Yui	medium	?			1:01:32.96	0.973	1.6285	0.444864			e17_flag	overlap
+1:01:32.96	1:01:36.57	mc2	She's a really dependable senpai, though,	すごい頼もしい先輩なんですけど、	Matsunaga Yui	medium	?			1:01:32.96	0.973	1.6285	0.444864			e17_flag	overlap
 1:17:00.22	1:17:06.54	mc3	It's really the last and biggest race at the end of the year,	本当に年末最後の一番大きなレースで	Ichimura Airi	medium	?			1:17:00.22	0.993	2.7717	0.495790			e17_flag	overlap
 1:17:07.44	1:17:10.92	mc3	and it's a race that's truly like a festival.	これは本当にお祭りのようなレースなんですよね	Ichimura Airi	medium	?			1:17:08.27	0.98	1.9419	0.455298			e17_flag	overlap
 1:17:36.89	1:17:43.23	mc3	And Reia has now officially come of age!	レイヤーがねはいあの政治を迎えたしっかり 形を迎えております	Ichimura Airi	medium	?			1:17:38.86	0.996	3.2980	0.499363			e17_flag	overlap
@@ -18,7 +18,7 @@ cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice
 1:25:06.27	1:25:11.53	mc3	Yuuna-chan was seriously angry, and for some reason Mei-mei was angry too.	ゆうなちゃんガチで怒ってたし、何故かめいめいも怒ってて	Kurihara Sae	medium	?			1:25:06.27	0.983	1.3580	0.553530			e17_flag	overlap
 1:25:53.38	1:25:57.82	mc3	Mei-mei and Yuuna-chan	めいめいとゆうなちゃんが	Shibui Mina	medium	?			1:25:53.45	0.988	1.9654	0.490768			e17_flag	overlap
 1:51:10.70	1:51:14.34	mc4	The dressing room was in an uproar over that. It was hilarious!	楽屋その話で大盛り上げた。めっちゃ面白かった。	Member	unsure	?			1:51:11.04	0.986	2.2597	0.470677			e17_flag	overlap
-1:53:36.00	1:53:41.80	mc4	All right, so...	はいというわけでね	Member	unsure	?			1:53:36.27	0.989	1.4381	0.624423			e17_flag	overlap
+1:53:41.66	1:53:42.95	mc4	All right, so...	はいというわけでね	Member	unsure	?			1:53:41.66	0.132	0.0586				e17_flag	overlap
 2:01:54.24	2:01:58.80	post_show	Well, I was happy that we got so many laughs.	まあね、すごい笑い取れてうれしかったですし	Ichimura Airi	medium	?			2:01:54.24	0.991	1.6381	0.539931			e17_flag	overlap
 2:02:26.04	2:02:30.54	post_show	What I really think is amazing about everyone is that	本当にみんなすごいなって思うのは	Ichimura Airi	medium	?			2:02:26.04	0.998	2.7724	0.514533			e17_flag	overlap
 2:03:20.98	2:03:23.96	post_show	Yuina-chan turned into an old man, but...	ゆいなちゃんがね、おやじになったんですけど	Member	unsure	?			2:03:20.98	0.982	1.6665	0.478368			e17_flag	overlap
