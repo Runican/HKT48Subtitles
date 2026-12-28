@@ -1288,14 +1288,18 @@
       "id": "minami-mic-gag",
       "locked": true,
       "confidence": "locked",
-      "updated": "2026-10-08T12:30:00+02:00",
+      "updated": "2026-12-28T12:50:00+01:00",
       "updated_by": "verifier",
       "ja": [
         "南",
         "南向き",
         "南西",
         "南実にし",
-        "みなみにし"
+        "みなみにし",
+        "東西南北好きな方角は",
+        "お部屋探しは",
+        "部屋探しは",
+        "可愛い子探しは"
       ],
       "en": "south / south-facing / southwest",
       "en_full": "Minami mic gag (3rd answer 南西／南実にし = 'southwest' pun on 'pick Minami')",
@@ -1304,7 +1308,9 @@
         "Minami-no-ki",
         "South seat"
       ],
-      "note": "Host+crowd call-and-response for Nakano Minami; do not collapse into pun mash. 3rd answer is heard as 南西 but written by fans as 南実にし (= 'go with Minami'); EN may keep Southwest! or gloss the pun."
+      "note": "Host+crowd call-and-response for Nakano Minami: 東西南北好きな方角は → 南; お部屋探しは → 南向き; 可愛い子探しは → 南西／南実にし. Do not collapse into pun mash. 3rd answer is heard as 南西 but written by fans as 南実にし (= 'go with Minami'); EN may keep Southwest! or gloss the pun.",
+      "catch_ja": "東西南北好きな方角は？（南！）お部屋探しは？（南向き！）可愛い子探しは？（南実にし！）",
+      "catch_en": "East, west, south, north — favorite direction? (South!) Looking for a room? (South-facing!) Looking for a cute girl? (Southwest! / Go with Minami!)"
     },
     {
       "id": "minami-southern-cross-catch",
@@ -7290,7 +7296,111 @@
       "locked": true,
       "updated": "2026-12-27T20:33:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "fuchigami-hakata-sleeping-beauty",
+      "ja": [
+        "博多の眠り姫",
+        "博多眠り姫"
+      ],
+      "en": "Hakata's Sleeping Beauty",
+      "en_full": "Hakata's Sleeping Beauty (Fuchigami Mai)",
+      "type": "nick",
+      "team": "H",
+      "reject": [],
+      "note": "Established nickname for Fuchigami Mai, from her gentle voice and calm manner; she also uses it in her current self-introduction. Her older weather-themed catchphrase is a different text. ≠ Sakamoto Rino's 眠りの国のお姫様.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "boosty",
+      "ja": [
+        "Boosty",
+        "ブースティー",
+        "ブースティ"
+      ],
+      "en": "Boosty",
+      "en_full": "Boosty",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Platform used for HKT48's official membership (HKT48 Family), member chat (HKT48 chat), and tickets. Write Boosty in English.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "kokura-keiba-2026-ambassador",
+      "ja": [
+        "小倉競馬2026アンバサダー",
+        "小倉競馬アンバサダー",
+        "小倉競馬のアンバサダー"
+      ],
+      "en": "Kokura Keiba 2026 Ambassador",
+      "en_full": "Ichimura Airi — Kokura Keiba 2026 Ambassador",
+      "type": "term",
+      "team": "H",
+      "reject": [],
+      "note": "Ichimura Airi's official title for 2026, announced 2026-01-10. Year-specific; do not assume it carries into other years. 小倉競馬 = Kokura Keiba (Kokura Racecourse).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "softbank-hawks",
+      "ja": [
+        "福岡ソフトバンクホークス",
+        "ソフトバンクホークス",
+        "ホークス"
+      ],
+      "en": "Hawks",
+      "en_full": "Fukuoka SoftBank Hawks",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Fukuoka professional baseball team. Bare ホークス → Hawks; full name → Fukuoka SoftBank Hawks.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "kondo-kensuke",
+      "ja": [
+        "近藤健介"
+      ],
+      "en": "Kondo Kensuke",
+      "en_full": "Kondo Kensuke (Fukuoka SoftBank Hawks)",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "Fukuoka SoftBank Hawks outfielder. If only the surname is spoken, use Kondo.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-pioneer",
+      "ja": [
+        "Pioneer",
+        "パイオニア"
+      ],
+      "en": "Pioneer",
+      "en_full": "Pioneer (AKB48)",
+      "type": "song",
+      "team": "H",
+      "reject": [],
+      "note": "AKB48 song; M16 and the closing finale of Team H 6th Stage「目撃者」. Use the official Latin title.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-28T12:50:00+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-27T20:33:00+01:00"
+  "updated": "2026-12-28T12:50:00+01:00"
 }

@@ -1,0 +1,899 @@
+start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner_up
+0:00:11.57	0:00:14.73	zenza_intro	Yamakawa Maria	これから始まりますチームHさんの公演では	Yamakawa Maria	medium	0.634	0.235	Tsurukawa Nachi
+0:00:14.73	0:00:19.59	zenza_intro	Yamakawa Maria	公演の前に私たち前座ガールズが一曲披露させていただきます	Yamakawa Maria	medium	0.761	0.323	Tsurukawa Nachi
+0:00:20.27	0:00:21.53	zenza_intro	Yamakawa Maria	山川万里愛です	unsure	unsure	0.542	0.25	Tsurukawa Nachi
+0:00:24.40	0:00:25.50	zenza_intro	Tsurukawa Nachi	靏川那智です	Tsurukawa Nachi	medium	0.609	0.172	Yamakawa Maria
+0:00:28.60	0:00:29.92	zenza_intro	Member	それでは聴いてください	unsure	unsure	0.593	0.27	Tsurukawa Nachi
+0:00:30.50	0:00:32.20	zenza_intro	Yamakawa Maria	ミニスカートの妖精	Yamakawa Maria	medium	0.632	0.162	Tsurukawa Nachi
+0:04:28.42	0:04:31.92	kage_ana	Member	チームH目撃者公演始まります	unsure	unsure	0.526	0.007	Ishikawa Amiyu
+0:04:37.27	0:04:39.60	kage_ana	Member	HKT48	unsure	unsure	0.138	0.02	Ishikawa Amiyu
+0:22:21.16	0:22:24.24	intro	Ryuto Ayane	みなさんこんばんは、HKT48	Ryuto Ayane	medium	0.661	0.3	Toyonaga Aki
+0:22:24.24	0:22:26.16	intro	All	チームHです	unsure	unsure	0.48	0.03	Kurihara Sae
+0:22:31.80	0:22:33.52	intro	Ryuto Ayane	HKT48	Ryuto Ayane	medium	0.561	0.173	Ishikawa Amiyu
+0:22:33.88	0:22:36.12	intro	Ryuto Ayane	それではチームH目撃者公演が始まります	Ryuto Ayane	medium	0.728	0.331	Ishikawa Amiyu
+0:22:40.48	0:22:41.28	intro	Ryuto Ayane	目撃者、	Ryuto Ayane	medium	0.614	0.11	Ishikawa Amiyu
+0:22:41.42	0:22:44.38	intro	Ryuto Ayane	前人未踏、いびつな真珠、憧れのポップスター	Ryuto Ayane	medium	0.724	0.3	Fuchigami Mai
+0:22:44.38	0:22:48.00	intro	Ryuto Ayane	4曲続けて聴いていただきましたが、皆さん盛り上がってますか?	Ryuto Ayane	medium	0.76	0.388	Toyonaga Aki
+0:22:48.54	0:22:49.34	intro	Crowd	イェーイ	unsure	unsure	0.134	0.048	Kitagawa Hiiro
+0:22:51.57	0:22:51.93	intro	Ryuto Ayane	ありがとうございます	unsure	unsure	0.393	0.117	Matsunaga Yui
+0:22:52.47	0:22:55.71	intro	Ryuto Ayane	それでは早速ですが、ここで記念撮影をしていきたいと思います	Ryuto Ayane	medium	0.803	0.284	Fuchigami Mai
+0:22:55.71	0:22:57.95	intro	Ryuto Ayane	カメラマンさんと妖精さん	Ryuto Ayane	medium	0.6	0.235	Nakano Minami
+0:22:58.69	0:22:59.05	intro	Member	お願いします	unsure	unsure	0.179	0.01	Ryuto Ayane
+0:22:59.97	0:23:00.70	intro	Member	どうしよう	unsure	unsure	0.081	0.023	Toyonaga Aki
+0:23:12.94	0:23:15.24	intro	Ryuto Ayane	じゃあ、唐揚げ食べるポーズとかどうですか?	Ryuto Ayane	medium	0.678	0.187	Nakano Minami
+0:23:15.78	0:23:16.38	intro	Member	難しい	unsure	unsure	0.272	0.039	Kurihara Sae
+0:23:16.88	0:23:22.68	intro	Member	なっち、かわいいポーズで	unsure	unsure	0.237	0.007	Yanase Reia
+0:23:27.28	0:23:27.98	intro	Ryuto Ayane	なっち	Ryuto Ayane	medium	0.448	0.12	Ikuno Rina
+0:23:32.64	0:23:33.78	intro	Matsunaga Yui	かわいいポーズで	Matsunaga Yui	medium	0.568	0.091	Shibui Mina
+0:23:45.96	0:23:46.76	intro	Member	マイシャ	unsure	unsure	0.37	0.036	Yoshida Mei
+0:23:46.76	0:23:48.37	intro	Fuchigami Mai	馬年で	Fuchigami Mai	medium	0.452	0.077	Fujino Kokoha
+0:23:48.37	0:23:51.21	intro	Fuchigami Mai	いろいろ馬が話題なので	Fuchigami Mai	medium	0.667	0.16	Nakano Minami
+0:23:51.21	0:23:51.65	intro	Member	馬で	unsure	unsure	0.356	0.038	Ichimura Airi
+0:23:53.39	0:23:53.79	intro	Member	ありがとう	unsure	unsure	0.171	0.036	Ryuto Ayane
+0:23:57.59	0:23:59.37	intro	Member	みんなかわいいよ	unsure	unsure	0.106	0.007	Ishikawa Amiyu
+0:23:59.95	0:24:00.47	intro	Member	ありがとうございます	unsure	unsure	0.198	0.028	Ishikawa Amiyu
+0:24:06.33	0:24:10.37	intro	Ryuto Ayane	はい今撮った写真は公演終了後ロビーにて販売されますので	Ryuto Ayane	medium	0.826	0.389	Toyonaga Aki
+0:24:10.37	0:24:13.19	intro	Ryuto Ayane	今日の記念にぜひお立ち寄りくださいよろしくお願いします	Ryuto Ayane	medium	0.784	0.378	Ishikawa Amiyu
+0:24:14.01	0:24:14.73	intro	Member	よろしくお願いします	unsure	unsure	0.128	0.017	Kitagawa Hiiro
+0:24:19.86	0:24:23.26	intro	Ryuto Ayane	はいではここからは一人ずつお題に沿って自己紹介をさせてください	Ryuto Ayane	medium	0.802	0.325	Nakano Minami
+0:24:23.26	0:24:24.58	intro	Ryuto Ayane	今日のお題は	Ryuto Ayane	medium	0.638	0.271	Ishikawa Amiyu
+0:24:26.90	0:24:28.91	intro	Ryuto Ayane	お正月にしたいことです	Ryuto Ayane	medium	0.656	0.321	Ishikawa Amiyu
+0:24:29.33	0:24:30.87	intro	Ryuto Ayane	それではゆうなさんからお願いします	Ryuto Ayane	medium	0.74	0.439	Nakano Minami
+0:24:31.39	0:24:34.89	intro	Yamauchi Yuna	はいHKT48チームHのゆうなこと山内祐奈です	Yamauchi Yuna	medium	0.81	0.307	Kurihara Sae
+0:24:34.89	0:24:36.55	intro	Member	ゆうなおめでとうございます	unsure	unsure	0.065	0.049	Ichimura Airi
+0:24:39.27	0:24:41.49	intro	Yamauchi Yuna	私がお正月にしたいことは	Yamauchi Yuna	medium	0.784	0.248	Kurihara Sae
+0:24:41.49	0:24:43.61	intro	Yamauchi Yuna	のんびりしたいなと思って	Yamauchi Yuna	medium	0.844	0.314	Kurihara Sae
+0:24:43.61	0:24:46.95	intro	Yamauchi Yuna	買っている本をまだ読んでない本があって	Yamauchi Yuna	medium	0.85	0.377	Kurihara Sae
+0:24:46.95	0:24:48.71	intro	Yamauchi Yuna	それを読みたいんですけど	Yamauchi Yuna	medium	0.805	0.355	Kurihara Sae
+0:24:48.71	0:24:51.05	intro	Yamauchi Yuna	私が本を読んでいると	Yamauchi Yuna	medium	0.819	0.412	Kurihara Sae
+0:24:51.05	0:24:54.45	intro	Yamauchi Yuna	同期の栗原紗英っていう人が	Yamauchi Yuna	medium	0.842	0.337	Toyonaga Aki
+0:24:55.40	0:24:58.04	intro	Yamauchi Yuna	読んでるふりせんよって言ってくるんですよ	Yamauchi Yuna	medium	0.792	0.346	Yanase Reia
+0:24:58.04	0:24:59.48	intro	Kurihara Sae	全然ページ進んでない	Kurihara Sae	medium	0.45	0.157	Nakano Minami
+0:24:59.48	0:25:03.48	intro	Yamauchi Yuna	もう最後の方なんですけど	Yamauchi Yuna	medium	0.75	0.437	Matsunaga Yui
+0:25:03.48	0:25:06.08	intro	Yamauchi Yuna	いつも読んでるふりせんよって言われるので	Yamauchi Yuna	medium	0.888	0.399	Matsunaga Yui
+0:25:06.08	0:25:08.30	intro	Yamauchi Yuna	紗英ちゃんに読まないですね	Yamauchi Yuna	medium	0.811	0.443	Kurihara Sae
+0:25:08.30	0:25:09.24	intro	Yamauchi Yuna	絵本だもんねまだ	Yamauchi Yuna	medium	0.681	0.32	Toyonaga Aki
+0:25:10.72	0:25:14.76	intro	Yamauchi Yuna	日本だからね、感想文を送ってあげようかなと	Yamauchi Yuna	medium	0.773	0.212	Toyonaga Aki
+0:25:15.14	0:25:15.92	intro	Member	聞いてる?みんな	unsure	unsure	0.41	0.028	Yamauchi Yuna
+0:25:15.92	0:25:18.12	intro	Yamauchi Yuna	感想文を送ってあげようと思います	Yamauchi Yuna	medium	0.748	0.236	Kurihara Sae
+0:25:18.12	0:25:19.52	intro	Yamauchi Yuna	最近一日よろしくお願いします	Yamauchi Yuna	medium	0.554	0.098	Matsunaga Yui
+0:25:23.87	0:25:25.99	intro	Shibui Mina	ミニトマトと笑顔と笑い声が好きっちゃん	Shibui Mina	medium	0.755	0.303	Yoshida Mei
+0:25:25.99	0:25:28.35	intro	Shibui Mina	美奈がみんなを笑顔にするけんずっと見とってね	Shibui Mina	medium	0.782	0.309	Matsunaga Yui
+0:25:28.35	0:25:31.77	intro	Shibui Mina	東京都出身高校3年生17歳の渋井美奈です	Shibui Mina	medium	0.905	0.341	Matsunaga Yui
+0:25:34.90	0:25:37.02	intro	Member	ありがとうございます	unsure	unsure	0.469	0.14	Kitagawa Hiiro
+0:25:37.48	0:25:40.94	intro	Shibui Mina	私がお正月にしたいことはスキーなんですけど	Shibui Mina	medium	0.9	0.341	Matsunaga Yui
+0:25:41.56	0:25:45.28	intro	Shibui Mina	雪に飲まれないようにスキーを楽しみたいなと思うんですけど	Shibui Mina	medium	0.894	0.35	Matsunaga Yui
+0:25:45.28	0:25:50.36	intro	Shibui Mina	この前占いに行ったら何を気をつけたらいいですかって聞いたんですよ	Shibui Mina	medium	0.889	0.349	Matsunaga Yui
+0:25:50.36	0:25:55.62	intro	Shibui Mina	そしたらあなたは足元に気をつけてくださいみたいな	Shibui Mina	medium	0.895	0.337	Matsunaga Yui
+0:25:55.62	0:25:59.36	intro	Shibui Mina	結構足元危ないので気をつけてくださいって言われたので	Shibui Mina	medium	0.848	0.319	Yoshida Mei
+0:25:59.36	0:26:04.96	intro	Shibui Mina	足元に気をつけながらお正月明けをみんなの前に立てるようにスキーを楽しみたいな	Shibui Mina	medium	0.931	0.386	Matsunaga Yui
+0:26:05.05	0:26:07.38	intro	Shibui Mina	と思います よろしくお願いします	Shibui Mina	medium	0.758	0.236	Yoshida Mei
+0:26:11.31	0:26:13.87	intro	Ryuto Ayane	キラキラした瞳でまんまるほっぺと言ったら	Ryuto Ayane	medium	0.825	0.388	Ishikawa Amiyu
+0:26:17.10	0:26:20.84	intro	Ryuto Ayane	愛嬌が左のほっぺにはパワーが詰まっとるっちゃん	Ryuto Ayane	medium	0.767	0.441	Ishikawa Amiyu
+0:26:21.04	0:26:23.10	intro	Ryuto Ayane	今日もみんなのもとにパワーを届けるっちゃん	Ryuto Ayane	medium	0.667	0.445	Ishikawa Amiyu
+0:26:24.79	0:26:28.87	intro	Ryuto Ayane	ありがとうございます 長崎県出身16歳のりゅうとあやねです よろしくお願いします	Ryuto Ayane	medium	0.824	0.361	Ishikawa Amiyu
+0:26:34.26	0:26:39.14	intro	Ryuto Ayane	ありがとうございます 私がお正月にやりたいことはお魚をさばくことなんですけど	Ryuto Ayane	medium	0.879	0.35	Nakano Minami
+0:26:39.14	0:26:41.88	intro	Ryuto Ayane	あのちょっとまだ大はやめてください	Ryuto Ayane	medium	0.796	0.305	Ishikawa Amiyu
+0:26:42.36	0:26:45.38	intro	Ryuto Ayane	最近お魚をさばくのをすごい練習していて	Ryuto Ayane	medium	0.831	0.351	Nakano Minami
+0:26:45.76	0:26:50.08	intro	Ryuto Ayane	でも長崎はなんかその授業中家庭科の授業中とかに	Ryuto Ayane	medium	0.802	0.258	Nakano Minami
+0:26:50.08	0:26:53.34	intro	Ryuto Ayane	アジの三枚おろしとかをやったりするんですよ	Ryuto Ayane	medium	0.774	0.259	Fuchigami Mai
+0:26:53.34	0:26:55.82	intro	Ryuto Ayane	だからある程度はさばけるんですけど	Ryuto Ayane	medium	0.731	0.21	Fuchigami Mai
+0:26:55.82	0:26:57.70	intro	Ryuto Ayane	やっぱりお正月といったらハマチとか	Ryuto Ayane	medium	0.772	0.356	Nakano Minami
+0:26:57.70	0:27:01.56	intro	Ryuto Ayane	そういう大きな魚をジージの手を借りながらさばいて	Ryuto Ayane	medium	0.859	0.303	Ishikawa Amiyu
+0:27:01.56	0:27:03.82	intro	Ryuto Ayane	ちょっと上達して上手になったら	Ryuto Ayane	medium	0.796	0.216	Toyonaga Aki
+0:27:03.82	0:27:07.24	intro	Ryuto Ayane	皆さんに見てもらえるようにSNSで投稿したいと思います	Ryuto Ayane	medium	0.808	0.447	Ishikawa Amiyu
+0:27:07.24	0:27:09.04	intro	Ryuto Ayane	今日は頑張ります。よろしくお願いします。	Ryuto Ayane	medium	0.581	0.349	Toyonaga Aki
+0:27:13.86	0:27:16.24	intro	Fuchigami Mai	福岡県出身、清真あなたの嫁にお邪魔します。	Fuchigami Mai	medium	0.804	0.209	Nakano Minami
+0:27:16.38	0:27:19.08	intro	Fuchigami Mai	博多眠り姫チームHの舞ちゃんこと、渕上舞です。	Fuchigami Mai	medium	0.715	0.181	Nakano Minami
+0:27:22.88	0:27:23.24	intro	Member	ありがとうございます。	unsure	unsure	0.094	0.008	Ichimura Airi
+0:27:24.32	0:27:30.20	intro	Fuchigami Mai	私がお正月にやりたいことは、神社参り、初詣に行きたいんですけど、	Fuchigami Mai	medium	0.913	0.277	Nakano Minami
+0:27:30.70	0:27:31.80	intro	Fuchigami Mai	違う、三者参りか。	Fuchigami Mai	medium	0.667	0.325	Fujino Kokoha
+0:27:31.92	0:27:33.94	intro	Fuchigami Mai	三者参りに行きたいんですけど、	Fuchigami Mai	medium	0.728	0.253	Nakano Minami
+0:27:34.46	0:27:39.30	intro	Fuchigami Mai	個人的に5日後ですよね。5日後の1月1日が、	Fuchigami Mai	medium	0.862	0.322	Nakano Minami
+0:27:39.30	0:27:45.46	intro	Fuchigami Mai	私はちょうど15年前の1月1日にHKT48劇場に初めて当たって入った日で	Fuchigami Mai	medium	0.883	0.282	Fujino Kokoha
+0:27:45.46	0:27:47.98	intro	Fuchigami Mai	私より先に入ったことあるよってなっていますか?	Fuchigami Mai	medium	0.826	0.257	Nakano Minami
+0:27:48.54	0:27:49.90	intro	Fuchigami Mai	1月1日より前に	Fuchigami Mai	medium	0.682	0.24	Ikuno Rina
+0:27:50.76	0:27:55.06	intro	Fuchigami Mai	すごい!ということはほとんどの皆さんよりも私の方が子さんということで	Fuchigami Mai	medium	0.854	0.235	Nakano Minami
+0:27:57.32	0:27:59.00	intro	Fuchigami Mai	もうちょっと敬ってもらって	Fuchigami Mai	medium	0.695	0.27	Nakano Minami
+0:28:00.08	0:28:01.34	intro	Member	すごいマウントとる	unsure	unsure	0.352	0.006	Yamauchi Yuna
+0:28:01.34	0:28:04.92	intro	Fuchigami Mai	そうなんですよHKT48のファンとしての皆さんよりちょっと歴が長い	Fuchigami Mai	medium	0.818	0.247	Fujino Kokoha
+0:28:05.27	0:28:11.43	intro	Fuchigami Mai	そんな私ですけど、今年はすごい運気が良かったって、	Fuchigami Mai	medium	0.874	0.319	Fujino Kokoha
+0:28:11.51	0:28:14.43	intro	Fuchigami Mai	ゆかちゃんと私はすごい運気が良い1年だったらしいので、	Fuchigami Mai	medium	0.811	0.399	Fujino Kokoha
+0:28:14.61	0:28:18.35	intro	Fuchigami Mai	ゆかちゃんを連れて今年のお礼参りをしに行きたいなと思います。	Fuchigami Mai	medium	0.877	0.385	Fujino Kokoha
+0:28:18.49	0:28:19.39	intro	Fuchigami Mai	今日一日よろしくお願いします。	Fuchigami Mai	medium	0.534	0.171	Kitagawa Hiiro
+0:28:23.72	0:28:26.76	intro	Yanase Reia	清く正しく美しく弾ける楽器は30種類。	Yanase Reia	medium	0.776	0.292	Kurihara Sae
+0:28:26.86	0:28:28.70	intro	Yanase Reia	オールマイティーな令和のレイア姫。	Yanase Reia	medium	0.739	0.238	Toyonaga Aki
+0:28:28.88	0:28:31.24	intro	Yanase Reia	神奈川県出身20歳の梁瀬鈴雅です。	Yanase Reia	medium	0.801	0.312	Kurihara Sae
+0:28:32.72	0:28:34.40	intro	Member	ありがとうございます	unsure	unsure	0.023	0.004	Yanase Reia
+0:28:37.91	0:28:42.43	intro	Yanase Reia	私はお正月はやっぱりこたつでゆっくりしたいなって思うんですけど	Yanase Reia	medium	0.899	0.451	Kurihara Sae
+0:28:42.83	0:28:44.73	intro	Yanase Reia	実家にはこたつがあるんですけど	Yanase Reia	medium	0.747	0.432	Kurihara Sae
+0:28:44.73	0:28:48.03	intro	Yanase Reia	今住んでる福岡のお家にはこたつがなくて	Yanase Reia	medium	0.882	0.497	Kurihara Sae
+0:28:48.03	0:28:52.07	intro	Yanase Reia	やっぱお正月といえばこたつにみかんに猫ちゃんが	Yanase Reia	medium	0.888	0.482	Kurihara Sae
+0:28:52.07	0:28:54.81	intro	Yanase Reia	くるまってたらいいなみたいなのあるじゃないですか	Yanase Reia	medium	0.871	0.39	Toyonaga Aki
+0:28:54.81	0:28:55.85	intro	Yanase Reia	だからそれの夢	Yanase Reia	medium	0.711	0.306	Ikuno Rina
+0:28:55.85	0:28:57.75	intro	Yanase Reia	最近みかんも大好きなので	Yanase Reia	medium	0.813	0.383	Kurihara Sae
+0:28:58.17	0:29:01.93	intro	Yanase Reia	その絵面のまんまこたつに入ってみかんをここに置いて	Yanase Reia	medium	0.869	0.449	Kurihara Sae
+0:29:01.93	0:29:04.03	intro	Yanase Reia	こたつの中には猫ちゃんがまるまってて	Yanase Reia	medium	0.746	0.328	Toyonaga Aki
+0:29:04.03	0:29:08.05	intro	Yanase Reia	時々お昼寝して起きたらまたみかん食べてみたいな	Yanase Reia	medium	0.838	0.322	Kurihara Sae
+0:29:08.05	0:29:10.87	intro	Yanase Reia	ちょっとダラダラしたお正月を過ごしたいなと思います	Yanase Reia	medium	0.829	0.267	Kurihara Sae
+0:29:10.87	0:29:14.05	intro	Yanase Reia	でも今日は全力でステージ盛り上がっていきましょう	Yanase Reia	medium	0.798	0.337	Yamauchi Yuna
+0:29:14.05	0:29:14.79	intro	Member	よろしくお願いします	unsure	unsure	0.4	0.095	Toyonaga Aki
+0:29:19.51	0:29:21.81	intro	Fujino Kokoha	私がせーのって言ったらここはとお願いします	Fujino Kokoha	medium	0.718	0.187	Nakano Minami
+0:29:23.27	0:29:26.09	intro	Fujino Kokoha	ここはどこ?私は誰?せーの	Fujino Kokoha	medium	0.782	0.264	Kitagawa Hiiro
+0:29:26.09	0:29:27.35	intro	Crowd	ここは	unsure	unsure	0.315	0.073	Fujino Kokoha
+0:29:28.17	0:29:28.49	intro	Member	ありがとうございます	unsure	unsure	0.395	0.053	Ichimura Airi
+0:29:28.87	0:29:32.57	intro	Fujino Kokoha	福岡県出身高校3年生18歳の藤野心葉です	Fujino Kokoha	medium	0.804	0.16	Nakano Minami
+0:29:32.57	0:29:33.73	intro	Crowd	ここは	unsure	unsure	0.336	0.034	Kurihara Sae
+0:29:36.57	0:29:36.89	intro	Member	ありがとうございます	unsure	unsure	0.204	0.045	Kurihara Sae
+0:29:36.89	0:29:37.41	intro	Member	ありがとうございます	unsure	unsure	0.402	0.06	Fujino Kokoha
+0:29:38.39	0:29:39.99	intro	Fujino Kokoha	私がしたいことは	Fujino Kokoha	medium	0.786	0.265	Fuchigami Mai
+0:29:39.99	0:29:41.61	intro	Fujino Kokoha	カルタなんですけど	Fujino Kokoha	medium	0.73	0.173	Nakano Minami
+0:29:41.61	0:29:43.77	intro	Fujino Kokoha	おばあちゃん家に行かないと	Fujino Kokoha	medium	0.74	0.243	Fuchigami Mai
+0:29:43.77	0:29:45.41	intro	Fujino Kokoha	カルタとか花札とか	Fujino Kokoha	medium	0.717	0.22	Nakano Minami
+0:29:45.41	0:29:46.85	intro	Fujino Kokoha	そういうのをしないから	Fujino Kokoha	medium	0.702	0.081	Kitagawa Hiiro
+0:29:47.41	0:29:49.15	intro	Fujino Kokoha	初心に帰った遊びを	Fujino Kokoha	medium	0.81	0.202	Nakano Minami
+0:29:49.15	0:29:51.65	intro	Fujino Kokoha	楽しみたいなって正月は思います	Fujino Kokoha	medium	0.89	0.248	Kitagawa Hiiro
+0:29:51.65	0:29:53.31	intro	Fujino Kokoha	今日もいちいちよろしくお願いします	Fujino Kokoha	medium	0.743	0.119	Kitagawa Hiiro
+0:29:53.31	0:29:53.97	intro	Member	初心?	unsure	unsure	0.251	0.026	Ishikawa Amiyu
+0:29:56.18	0:29:57.64	intro	Member	何の初心なの?	unsure	unsure	0.364	0.085	Yanase Reia
+0:29:57.92	0:29:59.10	intro	Fujino Kokoha	人間としての初心	Fujino Kokoha	medium	0.622	0.165	Fuchigami Mai
+0:29:59.10	0:30:00.42	intro	Toyonaga Aki	なるほどね	Toyonaga Aki	medium	0.409	0.105	Fuchigami Mai
+0:30:00.42	0:30:03.82	intro	Kitagawa Hiiro	私がスーパーって言ったら	Kitagawa Hiiro	medium	0.648	0.113	Nakano Minami
+0:30:03.82	0:30:04.58	intro	Kitagawa Hiiro	マラヒーローでお願いします	Kitagawa Hiiro	medium	0.52	0.076	Nakano Minami
+0:30:06.80	0:30:09.70	intro	Kitagawa Hiiro	太陽みたいに彩やかに博多のスーパー	Kitagawa Hiiro	medium	0.839	0.174	Nakano Minami
+0:30:10.20	0:30:11.10	intro	Crowd	ヒーロー	unsure	unsure	0.15	0.025	Matsunaga Yui
+0:30:11.72	0:30:11.94	intro	Member	ありがとうございます	unsure	unsure	0.14	0.008	Kitagawa Hiiro
+0:30:12.42	0:30:14.26	intro	Kitagawa Hiiro	福岡県出身22歳	Kitagawa Hiiro	medium	0.822	0.112	Nakano Minami
+0:30:14.26	0:30:16.08	intro	Kitagawa Hiiro	チームHの北川陽彩です	Kitagawa Hiiro	medium	0.809	0.17	Nakano Minami
+0:30:16.08	0:30:16.96	intro	Crowd	ヒーロー	unsure	unsure	0.336	0.03	Ryuto Ayane
+0:30:16.96	0:30:19.54	intro	Member	ありがとうございました	unsure	unsure	0.197	0.045	Ichimura Airi
+0:30:21.86	0:30:24.24	intro	Kitagawa Hiiro	私がお正月にしたいことは	Kitagawa Hiiro	medium	0.872	0.167	Nakano Minami
+0:30:24.24	0:30:27.34	intro	Kitagawa Hiiro	お年玉くださいっていうことなんですけど	Kitagawa Hiiro	medium	0.829	0.218	Nakano Minami
+0:30:27.34	0:30:30.48	intro	Kitagawa Hiiro	私年齢とか学年で数えたら	Kitagawa Hiiro	medium	0.9	0.293	Nakano Minami
+0:30:30.48	0:30:35.04	intro	Kitagawa Hiiro	大学生を卒業して社会人になりましたの年なんですね	Kitagawa Hiiro	medium	0.877	0.228	Ikuno Rina
+0:30:35.04	0:30:38.20	intro	Kitagawa Hiiro	去年まではおじいちゃんおばあちゃん家に行ったら	Kitagawa Hiiro	medium	0.875	0.289	Nakano Minami
+0:30:38.20	0:30:40.22	intro	Kitagawa Hiiro	お年玉をもらえたんですけど	Kitagawa Hiiro	medium	0.87	0.26	Nakano Minami
+0:30:40.22	0:30:43.12	intro	Kitagawa Hiiro	去年もらうときのこと思い出したら	Kitagawa Hiiro	medium	0.878	0.249	Nakano Minami
+0:30:43.12	0:30:48.72	intro	Kitagawa Hiiro	なんかひーちゃんはじゃあ今年で最後だねみたいな感じのことをボソッと言われて	Kitagawa Hiiro	medium	0.879	0.275	Fujino Kokoha
+0:30:48.72	0:30:54.14	intro	Kitagawa Hiiro	でも私うんって思ったけどその場で聞いたら本当に次もらえなくなるかもしれないから	Kitagawa Hiiro	medium	0.887	0.258	Nakano Minami
+0:30:54.14	0:30:55.44	intro	Kitagawa Hiiro	ちょっと流したの	Kitagawa Hiiro	medium	0.702	0.234	Ikuno Rina
+0:30:55.44	0:30:59.16	intro	Kitagawa Hiiro	だから今年おじいちゃんおばあちゃん家に行って	Kitagawa Hiiro	medium	0.858	0.309	Nakano Minami
+0:30:59.16	0:31:03.66	intro	Kitagawa Hiiro	おじいちゃんのおうちに着いた途端にいろいろお手伝いをして	Kitagawa Hiiro	medium	0.891	0.266	Nakano Minami
+0:31:03.66	0:31:08.20	intro	Kitagawa Hiiro	どうにかちょっと今年もギリギリお年玉もらえないかなって頑張りたいなと思います	Kitagawa Hiiro	medium	0.849	0.205	Nakano Minami
+0:31:08.20	0:31:10.28	intro	Kitagawa Hiiro	初心に帰って頑張りたいと思います	Kitagawa Hiiro	medium	0.747	0.194	Nakano Minami
+0:31:10.28	0:31:12.10	intro	Kitagawa Hiiro	今日は一日よろしくお願いします	Kitagawa Hiiro	medium	0.763	0.153	Nakano Minami
+0:31:16.05	0:31:19.85	intro	Kurihara Sae	HKT48チームHの紗英ちゃんこと栗原紗英です	Kurihara Sae	medium	0.683	0.213	Yamauchi Yuna
+0:31:19.85	0:31:20.73	intro	Crowd	紗英ちゃん	unsure	unsure	0.267	0.113	Nakano Minami
+0:31:22.23	0:31:24.53	intro	Member	ありがとうございます	unsure	unsure	0.471	0.116	Shibui Mina
+0:31:25.46	0:31:27.58	intro	Kurihara Sae	私がお正月にしたいことは	Kurihara Sae	medium	0.738	0.231	Nakano Minami
+0:31:27.58	0:31:32.20	intro	Kurihara Sae	母が餅つきを今年初めてやろうよって	Kurihara Sae	medium	0.844	0.288	Nakano Minami
+0:31:33.18	0:31:34.82	intro	Kurihara Sae	家族ラインで言ってて	Kurihara Sae	medium	0.685	0.237	Nakano Minami
+0:31:34.82	0:31:36.64	intro	Kurihara Sae	誰もうんって言ってなかった	Kurihara Sae	medium	0.733	0.251	Nakano Minami
+0:31:36.64	0:31:38.30	intro	Member	言ってあげなよ	unsure	unsure	0.246	0.055	Kurihara Sae
+0:31:38.30	0:31:41.60	intro	Kurihara Sae	でも、あの、木と、薄と、	Kurihara Sae	medium	0.614	0.204	Nakano Minami
+0:31:41.76	0:31:46.26	intro	Toyonaga Aki	キネ、混ざっちゃったね、薄と、	Toyonaga Aki	medium	0.674	0.097	Kurihara Sae
+0:31:46.52	0:31:48.88	intro	Ichimura Airi	薄と、	Ichimura Airi	medium	0.539	0.231	Fujino Kokoha
+0:31:49.74	0:31:53.38	intro	Toyonaga Aki	作業やったら何でもいいわけじゃないよ、薄とキネね、	Toyonaga Aki	medium	0.8	0.338	Yamauchi Yuna
+0:31:53.42	0:31:59.12	intro	Kurihara Sae	薄とキネを買ってやろうって、そのレベルで、すごいよね、	Kurihara Sae	medium	0.738	0.182	Nakano Minami
+0:31:59.14	0:32:00.06	intro	Kurihara Sae	母が言い出して、	Kurihara Sae	medium	0.628	0.228	Yamauchi Yuna
+0:32:00.16	0:32:03.64	intro	Kurihara Sae	初めてちょっとやってみるかもしれないんですけど、	Kurihara Sae	medium	0.831	0.355	Nakano Minami
+0:32:03.82	0:32:04.50	intro	Member	それ置ける?	unsure	unsure	0.354	0.083	Yamauchi Yuna
+0:32:05.00	0:32:06.86	intro	Toyonaga Aki	池田のすごい宮殿だからやっぱり	Toyonaga Aki	medium	0.662	0.276	Ryuto Ayane
+0:32:06.86	0:32:07.54	intro	Ichimura Airi	すごいですよ	unsure	unsure	0.653	0.385	Fuchigami Mai
+0:32:07.54	0:32:08.72	intro	Member	宮殿に住んでるんだ	unsure	unsure	0.35	0.093	Fujino Kokoha
+0:32:08.72	0:32:09.28	intro	Member	なんですけど	unsure	unsure	0.271	0.016	Ishikawa Amiyu
+0:32:09.66	0:32:11.60	intro	Kurihara Sae	私多分何の力にもならない	Kurihara Sae	medium	0.698	0.279	Nakano Minami
+0:32:12.10	0:32:12.74	intro	Member	確かに	unsure	unsure	0.287	0.018	Ryuto Ayane
+0:32:12.74	0:32:13.04	intro	Member	なので	unsure	unsure	0.065	0.057	Toyonaga Aki
+0:32:13.62	0:32:15.22	intro	Kurihara Sae	家族に頑張ってもらって	Kurihara Sae	medium	0.782	0.317	Nakano Minami
+0:32:15.22	0:32:16.92	intro	Kurihara Sae	初心を思い出して	Kurihara Sae	medium	0.725	0.249	Fujino Kokoha
+0:32:16.92	0:32:18.60	intro	Kurihara Sae	餅つきしたいなと思います	Kurihara Sae	medium	0.778	0.302	Nakano Minami
+0:32:18.60	0:32:19.68	intro	Kurihara Sae	よろしくお願いします	unsure	unsure	0.715	0.263	Nakano Minami
+0:32:24.73	0:32:26.19	intro	Toyonaga Aki	阿紀の阿は阿修羅の阿	Toyonaga Aki	medium	0.737	0.287	Ryuto Ayane
+0:32:26.19	0:32:27.33	intro	Toyonaga Aki	やけど心は菩薩様	Toyonaga Aki	medium	0.698	0.284	Fuchigami Mai
+0:32:27.33	0:32:29.47	intro	Toyonaga Aki	ただいま修行中の27歳	Toyonaga Aki	medium	0.73	0.347	Yamauchi Yuna
+0:32:29.47	0:32:30.77	intro	Toyonaga Aki	あきこと豊永阿紀です	Toyonaga Aki	medium	0.538	0.199	Ryuto Ayane
+0:32:35.29	0:32:35.61	intro	Member	ありがとうございます	unsure	unsure	0.127	0.011	Kitagawa Hiiro
+0:32:36.85	0:32:38.63	intro	Toyonaga Aki	私がお正月にしたいというか	Toyonaga Aki	medium	0.759	0.294	Yanase Reia
+0:32:38.63	0:32:40.47	intro	Toyonaga Aki	毎年楽しみにしてることなんですけど	Toyonaga Aki	medium	0.778	0.424	Yanase Reia
+0:32:41.39	0:32:43.39	intro	Toyonaga Aki	雑煮がすごく好きなんですよ	Toyonaga Aki	medium	0.78	0.414	Ryuto Ayane
+0:32:43.39	0:32:45.93	intro	Toyonaga Aki	お雑煮めっちゃ美味しいじゃないですか	Toyonaga Aki	medium	0.864	0.335	Yanase Reia
+0:32:46.61	0:32:49.97	intro	Toyonaga Aki	それを食べるのももちろん楽しみなんですけど	Toyonaga Aki	medium	0.855	0.401	Yamauchi Yuna
+0:32:49.97	0:32:52.71	intro	Toyonaga Aki	それと同時にお正月シーズンになると	Toyonaga Aki	medium	0.878	0.441	Yanase Reia
+0:32:52.71	0:32:56.51	intro	Toyonaga Aki	全国各地の雑煮はこういうのだみたいな情報が	Toyonaga Aki	medium	0.888	0.442	Yanase Reia
+0:32:56.51	0:32:58.23	intro	Toyonaga Aki	回ってくるじゃないですか	Toyonaga Aki	medium	0.726	0.245	Yanase Reia
+0:32:58.85	0:33:03.33	intro	Toyonaga Aki	だから私はいつかメンバー各地出身がいるから	Toyonaga Aki	medium	0.84	0.357	Yanase Reia
+0:33:03.33	0:33:07.21	intro	Toyonaga Aki	それぞれの雑煮持ち寄ったら面白いんじゃないかなと思って	Toyonaga Aki	medium	0.83	0.459	Yamauchi Yuna
+0:33:07.65	0:33:08.91	intro	Kurihara Sae	お餅は任せて	Kurihara Sae	medium	0.502	0.103	Yamauchi Yuna
+0:33:10.19	0:33:13.22	intro	Member	一番任せたくない	unsure	unsure	0.565	0.021	Toyonaga Aki
+0:33:13.22	0:33:14.70	intro	Ichimura Airi	何時間かかるの?	Ichimura Airi	medium	0.684	0.3	Kitagawa Hiiro
+0:33:14.76	0:33:17.52	intro	Toyonaga Aki	何時間かかっても嫌だよね	Toyonaga Aki	medium	0.698	0.403	Ryuto Ayane
+0:33:17.52	0:33:19.22	intro	Toyonaga Aki	多分むさえつけないんですけど	Toyonaga Aki	medium	0.602	0.178	Ryuto Ayane
+0:33:19.22	0:33:23.90	intro	Toyonaga Aki	でも甘いお雑煮とかある県があるって言うじゃないですか	Toyonaga Aki	medium	0.898	0.48	Ryuto Ayane
+0:33:23.90	0:33:26.66	intro	Toyonaga Aki	だからいつかやりたいなと思ったんですけど	Toyonaga Aki	medium	0.886	0.415	Ryuto Ayane
+0:33:26.66	0:33:29.96	intro	Toyonaga Aki	お正月も最後だということに気づいてしまったので	Toyonaga Aki	medium	0.817	0.427	Fuchigami Mai
+0:33:30.78	0:33:35.20	intro	Toyonaga Aki	季節関係なくいつかお雑煮会を真夏にでも開催したいなと思います	Toyonaga Aki	medium	0.866	0.419	Yanase Reia
+0:33:35.66	0:33:36.76	intro	Toyonaga Aki	今日いちいちよろしくお願いします	Toyonaga Aki	medium	0.434	0.206	Yanase Reia
+0:33:41.48	0:33:43.62	intro	Yoshida Mei	私が質問をしたらメイメイと答えてください	Yoshida Mei	medium	0.833	0.287	Shibui Mina
+0:33:43.62	0:33:44.52	intro	Yoshida Mei	よろしくお願いします	unsure	unsure	0.604	0.202	Toyonaga Aki
+0:33:46.16	0:33:47.26	intro	Yoshida Mei	メロンが好きな	Yoshida Mei	medium	0.775	0.369	Shibui Mina
+0:33:47.98	0:33:49.20	intro	Yoshida Mei	いつも元気な	Yoshida Mei	medium	0.771	0.361	Ikuno Rina
+0:33:49.80	0:33:50.82	intro	Yoshida Mei	明るく笑顔の	Yoshida Mei	medium	0.614	0.234	Shibui Mina
+0:33:51.58	0:33:51.90	intro	Member	ありがとうございます	unsure	unsure	0.21	0.01	Yoshida Mei
+0:33:52.42	0:33:54.82	intro	Yoshida Mei	山口県出身高校2年生17歳	Yoshida Mei	medium	0.859	0.438	Shibui Mina
+0:33:54.82	0:33:55.94	intro	Yoshida Mei	メイメイこと吉田メイです	Yoshida Mei	medium	0.806	0.378	Shibui Mina
+0:33:55.94	0:33:56.76	intro	Yoshida Mei	よろしくお願いします	unsure	unsure	0.689	0.324	Shibui Mina
+0:34:02.65	0:34:04.83	intro	Yoshida Mei	はい私が今年やりたいこと	Yoshida Mei	medium	0.71	0.268	Shibui Mina
+0:34:05.00	0:34:08.30	intro	Yoshida Mei	今年じゃない、年末?年始?年始やりたいことは	Yoshida Mei	medium	0.844	0.33	Shibui Mina
+0:34:08.66	0:34:10.90	intro	Yoshida Mei	お正月やりたいことはお餅つきなんですけど	Yoshida Mei	medium	0.874	0.361	Kitagawa Hiiro
+0:34:10.90	0:34:13.32	intro	Member	お餅つきなんですけど	unsure	unsure	0.209	0.004	Yoshida Mei
+0:34:13.32	0:34:14.36	intro	Toyonaga Aki	こっちの方が頼れそう	Toyonaga Aki	medium	0.664	0.335	Ryuto Ayane
+0:34:15.80	0:34:17.00	intro	Yoshida Mei	なんかやっぱり最近	Yoshida Mei	medium	0.658	0.215	Kitagawa Hiiro
+0:34:17.58	0:34:19.18	intro	Yoshida Mei	なんか色々SNS見てると	Yoshida Mei	medium	0.803	0.424	Shibui Mina
+0:34:19.18	0:34:20.74	intro	Yoshida Mei	なんかこの、はぁはぁはぁみたいな	Yoshida Mei	medium	0.742	0.37	Shibui Mina
+0:34:20.74	0:34:23.44	intro	Yoshida Mei	めっちゃ高速お餅つきみたいなやつが	Yoshida Mei	medium	0.685	0.296	Shibui Mina
+0:34:23.44	0:34:23.80	intro	Member	え、楽してる?	unsure	unsure	0.139	0.005	Yamauchi Yuna
+0:34:24.98	0:34:27.32	intro	Yoshida Mei	なんか流れてきて、それ私やりたいんですよ	Yoshida Mei	medium	0.796	0.379	Ryuto Ayane
+0:34:27.32	0:34:28.68	intro	Yoshida Mei	だから今年はちょっと	Yoshida Mei	medium	0.64	0.229	Shibui Mina
+0:34:28.68	0:34:30.04	intro	Member	一緒にやろうよ!	unsure	unsure	0.343	0.085	Nakano Minami
+0:34:30.96	0:34:31.58	intro	Member	やりたい	unsure	unsure	0.228	0.046	Ichimura Airi
+0:34:31.58	0:34:32.76	intro	Member	やりたい	unsure	unsure	0.287	0.079	Ishikawa Amiyu
+0:34:32.76	0:34:33.86	intro	Member	やりたい	unsure	unsure	0.032	0.006	Kitagawa Hiiro
+0:34:35.12	0:34:36.64	intro	Member	不祥者での不祥者	unsure	unsure	0.333	0.056	Yoshida Mei
+0:34:36.64	0:34:40.01	intro	Kurihara Sae	みんなもそうにのためにめいめて頑張るね	Kurihara Sae	medium	0.648	0.155	Yamauchi Yuna
+0:34:40.53	0:34:41.27	intro	Member	待っててね	unsure	unsure	0.217	0.049	Kitagawa Hiiro
+0:34:41.27	0:34:43.10	intro	Yoshida Mei	はいということで	unsure	unsure	0.349	0.102	Kitagawa Hiiro
+0:34:43.54	0:34:45.98	intro	Yoshida Mei	今日は一日頑張りますよろしくお願いします	Yoshida Mei	medium	0.747	0.29	Shibui Mina
+0:34:52.17	0:34:54.41	intro	Ichimura Airi	今日も安全第一健康第一みんなの	Ichimura Airi	medium	0.803	0.282	Ishikawa Amiyu
+0:34:54.41	0:34:55.31	intro	Crowd	あいちー	unsure	unsure	0.28	0.043	Nakano Minami
+0:34:56.69	0:34:58.31	intro	Ichimura Airi	ありがとうございます神奈川県出身	Ichimura Airi	medium	0.741	0.126	Ishikawa Amiyu
+0:34:58.31	0:34:59.81	intro	Ichimura Airi	あいちーこと市村愛里です	Ichimura Airi	medium	0.796	0.233	Fujino Kokoha
+0:34:59.81	0:35:00.57	intro	Crowd	あいちー	unsure	unsure	0.343	0.001	Nakano Minami
+0:35:03.24	0:35:03.64	intro	Member	ありがとうございます	unsure	unsure	0.109	0.044	Ikuno Rina
+0:35:04.14	0:35:05.48	intro	Ichimura Airi	有馬記念も買って	Ichimura Airi	medium	0.698	0.182	Ishikawa Amiyu
+0:35:05.48	0:35:07.52	intro	Ichimura Airi	ちょっと気分がいいです	Ichimura Airi	medium	0.679	0.305	Ishikawa Amiyu
+0:35:08.30	0:35:08.70	intro	Member	ありがとうございます	unsure	unsure	0.171	0.039	Fujino Kokoha
+0:35:09.70	0:35:10.10	intro	Member	ありがとうございます	unsure	unsure	0.116	0.014	Kitagawa Hiiro
+0:35:10.76	0:35:14.00	intro	Ichimura Airi	というわけでお正月に私がしたいことは	Ichimura Airi	medium	0.886	0.39	Fujino Kokoha
+0:35:14.00	0:35:18.62	intro	Ichimura Airi	いろいろ本当に毎年家族といろんなところにお出かけして	Ichimura Airi	medium	0.898	0.418	Fujino Kokoha
+0:35:18.62	0:35:22.56	intro	Ichimura Airi	あと箱根記念が年始はありますので	Ichimura Airi	medium	0.892	0.388	Fujino Kokoha
+0:35:22.56	0:35:25.04	intro	Ichimura Airi	テレビか現地かちょっと分からないんですけど	Ichimura Airi	medium	0.868	0.321	Fujino Kokoha
+0:35:25.04	0:35:27.28	intro	Ichimura Airi	見れたらいいなって思ってるんですけど	Ichimura Airi	medium	0.856	0.378	Fuchigami Mai
+0:35:27.28	0:35:32.68	intro	Ichimura Airi	そのお正月皆さんお家でゆっくりされる方もいらっしゃると思うんですけど	Ichimura Airi	medium	0.893	0.367	Fujino Kokoha
+0:35:32.68	0:35:37.96	intro	Ichimura Airi	チャットとかに写真とか動画とか私結構送るんですけど	Ichimura Airi	medium	0.89	0.379	Fujino Kokoha
+0:35:37.96	0:35:44.00	intro	Ichimura Airi	チャットのアプリっていうのが出たらいいなっていう風に思ってて	Ichimura Airi	medium	0.864	0.366	Fujino Kokoha
+0:35:44.00	0:35:44.72	intro	Member	あ!	unsure	unsure	0.282	0.021	Ichimura Airi
+0:35:45.12	0:35:49.98	intro	Matsunaga Yui	愛知さん最近ブースティーのアプリが新しくなったらしいですよ	Matsunaga Yui	medium	0.764	0.264	Shibui Mina
+0:35:49.98	0:35:53.16	intro	Member	え?え?そうなの?	unsure	unsure	0.3	0.006	Ichimura Airi
+0:35:53.30	0:35:53.70	intro	Ichimura Airi	はい	unsure	unsure	0.294	0.136	Kitagawa Hiiro
+0:35:53.70	0:35:57.19	intro	Ichimura Airi	え?それは皆さん朗報です	Ichimura Airi	medium	0.586	0.227	Fuchigami Mai
+0:35:58.93	0:36:02.33	intro	Ichimura Airi	ブースティからアプリが出ました	Ichimura Airi	medium	0.55	0.14	Fujino Kokoha
+0:36:02.33	0:36:04.93	intro	Ichimura Airi	みんな登録してるって方いますか	Ichimura Airi	medium	0.785	0.238	Ishikawa Amiyu
+0:36:05.00	0:36:06.32	intro	Ichimura Airi	皆さんダウンロードしてありがとう	Ichimura Airi	medium	0.657	0.262	Kitagawa Hiiro
+0:36:08.53	0:36:10.59	intro	Ichimura Airi	ブースティーのアプリをダウンロードして	Ichimura Airi	medium	0.873	0.367	Kitagawa Hiiro
+0:36:10.59	0:36:11.67	intro	Ichimura Airi	皆さんメッセージをね	Ichimura Airi	medium	0.837	0.43	Fujino Kokoha
+0:36:11.67	0:36:12.97	intro	Ichimura Airi	メンバーからのメッセージを	Ichimura Airi	medium	0.761	0.322	Fujino Kokoha
+0:36:12.97	0:36:15.93	intro	Ichimura Airi	いち早く受け取っていただけたらいいなと思います	Ichimura Airi	medium	0.785	0.365	Fuchigami Mai
+0:36:15.93	0:36:17.51	intro	Ichimura Airi	今日もいちいちよろしくお願いします	Ichimura Airi	medium	0.764	0.352	Ishikawa Amiyu
+0:36:18.19	0:36:19.59	intro	Crowd	イエーイ	unsure	unsure	0.174	0.005	Nakano Minami
+0:36:21.29	0:36:22.75	intro	Nakano Minami	私がマークを向けたら	Nakano Minami	medium	0.828	0.224	Kitagawa Hiiro
+0:36:22.75	0:36:24.53	intro	Nakano Minami	南、南向き、南西と	Nakano Minami	medium	0.706	0.105	Kitagawa Hiiro
+0:36:24.53	0:36:26.05	intro	Nakano Minami	名前の後にキラキラお願いします	Nakano Minami	medium	0.784	0.234	Kitagawa Hiiro
+0:36:27.79	0:36:29.53	intro	Nakano Minami	東、西、南北、好きな方角は	Nakano Minami	medium	0.721	0.229	Ishikawa Amiyu
+0:36:30.07	0:36:30.35	intro	Crowd	南	unsure	unsure	0.153	0.008	Ishikawa Amiyu
+0:36:30.35	0:36:31.97	intro	Nakano Minami	エアー探しは	Nakano Minami	medium	0.723	0.258	Kitagawa Hiiro
+0:36:32.55	0:36:33.53	intro	Crowd	南向き	unsure	unsure	0.161	0.028	Ishikawa Amiyu
+0:36:33.53	0:36:34.53	intro	Nakano Minami	カイコ探しは	Nakano Minami	medium	0.706	0.243	Kitagawa Hiiro
+0:36:35.05	0:36:35.61	intro	Crowd	南西	unsure	unsure	0.123	0.008	Kitagawa Hiiro
+0:36:36.13	0:36:36.41	intro	Member	ありがとうございます	unsure	unsure	0.073	0.002	Kitagawa Hiiro
+0:36:36.41	0:36:39.95	intro	Nakano Minami	ありがとうございます。博多の南十字星、ミーナこと中野みなみです。	Nakano Minami	medium	0.844	0.222	Kitagawa Hiiro
+0:36:40.17	0:36:42.59	intro	Nakano Minami	キラキラー!よろしくお願いします。	Nakano Minami	medium	0.616	0.19	Kitagawa Hiiro
+0:36:49.51	0:36:55.35	intro	Nakano Minami	私がお正月にやりたいことをしたいのは、おせちを食べることなんですけど、	Nakano Minami	medium	0.888	0.161	Kitagawa Hiiro
+0:36:55.59	0:36:59.89	intro	Nakano Minami	私はおせちの中で食わず嫌いがすごく多くて、	Nakano Minami	medium	0.825	0.17	Fujino Kokoha
+0:37:00.05	0:37:02.37	intro	Nakano Minami	おせちがあってもイクラしか食べなくて、	Nakano Minami	medium	0.823	0.176	Kitagawa Hiiro
+0:37:04.49	0:37:09.41	intro	Nakano Minami	だからカズノコとか黒豆とかあるじゃないですか、本当に食べたことがなくて、	Nakano Minami	medium	0.841	0.179	Fujino Kokoha
+0:37:09.49	0:37:10.89	intro	Ikuno Rina	カズノコ本当に食べた方がいい。	Ikuno Rina	medium	0.59	0.101	Fuchigami Mai
+0:37:13.03	0:37:14.77	intro	Ichimura Airi	カズノコ好きがいた	Ichimura Airi	medium	0.696	0.183	Ishikawa Amiyu
+0:37:14.77	0:37:15.87	intro	Nakano Minami	じゃあ分かりました	Nakano Minami	medium	0.604	0.125	Fujino Kokoha
+0:37:15.87	0:37:18.21	intro	Nakano Minami	りなちゃんがカズノコ食べてって言ったので	Nakano Minami	medium	0.821	0.178	Fujino Kokoha
+0:37:18.21	0:37:20.37	intro	Nakano Minami	今年こそ食べたいと思います	Nakano Minami	medium	0.862	0.216	Fujino Kokoha
+0:37:20.37	0:37:21.97	intro	Nakano Minami	今日は実際よろしくお願いします	Nakano Minami	medium	0.561	0.165	Kurihara Sae
+0:37:24.95	0:37:26.49	intro	Ikuno Rina	みんなに会いに	Ikuno Rina	medium	0.59	0.129	Kitagawa Hiiro
+0:37:26.49	0:37:27.49	intro	Crowd	イクノ	unsure	unsure	0.367	0.018	Ikuno Rina
+0:37:28.21	0:37:30.10	intro	Ikuno Rina	体操大好きダンス大好き	Ikuno Rina	medium	0.777	0.277	Fujino Kokoha
+0:37:30.10	0:37:31.12	intro	Ikuno Rina	一生懸命頑張るけん	Ikuno Rina	medium	0.76	0.326	Kitagawa Hiiro
+0:37:31.12	0:37:34.28	intro	Ikuno Rina	高校1年生16歳の	Ikuno Rina	medium	0.877	0.331	Nakano Minami
+0:37:34.28	0:37:35.54	intro	Ikuno Rina	イクノりなですよろしくお願いします	Ikuno Rina	medium	0.802	0.309	Kitagawa Hiiro
+0:37:35.54	0:37:36.52	intro	Crowd	イクノ	unsure	unsure	0.372	0.007	Kitagawa Hiiro
+0:37:38.61	0:37:39.89	intro	Member	ありがとうございます	unsure	unsure	0.201	0.065	Ikuno Rina
+0:37:41.94	0:37:43.98	intro	Ikuno Rina	私を正月にしたいことは	Ikuno Rina	medium	0.873	0.374	Kitagawa Hiiro
+0:37:43.98	0:37:45.84	intro	Ikuno Rina	いとことたくさん遊ぶことなんですけど	Ikuno Rina	medium	0.85	0.343	Kitagawa Hiiro
+0:37:46.96	0:37:47.88	intro	Ikuno Rina	正月って	Ikuno Rina	medium	0.639	0.255	Yoshida Mei
+0:37:47.88	0:37:49.16	intro	Ikuno Rina	おばあちゃんの家	Ikuno Rina	medium	0.708	0.243	Kitagawa Hiiro
+0:37:49.16	0:37:51.44	intro	Ikuno Rina	おばあちゃん家にいとこみんなで	Ikuno Rina	medium	0.826	0.306	Kitagawa Hiiro
+0:37:51.44	0:37:53.96	intro	Ikuno Rina	いとこ家族みんなで集まるんですけど	Ikuno Rina	medium	0.896	0.298	Kitagawa Hiiro
+0:37:53.96	0:37:55.76	intro	Ikuno Rina	いとこが他県に住んでいて	Ikuno Rina	medium	0.842	0.346	Nakano Minami
+0:37:56.66	0:37:58.54	intro	Ikuno Rina	年に1,2回しか会えないので	Ikuno Rina	medium	0.826	0.267	Nakano Minami
+0:37:58.90	0:38:00.06	intro	Ikuno Rina	思う存分遊んで	Ikuno Rina	medium	0.727	0.342	Nakano Minami
+0:38:00.06	0:38:01.82	intro	Ikuno Rina	思い出たくさん作りたいなと思います	Ikuno Rina	medium	0.844	0.324	Kitagawa Hiiro
+0:38:02.18	0:38:03.44	intro	Ikuno Rina	今日一日よろしくお願いします	Ikuno Rina	medium	0.845	0.315	Fujino Kokoha
+0:38:07.45	0:38:10.71	intro	Ishikawa Amiyu	福岡県出身15歳のあみゆんこと石川歩実優です	Ishikawa Amiyu	medium	0.838	0.334	Matsunaga Yui
+0:38:15.80	0:38:17.54	intro	Ishikawa Amiyu	私がお正月にしたいことは	Ishikawa Amiyu	medium	0.794	0.238	Ichimura Airi
+0:38:18.70	0:38:23.26	intro	Ishikawa Amiyu	特に何もせずにお正月らしく過ごすことなんですけど	Ishikawa Amiyu	medium	0.85	0.3	Matsunaga Yui
+0:38:24.10	0:38:27.14	intro	Ishikawa Amiyu	特に何もせずにお正月っぽくするのが	Ishikawa Amiyu	medium	0.851	0.25	Matsunaga Yui
+0:38:27.14	0:38:28.68	intro	Ishikawa Amiyu	やっぱりお正月かなって思うので	Ishikawa Amiyu	medium	0.833	0.322	Matsunaga Yui
+0:38:28.68	0:38:31.84	intro	Ishikawa Amiyu	そのお正月を堪能したいなと思います	Ishikawa Amiyu	medium	0.84	0.396	Ryuto Ayane
+0:38:31.84	0:38:33.64	intro	Ishikawa Amiyu	今日一日よろしくお願いします	Ishikawa Amiyu	medium	0.729	0.238	Matsunaga Yui
+0:38:33.64	0:38:34.94	intro	Ichimura Airi	内容がないのよ	Ichimura Airi	medium	0.582	0.175	Fujino Kokoha
+0:38:34.94	0:38:38.50	intro	Ichimura Airi	ずっとお正月って言ってただけだから	Ichimura Airi	medium	0.497	0.267	Kitagawa Hiiro
+0:38:40.62	0:38:43.98	intro	Matsunaga Yui	ゆいがマイクを向けたら明太フランスパンとゆいパンお願いします	Matsunaga Yui	medium	0.849	0.273	Ishikawa Amiyu
+0:38:45.34	0:38:46.92	intro	Matsunaga Yui	ゆいが好きなパンは	Matsunaga Yui	medium	0.71	0.181	Ishikawa Amiyu
+0:38:46.92	0:38:49.04	intro	Crowd	明太フランスパン	unsure	unsure	0.372	0.07	Kitagawa Hiiro
+0:38:49.04	0:38:51.07	intro	Matsunaga Yui	みんなのことが好きなパンは	Matsunaga Yui	medium	0.807	0.194	Shibui Mina
+0:38:51.07	0:38:52.63	intro	Shibui Mina	ゆいパン	Shibui Mina	medium	0.473	0.09	Ishikawa Amiyu
+0:38:52.76	0:38:57.48	intro	Matsunaga Yui	ありがとうございます福岡県出身17歳松永悠良ですよろしくお願いします	Matsunaga Yui	medium	0.848	0.188	Ishikawa Amiyu
+0:38:57.92	0:38:58.60	intro	Crowd	ゆいパン	unsure	unsure	0.174	0.053	Ichimura Airi
+0:39:00.76	0:39:02.16	intro	Member	ありがとうございます	unsure	unsure	0.002	0.013	Toyonaga Aki
+0:39:03.47	0:39:09.23	intro	Matsunaga Yui	私がお正月にしたいことは早起きを1日だけやってみることなんですけど	Matsunaga Yui	medium	0.889	0.335	Shibui Mina
+0:39:09.23	0:39:13.31	intro	Matsunaga Yui	私のお家はおばあちゃんが毎年おばあちゃん	Matsunaga Yui	medium	0.847	0.332	Kitagawa Hiiro
+0:39:13.31	0:39:15.95	intro	Matsunaga Yui	おじいちゃんが毎年お正月に来るんですけど	Matsunaga Yui	medium	0.835	0.338	Kitagawa Hiiro
+0:39:15.95	0:39:19.19	intro	Matsunaga Yui	私が起きた時にはもういておばあちゃんおじいちゃんが	Matsunaga Yui	medium	0.875	0.363	Kitagawa Hiiro
+0:39:19.19	0:39:24.35	intro	Matsunaga Yui	おせち料理も準備ができていて私は起きる待ちみたいな感じなので	Matsunaga Yui	medium	0.796	0.353	Ishikawa Amiyu
+0:39:24.89	0:39:30.61	intro	Matsunaga Yui	1日だけ頑張ってみてヒーローさんみたいに食器とかも洗ったりして	Matsunaga Yui	medium	0.858	0.33	Ishikawa Amiyu
+0:39:31.49	0:39:34.55	intro	Matsunaga Yui	お年玉レベルアップを狙っていけると思います	Matsunaga Yui	medium	0.812	0.341	Ishikawa Amiyu
+0:39:34.55	0:39:36.33	intro	Matsunaga Yui	今日1日よろしくお願いします	Matsunaga Yui	medium	0.686	0.112	Ishikawa Amiyu
+0:39:36.33	0:39:36.71	intro	Member	よろしくお願いします	unsure	unsure	0.145	0.007	Ikuno Rina
+0:39:40.74	0:39:44.18	intro	Matsunaga Yui	HKT48チームH目撃者公演	Matsunaga Yui	medium	0.839	0.249	Ishikawa Amiyu
+0:39:44.18	0:39:45.90	intro	Matsunaga Yui	以上のメンバーでお送りします	Matsunaga Yui	medium	0.665	0.188	Ishikawa Amiyu
+0:39:45.90	0:39:48.08	intro	Matsunaga Yui	皆さん声出せ準備できてますか?	Matsunaga Yui	medium	0.622	0.084	Shibui Mina
+0:39:50.66	0:39:53.28	intro	Matsunaga Yui	残り2公演ですがまだまだ声出せますか	Matsunaga Yui	medium	0.695	0.098	Ishikawa Amiyu
+0:39:55.85	0:39:55.97	intro	Member	ありがとうございます	unsure	unsure	0.162	0.01	Kitagawa Hiiro
+0:39:56.75	0:39:59.39	intro	Matsunaga Yui	続いては様々なユニットの登場です	Matsunaga Yui	medium	0.795	0.199	Ishikawa Amiyu
+0:39:59.39	0:40:00.15	intro	Member	どうぞ	unsure	unsure	0.462	0.021	Matsunaga Yui
+1:01:08.30	1:01:11.16	mc2	Nakano Minami	愛しさのアクセル、☆の向こう側、サボテンとゴールドラッシュ、	Nakano Minami	medium	0.817	0.146	Kitagawa Hiiro
+1:01:11.22	1:01:13.54	mc2	Nakano Minami	5曲続けて聴いていただきましたが、	Nakano Minami	medium	0.798	0.16	Kurihara Sae
+1:01:13.54	1:01:15.06	mc2	Nakano Minami	皆さん盛り上がってますか?	Nakano Minami	medium	0.718	0.205	Kitagawa Hiiro
+1:01:19.44	1:01:20.56	mc2	Nakano Minami	ここではこの	Nakano Minami	medium	0.56	0.058	Ichimura Airi
+1:01:20.56	1:01:23.82	mc2	Nakano Minami	メンバーの話をしていきたいと思うんですけど、ゆいぱん。	Nakano Minami	medium	0.779	0.172	Fujino Kokoha
+1:01:25.30	1:01:28.20	mc2	Matsunaga Yui	さっきの自己紹介の話なんですけど、	Matsunaga Yui	medium	0.764	0.281	Shibui Mina
+1:01:28.62	1:01:32.96	mc2	Matsunaga Yui	あいちぃさんが毎公演毎公演宣伝をしてて、	Matsunaga Yui	medium	0.743	0.164	Shibui Mina
+1:01:32.96	1:01:36.57	mc2	Matsunaga Yui	すごい頼もしい宣伝なんですけど、	Matsunaga Yui	medium	0.649	0.183	Ishikawa Amiyu
+1:01:37.13	1:01:41.05	mc2	Matsunaga Yui	いつもは一人でああみたいなことされてたんですけど	Matsunaga Yui	medium	0.779	0.25	Shibui Mina
+1:01:41.05	1:01:45.49	mc2	Matsunaga Yui	ついに今日私を使って	Matsunaga Yui	medium	0.682	0.26	Ichimura Airi
+1:01:47.44	1:01:48.44	mc2	Member	協力してもらってて	unsure	unsure	0.325	0.01	Matsunaga Yui
+1:01:48.44	1:01:49.14	mc2	Member	そうなんですよ	unsure	unsure	0.295	0.029	Kitagawa Hiiro
+1:01:51.00	1:01:53.48	mc2	Matsunaga Yui	だから次の公演も誰かが	Matsunaga Yui	medium	0.66	0.18	Ichimura Airi
+1:01:54.60	1:01:58.18	mc2	Ichimura Airi	公演をちょっと裏で仕込みもさせていただきまして	Ichimura Airi	medium	0.865	0.385	Fujino Kokoha
+1:01:58.18	1:02:00.14	mc2	Kitagawa Hiiro	本当にめっちゃ分かりやすかったです	Kitagawa Hiiro	medium	0.533	0.052	Nakano Minami
+1:02:00.14	1:02:01.20	mc2	Member	わざとらしかったです	unsure	unsure	0.39	0.012	Nakano Minami
+1:02:01.20	1:02:01.92	mc2	Ichimura Airi	わざとらしかった	Ichimura Airi	medium	0.577	0.158	Fujino Kokoha
+1:02:01.92	1:02:02.78	mc2	Member	はいわざとらしかった	unsure	unsure	0.396	0.001	Nakano Minami
+1:02:02.78	1:02:03.48	mc2	Member	でも	unsure	unsure	0.267	0.03	Ishikawa Amiyu
+1:02:03.88	1:02:04.70	mc2	Member	いいですよ	unsure	unsure	0.285	0.001	Nakano Minami
+1:02:04.70	1:02:05.08	mc2	Member	でも	unsure	unsure	0.388	0.086	Ikuno Rina
+1:02:05.08	1:02:07.78	mc2	Ryuto Ayane	でもなんか愛知さん宣伝し慣れてるのか	Ryuto Ayane	medium	0.805	0.322	Matsunaga Yui
+1:02:08.30	1:02:11.48	mc2	Ryuto Ayane	ゆいが裏で、「愛知さん、こういう感じで合わせますか?	Ryuto Ayane	medium	0.827	0.282	Ishikawa Amiyu
+1:02:11.48	1:02:12.84	mc2	Ryuto Ayane	」みたいに言ったら、「ああ、ゆいか。	Ryuto Ayane	medium	0.553	0.205	Matsunaga Yui
+1:02:12.84	1:02:13.00	mc2	Member	いいよ。	unsure	unsure	0.239	0.022	Fujino Kokoha
+1:02:13.00	1:02:14.22	mc2	Ryuto Ayane	そういうのは大体でいけるから。	Ryuto Ayane	medium	0.713	0.251	Fuchigami Mai
+1:02:16.78	1:02:20.57	mc2	Member	ああ、全然ベテランやーと思って・・・	unsure	unsure	0.393	0.058	Toyonaga Aki
+1:02:20.57	1:02:23.03	mc2	Member	もうゆいの悪意があるわ。	unsure	unsure	0.342	0.028	Shibui Mina
+1:02:23.31	1:02:25.76	mc2	Member	マジで?いや、そんな・・・	unsure	unsure	0.26	0.053	Ishikawa Amiyu
+1:02:26.47	1:02:30.66	mc2	Member	私はゆいも、「はい、わかりました。」って言ってて・・・	unsure	unsure	0.44	0.031	Ichimura Airi
+1:02:32.34	1:02:33.48	mc2	Ichimura Airi	でもそういうのもね、	Ichimura Airi	medium	0.57	0.222	Ishikawa Amiyu
+1:02:33.56	1:02:36.18	mc2	Ichimura Airi	本人で楽しんでもらおうっていうのもありますけど、	Ichimura Airi	medium	0.804	0.33	Fujino Kokoha
+1:02:36.26	1:02:40.40	mc2	Ichimura Airi	そのつながりでちょっとグリーティングでのお話がありまして、	Ichimura Airi	medium	0.834	0.372	Fujino Kokoha
+1:02:40.52	1:02:43.44	mc2	Ichimura Airi	昨日私はちょっとグリーティングイベントがあって、	Ichimura Airi	medium	0.836	0.332	Fujino Kokoha
+1:02:43.58	1:02:47.74	mc2	Ichimura Airi	ファンの方とお話する時間があったんですけど、そこで、	Ichimura Airi	medium	0.831	0.321	Fujino Kokoha
+1:02:48.00	1:02:49.44	mc2	Ichimura Airi	来てくれたファンの方で	Ichimura Airi	medium	0.745	0.258	Fujino Kokoha
+1:02:49.44	1:02:51.66	mc2	Ichimura Airi	なんか愛知のMC	Ichimura Airi	medium	0.691	0.296	Fujino Kokoha
+1:02:51.66	1:02:54.02	mc2	Ichimura Airi	ほんと大好きなんだよみたいな	Ichimura Airi	medium	0.716	0.279	Fujino Kokoha
+1:02:54.02	1:02:56.16	mc2	Ichimura Airi	すごいもう本当に心込めて	Ichimura Airi	medium	0.716	0.255	Fujino Kokoha
+1:02:56.16	1:02:57.36	mc2	Ichimura Airi	言ってくれた方がいて	Ichimura Airi	medium	0.59	0.199	Fuchigami Mai
+1:02:57.88	1:03:00.10	mc2	Ichimura Airi	ほんとずっと前から大好きで	Ichimura Airi	medium	0.715	0.31	Fujino Kokoha
+1:03:00.10	1:03:01.48	mc2	Ichimura Airi	もう愛知のあの	Ichimura Airi	medium	0.727	0.24	Fujino Kokoha
+1:03:01.48	1:03:03.42	mc2	Ichimura Airi	うさんくさMC大好きなんだよ	Ichimura Airi	medium	0.684	0.331	Fujino Kokoha
+1:03:03.94	1:03:05.02	mc2	Member	え?え?	unsure	unsure	0.306	0.061	Yoshida Mei
+1:03:06.40	1:03:08.34	mc2	Ichimura Airi	褒めてるのかけなしてるのか	Ichimura Airi	medium	0.503	0.224	Fujino Kokoha
+1:03:08.34	1:03:10.38	mc2	Ichimura Airi	ちょっと分かんない絶妙なラインで	Ichimura Airi	medium	0.687	0.299	Fujino Kokoha
+1:03:11.30	1:03:13.30	mc2	Ichimura Airi	ありがとうって言ったんですけど	Ichimura Airi	medium	0.694	0.354	Ishikawa Amiyu
+1:03:13.30	1:03:14.24	mc2	Ichimura Airi	もっとなんか	Ichimura Airi	medium	0.414	0.186	Kitagawa Hiiro
+1:03:14.24	1:03:15.36	mc2	Ichimura Airi	違う言い方なかったかな	Ichimura Airi	medium	0.524	0.201	Shibui Mina
+1:03:17.26	1:03:18.78	mc2	Ichimura Airi	うさくさいやってなって	Ichimura Airi	medium	0.576	0.204	Fujino Kokoha
+1:03:18.78	1:03:20.64	mc2	Member	でも私も好きですITさんのMC	unsure	unsure	0.671	0.047	Kitagawa Hiiro
+1:03:20.64	1:03:22.54	mc2	Ichimura Airi	うさくさいけど	Ichimura Airi	medium	0.516	0.088	Nakano Minami
+1:03:27.66	1:03:29.34	mc2	Ichimura Airi	あえてやってるとかあるんで	Ichimura Airi	medium	0.756	0.215	Fujino Kokoha
+1:03:29.34	1:03:32.80	mc2	Ichimura Airi	そこも楽しんでもらえたらっていうのはありますから	Ichimura Airi	medium	0.755	0.316	Fujino Kokoha
+1:03:32.80	1:03:35.96	mc2	Nakano Minami	これから私もITさんのMCを見習って	Nakano Minami	medium	0.717	0.17	Kitagawa Hiiro
+1:03:36.84	1:03:38.54	mc2	Ichimura Airi	見習って行くのできる?	Ichimura Airi	medium	0.705	0.181	Fujino Kokoha
+1:03:40.50	1:03:41.80	mc2	Ikuno Rina	はいうさくさく頑張ります	Ikuno Rina	medium	0.667	0.268	Fuchigami Mai
+1:03:44.52	1:03:46.55	mc2	Member	いい言葉ではなくない	unsure	unsure	0.446	0.022	Kitagawa Hiiro
+1:03:47.92	1:03:50.32	mc2	Ichimura Airi	まあまあね確かに感情豊かにね	Ichimura Airi	medium	0.71	0.257	Fujino Kokoha
+1:03:50.32	1:03:53.80	mc2	Nakano Minami	みんなで楽しいMCしていきましょう	Nakano Minami	medium	0.702	0.097	Fuchigami Mai
+1:03:53.80	1:03:56.14	mc2	Nakano Minami	続いての曲に行きたいと思いますが	Nakano Minami	medium	0.82	0.153	Kitagawa Hiiro
+1:03:56.14	1:03:57.68	mc2	Nakano Minami	皆さんもっと声出せますか	Nakano Minami	medium	0.731	0.196	Kitagawa Hiiro
+1:03:57.68	1:03:58.14	mc2	Member	ありがとうございます	unsure	unsure	0.262	0.013	Ishikawa Amiyu
+1:04:01.04	1:04:02.84	mc2	Nakano Minami	続いての曲はこちらの曲からです	Nakano Minami	medium	0.796	0.134	Kitagawa Hiiro
+1:04:02.84	1:04:03.24	mc2	Member	どうぞ	unsure	unsure	0.32	0.019	Kurihara Sae
+1:15:48.67	1:15:53.00	mc3	Yanase Reia	はいということで美しき者、アイヲクレ、摩天楼の距離、	Yanase Reia	medium	0.771	0.317	Kurihara Sae
+1:15:53.00	1:15:56.69	mc3	Yanase Reia	3曲続けて聞いていただきましたが皆さん盛り上がってますか	Yanase Reia	medium	0.722	0.231	Kurihara Sae
+1:16:00.39	1:16:00.83	mc3	Member	ありがとうございます	unsure	unsure	0.128	0.047	Ikuno Rina
+1:16:00.83	1:16:02.79	mc3	Yanase Reia	ということでここではこのメンバー	Yanase Reia	medium	0.728	0.307	Kurihara Sae
+1:16:02.82	1:16:06.90	mc3	Yanase Reia	までお話をしていきたいと思うんですけれども まあちょっと	Yanase Reia	medium	0.863	0.386	Kurihara Sae
+1:16:06.90	1:16:10.00	mc3	Yanase Reia	愛知さん話したいことがあるみたいなのでよろしくお願いします	Yanase Reia	medium	0.671	0.164	Kurihara Sae
+1:16:11.40	1:16:15.48	mc3	Ichimura Airi	サボテンとゴールドラッシュクラブもずっともう続いてるんで	Ichimura Airi	medium	0.738	0.259	Fuchigami Mai
+1:16:15.48	1:16:19.96	mc3	Ichimura Airi	すごいですけど皆さん盛り上がりもすごくて嬉しいんですけど	Ichimura Airi	medium	0.798	0.366	Fuchigami Mai
+1:16:19.96	1:16:24.44	mc3	Ichimura Airi	まあ今日はね有馬記念がありましたけれども	Ichimura Airi	medium	0.86	0.412	Kitagawa Hiiro
+1:16:24.72	1:16:27.34	mc3	Ichimura Airi	買ったよっていう方いらっしゃいますか	Ichimura Airi	medium	0.751	0.303	Fujino Kokoha
+1:16:28.40	1:16:29.78	mc3	Ichimura Airi	もちもちいますね	Ichimura Airi	medium	0.429	0.069	Ikuno Rina
+1:16:31.60	1:16:34.08	mc3	Ichimura Airi	今日は負けた人の分というか	Ichimura Airi	medium	0.702	0.206	Fujino Kokoha
+1:16:34.08	1:16:37.84	mc3	Ichimura Airi	負けた方もプラスになるくらいの公演を	Ichimura Airi	medium	0.799	0.293	Fujino Kokoha
+1:16:38.94	1:16:41.06	mc3	Ichimura Airi	S5をしようという気持ちで	Ichimura Airi	medium	0.66	0.109	Ishikawa Amiyu
+1:16:41.44	1:16:43.30	mc3	Toyonaga Aki	負けた前提で喋ってます	Toyonaga Aki	medium	0.477	0.096	Kurihara Sae
+1:16:43.30	1:16:45.88	mc3	Yamauchi Yuna	しかも調子良さそうに喋ってますけど	Yamauchi Yuna	medium	0.702	0.418	Kurihara Sae
+1:16:45.88	1:16:49.30	mc3	Ichimura Airi	負けた方がいたらプラスになるくらいのパフォーマンスを	Ichimura Airi	medium	0.804	0.421	Fujino Kokoha
+1:16:49.30	1:16:51.78	mc3	Ichimura Airi	という気持ちでやらせていただいてるんですけれども	Ichimura Airi	medium	0.825	0.393	Fujino Kokoha
+1:16:52.22	1:16:55.30	mc3	Ichimura Airi	楽屋で盛り上がったよね	Ichimura Airi	medium	0.819	0.306	Fujino Kokoha
+1:16:55.66	1:16:57.42	mc3	Member	盛り上がるところがなかった	unsure	unsure	0.222	0.016	Yoshida Mei
+1:16:58.60	1:17:00.22	mc3	Yamauchi Yuna	本当にうるさかったよ	Yamauchi Yuna	medium	0.456	0.146	Yanase Reia
+1:17:00.22	1:17:06.54	mc3	Ichimura Airi	本当に年末最後の一番大きなレースで	Ichimura Airi	medium	0.823	0.341	Kitagawa Hiiro
+1:17:07.44	1:17:10.92	mc3	Ichimura Airi	これは本当にお祭りのようなレースなんですよね	Ichimura Airi	medium	0.795	0.301	Fujino Kokoha
+1:17:10.92	1:17:13.38	mc3	Toyonaga Aki	でも確かに愛知の名誉のために言っとくと	Toyonaga Aki	medium	0.828	0.403	Ryuto Ayane
+1:17:13.38	1:17:17.12	mc3	Toyonaga Aki	今の話ぶりだと愛知が見て盛り上がってたみたいな感じなんですけど	Toyonaga Aki	medium	0.865	0.458	Ryuto Ayane
+1:17:17.12	1:17:18.26	mc3	Toyonaga Aki	もうみんなで	Toyonaga Aki	medium	0.417	0.119	Fuchigami Mai
+1:17:18.26	1:17:22.80	mc3	Ichimura Airi	私もアンバサダーとして	Ichimura Airi	medium	0.773	0.31	Kitagawa Hiiro
+1:17:22.80	1:17:26.08	mc3	Ichimura Airi	小倉競馬のアンバサダーとしてもお仕事させていただいて	Ichimura Airi	medium	0.883	0.391	Fujino Kokoha
+1:17:26.08	1:17:29.76	mc3	Ichimura Airi	この間もメンバー何人かと一緒に小倉競馬で	Ichimura Airi	medium	0.787	0.215	Fujino Kokoha
+1:17:30.59	1:17:36.89	mc3	Ichimura Airi	もやらせていただいて結構競馬に興味を持ってくれたことかも言って嬉しかったんです けど	Ichimura Airi	medium	0.891	0.441	Fujino Kokoha
+1:17:36.89	1:17:43.23	mc3	Ichimura Airi	レイヤーがねはいあの政治を迎えたしっかり 形を迎えております	Ichimura Airi	medium	0.78	0.289	Kitagawa Hiiro
+1:17:43.23	1:17:47.47	mc3	Yanase Reia	20歳になりましてあの今年から	Yanase Reia	medium	0.745	0.178	Kurihara Sae
+1:17:47.47	1:17:51.53	mc3	Yanase Reia	法律でokになったという感じで	Yanase Reia	medium	0.834	0.398	Toyonaga Aki
+1:17:52.07	1:17:58.35	mc3	Yanase Reia	ちょっと本当にちょっとなんていうんだろう記念というかそうだねちょっと憧れだよね そうなんですよ	Yanase Reia	medium	0.756	0.169	Kurihara Sae
+1:17:58.35	1:18:03.73	mc3	Yanase Reia	20歳になって初めてだしちょっと記念にちょっと買ってみようかなって朝思っちゃって	Yanase Reia	medium	0.836	0.372	Kurihara Sae
+1:18:03.73	1:18:08.79	mc3	Yanase Reia	朝なんか本当にノリでなんとなくポイポイポイって買っちゃったんですよ	Yanase Reia	medium	0.868	0.36	Toyonaga Aki
+1:18:08.79	1:18:11.37	mc3	Member	そしたら当たっちゃいました	unsure	unsure	0.568	0.027	Yanase Reia
+1:18:11.37	1:18:12.45	mc3	Ichimura Airi	当たったんですよ	unsure	unsure	0.22	0.146	Kitagawa Hiiro
+1:18:12.99	1:18:13.41	mc3	Member	すごい	unsure	unsure	0.26	0.035	Nakano Minami
+1:18:13.41	1:18:14.87	mc3	Ichimura Airi	そうなんですよね	unsure	unsure	0.3	0.116	Ikuno Rina
+1:18:14.87	1:18:16.49	mc3	Member	当たっちゃって	unsure	unsure	0.334	0.032	Ishikawa Amiyu
+1:18:16.49	1:18:17.59	mc3	Member	めちゃくちゃ悪いんですよね	unsure	unsure	0.378	0.014	Ichimura Airi
+1:18:17.98	1:18:20.65	mc3	Yanase Reia	でもK-1一緒に見てたんですけど	Yanase Reia	medium	0.808	0.405	Kurihara Sae
+1:18:20.65	1:18:21.29	mc3	Member	一緒に見たね	unsure	unsure	0.215	0.076	Yanase Reia
+1:18:21.29	1:18:22.87	mc3	Yanase Reia	その見方が分からなくて	Yanase Reia	medium	0.544	0.152	Kurihara Sae
+1:18:22.87	1:18:24.89	mc3	Member	どっちが1位みたいな	unsure	unsure	0.51	0.044	Toyonaga Aki
+1:18:24.89	1:18:27.07	mc3	Yanase Reia	だからわーしこれ最下位みたいな	Yanase Reia	medium	0.484	0.116	Kurihara Sae
+1:18:27.07	1:18:28.57	mc3	Member	もう全然わかんなくて	unsure	unsure	0.337	0.015	Yanase Reia
+1:18:28.57	1:18:31.19	mc3	Yanase Reia	アインチーさんが盛り上がってるからとりあえず一緒に見ないと	Yanase Reia	medium	0.557	0.216	Kurihara Sae
+1:18:31.63	1:18:34.35	mc3	Toyonaga Aki	だってマジでアイドルの楽屋と思えないくらい	Toyonaga Aki	medium	0.688	0.315	Yamauchi Yuna
+1:18:34.35	1:18:35.47	mc3	Toyonaga Aki	行け!直線!直線!	Toyonaga Aki	medium	0.446	0.121	Fuchigami Mai
+1:18:36.29	1:18:36.85	mc3	Member	すごかった	unsure	unsure	0.303	0.008	Nakano Minami
+1:18:36.85	1:18:38.49	mc3	Yamauchi Yuna	見たことない動きしてたよ	Yamauchi Yuna	medium	0.673	0.274	Kurihara Sae
+1:18:38.49	1:18:40.79	mc3	Member	もう喜びすぎて	unsure	unsure	0.27	0.013	Kitagawa Hiiro
+1:18:41.67	1:18:43.39	mc3	Toyonaga Aki	10代の子たちポカーンとして	Toyonaga Aki	medium	0.471	0.066	Yanase Reia
+1:18:43.77	1:18:46.09	mc3	Yanase Reia	10代の子たちはちょっと端の方にいたら	Yanase Reia	medium	0.584	0.133	Nakano Minami
+1:18:46.09	1:18:49.41	mc3	Ichimura Airi	ちゃんと距離取ってやらせていただいて	Ichimura Airi	medium	0.743	0.349	Fujino Kokoha
+1:18:49.41	1:18:50.95	mc3	Toyonaga Aki	見るのは悪くないから	Toyonaga Aki	medium	0.499	0.121	Ryuto Ayane
+1:18:55.85	1:18:57.87	mc3	Ichimura Airi	ただのギャンブルっていうかは	Ichimura Airi	medium	0.774	0.304	Fujino Kokoha
+1:18:58.31	1:19:03.77	mc3	Ichimura Airi	お馬さんとジョッキーの方の物語というかストーリーがあるので	Ichimura Airi	medium	0.865	0.415	Fujino Kokoha
+1:19:03.77	1:19:06.41	mc3	Ichimura Airi	本当アイドルとファンの方みたいな	Ichimura Airi	medium	0.812	0.255	Fujino Kokoha
+1:19:07.55	1:19:08.55	mc3	Member	本当なんですよね	unsure	unsure	0.211	0.046	Shibui Mina
+1:19:11.77	1:19:15.75	mc3	Ichimura Airi	私も今日応援してた馬が1位だったんで	Ichimura Airi	medium	0.772	0.274	Fujino Kokoha
+1:19:16.93	1:19:20.59	mc3	Ichimura Airi	嬉しいというかずっと応援してたからこそ喜べる	Ichimura Airi	medium	0.79	0.441	Fuchigami Mai
+1:19:20.59	1:19:22.57	mc3	Ichimura Airi	これがやっぱりアイドルとファンの方で	Ichimura Airi	medium	0.718	0.234	Fujino Kokoha
+1:19:25.13	1:19:26.77	mc3	Member	成長のストーリーを楽しむ	unsure	unsure	0.4	0.019	Ichimura Airi
+1:19:26.77	1:19:28.85	mc3	Ichimura Airi	初期から見ててとかありますから	Ichimura Airi	medium	0.793	0.35	Fujino Kokoha
+1:19:28.85	1:19:29.89	mc3	Ichimura Airi	そういう面でね	Ichimura Airi	medium	0.656	0.38	Fujino Kokoha
+1:19:30.05	1:19:31.33	mc3	Ichimura Airi	楽しんで見てるからね	Ichimura Airi	medium	0.821	0.337	Fuchigami Mai
+1:19:31.33	1:19:32.47	mc3	Ichimura Airi	そうあみゆんもね	Ichimura Airi	medium	0.628	0.269	Fujino Kokoha
+1:19:33.73	1:19:34.95	mc3	Member	かわいそうかわいそう	unsure	unsure	0.278	0.017	Toyonaga Aki
+1:19:34.95	1:19:37.73	mc3	Yamauchi Yuna	なんかね2人に勝ってもらいな	Yamauchi Yuna	medium	0.696	0.29	Ishikawa Amiyu
+1:19:38.13	1:19:38.75	mc3	Member	そうだよね	unsure	unsure	0.22	0.001	Ichimura Airi
+1:19:38.75	1:19:41.59	mc3	Ichimura Airi	まだねちょっと未成年のメンバーもいますけど	Ichimura Airi	medium	0.854	0.408	Fujino Kokoha
+1:19:41.59	1:19:43.39	mc3	Ichimura Airi	そういう楽しみ方もね	Ichimura Airi	medium	0.809	0.407	Fujino Kokoha
+1:19:43.39	1:19:44.39	mc3	Ichimura Airi	ありますからね	Ichimura Airi	medium	0.753	0.397	Fujino Kokoha
+1:19:44.39	1:19:47.27	mc3	Ichimura Airi	すごいよね	Ichimura Airi	medium	0.417	0.051	Yamauchi Yuna
+1:19:47.95	1:19:50.01	mc3	Toyonaga Aki	ビギナーズラックってこういうことを言うやん	Toyonaga Aki	medium	0.511	0.146	Fuchigami Mai
+1:19:50.01	1:19:51.27	mc3	Member	って感動しますよね	unsure	unsure	0.227	0.001	Ryuto Ayane
+1:19:51.27	1:19:53.29	mc3	Yanase Reia	でも当たったってみんなの前で言っちゃったから	Yanase Reia	medium	0.721	0.252	Kurihara Sae
+1:19:53.29	1:19:55.71	mc3	Yanase Reia	メンバーみんなからなんかお年玉ちょうだいとか	Yanase Reia	medium	0.648	0.323	Kurihara Sae
+1:19:55.71	1:19:56.13	mc3	Member	言われて	unsure	unsure	0.12	0.007	Toyonaga Aki
+1:19:57.15	1:19:58.45	mc3	Member	盲面会何しようか	unsure	unsure	0.359	0.083	Ryuto Ayane
+1:19:58.45	1:20:00.07	mc3	Member	ねえ、ありがとね。	unsure	unsure	0.408	0.009	Yamauchi Yuna
+1:20:00.19	1:20:04.35	mc3	Yanase Reia	いやいやいや、ちょっと当たってないですよ、私。	Yanase Reia	medium	0.588	0.247	Toyonaga Aki
+1:20:04.51	1:20:05.09	mc3	Member	無理無理。	unsure	unsure	0.107	0.008	Ryuto Ayane
+1:20:05.43	1:20:06.63	mc3	Member	わざとらしいな。	unsure	unsure	0.36	0.046	Shibui Mina
+1:20:06.85	1:20:09.35	mc3	Toyonaga Aki	マジで愛知おもろくて、行ったり来たりしてるのさ。	Toyonaga Aki	medium	0.609	0.214	Fuchigami Mai
+1:20:09.63	1:20:10.21	mc3	Member	やったやった。	unsure	unsure	0.22	0.053	Fuchigami Mai
+1:20:10.49	1:20:11.17	mc3	Member	もう一回、もう一回。	unsure	unsure	0.374	0.005	Yanase Reia
+1:20:11.55	1:20:13.55	mc3	Ichimura Airi	もうね、興奮止まんなくて。	Ichimura Airi	medium	0.514	0.182	Fujino Kokoha
+1:20:13.67	1:20:16.37	mc3	Ichimura Airi	目撃者公演って、やっぱかっこいい公演じゃん。	Ichimura Airi	medium	0.743	0.269	Fujino Kokoha
+1:20:16.73	1:20:18.27	mc3	Ichimura Airi	もうね、気ぃ抜くとにやけちゃう。	Ichimura Airi	medium	0.617	0.172	Ishikawa Amiyu
+1:20:19.39	1:20:20.45	mc3	Member	危ない危ないって思って。	unsure	unsure	0.284	0.093	Kitagawa Hiiro
+1:20:20.45	1:20:21.13	mc3	Member	やばいやばい。	unsure	unsure	0.195	0.001	Kitagawa Hiiro
+1:20:21.59	1:20:22.21	mc3	Member	よかったよかった。	unsure	unsure	0.253	0.005	Fujino Kokoha
+1:20:22.81	1:20:24.15	mc3	Member	楽しみだな、これから。	unsure	unsure	0.425	0.039	Yamauchi Yuna
+1:20:25.70	1:20:26.70	mc3	Toyonaga Aki	何してもらおうかな。	Toyonaga Aki	medium	0.485	0.195	Ryuto Ayane
+1:20:27.66	1:20:28.74	mc3	Member	あ、ちょっともう。	unsure	unsure	0.256	0.025	Yanase Reia
+1:20:28.92	1:20:30.00	mc3	Member	浮かれてますわ。	unsure	unsure	0.436	0.046	Ishikawa Amiyu
+1:20:30.00	1:20:30.92	mc3	Member	浮かれてないよ。	unsure	unsure	0.206	0.043	Ryuto Ayane
+1:20:31.82	1:20:33.90	mc3	Yanase Reia	はい、ということで。	Yanase Reia	medium	0.438	0.101	Fuchigami Mai
+1:20:33.90	1:20:35.40	mc3	Member	もう無理、もう無理です。	unsure	unsure	0.405	0.016	Yamauchi Yuna
+1:20:35.40	1:20:38.92	mc3	Yanase Reia	ここまでのメンバーでのお話は以上となりまして、	Yanase Reia	medium	0.665	0.28	Toyonaga Aki
+1:20:38.92	1:20:41.46	mc3	Yanase Reia	後半組のメンバーに出てきていただきたいと思います。	Yanase Reia	medium	0.676	0.261	Toyonaga Aki
+1:20:41.64	1:20:42.06	mc3	Member	どうぞー!	unsure	unsure	0.353	0.058	Ryuto Ayane
+1:20:42.30	1:20:48.10	mc3	Member	メンバーでお話ししていきたいと思うんですが、お話がある人。	unsure	unsure	0.099	0.009	Ichimura Airi
+1:20:53.00	1:20:53.32	mc3	Member	はい。	unsure	unsure	0.136	0.008	Kitagawa Hiiro
+1:20:53.88	1:20:54.54	mc3	Ikuno Rina	じゃあ、ひぃさん。	unsure	unsure	0.415	0.146	Fujino Kokoha
+1:20:55.50	1:21:00.06	mc3	Kitagawa Hiiro	私は26日から明日まで行われている	Kitagawa Hiiro	medium	0.92	0.293	Nakano Minami
+1:21:00.06	1:21:03.00	mc3	Kitagawa Hiiro	グリーティングイベントのお話があるんですけども	Kitagawa Hiiro	medium	0.816	0.25	Ikuno Rina
+1:21:03.82	1:21:06.62	mc3	Kitagawa Hiiro	先日何人かチームHのメンバーとかも	Kitagawa Hiiro	medium	0.832	0.242	Fujino Kokoha
+1:21:07.20	1:21:09.12	mc3	Kitagawa Hiiro	グリーティングやったと思うんですけど	Kitagawa Hiiro	medium	0.851	0.261	Nakano Minami
+1:21:09.66	1:21:11.52	mc3	Kitagawa Hiiro	そこのグリーティングイベントで	Kitagawa Hiiro	medium	0.809	0.299	Fujino Kokoha
+1:21:11.52	1:21:15.80	mc3	Kitagawa Hiiro	ちっちゃいメッセージカードを皆さんにお渡しするっていう風なのを	Kitagawa Hiiro	medium	0.885	0.247	Nakano Minami
+1:21:15.80	1:21:17.08	mc3	Kitagawa Hiiro	させてもらったんですけど	Kitagawa Hiiro	medium	0.775	0.199	Nakano Minami
+1:21:17.08	1:21:19.80	mc3	Kitagawa Hiiro	あれ結構皆さんに配る用だから	Kitagawa Hiiro	medium	0.828	0.226	Nakano Minami
+1:21:19.80	1:21:22.10	mc3	Kitagawa Hiiro	予備分も準備してたじゃないですか	Kitagawa Hiiro	medium	0.797	0.236	Nakano Minami
+1:21:22.48	1:21:24.66	mc3	Kitagawa Hiiro	結構何枚かだけ余っていたので	Kitagawa Hiiro	medium	0.789	0.267	Nakano Minami
+1:21:24.66	1:21:26.82	mc3	Kitagawa Hiiro	中野南実ちゃんとこのカードの交換	Kitagawa Hiiro	medium	0.835	0.222	Nakano Minami
+1:21:26.82	1:21:29.78	mc3	Kitagawa Hiiro	中野美波ちゃんとこのカードの交換	Kitagawa Hiiro	medium	0.852	0.229	Nakano Minami
+1:21:30.00	1:21:30.82	mc3	Kitagawa Hiiro	こうしたんですね	Kitagawa Hiiro	medium	0.448	0.057	Fujino Kokoha
+1:21:31.34	1:21:34.36	mc3	Kitagawa Hiiro	そしたらすごくみなみちゃんが喜んでくれて	Kitagawa Hiiro	medium	0.858	0.222	Nakano Minami
+1:21:34.78	1:21:37.24	mc3	Kitagawa Hiiro	携帯の裏に挟んでおきますって言って	Kitagawa Hiiro	medium	0.794	0.175	Nakano Minami
+1:21:37.80	1:21:40.94	mc3	Kitagawa Hiiro	携帯の一番背面	Kitagawa Hiiro	medium	0.812	0.271	Nakano Minami
+1:21:40.94	1:21:42.40	mc3	Member	押し目入れるやつね	unsure	unsure	0.432	0.042	Nakano Minami
+1:21:42.40	1:21:44.18	mc3	Kitagawa Hiiro	そんな感じで入れてくれて	Kitagawa Hiiro	medium	0.775	0.27	Nakano Minami
+1:21:44.18	1:21:45.80	mc3	Kitagawa Hiiro	でもさそれってさ	Kitagawa Hiiro	medium	0.775	0.262	Nakano Minami
+1:21:45.80	1:21:48.14	mc3	Kitagawa Hiiro	明日になったらなくなってるとかやめてよ	Kitagawa Hiiro	medium	0.859	0.281	Fujino Kokoha
+1:21:48.14	1:21:50.14	mc3	Kitagawa Hiiro	っていう話をして来たんですよ	Kitagawa Hiiro	medium	0.751	0.103	Nakano Minami
+1:21:50.14	1:21:52.74	mc3	Kitagawa Hiiro	そしたらしませんよって言ってて	Kitagawa Hiiro	medium	0.712	0.21	Ikuno Rina
+1:21:53.46	1:21:54.30	mc3	Member	しませんよね	unsure	unsure	0.361	0.048	Nakano Minami
+1:21:54.90	1:21:56.26	mc3	Member	ありがたいですよね	unsure	unsure	0.278	0.023	Nakano Minami
+1:21:56.26	1:21:57.38	mc3	Member	言ってたんですね	unsure	unsure	0.406	0.03	Ikuno Rina
+1:21:57.38	1:22:02.66	mc3	Kitagawa Hiiro	だから本当に私絶対後日確認してやろうと思って本日確認しました	Kitagawa Hiiro	medium	0.868	0.227	Nakano Minami
+1:22:02.66	1:22:05.20	mc3	Member	おとといですからね	unsure	unsure	0.553	0.018	Nakano Minami
+1:22:05.20	1:22:07.12	mc3	Kitagawa Hiiro	で見せてくれたんです	Kitagawa Hiiro	medium	0.852	0.249	Nakano Minami
+1:22:07.12	1:22:10.62	mc3	Kitagawa Hiiro	遠目で見たら水色のカードが入っていたので	Kitagawa Hiiro	medium	0.857	0.256	Nakano Minami
+1:22:11.14	1:22:14.82	mc3	Kitagawa Hiiro	ちゃんと入れてくれてるやんと思ってこうやってちゃんと見てたら	Kitagawa Hiiro	medium	0.819	0.264	Nakano Minami
+1:22:14.82	1:22:18.38	mc3	Kitagawa Hiiro	私のカードの上から江口心々華のカードが入ってた	Kitagawa Hiiro	medium	0.831	0.139	Nakano Minami
+1:22:18.38	1:22:19.26	mc3	Member	やばーい	unsure	unsure	0.169	0.036	Ichimura Airi
+1:22:19.26	1:22:20.53	mc3	Ishikawa Amiyu	入ってた	unsure	unsure	0.283	0.104	Kitagawa Hiiro
+1:22:20.53	1:22:23.52	mc3	Ishikawa Amiyu	やっちゃった	Ishikawa Amiyu	medium	0.428	0.051	Nakano Minami
+1:22:23.52	1:22:25.74	mc3	Nakano Minami	聞いてください	Nakano Minami	medium	0.473	0.077	Ikuno Rina
+1:22:26.40	1:22:31.36	mc3	Nakano Minami	えっと、昨日の、今日の朝までヒーローさんでしたよ。	Nakano Minami	medium	0.782	0.15	Kitagawa Hiiro
+1:22:31.88	1:22:32.68	mc3	Kitagawa Hiiro	今日の朝まで。	Kitagawa Hiiro	medium	0.594	0.224	Nakano Minami
+1:22:32.72	1:22:33.62	mc3	Kurihara Sae	今日の朝までね。	Kurihara Sae	medium	0.583	0.136	Yanase Reia
+1:22:33.70	1:22:38.00	mc3	Nakano Minami	でも、江口心々華さんもグリーティングイベントがあったみたいで、	Nakano Minami	medium	0.831	0.145	Kitagawa Hiiro
+1:22:38.76	1:22:40.82	mc3	Nakano Minami	行った方も多分いると思うんですけど、	Nakano Minami	medium	0.735	0.135	Kitagawa Hiiro
+1:22:42.64	1:22:46.80	mc3	Nakano Minami	江口心々華さんも予備のカードがたくさん余っちゃったんですよ。	Nakano Minami	medium	0.813	0.157	Kitagawa Hiiro
+1:22:47.24	1:22:48.40	mc3	Nakano Minami	ちょっと多めに書くので。	Nakano Minami	medium	0.715	0.069	Kitagawa Hiiro
+1:22:48.64	1:22:50.98	mc3	Nakano Minami	だからそれで余っちゃってもったいないから、	Nakano Minami	medium	0.77	0.117	Kitagawa Hiiro
+1:22:51.06	1:22:54.34	mc3	Member	みなみちゃんあげるって言われて、もうくれたんですよね。	unsure	unsure	0.747	0.034	Kitagawa Hiiro
+1:22:54.34	1:22:55.58	mc3	Kurihara Sae	そこはいいんですよ	Kurihara Sae	medium	0.484	0.167	Nakano Minami
+1:22:56.50	1:22:57.72	mc3	Ryuto Ayane	ヒーローそこはいいんだよね	Ryuto Ayane	medium	0.511	0.098	Nakano Minami
+1:22:57.72	1:22:59.34	mc3	Kitagawa Hiiro	だってそこまでは私と同じだから	Kitagawa Hiiro	medium	0.762	0.208	Nakano Minami
+1:22:59.94	1:23:01.70	mc3	Member	受け取るまではいいんだよね	unsure	unsure	0.611	0.022	Kurihara Sae
+1:23:01.70	1:23:04.70	mc3	Kurihara Sae	そのあとになんで上に被せたかっていうのが	Kurihara Sae	medium	0.657	0.113	Yamauchi Yuna
+1:23:04.70	1:23:05.12	mc3	Member	そこ!	unsure	unsure	0.199	0.028	Kitagawa Hiiro
+1:23:05.32	1:23:07.02	mc3	Member	ヒーローの話で気になるところは	unsure	unsure	0.427	0.034	Nakano Minami
+1:23:07.40	1:23:08.06	mc3	Member	そこです	unsure	unsure	0.201	0.077	Nakano Minami
+1:23:08.98	1:23:11.66	mc3	Nakano Minami	私も机に置こうとしましたよ	Nakano Minami	medium	0.749	0.25	Kitagawa Hiiro
+1:23:12.44	1:23:13.40	mc3	Kurihara Sae	どっちをどっちを	Kurihara Sae	medium	0.478	0.105	Nakano Minami
+1:23:13.40	1:23:17.18	mc3	Nakano Minami	ちゃんとヒーローさんのもあるしと思って	Nakano Minami	medium	0.764	0.06	Kitagawa Hiiro
+1:23:17.18	1:23:18.34	mc3	Kitagawa Hiiro	机に置いて	Kitagawa Hiiro	medium	0.618	0.062	Nakano Minami
+1:23:18.34	1:23:20.68	mc3	Nakano Minami	お財布に入れようとしてましたね	Nakano Minami	medium	0.789	0.155	Kitagawa Hiiro
+1:23:21.24	1:23:22.36	mc3	Member	ちょっと言い訳してる	unsure	unsure	0.329	0.034	Ishikawa Amiyu
+1:23:22.36	1:23:24.52	mc3	Kitagawa Hiiro	自分で問い正してなんなんですけど	Kitagawa Hiiro	medium	0.789	0.262	Nakano Minami
+1:23:24.52	1:23:26.18	mc3	Kitagawa Hiiro	聞けば聞くほど悲しくなってます	Kitagawa Hiiro	medium	0.589	0.1	Nakano Minami
+1:23:26.18	1:23:26.46	mc3	Member	ごめんなさい!	unsure	unsure	0.15	0.013	Ikuno Rina
+1:23:26.96	1:23:27.32	mc3	Member	ありがとうございます	unsure	unsure	0.263	0.077	Ishikawa Amiyu
+1:23:27.32	1:23:28.64	mc3	Member	私ちなみに	unsure	unsure	0.378	0.039	Toyonaga Aki
+1:23:28.64	1:23:29.80	mc3	Fuchigami Mai	フォローじゃないんですけど	Fuchigami Mai	medium	0.603	0.253	Ryuto Ayane
+1:23:30.08	1:23:32.64	mc3	Fuchigami Mai	私も今日はえぐっちゃんからカードもらって嬉しくて	Fuchigami Mai	medium	0.846	0.238	Fujino Kokoha
+1:23:32.64	1:23:34.00	mc3	Fuchigami Mai	携帯に挟もうと思って	Fuchigami Mai	medium	0.66	0.171	Nakano Minami
+1:23:34.00	1:23:37.82	mc3	Fuchigami Mai	元々入れてたフォークスの近藤選手のカードの上にかぶせたんで	Fuchigami Mai	medium	0.847	0.262	Nakano Minami
+1:23:38.16	1:23:38.78	mc3	Member	やばい!	unsure	unsure	0.252	0.01	Shibui Mina
+1:23:39.70	1:23:40.68	mc3	Member	一緒ですよ	unsure	unsure	0.396	0.05	Matsunaga Yui
+1:23:40.68	1:23:43.02	mc3	Kitagawa Hiiro	近藤選手と同じ	Kitagawa Hiiro	medium	0.696	0.121	Nakano Minami
+1:23:43.86	1:23:45.00	mc3	Kitagawa Hiiro	ちょっと何かいいか	Kitagawa Hiiro	medium	0.541	0.191	Nakano Minami
+1:23:45.00	1:23:47.22	mc3	Fuchigami Mai	えぐっちゃんが上に来ちゃうから	Fuchigami Mai	medium	0.444	0.097	Fujino Kokoha
+1:23:47.22	1:23:47.56	mc3	Member	そうですね	unsure	unsure	0.237	0.026	Kitagawa Hiiro
+1:23:48.36	1:23:49.36	mc3	Fuchigami Mai	フォローになってない?	Fuchigami Mai	medium	0.49	0.194	Fujino Kokoha
+1:23:49.54	1:23:49.86	mc3	Member	はい	unsure	unsure	0.304	0.046	Yoshida Mei
+1:23:51.80	1:23:53.16	mc3	Nakano Minami	上にしときますね	Nakano Minami	medium	0.578	0.068	Kitagawa Hiiro
+1:23:53.16	1:23:53.82	mc3	Kitagawa Hiiro	もういいです	unsure	unsure	0.429	0.104	Nakano Minami
+1:23:53.82	1:23:55.24	mc3	Member	もう大丈夫です	unsure	unsure	0.316	0.005	Ryuto Ayane
+1:23:55.24	1:23:55.48	mc3	Member	ありがとう	unsure	unsure	0.337	0.063	Nakano Minami
+1:23:55.48	1:23:56.40	mc3	Member	入れ替わって	unsure	unsure	0.384	0.039	Matsunaga Yui
+1:23:56.40	1:23:58.66	mc3	Shibui Mina	私も言いたいことがあるんですけど	Shibui Mina	medium	0.731	0.3	Yoshida Mei
+1:23:58.66	1:24:02.48	mc3	Shibui Mina	先日さゆちゃんの写真集が発表されたじゃないですか	Shibui Mina	medium	0.823	0.245	Matsunaga Yui
+1:24:02.94	1:24:06.20	mc3	Shibui Mina	その配信で告知用の表紙、	Shibui Mina	medium	0.786	0.271	Yoshida Mei
+1:24:06.30	1:24:09.78	mc3	Shibui Mina	2種類の表紙のパネルを使ってたんですよ	Shibui Mina	medium	0.853	0.251	Matsunaga Yui
+1:24:09.78	1:24:11.68	mc3	Shibui Mina	パネルこんな表紙ですって言って	Shibui Mina	medium	0.743	0.166	Matsunaga Yui
+1:24:11.68	1:24:13.46	mc3	Shibui Mina	2枚パネルがあったんですけど	Shibui Mina	medium	0.82	0.36	Matsunaga Yui
+1:24:13.46	1:24:15.90	mc3	Shibui Mina	配信が終わって持って帰ったんですよそのパネルを	Shibui Mina	medium	0.799	0.255	Matsunaga Yui
+1:24:15.90	1:24:16.72	mc3	Shibui Mina	2枚とも	Shibui Mina	medium	0.727	0.277	Yoshida Mei
+1:24:18.30	1:24:21.20	mc3	Kurihara Sae	この人袋もなしにそのまま持って帰ったんですよ	Kurihara Sae	medium	0.659	0.156	Yanase Reia
+1:24:22.58	1:24:24.95	mc3	Member	街中もこうやって	unsure	unsure	0.345	0.022	Ishikawa Amiyu
+1:24:24.95	1:24:28.82	mc3	Shibui Mina	1枚は玄関入って見えるところに置いて	Shibui Mina	medium	0.681	0.201	Matsunaga Yui
+1:24:28.82	1:24:32.70	mc3	Shibui Mina	で、もう一枚は私のベッドの枕元に置いてたんですね	Shibui Mina	medium	0.786	0.321	Matsunaga Yui
+1:24:33.28	1:24:37.74	mc3	Shibui Mina	夜寝る前に、なんかさえちゃん可愛いねとか話しかけてたんですよ	Shibui Mina	medium	0.848	0.29	Matsunaga Yui
+1:24:38.26	1:24:39.46	mc3	Shibui Mina	パネルに対して	Shibui Mina	medium	0.597	0.221	Ryuto Ayane
+1:24:39.46	1:24:44.28	mc3	Shibui Mina	で、そのパネルのさえちゃんと夜遅くまでおしゃべりしてたら	Shibui Mina	medium	0.832	0.279	Yoshida Mei
+1:24:44.28	1:24:45.80	mc3	Shibui Mina	次の日寝坊しちゃって	Shibui Mina	medium	0.589	0.092	Yoshida Mei
+1:24:48.95	1:24:51.06	mc3	Kurihara Sae	なんか私のせいみたいな	Ishikawa Amiyu	medium	0.535	0.081	Nakano Minami
+1:24:52.60	1:24:56.09	mc3	Shibui Mina	さえちゃんが話しかけてくるから悪いんですよめっちゃ	Shibui Mina	medium	0.681	0.231	Ishikawa Amiyu
+1:24:57.32	1:24:58.08	mc3	Member	寝坊して	unsure	unsure	0.338	0.062	Shibui Mina
+1:24:58.08	1:25:04.41	mc3	Shibui Mina	寝坊して、そしたら初めてってくらい、ゆうなちゃんとめいめいに怒られちゃって	Shibui Mina	medium	0.841	0.312	Yoshida Mei
+1:25:05.07	1:25:05.53	mc3	Member	やだ!	unsure	unsure	0.221	0.007	Ryuto Ayane
+1:25:06.27	1:25:11.53	mc3	Kurihara Sae	ゆうなちゃんガチで怒ってたし、何故かめいめいも怒ってて	Kurihara Sae	medium	0.776	0.263	Nakano Minami
+1:25:12.43	1:25:15.30	mc3	Kurihara Sae	めいめいは怒り慣れてないから、	Kurihara Sae	medium	0.631	0.177	Nakano Minami
+1:25:15.46	1:25:17.92	mc3	Kurihara Sae	渋井がゆうなちゃんに怒られてる時、	Kurihara Sae	medium	0.651	0.201	Fujino Kokoha
+1:25:18.08	1:25:20.24	mc3	Kurihara Sae	正座で聞いてたんですよ、ゆうなちゃんの話を	Kurihara Sae	medium	0.686	0.263	Nakano Minami
+1:25:20.24	1:25:23.28	mc3	Kurihara Sae	そしたらめいめいは怒りながら隣で正座してました	Kurihara Sae	medium	0.775	0.246	Nakano Minami
+1:25:23.92	1:25:25.12	mc3	Member	一緒に言うこともある	unsure	unsure	0.278	0.027	Matsunaga Yui
+1:25:25.64	1:25:27.78	mc3	Shibui Mina	ごめんね、いい子すぎてね、めいめいが	Shibui Mina	medium	0.617	0.25	Yoshida Mei
+1:25:27.78	1:25:28.86	mc3	Kurihara Sae	ごめんね、めいめい	Kurihara Sae	medium	0.402	0.149	Ichimura Airi
+1:25:30.56	1:25:31.28	mc3	Kitagawa Hiiro	違うの?	Kitagawa Hiiro	medium	0.59	0.185	Matsunaga Yui
+1:25:31.64	1:25:32.00	mc3	Member	違う	unsure	unsure	0.241	0.02	Ichimura Airi
+1:25:32.00	1:25:32.80	mc3	Kitagawa Hiiro	何?何?	Kitagawa Hiiro	medium	0.641	0.162	Matsunaga Yui
+1:25:32.94	1:25:33.46	mc3	Member	えっとー	unsure	unsure	0.388	0.09	Matsunaga Yui
+1:25:33.46	1:25:34.18	mc3	Yoshida Mei	なんかそのー	Yoshida Mei	medium	0.501	0.084	Ikuno Rina
+1:25:34.18	1:25:34.84	mc3	Member	え?	unsure	unsure	0.073	0.031	Kitagawa Hiiro
+1:25:35.06	1:25:35.62	mc3	Member	なんかー	unsure	unsure	0.249	0.021	Yoshida Mei
+1:25:36.02	1:25:36.74	mc3	Member	私は	unsure	unsure	0.289	0.039	Kitagawa Hiiro
+1:25:36.74	1:25:37.40	mc3	Member	なんか	unsure	unsure	0.274	0.027	Yoshida Mei
+1:25:38.02	1:25:38.74	mc3	Yoshida Mei	あのーすいません	Yoshida Mei	medium	0.572	0.122	Ryuto Ayane
+1:25:38.74	1:25:39.08	mc3	Yoshida Mei	まず	unsure	unsure	0.31	0.196	Shibui Mina
+1:25:39.58	1:25:40.50	mc3	Member	態度を	unsure	unsure	0.287	0.008	Yoshida Mei
+1:25:40.50	1:25:41.86	mc3	Yoshida Mei	こんな感じに	Yoshida Mei	medium	0.716	0.257	Shibui Mina
+1:25:41.86	1:25:42.84	mc3	Yoshida Mei	してしまって	Yoshida Mei	medium	0.459	0.22	Ishikawa Amiyu
+1:25:42.84	1:25:44.66	mc3	Yoshida Mei	これには訳がありまして	Yoshida Mei	medium	0.502	0.106	Shibui Mina
+1:25:45.32	1:25:46.20	mc3	Kurihara Sae	誰に言われた?	Kurihara Sae	medium	0.455	0.086	Ishikawa Amiyu
+1:25:47.04	1:25:48.16	mc3	Member	誰かに吹き込まれたの?	unsure	unsure	0.619	0.043	Nakano Minami
+1:25:48.16	1:25:49.18	mc3	Kurihara Sae	誰かに吹き込まれたの?	Kurihara Sae	medium	0.488	0.075	Nakano Minami
+1:25:49.58	1:25:49.90	mc3	Member	誰に吹き込まれたの?	unsure	unsure	0.255	0.037	Yoshida Mei
+1:25:49.90	1:25:50.40	mc3	Member	誰に吹き込まれたの?	unsure	unsure	0.506	0.053	Nakano Minami
+1:25:50.40	1:25:51.48	mc3	Member	梁瀬鈴雅だこれは	unsure	unsure	0.135	0.049	Shibui Mina
+1:25:53.38	1:25:57.82	mc3	Shibui Mina	めいめいとゆうなちゃんが	Shibui Mina	medium	0.514	0.1	Ishikawa Amiyu
+1:25:57.82	1:25:58.74	mc3	Shibui Mina	怒ってくれたんですよ	Shibui Mina	medium	0.628	0.156	Matsunaga Yui
+1:25:58.74	1:25:59.98	mc3	Shibui Mina	誰よりも怖かったの	Shibui Mina	medium	0.476	0.134	Matsunaga Yui
+1:25:59.98	1:26:00.84	mc3	Member	梁瀬鈴雅ですから	unsure	unsure	0.346	0.001	Yoshida Mei
+1:26:01.46	1:26:02.16	mc3	Member	本当に	unsure	unsure	0.381	0.004	Ichimura Airi
+1:26:02.16	1:26:03.12	mc3	Member	あのね	unsure	unsure	0.364	0.026	Shibui Mina
+1:26:04.58	1:26:08.98	mc3	Yanase Reia	で、ちょっと遅刻して何回も遅刻して怒り慣れ慣れてるから	Yanase Reia	medium	0.701	0.162	Kurihara Sae
+1:26:08.98	1:26:09.64	mc3	Member	長くなるぞ	unsure	unsure	0.262	0.004	Yanase Reia
+1:26:10.38	1:26:12.84	mc3	Yanase Reia	何かしないと本気で反省しないと	Yanase Reia	medium	0.67	0.113	Kurihara Sae
+1:26:12.84	1:26:13.38	mc3	Member	はい、はい、はい	unsure	unsure	0.194	0.012	Kitagawa Hiiro
+1:26:14.62	1:26:17.34	mc3	Ikuno Rina	サイキューさんイヤリングついてます	Ikuno Rina	medium	0.604	0.112	Kitagawa Hiiro
+1:26:18.24	1:26:24.04	mc3	Member	いいよね、もう渋谷がごめんなさいだもんね	unsure	unsure	0.088	0.003	Ichimura Airi
+1:26:41.99	1:26:43.17	mc3	Shibui Mina	私が悪いです、すみません	Shibui Mina	medium	0.554	0.093	Yoshida Mei
+1:26:43.17	1:26:44.65	mc3	Shibui Mina	もう寝坊しません	Shibui Mina	medium	0.631	0.155	Matsunaga Yui
+1:26:45.47	1:26:45.79	mc3	Member	ということで	unsure	unsure	0.131	0.017	Ichimura Airi
+1:26:46.79	1:26:47.89	mc3	Member	え、えぇだってよ	unsure	unsure	0.264	0.098	Ryuto Ayane
+1:26:48.69	1:26:50.91	mc3	Kurihara Sae	じゃあレイヤから一言最後もらっとく	Kurihara Sae	medium	0.705	0.12	Nakano Minami
+1:26:50.91	1:26:51.57	mc3	Member	えぇー	unsure	unsure	0.202	0.027	Ishikawa Amiyu
+1:26:51.57	1:26:53.18	mc3	Member	えっと	unsure	unsure	0.216	0.057	Nakano Minami
+1:26:53.70	1:26:54.18	mc3	Member	え?	unsure	unsure	0.177	0.033	Yoshida Mei
+1:26:55.68	1:26:58.62	mc3	Yanase Reia	本当に遅刻はダメだから	Yanase Reia	medium	0.73	0.195	Kurihara Sae
+1:26:59.66	1:27:00.38	mc3	Member	あのー	unsure	unsure	0.313	0.01	Ikuno Rina
+1:27:00.94	1:27:02.44	mc3	Kurihara Sae	行くのが盾になってる	Kurihara Sae	medium	0.467	0.14	Ishikawa Amiyu
+1:27:03.42	1:27:05.10	mc3	Kitagawa Hiiro	隠れないよ行くのちゃんに	Kitagawa Hiiro	medium	0.52	0.052	Ichimura Airi
+1:27:05.10	1:27:07.82	mc3	Yanase Reia	次遅刻したら	Yanase Reia	medium	0.424	0.057	Ichimura Airi
+1:27:09.00	1:27:13.62	mc3	Member	お金持ち?	unsure	unsure	0.21	0.004	Kurihara Sae
+1:27:15.31	1:27:16.59	mc3	Member	はいわかりましたすいません	unsure	unsure	0.462	0.042	Matsunaga Yui
+1:27:16.59	1:27:19.93	mc3	Yanase Reia	次遅刻したらチームH全員の	Yanase Reia	medium	0.718	0.242	Kurihara Sae
+1:27:21.29	1:27:26.97	mc3	Yanase Reia	お正月のご馳走をプレゼントするっていう約束をしてください	Yanase Reia	medium	0.637	0.108	Nakano Minami
+1:27:29.13	1:27:30.63	mc3	Kurihara Sae	はい、どんな約束や	Kurihara Sae	medium	0.445	0.134	Yanase Reia
+1:27:31.49	1:27:32.67	mc3	Member	寝坊しません	unsure	unsure	0.236	0.02	Kitagawa Hiiro
+1:27:33.65	1:27:34.73	mc3	Member	はい終わり	unsure	unsure	0.339	0.051	Yoshida Mei
+1:27:39.04	1:27:40.98	mc3	Kurihara Sae	すっごい腕組んでるけど、それできない	Kurihara Sae	medium	0.537	0.165	Nakano Minami
+1:27:40.98	1:27:41.46	mc3	Member	やばい	unsure	unsure	0.104	0.023	Ichimura Airi
+1:27:41.72	1:27:44.04	mc3	Ryuto Ayane	もう本当に寝てきちゃったよ	Ryuto Ayane	medium	0.467	0.057	Toyonaga Aki
+1:27:44.04	1:27:46.16	mc3	Toyonaga Aki	しかもレイヤーの今の約束だった	Toyonaga Aki	medium	0.796	0.363	Yanase Reia
+1:27:46.16	1:27:48.00	mc3	Toyonaga Aki	年内もう一回寝起こしないといけないから	Toyonaga Aki	medium	0.666	0.219	Ryuto Ayane
+1:27:48.00	1:27:48.38	mc3	Member	そうだよ	unsure	unsure	0.317	0.062	Yanase Reia
+1:27:49.38	1:27:49.76	mc3	Member	寝て	unsure	unsure	0.171	0.052	Ikuno Rina
+1:27:49.76	1:27:51.98	mc3	Ikuno Rina	ということで出番は絶対にやめましょう	Ikuno Rina	medium	0.76	0.256	Kitagawa Hiiro
+1:27:51.98	1:27:52.42	mc3	Member	本当にそう	unsure	unsure	0.254	0.012	Yanase Reia
+1:27:53.10	1:27:55.54	mc3	Ikuno Rina	はい、ということで次が最後の曲になります	Ikuno Rina	medium	0.829	0.31	Kitagawa Hiiro
+1:27:57.56	1:27:58.53	mc3	Member	ありがとうございます	unsure	unsure	0.478	0.092	Kitagawa Hiiro
+1:27:58.61	1:27:59.63	mc3	Ikuno Rina	それでは聴いてください	Ikuno Rina	medium	0.722	0.251	Kitagawa Hiiro
+1:27:59.63	1:28:00.53	mc3	Ikuno Rina	命の意味	Ikuno Rina	medium	0.701	0.236	Nakano Minami
+1:35:19.02	1:35:21.26	encore_call	Member	よっしゃアンコール行くぞ	unsure	unsure	0.08	0.013	Ichimura Airi
+1:46:02.36	1:46:03.94	encore_mc	Member	アンコールありがとうございます	unsure	unsure	0.249	0.02	Nakano Minami
+1:46:04.86	1:46:07.80	encore_mc	Toyonaga Aki	最後までチューブインして楽しんでいきましょう	Toyonaga Aki	medium	0.412	0.152	Ryuto Ayane
+1:49:23.04	1:49:24.62	mc4	Member	アンコールありがとうございます	unsure	unsure	0.219	0.024	Toyonaga Aki
+1:49:25.56	1:49:26.36	mc4	Member	ありがとうございます	unsure	unsure	0.241	0.002	Fujino Kokoha
+1:49:33.18	1:49:37.13	mc4	Toyonaga Aki	I'm crying、ずっと ずっと、2曲続けて聴いていただきましたが	Toyonaga Aki	medium	0.754	0.222	Yanase Reia
+1:49:37.13	1:49:40.85	mc4	Toyonaga Aki	ここでは公演の感想を聴いていきたいと思いますが	Toyonaga Aki	medium	0.777	0.292	Yoshida Mei
+1:49:41.29	1:49:42.19	mc4	Member	どうしようかな	unsure	unsure	0.501	0.031	Toyonaga Aki
+1:49:43.14	1:49:44.20	mc4	Member	えっとじゃあ	unsure	unsure	0.417	0.025	Ryuto Ayane
+1:49:45.36	1:49:48.32	mc4	Toyonaga Aki	今日はユイナちゃんがちょっとお休みだったということで	Toyonaga Aki	medium	0.851	0.34	Ryuto Ayane
+1:49:48.32	1:49:50.60	mc4	Toyonaga Aki	ユニット2回転してくれたレイヤ	Toyonaga Aki	medium	0.796	0.35	Ryuto Ayane
+1:49:50.60	1:49:50.98	mc4	Member	はい	unsure	unsure	0.158	0.023	Yamauchi Yuna
+1:49:52.55	1:49:52.99	mc4	Member	はい	unsure	unsure	0.103	0.001	Kitagawa Hiiro
+1:49:52.99	1:49:55.31	mc4	Yanase Reia	皆さん今日は来てくださってありがとうございました	Yanase Reia	medium	0.594	0.129	Kurihara Sae
+1:49:59.82	1:50:03.30	mc4	Yanase Reia	こうして年末のお忙しい中私たちに	Yanase Reia	medium	0.853	0.424	Kurihara Sae
+1:50:03.30	1:50:04.20	mc4	Yanase Reia	会いに来てくれて	Yanase Reia	medium	0.635	0.22	Toyonaga Aki
+1:50:04.20	1:50:05.26	mc4	Yanase Reia	えーなんで笑ってるんですか	Yanase Reia	medium	0.482	0.149	Yoshida Mei
+1:50:05.88	1:50:07.10	mc4	Yanase Reia	忙しくないですか別に	Yanase Reia	medium	0.647	0.283	Kurihara Sae
+1:50:07.10	1:50:08.84	mc4	Yanase Reia	あっでも年末ね	Yanase Reia	medium	0.687	0.256	Toyonaga Aki
+1:50:08.84	1:50:13.12	mc4	Yanase Reia	今年最後に私たちに会いに来てくださって	Yanase Reia	medium	0.883	0.407	Toyonaga Aki
+1:50:13.12	1:50:15.50	mc4	Yanase Reia	こうした会えない間私たちを忘れずに	Yanase Reia	medium	0.834	0.338	Kurihara Sae
+1:50:15.50	1:50:18.20	mc4	Yanase Reia	こうした会える機会に足を運んでくださっている皆さん	Yanase Reia	medium	0.844	0.413	Kurihara Sae
+1:50:18.54	1:50:21.16	mc4	Yanase Reia	そして配信でも応援してくださっている皆さんも	Yanase Reia	medium	0.787	0.356	Toyonaga Aki
+1:50:21.16	1:50:22.20	mc4	Yanase Reia	本当にいつもありがとうございます	Yanase Reia	medium	0.721	0.338	Toyonaga Aki
+1:50:27.25	1:50:29.25	mc4	Yanase Reia	いつもとまた劇場ではないんですけど	Yanase Reia	medium	0.79	0.35	Kurihara Sae
+1:50:29.25	1:50:31.89	mc4	Yanase Reia	こんなに大きな会場で目撃者公演を	Yanase Reia	medium	0.839	0.411	Toyonaga Aki
+1:50:32.55	1:50:35.89	mc4	Yanase Reia	披露させていただくこともすごい貴重な機会だと思いますし	Yanase Reia	medium	0.847	0.433	Kurihara Sae
+1:50:37.13	1:50:39.95	mc4	Yanase Reia	今日しか見れないこのメンバーとこのステージを	Yanase Reia	medium	0.818	0.279	Toyonaga Aki
+1:50:39.95	1:50:42.85	mc4	Yanase Reia	皆さんに楽しんでいただけてすごく嬉しかったです	Yanase Reia	medium	0.857	0.367	Kurihara Sae
+1:50:42.85	1:50:47.85	mc4	Yanase Reia	今日はちょっとなんか愛知さんと私で浮かれてるみたいな感じになって	Yanase Reia	medium	0.832	0.314	Toyonaga Aki
+1:50:48.83	1:50:53.47	mc4	Yanase Reia	ちょっと私も全然浮かれてないのに間違えたら浮かれてるって思われると思って	Yanase Reia	medium	0.838	0.302	Kurihara Sae
+1:50:53.47	1:50:57.45	mc4	Yanase Reia	いつも以上に気を引き締めて千一杯頑張りました	Yanase Reia	medium	0.78	0.238	Kurihara Sae
+1:50:57.45	1:50:59.39	mc4	Member	本当に楽しかったです今日は一日ありがとうございました	unsure	unsure	0.51	0.018	Yamauchi Yuna
+1:51:03.17	1:51:06.27	mc4	Toyonaga Aki	じゃあ愛知は浮かれてたからイヤリングつけてたんだけど	Toyonaga Aki	medium	0.71	0.321	Yamauchi Yuna
+1:51:06.27	1:51:07.31	mc4	Ichimura Airi	違う違う違う	Ichimura Airi	medium	0.489	0.231	Nakano Minami
+1:51:10.70	1:51:14.34	mc4	Member	楽屋その話で大盛り上げた。めっちゃ面白かった。	unsure	unsure	0.535	0.033	Nakano Minami
+1:51:14.79	1:51:16.11	mc4	Kurihara Sae	生野の言い方がすごい。	Kurihara Sae	medium	0.439	0.054	Yamauchi Yuna
+1:51:18.63	1:51:20.55	mc4	Ichimura Airi	そうなんだよ。シュールさがね。	Ichimura Airi	medium	0.663	0.293	Ishikawa Amiyu
+1:51:21.61	1:51:24.73	mc4	Ichimura Airi	私はMCにちょっと混ざりたいなって思ってたんですけど、	Ichimura Airi	medium	0.834	0.383	Fujino Kokoha
+1:51:25.27	1:51:28.99	mc4	Ichimura Airi	生野に指摘されまして、即退場になっちゃったんですけど。	Ichimura Airi	medium	0.737	0.246	Fuchigami Mai
+1:51:30.09	1:51:31.47	mc4	Ichimura Airi	ちょっと面白かったわ。	Ichimura Airi	medium	0.453	0.198	Ikuno Rina
+1:51:31.55	1:51:32.79	mc4	Toyonaga Aki	面白かったですしね。	Toyonaga Aki	medium	0.554	0.108	Ichimura Airi
+1:51:32.87	1:51:39.21	mc4	Toyonaga Aki	昨日と明日、A1のメンバーはグリーティングイベントがあるということでね、	Toyonaga Aki	medium	0.87	0.46	Yanase Reia
+1:51:39.21	1:51:41.67	mc4	Toyonaga Aki	それも理由の一つになって	Toyonaga Aki	medium	0.859	0.475	Yamauchi Yuna
+1:51:41.67	1:51:43.89	mc4	Toyonaga Aki	今日の目撃者に来ようって	Toyonaga Aki	medium	0.73	0.372	Ryuto Ayane
+1:51:43.89	1:51:45.67	mc4	Toyonaga Aki	久しぶりに来てくださった方も	Toyonaga Aki	medium	0.738	0.317	Yamauchi Yuna
+1:51:45.67	1:51:48.11	mc4	Toyonaga Aki	たくさんいらっしゃると思うんですけれども	Toyonaga Aki	medium	0.808	0.262	Ryuto Ayane
+1:51:48.11	1:51:49.87	mc4	Toyonaga Aki	皆さん楽しかったですか?	Toyonaga Aki	medium	0.664	0.27	Ryuto Ayane
+1:51:53.04	1:51:54.78	mc4	Toyonaga Aki	メンバーも楽しかったですか?	Toyonaga Aki	medium	0.525	0.175	Yamauchi Yuna
+1:52:00.72	1:52:01.26	mc4	Toyonaga Aki	渋い?	unsure	unsure	0.456	0.157	Yamauchi Yuna
+1:52:01.38	1:52:02.34	mc4	Shibui Mina	私じゃないけど	Shibui Mina	medium	0.692	0.239	Yoshida Mei
+1:52:02.34	1:52:04.06	mc4	Member	イエーイ!	unsure	unsure	0.462	0.031	Ryuto Ayane
+1:52:05.22	1:52:07.78	mc4	Toyonaga Aki	確かに今日おめでたい発表だったから	Toyonaga Aki	medium	0.472	0.102	Kurihara Sae
+1:52:07.78	1:52:09.40	mc4	Toyonaga Aki	一番楽しいかもしれないですね	Toyonaga Aki	medium	0.612	0.2	Yamauchi Yuna
+1:52:09.40	1:52:10.78	mc4	Toyonaga Aki	はいというわけでね	Toyonaga Aki	medium	0.503	0.178	Ryuto Ayane
+1:52:10.78	1:52:14.30	mc4	Toyonaga Aki	チームHも今年も変わらずこんな感じで来ましたし	Toyonaga Aki	medium	0.879	0.338	Ryuto Ayane
+1:52:14.30	1:52:19.86	mc4	Toyonaga Aki	ゆいなちゃんがいても多分一番膝抱えて笑ってるような感じの空気をお届けしてたと思いますし	Toyonaga Aki	medium	0.876	0.404	Ryuto Ayane
+1:52:19.86	1:52:21.88	mc4	Toyonaga Aki	今日ねゆいなちゃんのファンの方も	Toyonaga Aki	medium	0.833	0.329	Ryuto Ayane
+1:52:21.88	1:52:24.24	mc4	Toyonaga Aki	今日来てくださっている方もいらっしゃると思います	Toyonaga Aki	medium	0.814	0.329	Yamauchi Yuna
+1:52:24.24	1:52:24.78	mc4	Toyonaga Aki	ありがとうございます	unsure	unsure	0.651	0.241	Shibui Mina
+1:52:26.08	1:52:26.40	mc4	Member	ありがとうございます	unsure	unsure	0.192	0.049	Toyonaga Aki
+1:52:28.40	1:52:30.38	mc4	Kurihara Sae	みんなでウサギしてあげようじゃん	Kurihara Sae	medium	0.625	0.163	Yamauchi Yuna
+1:52:30.38	1:52:32.42	mc4	Kurihara Sae	ゆいなのファンのみんなへ	Kurihara Sae	medium	0.708	0.176	Yamauchi Yuna
+1:52:32.42	1:52:33.56	mc4	Kurihara Sae	ピョンピョン	Kurihara Sae	medium	0.568	0.104	Nakano Minami
+1:52:33.94	1:52:36.26	mc4	Member	やったことないよ	unsure	unsure	0.307	0.058	Ishikawa Amiyu
+1:52:36.26	1:52:37.48	mc4	Member	ゆいなのことないんだと思う	unsure	unsure	0.375	0.088	Yoshida Mei
+1:52:37.48	1:52:39.00	mc4	Ichimura Airi	ゆいなもやってないよそれ	Ichimura Airi	medium	0.638	0.24	Fuchigami Mai
+1:52:39.00	1:52:40.30	mc4	Yamauchi Yuna	恥ずかしいよ	unsure	unsure	0.338	0.208	Matsunaga Yui
+1:52:41.18	1:52:44.00	mc4	Toyonaga Aki	わかったゆいなが帰ってきたらそれさせようね	Toyonaga Aki	medium	0.653	0.22	Yoshida Mei
+1:52:45.48	1:52:47.58	mc4	Kurihara Sae	やいなお大事にピョン	Kurihara Sae	medium	0.651	0.103	Yamauchi Yuna
+1:52:51.11	1:52:53.21	mc4	Ichimura Airi	一生出てくれなくなってないの?	Ichimura Airi	medium	0.613	0.144	Ishikawa Amiyu
+1:52:53.29	1:52:55.17	mc4	Yanase Reia	サヤさんもしかして競馬当たります?	Yanase Reia	medium	0.462	0.116	Ichimura Airi
+1:53:00.58	1:53:02.74	mc4	Ichimura Airi	一番テンションおかしいよ	Ichimura Airi	medium	0.474	0.098	Nakano Minami
+1:53:02.74	1:53:05.70	mc4	Toyonaga Aki	それか大外れしてやけくそになって	Toyonaga Aki	medium	0.663	0.195	Yanase Reia
+1:53:08.00	1:53:09.70	mc4	Kurihara Sae	知らないけど当たった人は知ってるから	Kurihara Sae	medium	0.694	0.208	Yamauchi Yuna
+1:53:09.70	1:53:10.94	mc4	Kurihara Sae	なんか買ってもらおうかな	Kurihara Sae	medium	0.621	0.107	Nakano Minami
+1:53:11.96	1:53:13.92	mc4	Yanase Reia	そういうこと思ってるよ	Yanase Reia	medium	0.573	0.094	Yamauchi Yuna
+1:53:13.92	1:53:15.40	mc4	Toyonaga Aki	皆さんもね	Toyonaga Aki	medium	0.595	0.195	Ryuto Ayane
+1:53:15.88	1:53:17.90	mc4	Toyonaga Aki	皆さんにとっての当たったくらいの	Toyonaga Aki	medium	0.761	0.314	Ryuto Ayane
+1:53:17.90	1:53:19.54	mc4	Toyonaga Aki	浮かれるようなものを私たちが	Toyonaga Aki	medium	0.746	0.365	Shibui Mina
+1:53:19.54	1:53:21.06	mc4	Toyonaga Aki	届けられてたらなと思います	Toyonaga Aki	medium	0.562	0.221	Ryuto Ayane
+1:53:22.00	1:53:22.36	mc4	Member	はい	unsure	unsure	0.307	0.084	Yoshida Mei
+1:53:22.36	1:53:24.54	mc4	Toyonaga Aki	うまく締めましたということで	Toyonaga Aki	medium	0.51	0.097	Ryuto Ayane
+1:53:26.14	1:53:27.74	mc4	Member	うまく締めましたって	unsure	unsure	0.265	0.055	Ichimura Airi
+1:53:27.74	1:53:33.54	mc4	Member	ごめん聞いてなかったけど	unsure	unsure	0.216	0.032	Ryuto Ayane
+1:53:36.00	1:53:41.80	mc4	Member	はいというわけでね	unsure	unsure	0.395	0.008	Nakano Minami
+1:53:42.95	1:53:44.61	mc4	Toyonaga Aki	うまく締まりましたということで	Toyonaga Aki	medium	0.684	0.174	Ryuto Ayane
+1:53:46.17	1:53:47.85	mc4	Member	はいそういうこと	unsure	unsure	0.318	0.003	Yamauchi Yuna
+1:53:51.69	1:53:55.59	mc4	Toyonaga Aki	はいというわけで続いて最後の曲に行きますが	Toyonaga Aki	medium	0.72	0.147	Ryuto Ayane
+1:53:55.59	1:53:57.05	mc4	Member	皆さん声出していきましょう	unsure	unsure	0.458	0.021	Toyonaga Aki
+1:53:59.77	1:54:02.01	mc4	Ryuto Ayane	もっともっと聴かせてくれますか?	Ryuto Ayane	medium	0.496	0.149	Fuchigami Mai
+1:54:02.19	1:54:03.71	mc4	Crowd	イェーイ!	unsure	unsure	0.029	0.005	Ryuto Ayane
+1:54:04.43	1:54:06.19	mc4	Toyonaga Aki	それでは最後の曲聴いてください	Toyonaga Aki	medium	0.79	0.364	Ryuto Ayane
+1:54:06.19	1:54:07.17	mc4	Toyonaga Aki	パイオニア	Toyonaga Aki	medium	0.415	0.104	Ryuto Ayane
+1:58:00.00	1:58:02.90	final_outro	Ryuto Ayane	本日はご来場いただきまして誠にありがとうございました	Ryuto Ayane	medium	0.71	0.192	Ishikawa Amiyu
+1:58:13.36	1:58:18.22	final_outro	Ryuto Ayane	皆さんの気持ちを込めて私たちが皆様のことをお見送りさせていただきます	Ryuto Ayane	medium	0.809	0.297	Ishikawa Amiyu
+1:58:18.22	1:58:21.62	final_outro	Ryuto Ayane	2人の方のご案内があるまでその場でお待ちください	Ryuto Ayane	medium	0.643	0.337	Ishikawa Amiyu
+1:58:22.42	1:58:24.04	final_outro	Ryuto Ayane	それでは最後のご挨拶をしましょう	Ryuto Ayane	medium	0.684	0.321	Nakano Minami
+2:00:54.14	2:00:59.62	post_show	Toyonaga Aki	かえちゃんがどうしてもね、みんなに言いたいことがあるんだって	Toyonaga Aki	medium	0.748	0.284	Ryuto Ayane
+2:01:00.55	2:01:01.97	post_show	Kurihara Sae	私たちの歌割でねー	Kurihara Sae	medium	0.708	0.229	Nakano Minami
+2:01:02.60	2:01:06.46	post_show	Member	パイオニアの音をパイオニアでねー	unsure	unsure	0.54	0.02	Ryuto Ayane
+2:01:06.46	2:01:09.78	post_show	Kurihara Sae	あの日生まれたで笑っちゃった	Kurihara Sae	medium	0.683	0.171	Nakano Minami
+2:01:11.68	2:01:13.40	post_show	Member	私カバーしたもん	unsure	unsure	0.36	0.024	Ishikawa Amiyu
+2:01:13.40	2:01:14.58	post_show	Ishikawa Amiyu	私もカバーしてるもん	Ishikawa Amiyu	medium	0.437	0.062	Ichimura Airi
+2:01:14.58	2:01:18.34	post_show	Nakano Minami	あの日見せるかと ぜひそこもチェックしてください	Nakano Minami	medium	0.5	0.093	Fujino Kokoha
+2:01:19.42	2:01:21.96	post_show	Toyonaga Aki	皆さん何かありますよねー	Toyonaga Aki	medium	0.488	0.061	Ryuto Ayane
+2:01:21.96	2:01:22.96	post_show	Member	バイバイ	unsure	unsure	0.314	0.034	Fuchigami Mai
+2:01:23.68	2:01:24.12	post_show	Member	ありがとうございました	unsure	unsure	0.205	0.001	Nakano Minami
+2:01:35.84	2:01:37.60	post_show	Member	公演終わりました	unsure	unsure	0.195	0.002	Matsunaga Yui
+2:01:41.48	2:01:42.58	post_show	Member	うまいね	unsure	unsure	0.151	0.014	Yanase Reia
+2:01:42.58	2:01:43.70	post_show	Toyonaga Aki	昨日よく寝たのかな?	Toyonaga Aki	medium	0.572	0.205	Yoshida Mei
+2:01:44.12	2:01:44.52	post_show	Member	はい	unsure	unsure	0.12	0.004	Toyonaga Aki
+2:01:45.78	2:01:46.76	post_show	Shibui Mina	どうでしたか?	Shibui Mina	medium	0.43	0.101	Yoshida Mei
+2:01:47.36	2:01:48.44	post_show	Shibui Mina	どうでしたか?	Shibui Mina	medium	0.443	0.187	Kurihara Sae
+2:01:50.54	2:01:52.14	post_show	Shibui Mina	絶好調だった2人は	Shibui Mina	medium	0.556	0.142	Yoshida Mei
+2:01:52.14	2:01:54.24	post_show	Member	いやいや絶好調っていうほどではない	unsure	unsure	0.309	0.064	Kurihara Sae
+2:01:54.24	2:01:58.80	post_show	Ichimura Airi	まあね、すごい笑い取れてうれしかったですし	Ichimura Airi	medium	0.571	0.157	Fujino Kokoha
+2:01:58.80	2:02:00.36	post_show	Yanase Reia	本当にお見送りでも	Yanase Reia	medium	0.524	0.17	Nakano Minami
+2:02:00.36	2:02:04.28	post_show	Yanase Reia	今日も最高のMCでしたって言われまして	Yanase Reia	medium	0.62	0.219	Toyonaga Aki
+2:02:04.28	2:02:05.70	post_show	Member	嬉しかったです	unsure	unsure	0.325	0.069	Fuchigami Mai
+2:02:05.70	2:02:08.70	post_show	Ichimura Airi	ライブのパフォーマンスももちろんね	Ichimura Airi	medium	0.742	0.371	Fujino Kokoha
+2:02:08.70	2:02:11.74	post_show	Ichimura Airi	好きな方のコールとかもしてくださると思うんですけど	Ichimura Airi	medium	0.675	0.335	Fujino Kokoha
+2:02:11.74	2:02:16.72	post_show	Ichimura Airi	MCもやっぱ楽しみにね、来てくれてる方がこんなにいるんだなっていう風に	Ichimura Airi	medium	0.677	0.327	Fujino Kokoha
+2:02:16.72	2:02:20.28	post_show	Member	だってこないださ、沢が助っ人来てくれたやん	unsure	unsure	0.56	0.032	Fuchigami Mai
+2:02:20.28	2:02:21.62	post_show	Toyonaga Aki	なんか感動してた	Toyonaga Aki	medium	0.466	0.074	Kitagawa Hiiro
+2:02:21.62	2:02:24.14	post_show	Toyonaga Aki	エイチってなんか入る隙がないですよ	Toyonaga Aki	medium	0.64	0.29	Fuchigami Mai
+2:02:25.46	2:02:26.04	post_show	Member	嬉しい	unsure	unsure	0.234	0.039	Ikuno Rina
+2:02:26.04	2:02:30.54	post_show	Ichimura Airi	本当にみんなすごいなって思うのは	Ichimura Airi	medium	0.67	0.219	Fujino Kokoha
+2:02:30.54	2:02:33.86	post_show	Ichimura Airi	ちゃんと常にネタを探して行動してる	Ichimura Airi	medium	0.518	0.204	Fujino Kokoha
+2:02:33.86	2:02:35.20	post_show	Member	そうそうそう	unsure	unsure	0.338	0.07	Ichimura Airi
+2:02:35.20	2:02:36.90	post_show	Member	それがマジで素晴らしい	unsure	unsure	0.477	0.044	Fujino Kokoha
+2:02:37.80	2:02:40.78	post_show	Toyonaga Aki	今日はネタのため、MCのネタのために変わるってなって	Toyonaga Aki	medium	0.635	0.22	Ryuto Ayane
+2:02:40.78	2:02:42.34	post_show	Ichimura Airi	そういうことですよもちろん	Ichimura Airi	medium	0.528	0.208	Fuchigami Mai
+2:02:42.34	2:02:43.94	post_show	Ichimura Airi	話題のために	Ichimura Airi	medium	0.589	0.323	Fujino Kokoha
+2:02:45.34	2:02:47.36	post_show	Toyonaga Aki	だとしたら負けたほうが面白かったよね	Toyonaga Aki	medium	0.508	0.136	Shibui Mina
+2:02:47.36	2:02:49.34	post_show	Ichimura Airi	いやそうなんですよ 勝っちゃったんだよね	Ichimura Airi	medium	0.612	0.175	Fujino Kokoha
+2:02:49.72	2:02:50.58	post_show	Member	勝っちゃったっていう	unsure	unsure	0.35	0.078	Yamauchi Yuna
+2:02:50.58	2:02:52.18	post_show	Member	だってレイヤン学園で舞ってたよ	unsure	unsure	0.527	0.017	Kurihara Sae
+2:02:52.18	2:02:52.38	post_show	Member	これ	unsure	unsure	0.134	0.011	Ichimura Airi
+2:02:53.82	2:02:54.74	post_show	Member	舞い方いつ?	unsure	unsure	0.146	0.045	Fujino Kokoha
+2:02:54.98	2:02:55.50	post_show	Member	舞い方	unsure	unsure	0.209	0.045	Ichimura Airi
+2:02:55.50	2:02:56.34	post_show	Member	舞ってた	unsure	unsure	0.179	0.019	Ishikawa Amiyu
+2:02:56.34	2:02:59.12	post_show	Shibui Mina	一緒にね みんなで見てたんですよ その画面そしたら	Shibui Mina	medium	0.679	0.268	Yoshida Mei
+2:02:59.12	2:03:00.46	post_show	Shibui Mina	ちーちー愛知さんがその	Shibui Mina	medium	0.598	0.177	Yoshida Mei
+2:03:00.46	2:03:03.00	post_show	Shibui Mina	アタッタって瞬間をパーッと飛び出したんですけど	Shibui Mina	medium	0.599	0.249	Yoshida Mei
+2:03:03.00	2:03:04.28	post_show	Shibui Mina	その瞬間私のホップになった	Shibui Mina	medium	0.525	0.106	Yoshida Mei
+2:03:04.98	2:03:06.62	post_show	Yamauchi Yuna	素晴らしい 愛知よくやった	Yamauchi Yuna	medium	0.482	0.127	Kurihara Sae
+2:03:06.62	2:03:07.50	post_show	Member	愛知くん	unsure	unsure	0.178	0.018	Ishikawa Amiyu
+2:03:07.50	2:03:07.94	post_show	Member	どういうこと?	unsure	unsure	0.153	0.018	Ishikawa Amiyu
+2:03:08.80	2:03:10.64	post_show	Member	本当に感覚が全然なかったから	unsure	unsure	0.294	0.018	Ichimura Airi
+2:03:10.64	2:03:12.34	post_show	Member	でもそれだけでなんか嬉しすぎる	unsure	unsure	0.307	0.074	Fujino Kokoha
+2:03:12.34	2:03:13.60	post_show	Member	気づいてないね 色がすぐ	unsure	unsure	0.153	0.029	Shibui Mina
+2:03:14.46	2:03:17.16	post_show	Ichimura Airi	本当にもう年末だなっていう風にね、感じて	Ichimura Airi	medium	0.641	0.112	Fujino Kokoha
+2:03:17.16	2:03:20.24	post_show	Ichimura Airi	あと次がもうラストですもんね、チーム一で	Ichimura Airi	medium	0.646	0.277	Fujino Kokoha
+2:03:20.98	2:03:23.96	post_show	Member	ゆいなちゃんがね、おやじになったんですけど	unsure	unsure	0.48	0.0	Nakano Minami
+2:03:24.56	2:03:27.32	post_show	Kurihara Sae	あげゆとかがね、私がチョンってしただけでね	Kurihara Sae	medium	0.55	0.069	Fujino Kokoha
+2:03:27.32	2:03:28.64	post_show	Member	ゆいなのとこ入ったりして	unsure	unsure	0.459	0.017	Fuchigami Mai
+2:03:28.64	2:03:30.74	post_show	Member	めっちゃ入ってる!	unsure	unsure	0.069	0.024	Ishikawa Amiyu
+2:03:35.20	2:03:36.66	post_show	Member	ありがとうございます、教えてくれて	Ishikawa Amiyu	medium	0.605	0.174	Matsunaga Yui
+2:03:36.66	2:03:40.22	post_show	Toyonaga Aki	みんな楽しくなったね	Toyonaga Aki	medium	0.463	0.099	Ryuto Ayane
+2:03:41.00	2:03:43.50	post_show	Ichimura Airi	行くのもしっかり周りを見れてて	Ichimura Airi	medium	0.425	0.094	Fujino Kokoha
+2:03:44.24	2:03:45.14	post_show	Member	すごかったよね	unsure	unsure	0.077	0.018	Ryuto Ayane
+2:03:45.14	2:03:46.64	post_show	Yamauchi Yuna	教えてあげれるのもいいですよね	Yamauchi Yuna	medium	0.416	0.109	Matsunaga Yui
+2:03:47.22	2:03:48.28	post_show	Member	素晴らしい	unsure	unsure	0.125	0.017	Kitagawa Hiiro
+2:03:48.28	2:03:50.14	post_show	Member	ちゃんとつけてますよ	unsure	unsure	0.314	0.065	Fujino Kokoha
+2:03:50.14	2:03:52.20	post_show	Member	そこだけ再生回数	unsure	unsure	0.479	0.027	Fuchigami Mai
+2:03:52.20	2:03:55.22	post_show	Member	みんなでね	unsure	unsure	0.42	0.022	Fujino Kokoha
+2:03:55.76	2:03:56.76	post_show	Ichimura Airi	盛り上げられた	Ichimura Airi	medium	0.583	0.279	Fujino Kokoha
+2:03:57.28	2:03:58.62	post_show	Ichimura Airi	応援だったんじゃないかなと	Ichimura Airi	medium	0.545	0.195	Fujino Kokoha
+2:03:59.02	2:03:59.66	post_show	Ichimura Airi	思いますよ	unsure	unsure	0.332	0.11	Fuchigami Mai
+2:03:59.66	2:04:01.78	post_show	Member	次はTMH	unsure	unsure	0.334	0.041	Fujino Kokoha
+2:04:01.78	2:04:04.22	post_show	Member	明後日が年内最後の公演	unsure	unsure	0.518	0.05	Yamauchi Yuna
+2:04:04.22	2:04:05.38	post_show	Member	ラストです	unsure	unsure	0.291	0.014	Matsunaga Yui
+2:04:06.22	2:04:08.90	post_show	Member	悔いのないようにうまくいくように	unsure	unsure	0.467	0.005	Kurihara Sae
+2:04:08.90	2:04:12.24	post_show	Member	みんな手を引いて	unsure	unsure	0.203	0.017	Kurihara Sae
+2:04:12.24	2:04:13.52	post_show	Member	何やねん、千優ちゃんとかの	unsure	unsure	0.252	0.03	Yamauchi Yuna
+2:04:13.52	2:04:15.34	post_show	Toyonaga Aki	沙耶ちゃんもなに聞いてなかったわ	Toyonaga Aki	medium	0.504	0.086	Fuchigami Mai
+2:04:16.14	2:04:17.16	post_show	Member	確かに確かに	unsure	unsure	0.082	0.021	Ikuno Rina
+2:04:17.16	2:04:17.84	post_show	Member	実感よ違う	unsure	unsure	0.123	0.006	Kurihara Sae
+2:04:17.84	2:04:19.44	post_show	Kurihara Sae	MC頑張ろうと思って	Kurihara Sae	medium	0.482	0.113	Yamauchi Yuna
+2:04:19.44	2:04:20.68	post_show	Kurihara Sae	だってMC頑張ったら	Kurihara Sae	medium	0.648	0.213	Nakano Minami
+2:04:20.68	2:04:21.98	post_show	Member	ココアに褒められるんだって	unsure	unsure	0.385	0.073	Nakano Minami
+2:04:22.38	2:04:23.88	post_show	Fujino Kokoha	今日みんな頑張ってます	Fujino Kokoha	medium	0.506	0.127	Nakano Minami
+2:04:26.82	2:04:27.50	post_show	Member	ねえ	unsure	unsure	0.198	0.033	Kitagawa Hiiro
+2:04:28.20	2:04:29.02	post_show	Member	MCはね	unsure	unsure	0.094	0.001	Ishikawa Amiyu
+2:04:29.62	2:04:31.26	post_show	Member	上から落ちるんでさ	unsure	unsure	0.377	0.05	Fujino Kokoha
+2:04:31.72	2:04:32.46	post_show	Member	ちょっとポジ?	unsure	unsure	0.167	0.04	Ryuto Ayane
+2:04:32.58	2:04:34.08	post_show	Member	本編のMCがその中	unsure	unsure	0.177	0.004	Ikuno Rina
+2:04:34.08	2:04:34.92	post_show	Yoshida Mei	締めようか	unsure	unsure	0.258	0.122	Ikuno Rina
+2:04:35.30	2:04:36.10	post_show	Member	あと締めて	unsure	unsure	0.199	0.019	Nakano Minami
+2:04:36.74	2:04:38.12	post_show	Member	はい、2026年	unsure	unsure	0.438	0.024	Fujino Kokoha
+2:04:38.12	2:04:39.36	post_show	Fujino Kokoha	うまい年でした	Fujino Kokoha	medium	0.599	0.158	Nakano Minami
+2:04:39.36	2:04:40.48	post_show	Member	終わった終わった	unsure	unsure	0.176	0.041	Kurihara Sae
+2:04:40.48	2:04:42.75	post_show	Member	あと2回	unsure	unsure	0.348	0.04	Shibui Mina
+2:04:42.75	2:04:44.25	post_show	Member	長い長い長い	unsure	unsure	0.095	0.004	Nakano Minami
+2:04:45.00	2:04:45.76	post_show	Member	聞こえちゃって	unsure	unsure	0.195	0.095	Fuchigami Mai
+2:04:45.76	2:04:46.88	post_show	Member	また公園も	unsure	unsure	0.383	0.067	Ikuno Rina
+2:04:46.88	2:04:48.14	post_show	Member	お楽しみに	unsure	unsure	0.237	0.0	Nakano Minami
