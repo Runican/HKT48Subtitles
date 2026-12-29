@@ -7400,7 +7400,74 @@
       "locked": true,
       "updated": "2026-12-28T12:50:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "song-overture-hkt48",
+      "ja": [
+        "overture (HKT48 ver.)",
+        "オーバーチュア (HKT48 ver.)"
+      ],
+      "en": "Overture (HKT48 ver.)",
+      "en_full": "Overture (HKT48 ver.)",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Instrumental HKT48 overture that opens theater stages.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-29T12:53:37+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-aoi-tsuki-ga-miteru-kara",
+      "ja": [
+        "青い月が見てるから"
+      ],
+      "en": "Aoi Tsuki ga Miteru kara",
+      "en_full": "Aoi Tsuki ga Miteru kara",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "M01 of Team KIV 「ここにだって天使はいる」 (official KIV4 setlist).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-29T12:53:37+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-jounetsu-highway",
+      "ja": [
+        "情熱ハイウェイ",
+        "情熱ハイウェイ！"
+      ],
+      "en": "Jounetsu Highway",
+      "en_full": "Jounetsu Highway",
+      "type": "song",
+      "team": "KIV",
+      "reject": [],
+      "note": "First encore song (EN1) of Team KIV 「ここにだって天使はいる」; originally NMB48. The crowd chant instructed at the start changes per show.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-29T12:53:37+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "akiyoshi-yuka-arigatou-unshu-mikan",
+      "ja": [
+        "ありがとうんしゅうみかん",
+        "ありがとうんしゅうのみかん"
+      ],
+      "en": "Thank you!",
+      "en_full": "Thank you! (Akiyoshi Yuka’s playful mandarin-orange thank-you)",
+      "type": "catchphrase",
+      "team": "KIV",
+      "reject": [],
+      "note": "Akiyoshi Yuka’s playful thank-you, blending ありがとう with 温州みかん (unshu mikan, satsuma mandarin). Not a nickname; distinct from former member Tanaka Natsumi (みかんちゃん).",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2026-12-29T12:53:37+01:00",
+      "updated_by": "verifier"
     }
   ],
-  "updated": "2026-12-28T12:50:00+01:00"
+  "updated": "2026-12-29T12:53:37+01:00"
 }

@@ -1,0 +1,945 @@
+start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner_up	top_candidate
+0:00:14.29	0:00:15.05	zenza_intro	Member	これから始まります。	unsure	unsure	0.263	0.075	Tsurukawa Nachi	Yamakawa Maria
+0:00:15.25	0:00:17.63	zenza_intro	Yamakawa Maria	チームKIVさんの公演では、	Yamakawa Maria	medium	0.62	0.192	Tsurukawa Nachi	Yamakawa Maria
+0:00:17.63	0:00:22.05	zenza_intro	Yamakawa Maria	公演の前に私たち前座ガールズが一曲披露させていただきます。	Yamakawa Maria	medium	0.667	0.277	Tsurukawa Nachi	Yamakawa Maria
+0:00:23.28	0:00:24.32	zenza_intro	Tsurukawa Nachi	靏川那智です。	unsure	unsure	0.531	0.163	Yamakawa Maria	Tsurukawa Nachi
+0:00:27.35	0:00:28.67	zenza_intro	Yamakawa Maria	山川万里愛です。	unsure	unsure	0.425	0.25	Tsurukawa Nachi	Yamakawa Maria
+0:00:28.67	0:00:29.54	zenza_intro	Member	まりあ！	unsure	unsure	0.182	0.032	Tsurukawa Nachi	Yamakawa Maria
+0:00:32.56	0:00:33.44	zenza_intro	Yamakawa Maria	では聴いてください。	unsure	unsure	0.59	0.266	Tsurukawa Nachi	Yamakawa Maria
+0:00:34.12	0:00:35.08	zenza_intro	Member	隣のバナナ	unsure	unsure	0.396	0.013	Tsurukawa Nachi	Yamakawa Maria
+0:03:00.12	0:03:01.88	zenza_song_talk	Member	ねえねえ、なっちなっち	unsure	unsure	0.035	0.011	Yamakawa Maria	Tsurukawa Nachi
+0:03:01.88	0:03:02.78	zenza_song_talk	Member	ちょっと待った	unsure	unsure	0.305	0.041	Tsurukawa Nachi	Yamakawa Maria
+0:03:03.60	0:03:05.14	zenza_song_talk	Tsurukawa Nachi	まりたんが、あんたずるいよ	unsure	unsure	0.535	0.187	Yamakawa Maria	Tsurukawa Nachi
+0:03:05.14	0:03:07.54	zenza_song_talk	Tsurukawa Nachi	なっちだっていろんなこと知ってるんだよ	Tsurukawa Nachi	medium	0.617	0.297	Yamakawa Maria	Tsurukawa Nachi
+0:03:07.54	0:03:09.54	zenza_song_talk	Yamakawa Maria	えー、じゃあどんなこと知ってるの？	unsure	unsure	0.373	0.108	Tsurukawa Nachi	Yamakawa Maria
+0:03:10.26	0:03:12.92	zenza_song_talk	Member	じゃあ、確定申告って知ってる？	unsure	unsure	0.46	0.08	Yamakawa Maria	Tsurukawa Nachi
+0:03:13.44	0:03:16.08	zenza_song_talk	Member	ええ？知ってるって言ってる！	unsure	unsure	0.301	0.037	Tsurukawa Nachi	Yamakawa Maria
+0:03:16.30	0:03:17.56	zenza_song_talk	Yamakawa Maria	それって美味しいよね	unsure	unsure	0.497	0.176	Tsurukawa Nachi	Yamakawa Maria
+0:03:17.56	0:03:19.78	zenza_song_talk	Tsurukawa Nachi	いやいやいや、食べ物じゃないし	Tsurukawa Nachi	medium	0.644	0.304	Yamakawa Maria	Tsurukawa Nachi
+0:03:19.78	0:03:22.20	zenza_song_talk	Tsurukawa Nachi	まだまだ、まりたんも一口で美味しい	unsure	unsure	0.518	0.241	Yamakawa Maria	Tsurukawa Nachi
+0:03:23.40	0:03:27.84	zenza_song_talk	Member	隣のバナナは剥きにくい	unsure	unsure	0.303	0.091	Tsurukawa Nachi	Yamakawa Maria
+0:03:28.40	0:03:34.34	zenza_song_talk	Yamakawa Maria	守っているその皮が硬すぎる	unsure	unsure	0.345	0.141	Tsurukawa Nachi	Yamakawa Maria
+0:04:22.32	0:04:26.22	kage_ana	Member	チームKIV！ここにだって天使はいる公演、始まります！	unsure	unsure	0.46	0.037	Tanaka Iori	Yasui Hina
+0:04:29.70	0:04:30.54	kage_ana	Member	チェックお願いします！	unsure	unsure	0.199	0.089	Ihara Hanna	Fukui Karen
+0:04:34.46	0:04:37.16	kage_ana	Member	HKT48！	unsure	unsure	0.15	0.025	Takemoto Kurumi	Tanaka Iori
+0:04:39.86	0:04:43.70	kage_ana	Member	Everybody!	unsure	unsure	0.127	0.004	Takemoto Kurumi	Tanaka Iori
+0:12:55.00	0:13:01.06	radio_name	Eura Yuka	鳴り始めた、彼の名前が表示されてる	unsure	unsure	0.339	0.104	Fukui Karen	Eura Yuka
+0:13:02.38	0:13:06.36	radio_name	Member	今の放送を聞いているのね	unsure	unsure	0.093	0.001	Eura Yuka	Ishii Ayane
+0:13:07.50	0:13:11.72	radio_name	Member	なぜかハートが飛び出しそうよ	unsure	unsure	0.229	0.078	Eura Yuka	Ishii Ayane
+0:13:14.24	0:13:18.84	radio_name	Akiyoshi Yuka	はーい、今日のDJは、ゆかちゃんこと、秋吉ゆかでーす！	Akiyoshi Yuka	medium	0.553	0.064	Tachibana Kokoro	Akiyoshi Yuka
+0:13:20.00	0:13:22.02	radio_name	Member	レディオネーム、わかちゃんからです	unsure	unsure	0.52	0.032	Ihara Hanna	Akiyoshi Yuka
+0:13:22.02	0:13:24.18	radio_name	Akiyoshi Yuka	仕事を収めてみんなに会いに来ました	Akiyoshi Yuka	medium	0.598	0.16	Eura Yuka	Akiyoshi Yuka
+0:13:24.18	0:13:26.74	radio_name	Akiyoshi Yuka	HKTが好きな気持ちは収めません	Akiyoshi Yuka	medium	0.565	0.111	Ishii Ayane	Akiyoshi Yuka
+0:13:26.74	0:13:28.88	radio_name	Akiyoshi Yuka	楽しい時間を過ごせますように	Akiyoshi Yuka	medium	0.404	0.092	Fukui Karen	Akiyoshi Yuka
+0:13:28.88	0:13:31.36	radio_name	Member	みなさん、声出していきますか？	unsure	unsure	0.522	0.017	Ihara Hanna	Ishii Ayane
+0:13:35.92	0:13:39.58	radio_name	Member	DJきっと聴いてくれてるわ	unsure	unsure	0.224	0.006	Eura Yuka	Ishii Ayane
+0:13:40.38	0:13:44.98	radio_name	Member	一番気に入ってる番組でいろ	unsure	unsure	0.26	0.059	Fukui Karen	Izawa Miyu
+0:22:20.07	0:22:22.79	intro	Takemoto Kurumi	皆さんこんばんはHKT48	Takemoto Kurumi	medium	0.795	0.243	Yasui Hina	Takemoto Kurumi
+0:22:22.79	0:22:25.05	intro	Takemoto Kurumi	チームKIVです	Takemoto Kurumi	medium	0.475	0.122	Eura Yuka	Takemoto Kurumi
+0:22:30.21	0:22:34.04	intro	Takemoto Kurumi	チームKIV、ここにだって天使はいる公演が始まります	Takemoto Kurumi	medium	0.719	0.193	Fukui Karen	Takemoto Kurumi
+0:22:36.89	0:22:37.39	intro	Member	ありがとうございます	unsure	unsure	0.098	0.009	Nagano Rara	Fukui Karen
+0:22:38.31	0:22:39.29	intro	Takemoto Kurumi	まずはじめに	Takemoto Kurumi	medium	0.418	0.084	Ishii Ayane	Takemoto Kurumi
+0:22:39.29	0:22:41.71	intro	Takemoto Kurumi	青い月が見てるからレディオネーム	Takemoto Kurumi	medium	0.563	0.174	Imamura Maria	Takemoto Kurumi
+0:22:41.71	0:22:43.35	intro	Takemoto Kurumi	ここにだって天使はいる	Takemoto Kurumi	medium	0.78	0.216	Tanaka Iori	Takemoto Kurumi
+0:22:43.35	0:22:45.33	intro	Takemoto Kurumi	カタレラの花を見るたびに思い出す	Takemoto Kurumi	medium	0.764	0.239	Yasui Hina	Takemoto Kurumi
+0:22:45.33	0:22:47.67	intro	Takemoto Kurumi	4曲続けて聴いていただきましたが	Takemoto Kurumi	medium	0.717	0.258	Tanaka Iori	Takemoto Kurumi
+0:22:47.67	0:22:49.61	intro	Takemoto Kurumi	皆さん盛り上がってます	Takemoto Kurumi	medium	0.697	0.228	Fukui Karen	Takemoto Kurumi
+0:22:53.04	0:22:53.40	intro	Member	ありがとうございます	unsure	unsure	0.324	0.029	Takemoto Kurumi	Fukui Karen
+0:22:54.18	0:22:56.48	intro	Takemoto Kurumi	ここでもねラスト2回なので	Takemoto Kurumi	medium	0.701	0.151	Yasui Hina	Takemoto Kurumi
+0:22:56.48	0:22:59.08	intro	Takemoto Kurumi	今日はいっぱいいっぱい盛り上がっていきましょう	Takemoto Kurumi	medium	0.69	0.244	Eura Yuka	Takemoto Kurumi
+0:22:59.08	0:23:01.82	intro	Takemoto Kurumi	ということで早速記念撮影をしたいと思います	Takemoto Kurumi	medium	0.687	0.322	Yasui Hina	Takemoto Kurumi
+0:23:01.82	0:23:03.82	intro	Takemoto Kurumi	前座の2人おいで	Takemoto Kurumi	medium	0.799	0.246	Yasui Hina	Takemoto Kurumi
+0:23:03.98	0:23:04.98	intro	Member	おいでー	unsure	unsure	0.168	0.01	Tanaka Iori	Matsumoto Moka
+0:23:12.23	0:23:14.05	intro	Takemoto Kurumi	マリーたん何がいいですか?	Takemoto Kurumi	medium	0.666	0.12	Fukui Karen	Takemoto Kurumi
+0:23:16.45	0:23:17.77	intro	Member	じゃあみんなでハートで	unsure	unsure	0.557	0.047	Morisaki Saaya	Ihara Hanna
+0:23:17.77	0:23:18.37	intro	Member	ハート	unsure	unsure	0.536	0.078	Fukui Karen	Takemoto Kurumi
+0:23:29.22	0:23:30.46	intro	Takemoto Kurumi	じゃあ、なっちは？	Takemoto Kurumi	medium	0.627	0.057	Yasui Hina	Takemoto Kurumi
+0:23:34.38	0:23:36.16	intro	Eguchi Kokoha	ハトレア	unsure	unsure	0.39	0.199	Yasui Hina	Eguchi Kokoha
+0:23:44.50	0:23:45.30	intro	Takemoto Kurumi	じゃあ、もかぴは？	Takemoto Kurumi	medium	0.499	0.123	Akiyoshi Yuka	Takemoto Kurumi
+0:23:45.59	0:23:47.61	intro	Matsumoto Moka	私今日久しぶりの	Matsumoto Moka	medium	0.637	0.309	Ihara Hanna	Matsumoto Moka
+0:23:47.61	0:23:49.27	intro	Matsumoto Moka	ホコテンで初めて	Matsumoto Moka	medium	0.499	0.186	Nagano Rara	Matsumoto Moka
+0:23:50.01	0:23:51.25	intro	Matsumoto Moka	前座を見たんですよ	Matsumoto Moka	medium	0.571	0.286	Nagano Rara	Matsumoto Moka
+0:23:51.25	0:23:53.29	intro	Matsumoto Moka	2人はだからバナナ	Matsumoto Moka	medium	0.616	0.264	Tachibana Kokoro	Matsumoto Moka
+0:23:53.29	0:23:54.93	intro	Matsumoto Moka	バナナ	Matsumoto Moka	medium	0.449	0.097	Fukui Karen	Matsumoto Moka
+0:23:54.96	0:23:57.31	intro	Takemoto Kurumi	バナナ、この間もやった	Takemoto Kurumi	medium	0.457	0.079	Akiyoshi Yuka	Takemoto Kurumi
+0:23:59.90	0:24:00.30	intro	Member	ありがとうございます	unsure	unsure	0.128	0.023	Fukui Karen	Eura Yuka
+0:24:06.28	0:24:07.52	intro	Takemoto Kurumi	ありがとうバイバイ	Takemoto Kurumi	medium	0.579	0.154	Yasui Hina	Takemoto Kurumi
+0:24:12.54	0:24:13.74	intro	Takemoto Kurumi	はいということでこの写真は	Takemoto Kurumi	medium	0.689	0.212	Akiyoshi Yuka	Takemoto Kurumi
+0:24:14.00	0:24:15.98	intro	Takemoto Kurumi	美味しいロゴルビーにて販売されるので	Takemoto Kurumi	medium	0.748	0.204	Eura Yuka	Takemoto Kurumi
+0:24:15.98	0:24:18.04	intro	Takemoto Kurumi	今日の記念にぜひお立ち寄りください	Takemoto Kurumi	medium	0.541	0.151	Imamura Maria	Takemoto Kurumi
+0:24:18.04	0:24:19.20	intro	Takemoto Kurumi	よろしくお願いします	unsure	unsure	0.508	0.165	Imamura Maria	Takemoto Kurumi
+0:24:20.22	0:24:20.94	intro	Member	よろしくお願いします	unsure	unsure	0.153	0.008	Fukui Karen	Imamura Maria
+0:24:27.33	0:24:29.55	intro	Takemoto Kurumi	ではここからは自己紹介をしていきたいと思います	Takemoto Kurumi	medium	0.725	0.26	Yasui Hina	Takemoto Kurumi
+0:24:29.55	0:24:30.93	intro	Takemoto Kurumi	今日のお題は	Takemoto Kurumi	medium	0.736	0.219	Yasui Hina	Takemoto Kurumi
+0:24:31.39	0:24:32.11	intro	Crowd	おー	unsure	unsure	0.156	0.019	Fukui Karen	Izawa Miyu
+0:24:34.05	0:24:36.79	intro	Takemoto Kurumi	1年頑張った自分へのご褒美です	Takemoto Kurumi	medium	0.72	0.246	Yasui Hina	Takemoto Kurumi
+0:24:36.79	0:24:38.87	intro	Takemoto Kurumi	それではじゃあココちゃんからお願いします	Takemoto Kurumi	medium	0.686	0.294	Fukui Karen	Takemoto Kurumi
+0:24:38.87	0:24:39.57	intro	Member	はい	unsure	unsure	0.278	0.094	Izawa Miyu	Takemoto Kurumi
+0:24:39.57	0:24:42.61	intro	Eguchi Kokoha	はいみんなココのことは探してください	Eguchi Kokoha	medium	0.695	0.306	Eura Yuka	Eguchi Kokoha
+0:24:43.41	0:24:44.63	intro	Member	ココにいる	unsure	unsure	0.17	0.027	Nagano Rara	Eura Yuka
+0:24:45.15	0:24:45.51	intro	Member	ありがとうございます	unsure	unsure	0.054	0.014	Fukui Karen	Nagano Rara
+0:24:48.85	0:24:50.35	intro	Eguchi Kokoha	いつでもここで待ってるけん	Eguchi Kokoha	medium	0.577	0.135	Imamura Maria	Eguchi Kokoha
+0:24:50.35	0:24:51.97	intro	Eguchi Kokoha	ココのとこに会いに来んねん	Eguchi Kokoha	medium	0.561	0.242	Izawa Miyu	Eguchi Kokoha
+0:24:51.97	0:24:55.09	intro	Eguchi Kokoha	長崎県出身、19歳のココちゃんこと江口心々華です。	Eguchi Kokoha	medium	0.809	0.29	Imamura Maria	Eguchi Kokoha
+0:24:55.11	0:24:56.13	intro	Member	ココちゃんこと江口心々華です。	unsure	unsure	0.29	0.027	Fukui Karen	Izawa Miyu
+0:24:58.68	0:24:59.00	intro	Member	ありがとうございます。	unsure	unsure	0.317	0.037	Yasui Hina	Fukui Karen
+0:25:00.99	0:25:04.74	intro	Eguchi Kokoha	私が1年間頑張ったご褒美に買いたいものは、	Eguchi Kokoha	medium	0.826	0.283	Izawa Miyu	Eguchi Kokoha
+0:25:05.32	0:25:07.64	intro	Eguchi Kokoha	本をいっぱい買いたいんですけど、	Eguchi Kokoha	medium	0.751	0.283	Izawa Miyu	Eguchi Kokoha
+0:25:08.32	0:25:10.76	intro	Eguchi Kokoha	そう、結構小説とか読むのが好きで、	Eguchi Kokoha	medium	0.886	0.324	Imamura Maria	Eguchi Kokoha
+0:25:10.92	0:25:13.52	intro	Eguchi Kokoha	本って結構高いんですよ、最近。	Eguchi Kokoha	medium	0.78	0.242	Imamura Maria	Eguchi Kokoha
+0:25:14.16	0:25:16.46	intro	Eguchi Kokoha	昔はなんか500円くらいで買ってたのに、	Eguchi Kokoha	medium	0.852	0.304	Imamura Maria	Eguchi Kokoha
+0:25:16.52	0:25:19.64	intro	Eguchi Kokoha	なんか1000円くらい超える本とかもいっぱいあって、	Eguchi Kokoha	medium	0.734	0.36	Izawa Miyu	Eguchi Kokoha
+0:25:19.82	0:25:23.02	intro	Eguchi Kokoha	だからいっぱい10冊くらい買いたいなって思うんですけど、	Eguchi Kokoha	medium	0.851	0.348	Imamura Maria	Eguchi Kokoha
+0:25:23.02	0:25:27.18	intro	Eguchi Kokoha	今私が持ってる本ですごい面白いのがあったので	Eguchi Kokoha	medium	0.884	0.318	Imamura Maria	Eguchi Kokoha
+0:25:27.18	0:25:29.22	intro	Eguchi Kokoha	ココッペに貸したんですよ	Eguchi Kokoha	medium	0.805	0.335	Imamura Maria	Eguchi Kokoha
+0:25:29.22	0:25:33.34	intro	Eguchi Kokoha	ココッペも本好きやけん読んでって言って貸したんですけど	Eguchi Kokoha	medium	0.798	0.302	Ishii Ayane	Eguchi Kokoha
+0:25:33.34	0:25:35.48	intro	Eguchi Kokoha	4ヶ月くらい帰ってきてなくて	Eguchi Kokoha	medium	0.812	0.264	Izawa Miyu	Eguchi Kokoha
+0:25:37.30	0:25:38.88	intro	Tachibana Kokoro	全く読んでないです	Tachibana Kokoro	medium	0.468	0.099	Ishii Ayane	Tachibana Kokoro
+0:25:40.96	0:25:44.94	intro	Eguchi Kokoha	聞いた話によると自分の本棚に飾ってるらしくて	Eguchi Kokoha	medium	0.864	0.328	Imamura Maria	Eguchi Kokoha
+0:25:46.06	0:25:50.40	intro	Eguchi Kokoha	早く読んで一緒に語りたいなって思います	Eguchi Kokoha	medium	0.726	0.369	Imamura Maria	Eguchi Kokoha
+0:25:50.40	0:25:51.66	intro	Eguchi Kokoha	今日いちいち楽しみましょうよ	Eguchi Kokoha	medium	0.561	0.164	Ishii Ayane	Eguchi Kokoha
+0:25:51.66	0:25:52.22	intro	Eguchi Kokoha	よろしくお願いします！	unsure	unsure	0.141	0.106	Fukui Karen	Eguchi Kokoha
+0:25:57.62	0:26:00.56	intro	Eura Yuka	私が耳を傾けたらゆうかとゆうかとゆうかお願いします	Eura Yuka	medium	0.812	0.203	Fukui Karen	Eura Yuka
+0:26:01.66	0:26:04.72	intro	Eura Yuka	いつも愉快なゆうか	Eura Yuka	medium	0.75	0.15	Fukui Karen	Eura Yuka
+0:26:04.72	0:26:08.15	intro	Member	これは私はゆうか	unsure	unsure	0.454	0.039	Yasui Hina	Takemoto Kurumi
+0:26:08.82	0:26:09.22	intro	Member	ありがとうございます	unsure	unsure	0.198	0.03	Nagano Rara	Fukui Karen
+0:26:09.79	0:26:12.81	intro	Eura Yuka	笑顔のボールでみんなの心にゴールを決めたい	Eura Yuka	medium	0.783	0.235	Fukui Karen	Eura Yuka
+0:26:14.18	0:26:18.54	intro	Eura Yuka	福岡県出身、中学3年生、15歳の江浦優香です。よろしくお願いします。	Eura Yuka	medium	0.875	0.246	Yasui Hina	Eura Yuka
+0:26:19.02	0:26:19.70	intro	Izawa Miyu	ゆうか！	unsure	unsure	0.359	0.127	Ishii Ayane	Izawa Miyu
+0:26:24.32	0:26:29.86	intro	Eura Yuka	私が今年頑張ったご褒美にしたいことは、今年やっぱり勉強すごい頑張ってるんですよ。	Eura Yuka	medium	0.88	0.271	Yasui Hina	Eura Yuka
+0:26:29.96	0:26:30.72	intro	Eura Yuka	今もなんですけど。	Eura Yuka	medium	0.502	0.199	Yasui Hina	Eura Yuka
+0:26:31.36	0:26:33.52	intro	Eura Yuka	それでやっぱり遊び足りないので、	Eura Yuka	medium	0.837	0.288	Yasui Hina	Eura Yuka
+0:26:33.82	0:26:38.88	intro	Eura Yuka	受験終わったら栗奈さんに疲れ果てるまで、	Eura Yuka	medium	0.887	0.296	Yasui Hina	Eura Yuka
+0:26:39.04	0:26:42.40	intro	Eura Yuka	私が飽きるまですごい遊んでほしいんですけど。	Eura Yuka	medium	0.88	0.234	Fukui Karen	Eura Yuka
+0:26:42.70	0:26:46.08	intro	Kuriyama Rina	だってなんか喋りながらちょっと目合ったもんね、何回か。	Kuriyama Rina	medium	0.755	0.224	Ihara Hanna	Kuriyama Rina
+0:26:47.30	0:26:50.00	intro	Eura Yuka	クイーンさんが疲れてもう無理って言われても	Eura Yuka	medium	0.841	0.288	Yasui Hina	Eura Yuka
+0:26:50.00	0:26:52.80	intro	Eura Yuka	私が飽きるまで遊んでもらいたくて	Eura Yuka	medium	0.816	0.162	Yasui Hina	Eura Yuka
+0:26:53.58	0:26:55.44	intro	Kuriyama Rina	もう一人ぐらい若いの連れて行こうよ	Kuriyama Rina	medium	0.713	0.233	Imamura Maria	Kuriyama Rina
+0:26:55.44	0:26:59.78	intro	Eura Yuka	じゃあそれでたくさんのメンバーを引き連れて	Eura Yuka	medium	0.828	0.198	Nagano Rara	Eura Yuka
+0:27:00.44	0:27:03.72	intro	Eura Yuka	たくさんたくさん遊び回りたいなって思います	Eura Yuka	medium	0.87	0.266	Fukui Karen	Eura Yuka
+0:27:03.72	0:27:05.46	intro	Eura Yuka	今日は一日よろしくお願いします	Eura Yuka	medium	0.794	0.158	Yasui Hina	Eura Yuka
+0:27:10.78	0:27:12.32	intro	Takemoto Kurumi	あなたのハートをくるみたい	Takemoto Kurumi	medium	0.776	0.258	Fukui Karen	Takemoto Kurumi
+0:27:14.44	0:27:14.76	intro	Member	ありがとうございます	unsure	unsure	0.279	0.016	Izawa Miyu	Takemoto Kurumi
+0:27:15.18	0:27:16.96	intro	Takemoto Kurumi	クルタンこと竹本くるみです	Takemoto Kurumi	medium	0.796	0.295	Eura Yuka	Takemoto Kurumi
+0:27:17.42	0:27:17.74	intro	Member	ありがとうございます	unsure	unsure	0.125	0.016	Fukui Karen	Nagano Rara
+0:27:22.21	0:27:22.65	intro	Member	ありがとうございます	unsure	unsure	0.417	0.035	Akiyoshi Yuka	Takemoto Kurumi
+0:27:23.23	0:27:29.21	intro	Takemoto Kurumi	はい私の1年最後にご褒美はシャワーヘッドを買いたいんですけれども	Takemoto Kurumi	medium	0.911	0.359	Yasui Hina	Takemoto Kurumi
+0:27:29.21	0:27:35.51	intro	Takemoto Kurumi	私はずっとお家にもともと借りたお家についてるシャワーヘッドを使っているんですけど	Takemoto Kurumi	medium	0.892	0.352	Yasui Hina	Takemoto Kurumi
+0:27:35.51	0:27:41.41	intro	Takemoto Kurumi	やっぱ冬になるとガス代とか水道代とかが高くなるんですよね	Takemoto Kurumi	medium	0.872	0.335	Yasui Hina	Takemoto Kurumi
+0:27:41.41	0:27:47.83	intro	Takemoto Kurumi	だからそれが困るので節水をしたいなと思いましてシャワーヘッドを買いたいと思います	Takemoto Kurumi	medium	0.899	0.321	Yasui Hina	Takemoto Kurumi
+0:27:47.83	0:27:50.11	intro	Takemoto Kurumi	はい今日は1日よろしくお願いします	Takemoto Kurumi	medium	0.749	0.309	Imamura Maria	Takemoto Kurumi
+0:27:53.37	0:27:54.07	intro	Member	はい	unsure	unsure	0.1	0.013	Fukui Karen	Nagano Rara
+0:27:54.07	0:27:57.31	intro	Matsumoto Moka	私が耳を傾けたらもかぴとかわいいよってお願いします	Matsumoto Moka	medium	0.904	0.382	Ihara Hanna	Matsumoto Moka
+0:27:58.83	0:28:01.97	intro	Matsumoto Moka	いちご畑から生まれたもかぴ	Matsumoto Moka	medium	0.77	0.329	Ihara Hanna	Matsumoto Moka
+0:28:02.79	0:28:04.95	intro	Matsumoto Moka	今日もいちごの花みたいにかわいい?	Matsumoto Moka	medium	0.862	0.298	Ihara Hanna	Matsumoto Moka
+0:28:05.07	0:28:06.07	intro	Member	かわいいよ	unsure	unsure	0.084	0.074	Matsumoto Moka	Fukui Karen
+0:28:07.21	0:28:07.57	intro	Member	ありがとうございます	unsure	unsure	0.104	0.003	Ihara Hanna	Yasui Hina
+0:28:08.03	0:28:11.19	intro	Matsumoto Moka	熊本県出身18歳の松本もかです	Matsumoto Moka	medium	0.922	0.409	Ihara Hanna	Matsumoto Moka
+0:28:11.19	0:28:12.11	intro	Matsumoto Moka	よろしくお願いします	unsure	unsure	0.582	0.168	Ihara Hanna	Matsumoto Moka
+0:28:12.11	0:28:13.37	intro	Member	もかぴ	unsure	unsure	0.192	0.047	Izawa Miyu	Fukui Karen
+0:28:16.54	0:28:22.04	intro	Matsumoto Moka	ありがとうございます私が1年頑張ったご褒美を買うならパジャマが欲しいんですけど	Matsumoto Moka	medium	0.918	0.386	Ihara Hanna	Matsumoto Moka
+0:28:22.18	0:28:26.14	intro	Matsumoto Moka	最近お誕生日あ最近あ1ヶ月前	Matsumoto Moka	medium	0.887	0.392	Ihara Hanna	Matsumoto Moka
+0:28:26.14	0:28:28.96	intro	Matsumoto Moka	お誕生日でお友達からパジャマをもらったん	Matsumoto Moka	medium	0.852	0.37	Ihara Hanna	Matsumoto Moka
+0:28:28.96	0:28:35.30	intro	Matsumoto Moka	ですね そのパジャマの生地がめちゃくちゃよくてふわふわでもうそれを着るとめちゃくちゃぐっすり	Matsumoto Moka	medium	0.851	0.422	Ihara Hanna	Matsumoto Moka
+0:28:35.30	0:28:39.56	intro	Matsumoto Moka	眠れるようになったんですよ だからいいパジャマを買ってゆっくり休みたいなと思います	Matsumoto Moka	medium	0.871	0.36	Tachibana Kokoro	Matsumoto Moka
+0:28:39.96	0:28:41.68	intro	Matsumoto Moka	はい今日は1日よろしくお願いします	Matsumoto Moka	medium	0.785	0.245	Ihara Hanna	Matsumoto Moka
+0:28:41.68	0:28:41.76	intro	Member	お願いします	unsure	unsure				
+0:28:46.75	0:28:47.35	intro	Member	はい私が	unsure	unsure	0.456	0.073	Fukui Karen	Nagano Rara
+0:28:48.47	0:28:49.27	intro	Member	大丈夫大丈夫	unsure	unsure	0.423	0.013	Yasui Hina	Eura Yuka
+0:28:49.93	0:28:52.25	intro	Nagano Rara	はい私が何%って聞いたら	Nagano Rara	medium	0.825	0.333	Eura Yuka	Nagano Rara
+0:28:52.25	0:28:53.51	intro	Nagano Rara	ララパーセントってお願いします	Nagano Rara	medium	0.772	0.234	Eura Yuka	Nagano Rara
+0:28:53.51	0:28:54.77	intro	Crowd	はーい	unsure	unsure	0.646	0.3	Eura Yuka	Nagano Rara
+0:28:55.39	0:28:56.95	intro	Nagano Rara	今日の気分は何%	Nagano Rara	medium	0.828	0.306	Eura Yuka	Nagano Rara
+0:28:57.53	0:28:58.93	intro	Member	ララパーセント	unsure	unsure	0.3	0.033	Ishii Ayane	Fukui Karen
+0:28:59.47	0:29:01.31	intro	Nagano Rara	愛の愛は何%	Nagano Rara	medium	0.775	0.221	Eura Yuka	Nagano Rara
+0:29:01.85	0:29:03.01	intro	Member	ララパーセント	unsure	unsure	0.144	0.041	Izawa Miyu	Takemoto Kurumi
+0:29:04.06	0:29:05.74	intro	Nagano Rara	ララのダンスは100%	Nagano Rara	medium	0.804	0.288	Eura Yuka	Nagano Rara
+0:29:07.85	0:29:09.29	intro	Nagano Rara	ララパーセント	Nagano Rara	medium	0.595	0.137	Izawa Miyu	Nagano Rara
+0:29:09.29	0:29:09.59	intro	Member	ありがとうございます	unsure	unsure	0.098	0.034	Fukui Karen	Nagano Rara
+0:29:11.55	0:29:14.05	intro	Nagano Rara	長崎県出身16歳ララパこと	Nagano Rara	medium	0.832	0.232	Eura Yuka	Nagano Rara
+0:29:14.05	0:29:16.21	intro	Nagano Rara	ことはながのららですよろしくお願いしまーす	Nagano Rara	medium	0.809	0.264	Eura Yuka	Nagano Rara
+0:29:21.52	0:29:26.06	intro	Nagano Rara	はい私が今年頑張ったご褒美なんですけどあの私はにゃんちゃん、	Nagano Rara	medium	0.882	0.394	Eura Yuka	Nagano Rara
+0:29:26.20	0:29:28.20	intro	Nagano Rara	猫ちゃんをあの買ってて	Nagano Rara	medium	0.801	0.414	Eura Yuka	Nagano Rara
+0:29:28.76	0:29:32.70	intro	Nagano Rara	でその猫ちゃんがあんまり私は結構懐いてると思ってたんです	Nagano Rara	medium	0.882	0.373	Eura Yuka	Nagano Rara
+0:29:32.70	0:29:36.36	intro	Nagano Rara	けどあのおばあちゃんにめっちゃ懐いててそれを見たらなんか	Nagano Rara	medium	0.827	0.366	Eura Yuka	Nagano Rara
+0:29:36.90	0:29:40.70	intro	Nagano Rara	えー私懐いてないんだみたいな思ったのでちょっとたくさん	Nagano Rara	medium	0.856	0.375	Eura Yuka	Nagano Rara
+0:29:40.70	0:29:43.94	intro	Nagano Rara	そのご褒美として懐いてもらいたいなーって	Nagano Rara	medium	0.838	0.351	Eura Yuka	Nagano Rara
+0:29:43.94	0:29:45.24	intro	Nagano Rara	って思うので	Nagano Rara	medium	0.606	0.318	Eura Yuka	Nagano Rara
+0:29:45.94	0:29:47.44	intro	Nagano Rara	今日は一日にゃんにゃんって	Nagano Rara	medium	0.693	0.361	Ishii Ayane	Nagano Rara
+0:29:47.44	0:29:48.74	intro	Nagano Rara	よりさんみたいに	Nagano Rara	medium	0.75	0.349	Ishii Ayane	Nagano Rara
+0:29:49.92	0:29:50.96	intro	Member	にゃんにゃんって	unsure	unsure	0.355	0.071	Izawa Miyu	Akiyoshi Yuka
+0:29:50.96	0:29:53.08	intro	Member	にゃんにゃんって	unsure	unsure	0.369	0.036	Akiyoshi Yuka	Ihara Hanna
+0:29:53.08	0:29:55.00	intro	Nagano Rara	一日にゃんにゃんって	Nagano Rara	medium	0.571	0.249	Akiyoshi Yuka	Nagano Rara
+0:29:55.00	0:29:56.38	intro	Nagano Rara	頑張りたいと思います	unsure	unsure	0.384	0.121	Yasui Hina	Nagano Rara
+0:29:57.20	0:29:57.92	intro	Member	よろしくお願いします	unsure	unsure	0.405	0.077	Fukui Karen	Nagano Rara
+0:30:04.20	0:30:05.86	intro	Ishii Ayane	私がマイクを向けたら	Ishii Ayane	medium	0.848	0.343	Tachibana Kokoro	Ishii Ayane
+0:30:05.86	0:30:06.94	intro	Ishii Ayane	あやねいろうと	Ishii Ayane	medium	0.524	0.148	Eura Yuka	Ishii Ayane
+0:30:08.26	0:30:09.58	intro	Ishii Ayane	あやねいろうと	Ishii Ayane	medium	0.507	0.139	Akiyoshi Yuka	Ishii Ayane
+0:30:10.02	0:30:10.36	intro	Member	お願いします	unsure	unsure	0.175	0.012	Fukui Karen	Takemoto Kurumi
+0:30:11.30	0:30:11.86	intro	Crowd	はーい	unsure	unsure	0.229	0.025	Izawa Miyu	Yasui Hina
+0:30:11.86	0:30:13.62	intro	Member	いきまーす	unsure	unsure	0.324	0.014	Izawa Miyu	Ishii Ayane
+0:30:13.62	0:30:17.20	intro	Ishii Ayane	この音色は、あやね色	Ishii Ayane	medium	0.707	0.25	Eura Yuka	Ishii Ayane
+0:30:17.20	0:30:20.66	intro	Ishii Ayane	あなたの心も、あやね色	Ishii Ayane	medium	0.728	0.34	Eura Yuka	Ishii Ayane
+0:30:21.27	0:30:21.61	intro	Member	ありがとうございます	unsure	unsure	0.294	0.078	Kuriyama Rina	Ishii Ayane
+0:30:22.19	0:30:23.35	intro	Ishii Ayane	福岡県出身	Ishii Ayane	medium	0.768	0.255	Akiyoshi Yuka	Ishii Ayane
+0:30:23.35	0:30:25.37	intro	Ishii Ayane	今日は珍しく高めツインをした	Ishii Ayane	medium	0.797	0.413	Eguchi Kokoha	Ishii Ayane
+0:30:26.11	0:30:26.87	intro	Member	ハタチ	unsure	unsure	0.269	0.032	Izawa Miyu	Ishii Ayane
+0:30:27.89	0:30:29.90	intro	Ishii Ayane	チームKIVの石井彩音です	Ishii Ayane	medium	0.763	0.237	Eura Yuka	Ishii Ayane
+0:30:29.90	0:30:30.96	intro	Ishii Ayane	よろしくお願いします	unsure	unsure	0.712	0.353	Izawa Miyu	Ishii Ayane
+0:30:30.96	0:30:31.82	intro	Member	ハタチ	unsure	unsure	0.117	0.092	Ishii Ayane	Izawa Miyu
+0:30:31.82	0:30:32.60	intro	Member	ありがとうございます	unsure	unsure	0.04	0.001	Izawa Miyu	Nagano Rara
+0:30:37.68	0:30:41.14	intro	Ishii Ayane	私の今年頑張ってご褒美にあげたいものは	Ishii Ayane	medium	0.889	0.373	Tachibana Kokoro	Ishii Ayane
+0:30:41.14	0:30:43.16	intro	Ishii Ayane	めちゃくちゃ考えたんですけど	Ishii Ayane	medium	0.799	0.267	Akiyoshi Yuka	Ishii Ayane
+0:30:43.16	0:30:48.06	intro	Ishii Ayane	やっぱりハタチに何か自分に送りたいなって考えたんですけど	Ishii Ayane	medium	0.905	0.348	Tachibana Kokoro	Ishii Ayane
+0:30:48.06	0:30:51.64	intro	Ishii Ayane	私定期的に自分にめちゃくちゃご褒美をあげるタイプで	Ishii Ayane	medium	0.737	0.209	Akiyoshi Yuka	Ishii Ayane
+0:30:51.64	0:30:54.92	intro	Ishii Ayane	今本当になかなか欲しいものが思い当たらないので	Ishii Ayane	medium	0.837	0.379	Eura Yuka	Ishii Ayane
+0:30:55.66	0:31:00.04	intro	Ishii Ayane	皆さんに2026年最後まで大きな愛を伝えてもらいたいと思います	Ishii Ayane	medium	0.852	0.327	Tachibana Kokoro	Ishii Ayane
+0:31:00.04	0:31:02.32	intro	Ishii Ayane	今日は一日よろしくお願いします	Ishii Ayane	medium	0.755	0.314	Tachibana Kokoro	Ishii Ayane
+0:31:07.35	0:31:10.33	intro	Ihara Hanna	私がマイクを向けたらハンチャカチャンってお願いします	Ihara Hanna	medium	0.867	0.264	Morisaki Saaya	Ihara Hanna
+0:31:10.50	0:31:11.68	intro	Crowd	はーい	unsure	unsure	0.55	0.069	Fukui Karen	Ihara Hanna
+0:31:11.83	0:31:14.46	intro	Ihara Hanna	キズナでつないだみんなの愛	Ihara Hanna	medium	0.767	0.158	Fukui Karen	Ihara Hanna
+0:31:14.46	0:31:16.60	intro	Member	ハンチャカチャン	unsure	unsure	0.217	0.045	Fukui Karen	Izawa Miyu
+0:31:17.08	0:31:18.08	intro	Ihara Hanna	いただきました	Ihara Hanna	medium	0.754	0.248	Morisaki Saaya	Ihara Hanna
+0:31:18.08	0:31:21.10	intro	Ihara Hanna	大分県出身高校1年生15歳	Ihara Hanna	medium	0.849	0.22	Morisaki Saaya	Ihara Hanna
+0:31:21.10	0:31:23.28	intro	Ihara Hanna	ちょっとおちょこちょいないいはらはなです	Ihara Hanna	medium	0.839	0.282	Matsumoto Moka	Ihara Hanna
+0:31:23.28	0:31:25.38	intro	Ihara Hanna	ハンチャンって呼んでください。よろしくお願いします。	Ihara Hanna	medium	0.831	0.187	Morisaki Saaya	Ihara Hanna
+0:31:25.88	0:31:26.50	intro	Member	ハンチャン!	unsure	unsure	0.2	0.034	Ishii Ayane	Nagano Rara
+0:31:29.92	0:31:30.28	intro	Member	ありがとうございます。	unsure	unsure	0.296	0.067	Takemoto Kurumi	Ihara Hanna
+0:31:32.04	0:31:35.98	intro	Ihara Hanna	私の1年に自分にあげたいご褒美なんですけど、	Ihara Hanna	medium	0.877	0.283	Akiyoshi Yuka	Ihara Hanna
+0:31:36.78	0:31:42.52	intro	Ihara Hanna	私は2026年は、結構ガチャガチャキャラとダジャレキャラで頑張ってたんですよ。	Ihara Hanna	medium	0.905	0.338	Morisaki Saaya	Ihara Hanna
+0:31:42.70	0:31:45.50	intro	Ihara Hanna	でも、ガチャガチャキャラで頑張ってたんですけど、	Ihara Hanna	medium	0.851	0.234	Fukui Karen	Ihara Hanna
+0:31:45.98	0:31:49.24	intro	Ihara Hanna	今、カレンレンもめっちゃガチャガチャしてるらしくて、	Ihara Hanna	medium	0.86	0.307	Fukui Karen	Ihara Hanna
+0:31:49.24	0:31:55.18	intro	Ihara Hanna	そうなんかXにもなんか載せててめっちゃしててガチャガチャキャラをちょっと撮られそうなので	Ihara Hanna	medium	0.915	0.323	Morisaki Saaya	Ihara Hanna
+0:31:55.72	0:32:00.84	intro	Ihara Hanna	あの2027年も撮られないようにお年玉でいっぱいガチャガチャを回したいなって思います	Ihara Hanna	medium	0.92	0.27	Akiyoshi Yuka	Ihara Hanna
+0:32:00.84	0:32:02.46	intro	Ihara Hanna	はい今日は一日よろしくお願いします	Ihara Hanna	medium	0.685	0.235	Fukui Karen	Ihara Hanna
+0:32:02.46	0:32:04.20	intro	Crowd	イエーイ	unsure	unsure	0.347	0.032	Fukui Karen	Ihara Hanna
+0:32:06.28	0:32:09.76	intro	Izawa Miyu	はい私がマイクを向けたらふーって言ってくださいお願いします	Izawa Miyu	medium	0.807	0.24	Fukui Karen	Izawa Miyu
+0:32:10.46	0:32:11.18	intro	Crowd	はーい	unsure	unsure	0.077	0.031	Kuriyama Rina	Fukui Karen
+0:32:11.18	0:32:13.97	intro	Izawa Miyu	はいほんわかスマイル担当、今日という	Izawa Miyu	medium	0.827	0.248	Morisaki Saaya	Izawa Miyu
+0:32:14.00	0:32:16.44	intro	Izawa Miyu	一日を永遠の一日に変えてみせるけん	Izawa Miyu	medium	0.865	0.302	Kuriyama Rina	Izawa Miyu
+0:32:16.44	0:32:21.56	intro	Izawa Miyu	ありがとうございます福岡県出身夏生まれの二十歳	Izawa Miyu	medium	0.89	0.352	Yasui Hina	Izawa Miyu
+0:32:21.56	0:32:23.12	intro	Izawa Miyu	伊沢美優ですよろしくお願いします	Izawa Miyu	medium	0.769	0.311	Eguchi Kokoha	Izawa Miyu
+0:32:27.16	0:32:28.50	intro	Member	ありがとうございます	unsure	unsure	-0.028	0.001	Fukui Karen	Imamura Maria
+0:32:29.59	0:32:33.65	intro	Izawa Miyu	はい私が今年頑張ったご褒美に自分にプレゼントしたい	Izawa Miyu	medium	0.877	0.271	Morisaki Saaya	Izawa Miyu
+0:32:33.65	0:32:37.95	intro	Izawa Miyu	ものはカニクリームコロッケなんですけど	Izawa Miyu	medium	0.866	0.318	Imamura Maria	Izawa Miyu
+0:32:37.95	0:32:41.39	intro	Izawa Miyu	冬っていろんな種類のコロッケがこう流通するじゃないですか	Izawa Miyu	medium	0.825	0.216	Imamura Maria	Izawa Miyu
+0:32:41.39	0:32:46.29	intro	Izawa Miyu	有名なグラタンコロッケとかノーマルコロッケとかあると思うんですけど	Izawa Miyu	medium	0.854	0.227	Imamura Maria	Izawa Miyu
+0:32:46.29	0:32:48.71	intro	Izawa Miyu	私はその中でも一番グラタン	Izawa Miyu	medium	0.865	0.304	Imamura Maria	Izawa Miyu
+0:32:48.71	0:32:51.05	intro	Izawa Miyu	その中でも一番	Izawa Miyu	medium	0.771	0.253	Kuriyama Rina	Izawa Miyu
+0:32:53.57	0:32:55.89	intro	Izawa Miyu	カニクリームコロッケが大好きなんですよ	Izawa Miyu	medium	0.782	0.31	Eguchi Kokoha	Izawa Miyu
+0:32:56.33	0:32:59.55	intro	Izawa Miyu	今日のお弁当もカニクリームコロッケ弁当	Izawa Miyu	medium	0.861	0.296	Eguchi Kokoha	Izawa Miyu
+0:32:59.55	0:33:02.01	intro	Izawa Miyu	本当に幸せいっぱいだし	Izawa Miyu	medium	0.827	0.183	Kuriyama Rina	Izawa Miyu
+0:33:02.01	0:33:05.15	intro	Izawa Miyu	カニクリームコロッケは本当に美味しすぎるので	Izawa Miyu	medium	0.857	0.264	Kuriyama Rina	Izawa Miyu
+0:33:05.73	0:33:08.53	intro	Izawa Miyu	金輪際カニクリームコロッケを	Izawa Miyu	medium	0.888	0.265	Kuriyama Rina	Izawa Miyu
+0:33:08.53	0:33:11.67	intro	Izawa Miyu	神クリームコロッケって呼ばせていただきたいと思います	Izawa Miyu	medium	0.869	0.263	Imamura Maria	Izawa Miyu
+0:33:11.67	0:33:13.15	intro	Izawa Miyu	え、なんか変わることある	Izawa Miyu	medium	0.528	0.086	Imamura Maria	Izawa Miyu
+0:33:13.15	0:33:14.39	intro	Member	神よね	unsure	unsure	0.237	0.006	Morisaki Saaya	Yasui Hina
+0:33:14.79	0:33:15.43	intro	Member	そう、神	unsure	unsure	0.302	0.025	Imamura Maria	Izawa Miyu
+0:33:16.15	0:33:18.37	intro	Imamura Maria	神クリームコロッケだよね	Imamura Maria	medium	0.541	0.136	Morisaki Saaya	Imamura Maria
+0:33:18.83	0:33:21.07	intro	Kuriyama Rina	もうちょっと分かりやすいボタンやってもらってもらっていい?	Kuriyama Rina	medium	0.716	0.238	Yasui Hina	Kuriyama Rina
+0:33:21.41	0:33:22.03	intro	Member	すいません	unsure	unsure	0.145	0.017	Imamura Maria	Ihara Hanna
+0:33:22.03	0:33:23.89	intro	Member	難しい	unsure	unsure	0.296	0.012	Fukui Karen	Imamura Maria
+0:33:23.89	0:33:25.21	intro	Izawa Miyu	出直していきます	Izawa Miyu	medium	0.782	0.314	Imamura Maria	Izawa Miyu
+0:33:25.21	0:33:27.11	intro	Izawa Miyu	はい、今日も一日よろしくお願いします	Izawa Miyu	medium	0.71	0.172	Eguchi Kokoha	Izawa Miyu
+0:33:27.49	0:33:28.71	intro	Crowd	イエーイ	unsure	unsure	0.126	0.021	Kuriyama Rina	Fukui Karen
+0:33:31.18	0:33:35.16	intro	Imamura Maria	はい、群馬県出身の23歳チームKIVの今村真莉愛です	Imamura Maria	medium	0.777	0.227	Izawa Miyu	Imamura Maria
+0:33:35.29	0:33:36.21	intro	Member	まりあ！	unsure	unsure	0.194	0.032	Eura Yuka	Fukui Karen
+0:33:38.94	0:33:39.30	intro	Member	ありがとうございます	unsure	unsure	0.339	0.02	Takemoto Kurumi	Izawa Miyu
+0:33:39.92	0:33:40.28	intro	Member	ありがとうございます	unsure	unsure	0.312	0.027	Kuriyama Rina	Imamura Maria
+0:33:40.28	0:33:44.26	intro	Imamura Maria	ありがとうございます私はご褒美にコミュ力が欲しいんですけど私	Imamura Maria	medium	0.891	0.241	Izawa Miyu	Imamura Maria
+0:33:44.26	0:33:47.64	intro	Imamura Maria	はの年上の方と話すのは 結構得意なんですよ	Imamura Maria	medium	0.89	0.291	Morisaki Saaya	Imamura Maria
+0:33:47.64	0:33:52.60	intro	Imamura Maria	でファンの人とも結構仲良く話せるタイプの年上の人と決めつけちゃったんですけど	Imamura Maria	medium	0.905	0.296	Akiyoshi Yuka	Imamura Maria
+0:33:52.82	0:33:56.86	intro	Imamura Maria	仲良く話せるタイプなんですけど年下になるとなんか	Imamura Maria	medium	0.905	0.301	Kuriyama Rina	Imamura Maria
+0:33:56.86	0:33:59.16	intro	Imamura Maria	急にちょっと難しく感じるようになっちゃって、私あの	Imamura Maria	medium	0.882	0.309	Kuriyama Rina	Imamura Maria
+0:34:00.08	0:34:03.80	intro	Imamura Maria	私ココッペがすごい好きで結構	Imamura Maria	medium	0.824	0.274	Izawa Miyu	Imamura Maria
+0:34:03.80	0:34:07.06	intro	Imamura Maria	会うたびにココッペかわいいねって言ってるんですけど	Imamura Maria	medium	0.81	0.201	Eguchi Kokoha	Imamura Maria
+0:34:07.06	0:34:08.82	intro	Imamura Maria	その後の会話何も続けない	Imamura Maria	medium	0.723	0.219	Akiyoshi Yuka	Imamura Maria
+0:34:10.08	0:34:12.88	intro	Imamura Maria	ココッペとはかわいいねっていう会話しかできてない	Imamura Maria	medium	0.749	0.232	Akiyoshi Yuka	Imamura Maria
+0:34:14.00	0:34:14.74	intro	Member	かわいいね	unsure	unsure	0.281	0.051	Tachibana Kokoro	Nagano Rara
+0:34:14.96	0:34:15.52	intro	Member	ありがとうございます	unsure	unsure	0.439	0.06	Ishii Ayane	Tachibana Kokoro
+0:34:17.32	0:34:20.10	intro	Imamura Maria	みたいになるんですけど、あともう一つ、ざわちも今日	Imamura Maria	medium	0.807	0.314	Eguchi Kokoha	Imamura Maria
+0:34:20.54	0:34:24.66	intro	Imamura Maria	さっき言ってたカミクリームコロッケはどうですかって	Imamura Maria	medium	0.899	0.252	Akiyoshi Yuka	Imamura Maria
+0:34:24.66	0:34:27.58	intro	Imamura Maria	すごいMCの練習を私にしてきてくれて	Imamura Maria	medium	0.833	0.29	Kuriyama Rina	Imamura Maria
+0:34:28.04	0:34:31.12	intro	Imamura Maria	なんかカミクリームコロッケとカミクリームコロッケって	Imamura Maria	medium	0.879	0.252	Akiyoshi Yuka	Imamura Maria
+0:34:31.12	0:34:33.44	intro	Imamura Maria	ちょっと伝わりづらいなと思ってたんですけど	Imamura Maria	medium	0.845	0.31	Akiyoshi Yuka	Imamura Maria
+0:34:33.98	0:34:35.48	intro	Imamura Maria	え、いいと思うって言っちゃった	Imamura Maria	medium	0.622	0.17	Kuriyama Rina	Imamura Maria
+0:34:35.48	0:34:38.34	intro	Kuriyama Rina	ほら、その結果こうなっちゃったんだから	Kuriyama Rina	medium	0.46	0.093	Izawa Miyu	Kuriyama Rina
+0:34:38.34	0:34:41.70	intro	Imamura Maria	もう私の責任でちょっとね、ごめんね	Imamura Maria	medium	0.871	0.278	Eguchi Kokoha	Imamura Maria
+0:34:41.70	0:34:43.02	intro	Izawa Miyu	でもいい勉強になりました	Izawa Miyu	medium	0.765	0.245	Imamura Maria	Izawa Miyu
+0:34:44.82	0:34:47.36	intro	Imamura Maria	はい、なのでコミュ力をちゃんと鍛えたいと思います。	Imamura Maria	medium	0.794	0.271	Eguchi Kokoha	Imamura Maria
+0:34:47.74	0:34:48.86	intro	Imamura Maria	はい、今日もよろしくお願いします。	Imamura Maria	medium	0.565	0.116	Izawa Miyu	Imamura Maria
+0:34:53.41	0:34:57.61	intro	Yasui Hina	はい、2月9日、肉の日まで、牛タン、豚タン、ひなタン。	Yasui Hina	medium	0.859	0.275	Eura Yuka	Yasui Hina
+0:34:57.67	0:34:58.92	intro	Member	おはようございます。	unsure	unsure	0.579	0.046	Eura Yuka	Yasui Hina
+0:34:58.98	0:35:01.04	intro	Yasui Hina	ちゃんポイントは、明るい元気なところ、お肉大好き、	Yasui Hina	medium	0.857	0.276	Izawa Miyu	Yasui Hina
+0:35:01.10	0:35:03.16	intro	Yasui Hina	福岡県出身、高校1年生、15歳、	Yasui Hina	medium	0.83	0.219	Izawa Miyu	Yasui Hina
+0:35:03.18	0:35:04.48	intro	Yasui Hina	ひなたんことやすひなです。	Yasui Hina	medium	0.729	0.143	Fukui Karen	Yasui Hina
+0:35:04.68	0:35:05.24	intro	Member	ひなさん。	unsure	unsure	0.328	0.007	Yasui Hina	Izawa Miyu
+0:35:07.29	0:35:08.25	intro	Member	ありがとうございます	unsure	unsure	0.145	0.024	Izawa Miyu	Ishii Ayane
+0:35:09.11	0:35:12.89	intro	Yasui Hina	ひなの1年のご褒美は、	Yasui Hina	medium	0.857	0.275	Fukui Karen	Yasui Hina
+0:35:12.99	0:35:16.61	intro	Yasui Hina	大好きな先輩とご飯に行くことと、	Yasui Hina	medium	0.908	0.275	Fukui Karen	Yasui Hina
+0:35:16.73	0:35:19.87	intro	Yasui Hina	KIVのみんなでカルフォルニア州に行くことなんです。	Yasui Hina	medium	0.904	0.298	Fukui Karen	Yasui Hina
+0:35:21.11	0:35:23.59	intro	Member	すごいビッグな夢だ。	unsure	unsure	0.435	0.023	Akiyoshi Yuka	Ihara Hanna
+0:35:23.71	0:35:30.19	intro	Yasui Hina	カルフォルニア州はユニコーンがいっぱいいるらしいんですっていう有名な場所なんですよ。	Yasui Hina	medium	0.88	0.264	Eura Yuka	Yasui Hina
+0:35:30.75	0:35:34.63	intro	Yasui Hina	だから警報をみんなで探したらすぐ見つかるんじゃないかな	Yasui Hina	medium	0.796	0.251	Eura Yuka	Yasui Hina
+0:35:34.63	0:35:35.37	intro	Akiyoshi Yuka	ずっと探してるんだよね	Akiyoshi Yuka	medium	0.59	0.127	Imamura Maria	Akiyoshi Yuka
+0:35:35.37	0:35:37.95	intro	Member	14年間ずっと探し続けてるんですけど	unsure	unsure	0.51	0.026	Yasui Hina	Akiyoshi Yuka
+0:35:37.95	0:35:38.71	intro	Morisaki Saaya	探しに行こうね	Morisaki Saaya	medium	0.5	0.09	Tanaka Iori	Morisaki Saaya
+0:35:38.71	0:35:44.77	intro	Yasui Hina	探しに行きたいので1年のご褒美として警報をみんなを連れてカルフォルニア州に行きたいと思います	Yasui Hina	medium	0.93	0.278	Eura Yuka	Yasui Hina
+0:35:45.15	0:35:46.75	intro	Yasui Hina	今日は一日よろしくお願いします	Yasui Hina	medium	0.656	0.092	Ihara Hanna	Yasui Hina
+0:35:52.89	0:35:55.33	intro	Morisaki Saaya	皆さん一緒に手拍子とコールお願いします	Morisaki Saaya	medium	0.853	0.202	Tanaka Iori	Morisaki Saaya
+0:35:56.75	0:35:59.33	intro	Morisaki Saaya	せーのがさんはい	Morisaki Saaya	medium	0.695	0.285	Tanaka Iori	Morisaki Saaya
+0:36:01.05	0:36:02.02	intro	Morisaki Saaya	今日も冴えてる？	Morisaki Saaya	medium	0.577	0.274	Fukui Karen	Morisaki Saaya
+0:36:02.16	0:36:02.58	intro	Member	どうよ	unsure	unsure	0.19	0.038	Nagano Rara	Fukui Karen
+0:36:02.67	0:36:03.57	intro	Morisaki Saaya	脳内彩る？	Morisaki Saaya	medium	0.622	0.167	Tanaka Iori	Morisaki Saaya
+0:36:04.00	0:36:05.93	intro	Morisaki Saaya	ここてん公演よろしくね	Morisaki Saaya	medium	0.582	0.143	Tanaka Iori	Morisaki Saaya
+0:36:06.67	0:36:07.11	intro	Member	ありがとうございます	unsure	unsure	0.195	0.0	Fukui Karen	Nagano Rara
+0:36:09.56	0:36:12.76	intro	Morisaki Saaya	熊本県出身チームKIVの森﨑冴彩です	Morisaki Saaya	medium	0.869	0.255	Izawa Miyu	Morisaki Saaya
+0:36:12.76	0:36:13.95	intro	Member	さあやー！	unsure	unsure	0.391	0.015	Eura Yuka	Fukui Karen
+0:36:19.40	0:36:19.72	intro	Member	ありがとうございます。	unsure	unsure	0.522	0.005	Morisaki Saaya	Fukui Karen
+0:36:20.64	0:36:23.30	intro	Morisaki Saaya	はい、私の自分にご褒美をあげたいことは、	Morisaki Saaya	medium	0.788	0.188	Izawa Miyu	Morisaki Saaya
+0:36:23.48	0:36:26.24	intro	Morisaki Saaya	箱買いのみかんを	Morisaki Saaya	medium	0.77	0.215	Fukui Karen	Morisaki Saaya
+0:36:26.24	0:36:31.80	intro	Morisaki Saaya	チームKIVの天使たちと一緒に食べたいということです。	Morisaki Saaya	medium	0.886	0.285	Fukui Karen	Morisaki Saaya
+0:36:32.12	0:36:34.34	intro	Imamura Maria	じゃあカルフォルニア行くときに食べようって。	Imamura Maria	medium	0.824	0.235	Morisaki Saaya	Imamura Maria
+0:36:34.80	0:36:36.66	intro	Member	行こうとしたら食べよう、みんなで。	unsure	unsure	0.509	0.009	Fukui Karen	Ihara Hanna
+0:36:37.56	0:36:41.36	intro	Morisaki Saaya	私は甘いこの大きすぎないみかんを	Morisaki Saaya	medium	0.89	0.258	Ihara Hanna	Morisaki Saaya
+0:36:41.36	0:36:45.38	intro	Morisaki Saaya	本当に30個ぐらいバクバク食べちゃうぐらいとっても好きで	Morisaki Saaya	medium	0.834	0.257	Ihara Hanna	Morisaki Saaya
+0:36:45.38	0:36:51.60	intro	Morisaki Saaya	そのみかんの甘さとチームKIVのみんなのかわいさの甘さで	Morisaki Saaya	medium	0.894	0.258	Ihara Hanna	Morisaki Saaya
+0:36:51.60	0:36:56.36	intro	Morisaki Saaya	甘さに溺れて幸せになって1年を締め切りたいなと思います	Morisaki Saaya	medium	0.876	0.284	Tanaka Iori	Morisaki Saaya
+0:36:56.36	0:36:58.14	intro	Morisaki Saaya	今日は1日よろしくお願いします	Morisaki Saaya	medium	0.816	0.252	Tanaka Iori	Morisaki Saaya
+0:37:01.79	0:37:04.33	intro	Kuriyama Rina	なんか私が公演の間に変なことになっちゃったね	Kuriyama Rina	medium	0.739	0.292	Izawa Miyu	Kuriyama Rina
+0:37:04.33	0:37:04.99	intro	Member	どうしたの?	unsure	unsure	0.274	0.032	Ihara Hanna	Takemoto Kurumi
+0:37:06.29	0:37:09.77	intro	Tachibana Kokoro	はいはいみんなの心にいつも心	Tachibana Kokoro	medium	0.686	0.248	Akiyoshi Yuka	Tachibana Kokoro
+0:37:10.27	0:37:14.04	intro	Tachibana Kokoro	この笑顔でみんなの心に元気をチャージ	Tachibana Kokoro	medium	0.749	0.283	Morisaki Saaya	Tachibana Kokoro
+0:37:14.56	0:37:18.28	intro	Tachibana Kokoro	たくさんの笑顔を届けます小和圏出身高校2年生17歳	Tachibana Kokoro	medium	0.793	0.262	Morisaki Saaya	Tachibana Kokoro
+0:37:18.28	0:37:20.62	intro	Tachibana Kokoro	ココッペこと立花心良です、心	Tachibana Kokoro	medium	0.789	0.343	Imamura Maria	Tachibana Kokoro
+0:37:23.78	0:37:24.18	intro	Member	ありがとうございます	unsure	unsure	0.044	0.009	Nagano Rara	Fukui Karen
+0:37:25.42	0:37:29.48	intro	Tachibana Kokoro	はい私の1年間のご褒美は博多の香り	Tachibana Kokoro	medium	0.891	0.307	Akiyoshi Yuka	Tachibana Kokoro
+0:37:29.48	0:37:32.12	intro	Tachibana Kokoro	をたくさんゲットしたいっていうことなんですけど	Tachibana Kokoro	medium	0.857	0.352	Akiyoshi Yuka	Tachibana Kokoro
+0:37:32.12	0:37:35.22	intro	Tachibana Kokoro	この間おばあちゃんのお家に行った時に	Tachibana Kokoro	medium	0.827	0.28	Akiyoshi Yuka	Tachibana Kokoro
+0:37:35.22	0:37:37.92	intro	Tachibana Kokoro	おばあちゃんがすごい当然の顔で	Tachibana Kokoro	medium	0.726	0.325	Akiyoshi Yuka	Tachibana Kokoro
+0:37:37.92	0:37:42.10	intro	Tachibana Kokoro	大量の博多の香りのパッケージを出してきたんですよ	Tachibana Kokoro	medium	0.843	0.311	Akiyoshi Yuka	Tachibana Kokoro
+0:37:42.10	0:37:42.68	intro	Member	目の前に	unsure	unsure	0.243	0.008	Akiyoshi Yuka	Tachibana Kokoro
+0:37:42.68	0:37:44.80	intro	Tachibana Kokoro	Xにも載せたんですけど	Tachibana Kokoro	medium	0.742	0.182	Akiyoshi Yuka	Tachibana Kokoro
+0:37:45.42	0:37:48.94	intro	Tachibana Kokoro	賞味期限を見たら2024年とか書いてたので	Tachibana Kokoro	medium	0.864	0.393	Akiyoshi Yuka	Tachibana Kokoro
+0:37:49.68	0:37:52.50	intro	Tachibana Kokoro	すごい初期の頃パッケージになった頃のやつから	Tachibana Kokoro	medium	0.79	0.267	Akiyoshi Yuka	Tachibana Kokoro
+0:37:52.50	0:37:56.04	intro	Tachibana Kokoro	ずっと集めてずっと洗ってきれいに干して	Tachibana Kokoro	medium	0.78	0.173	Akiyoshi Yuka	Tachibana Kokoro
+0:37:57.10	0:37:58.66	intro	Tachibana Kokoro	保管してるんですよ	Tachibana Kokoro	medium	0.675	0.253	Akiyoshi Yuka	Tachibana Kokoro
+0:37:58.66	0:38:00.50	intro	Akiyoshi Yuka	ベルマークみたいに集め続けてる	Akiyoshi Yuka	medium	0.654	0.224	Imamura Maria	Akiyoshi Yuka
+0:38:01.62	0:38:04.10	intro	Tachibana Kokoro	すごい今も集め続けてくれてるので	Tachibana Kokoro	medium	0.789	0.293	Akiyoshi Yuka	Tachibana Kokoro
+0:38:04.76	0:38:08.08	intro	Tachibana Kokoro	たくさん博多の香りを食べてほしいなって思います	Tachibana Kokoro	medium	0.842	0.319	Akiyoshi Yuka	Tachibana Kokoro
+0:38:08.08	0:38:09.56	intro	Tachibana Kokoro	今日も一日よろしくお願いします	Tachibana Kokoro	medium	0.692	0.145	Akiyoshi Yuka	Tachibana Kokoro
+0:38:14.50	0:38:16.20	intro	Fukui Karen	はい、天使な小悪魔と言ったら?	Fukui Karen	medium	0.818	0.22	Morisaki Saaya	Fukui Karen
+0:38:16.64	0:38:18.26	intro	Member	カレンでーす	unsure	unsure	0.34	0.002	Fukui Karen	Yasui Hina
+0:38:18.54	0:38:20.52	intro	Fukui Karen	あなたの天使になりたいじゃん	Fukui Karen	medium	0.827	0.251	Eura Yuka	Fukui Karen
+0:38:21.48	0:38:21.84	intro	Member	ありがとうございます	unsure	unsure	0.356	0.026	Ihara Hanna	Fukui Karen
+0:38:22.52	0:38:25.60	intro	Fukui Karen	長崎県出身、二十歳のかれんれんこと福井可憐です	Fukui Karen	medium	0.855	0.255	Yasui Hina	Fukui Karen
+0:38:25.60	0:38:27.08	intro	Member	カレン	unsure	unsure	0.404	0.036	Yasui Hina	Fukui Karen
+0:38:30.00	0:38:30.36	intro	Member	ありがとうございます	unsure	unsure	0.136	0.02	Fukui Karen	Nagano Rara
+0:38:31.48	0:38:34.30	intro	Fukui Karen	えっと、私の一年間のご褒美は	Fukui Karen	medium	0.876	0.225	Ihara Hanna	Fukui Karen
+0:38:34.30	0:38:35.30	intro	Fukui Karen	いおりさんと	Fukui Karen	medium	0.709	0.243	Eura Yuka	Fukui Karen
+0:38:35.70	0:38:37.32	intro	Fukui Karen	ご飯に行くことなんですけど	Fukui Karen	medium	0.82	0.221	Eura Yuka	Fukui Karen
+0:38:37.84	0:38:39.50	intro	Fukui Karen	えっと、そうなんですよ	Fukui Karen	medium	0.762	0.231	Eura Yuka	Fukui Karen
+0:38:39.50	0:38:41.68	intro	Fukui Karen	いおりさんとずっとご飯に行きたい	Fukui Karen	medium	0.837	0.185	Ihara Hanna	Fukui Karen
+0:38:41.68	0:38:43.18	intro	Fukui Karen	っていうのをお話ししてて	Fukui Karen	medium	0.844	0.304	Yasui Hina	Fukui Karen
+0:38:43.18	0:38:45.70	intro	Fukui Karen	今日やっと日程が決まりそう	Fukui Karen	medium	0.774	0.233	Yasui Hina	Fukui Karen
+0:38:45.70	0:38:46.42	intro	Tanaka Iori	決まりそう	Tanaka Iori	medium	0.494	0.077	Ihara Hanna	Tanaka Iori
+0:38:46.42	0:38:47.28	intro	Member	仕事もね	unsure	unsure	0.298	0.009	Fukui Karen	Kuriyama Rina
+0:38:47.28	0:38:47.92	intro	Member	決まってはないんだ	unsure	unsure	0.273	0.011	Kuriyama Rina	Fukui Karen
+0:38:47.92	0:38:49.08	intro	Member	決まりそう	unsure	unsure	0.286	0.073	Izawa Miyu	Kuriyama Rina
+0:38:49.08	0:38:52.22	intro	Tanaka Iori	3日間のうちのどこかで行こうねっていう	Tanaka Iori	medium	0.609	0.154	Yasui Hina	Tanaka Iori
+0:38:52.22	0:38:54.90	intro	Akiyoshi Yuka	結構前から言ってないご飯行きたいんですよねって	Akiyoshi Yuka	medium	0.706	0.281	Tachibana Kokoro	Akiyoshi Yuka
+0:38:54.90	0:38:57.72	intro	Tanaka Iori	ちょっとね、なかなかね、予定がね、忙しかったもんね	unsure	unsure	0.371	0.109	Izawa Miyu	Tanaka Iori
+0:39:00.96	0:39:05.62	intro	Fukui Karen	だから、それを楽しみに、今年この2公演頑張りたいと思います	Fukui Karen	medium	0.813	0.215	Ihara Hanna	Fukui Karen
+0:39:06.12	0:39:07.74	intro	Fukui Karen	はい、今日一日よろしくお願いします	Fukui Karen	medium	0.751	0.113	Yasui Hina	Fukui Karen
+0:39:08.26	0:39:09.32	intro	Crowd	イエーイ	unsure	unsure	0.169	0.026	Nagano Rara	Fukui Karen
+0:39:11.72	0:39:15.18	intro	Akiyoshi Yuka	はい、私がなりたいって言ったらなりたいって言ってくださいお願いします	Akiyoshi Yuka	medium	0.697	0.114	Imamura Maria	Akiyoshi Yuka
+0:39:16.00	0:39:16.72	intro	Crowd	はーい	unsure	unsure	0.016	0.01	Fukui Karen	Nagano Rara
+0:39:16.88	0:39:20.44	intro	Akiyoshi Yuka	はい、博多に咲く優しい花になりたーい	Akiyoshi Yuka	medium	0.754	0.197	Morisaki Saaya	Akiyoshi Yuka
+0:39:20.53	0:39:21.89	intro	Member	なりたーい	unsure	unsure	0.165	0.086	Tanaka Iori	Izawa Miyu
+0:39:22.53	0:39:23.07	intro	Member	ありがとうございます。	unsure	unsure	0.311	0.089	Akiyoshi Yuka	Matsumoto Moka
+0:39:23.65	0:39:26.83	intro	Akiyoshi Yuka	お芝居とギターが大好きなゆかちゃんこと秋吉ゆかです。	Akiyoshi Yuka	medium	0.736	0.16	Imamura Maria	Akiyoshi Yuka
+0:39:26.85	0:39:27.69	intro	Member	ゆかちゃんです。	unsure	unsure	0.257	0.02	Ihara Hanna	Kuriyama Rina
+0:39:31.57	0:39:31.93	intro	Member	ありがとうございます。	unsure	unsure	0.231	0.034	Fukui Karen	Ihara Hanna
+0:39:33.35	0:39:35.95	intro	Akiyoshi Yuka	私が1年頑張ったご褒美は、	Akiyoshi Yuka	medium	0.808	0.217	Imamura Maria	Akiyoshi Yuka
+0:39:36.15	0:39:40.05	intro	Akiyoshi Yuka	お餅をいっぱい食べたいっていうことなんですけど、	Akiyoshi Yuka	medium	0.882	0.31	Imamura Maria	Akiyoshi Yuka
+0:39:40.59	0:39:46.83	intro	Akiyoshi Yuka	うちはいつもおばあちゃん家に親戚一同が集まって、お餅をこねこねするんですよ。	Akiyoshi Yuka	medium	0.861	0.237	Imamura Maria	Akiyoshi Yuka
+0:39:46.91	0:39:47.75	intro	Akiyoshi Yuka	餅つきして、	Akiyoshi Yuka	medium	0.465	0.118	Eguchi Kokoha	Akiyoshi Yuka
+0:39:48.01	0:39:52.99	intro	Akiyoshi Yuka	みんなでテーブルを老若男女の親戚たちで囲んで、	Akiyoshi Yuka	medium	0.828	0.328	Tachibana Kokoro	Akiyoshi Yuka
+0:39:52.99	0:39:54.35	intro	Akiyoshi Yuka	みんなで丸めるんですけど、	Akiyoshi Yuka	medium	0.714	0.109	Imamura Maria	Akiyoshi Yuka
+0:39:54.87	0:39:58.45	intro	Akiyoshi Yuka	それをいっぱい食べたいなと思って数年前に	Akiyoshi Yuka	medium	0.817	0.207	Imamura Maria	Akiyoshi Yuka
+0:39:58.45	0:40:02.15	intro	Akiyoshi Yuka	お世話になったスタッフさんとかにもお餅を配ってたんですよ	Akiyoshi Yuka	medium	0.848	0.269	Tachibana Kokoro	Akiyoshi Yuka
+0:40:02.15	0:40:08.35	intro	Akiyoshi Yuka	年末にそしたら年始に秋吉あきおめーってそのおじさんのスタッフが来て	Akiyoshi Yuka	medium	0.861	0.297	Tachibana Kokoro	Akiyoshi Yuka
+0:40:09.21	0:40:11.53	intro	Akiyoshi Yuka	餅に刺さって前歯取れちゃったよって	Akiyoshi Yuka	medium	0.799	0.302	Ihara Hanna	Akiyoshi Yuka
+0:40:11.53	0:40:12.47	intro	Member	えええええ	unsure	unsure	0.152	0.057	Eura Yuka	Fukui Karen
+0:40:13.09	0:40:13.81	intro	Member	年始から	unsure	unsure	0.419	0.028	Akiyoshi Yuka	Nagano Rara
+0:40:14.05	0:40:15.51	intro	Akiyoshi Yuka	がなかったんですよ スタッフさんの	Akiyoshi Yuka	medium	0.536	0.183	Ishii Ayane	Akiyoshi Yuka
+0:40:16.35	0:40:18.21	intro	Akiyoshi Yuka	それが結構衝撃的だったので	Akiyoshi Yuka	medium	0.667	0.174	Tachibana Kokoro	Akiyoshi Yuka
+0:40:18.21	0:40:19.39	intro	Akiyoshi Yuka	できるだけこう	Akiyoshi Yuka	medium	0.478	0.186	Takemoto Kurumi	Akiyoshi Yuka
+0:40:19.39	0:40:21.11	intro	Akiyoshi Yuka	柔らかいお餅を作れるように	Akiyoshi Yuka	medium	0.647	0.225	Ishii Ayane	Akiyoshi Yuka
+0:40:21.11	0:40:22.67	intro	Akiyoshi Yuka	今年は頑張りたいなと思います	Akiyoshi Yuka	medium	0.707	0.261	Ihara Hanna	Akiyoshi Yuka
+0:40:22.67	0:40:24.15	intro	Akiyoshi Yuka	今日は一日よろしくお願いします	Akiyoshi Yuka	medium	0.731	0.213	Ihara Hanna	Akiyoshi Yuka
+0:40:24.65	0:40:26.19	intro	Crowd	イェーイ	unsure	unsure	0.065	0.031	Izawa Miyu	Fukui Karen
+0:40:26.83	0:40:30.29	intro	Tanaka Iori	はい誕生日は8月31日	Tanaka Iori	medium	0.808	0.213	Morisaki Saaya	Tanaka Iori
+0:40:30.29	0:40:32.23	intro	Tanaka Iori	野菜の日だご好きなもんはきゅうりばい	Tanaka Iori	medium	0.777	0.227	Morisaki Saaya	Tanaka Iori
+0:40:32.23	0:40:34.19	intro	Tanaka Iori	熊本県出身の田中イオリです	Tanaka Iori	medium	0.803	0.247	Morisaki Saaya	Tanaka Iori
+0:40:37.63	0:40:38.15	intro	Member	ありがとうございます	unsure	unsure	0.05	0.009	Fukui Karen	Izawa Miyu
+0:40:38.23	0:40:38.77	intro	Member	ありがとうございます	unsure	unsure	0.537	0.017	Morisaki Saaya	Fukui Karen
+0:40:39.56	0:40:41.48	intro	Tanaka Iori	私が今年一年頑張った	Tanaka Iori	medium	0.809	0.292	Morisaki Saaya	Tanaka Iori
+0:40:41.48	0:40:43.32	intro	Tanaka Iori	自分にご褒美はちょっともう	Tanaka Iori	medium	0.803	0.319	Yasui Hina	Tanaka Iori
+0:40:43.32	0:40:44.34	intro	Tanaka Iori	あげちゃったんですけど	Tanaka Iori	medium	0.587	0.178	Fukui Karen	Tanaka Iori
+0:40:44.34	0:40:49.14	intro	Tanaka Iori	私つい先日自分にご褒美として新しいカメラを購入しまして	Tanaka Iori	medium	0.92	0.307	Morisaki Saaya	Tanaka Iori
+0:40:49.14	0:40:53.00	intro	Tanaka Iori	そうなんですだからXだったりインスタグラムに	Tanaka Iori	medium	0.853	0.285	Morisaki Saaya	Tanaka Iori
+0:40:53.00	0:40:57.18	intro	Tanaka Iori	私が新しいカメラで撮った写真や動画を載せたりしてると思うんですけど	Tanaka Iori	medium	0.899	0.307	Morisaki Saaya	Tanaka Iori
+0:40:57.18	0:41:02.88	intro	Tanaka Iori	多分この中には私のXやインスタグラムをフォローしてない人はいないと思うんですけど	Tanaka Iori	medium	0.85	0.28	Morisaki Saaya	Tanaka Iori
+0:41:03.30	0:41:06.04	intro	Tanaka Iori	もし行ったらフォローしてくれたら嬉しいなと思います	Tanaka Iori	medium	0.725	0.266	Morisaki Saaya	Tanaka Iori
+0:41:06.04	0:41:07.58	intro	Tanaka Iori	今日は一日よろしくお願いします	Tanaka Iori	medium	0.606	0.174	Imamura Maria	Tanaka Iori
+0:41:12.53	0:41:14.69	intro	Kuriyama Rina	大分県といえば温泉椎茸なしかボス	Kuriyama Rina	medium	0.84	0.203	Izawa Miyu	Kuriyama Rina
+0:41:14.69	0:41:17.17	intro	Kuriyama Rina	おいたけん出身あさって26歳になります	Kuriyama Rina	medium	0.888	0.231	Izawa Miyu	Kuriyama Rina
+0:41:17.17	0:41:18.23	intro	Kuriyama Rina	栗山梨奈です	Kuriyama Rina	medium	0.582	0.131	Izawa Miyu	Kuriyama Rina
+0:41:19.13	0:41:19.49	intro	Member	ありがとうございます	unsure	unsure	0.141	0.015	Nagano Rara	Fukui Karen
+0:41:22.76	0:41:24.00	intro	Kuriyama Rina	知ってます、ありがとうございます	Kuriyama Rina	medium	0.517	0.155	Fukui Karen	Kuriyama Rina
+0:41:24.85	0:41:27.23	intro	Kuriyama Rina	私はちょっと何個か欲しいのがあって	Kuriyama Rina	medium	0.834	0.247	Imamura Maria	Kuriyama Rina
+0:41:27.95	0:41:30.37	intro	Kuriyama Rina	今日のグリーティングでファンの方とか	Kuriyama Rina	medium	0.906	0.323	Izawa Miyu	Kuriyama Rina
+0:41:30.37	0:41:34.15	intro	Kuriyama Rina	初めて私のお話会っていうものに来た方が	Kuriyama Rina	medium	0.876	0.301	Imamura Maria	Kuriyama Rina
+0:41:34.15	0:41:35.23	intro	Kuriyama Rina	結構言ってくれたのが	Kuriyama Rina	medium	0.78	0.233	Imamura Maria	Kuriyama Rina
+0:41:35.23	0:41:37.09	intro	Kuriyama Rina	めっちゃ最近綺麗だねとか	Kuriyama Rina	medium	0.814	0.243	Izawa Miyu	Kuriyama Rina
+0:41:37.09	0:41:39.13	intro	Kuriyama Rina	すごい可愛いねっていうことをいっぱい言われて	Kuriyama Rina	medium	0.783	0.307	Imamura Maria	Kuriyama Rina
+0:41:39.59	0:41:41.51	intro	Kuriyama Rina	そうだから顔はまずOKとして	Kuriyama Rina	medium	0.707	0.279	Ihara Hanna	Kuriyama Rina
+0:41:42.79	0:41:45.39	intro	Kuriyama Rina	まず私にあと足りないもの3つあるんですよ	Kuriyama Rina	medium	0.878	0.324	Ihara Hanna	Kuriyama Rina
+0:41:45.39	0:41:46.17	intro	Kuriyama Rina	まず1つ	Kuriyama Rina	medium	0.617	0.25	Imamura Maria	Kuriyama Rina
+0:41:46.97	0:41:48.39	intro	Kuriyama Rina	愛知の愛知	Kuriyama Rina	medium	0.747	0.282	Imamura Maria	Kuriyama Rina
+0:41:50.80	0:41:51.68	intro	Kuriyama Rina	続きまして	Kuriyama Rina	medium	0.712	0.333	Ihara Hanna	Kuriyama Rina
+0:41:51.68	0:41:52.86	intro	Kuriyama Rina	浴衣のくびれ	Kuriyama Rina	medium	0.599	0.283	Izawa Miyu	Kuriyama Rina
+0:41:54.30	0:41:54.94	intro	Member	ラスト	unsure	unsure	0.558	0.064	Ihara Hanna	Kuriyama Rina
+0:41:54.94	0:41:56.72	intro	Kuriyama Rina	ララパの長くて綺麗な足	Kuriyama Rina	medium	0.847	0.285	Izawa Miyu	Kuriyama Rina
+0:41:57.36	0:42:00.32	intro	Kuriyama Rina	この3つさえ手に入れれば完全無双だと思うので	Kuriyama Rina	medium	0.875	0.353	Izawa Miyu	Kuriyama Rina
+0:42:01.16	0:42:02.20	intro	Kuriyama Rina	頑張ったご褒美に	Kuriyama Rina	medium	0.795	0.203	Imamura Maria	Kuriyama Rina
+0:42:02.20	0:42:04.34	intro	Kuriyama Rina	3人からいい感じに奪っていきたいなと思います	Kuriyama Rina	medium	0.803	0.236	Izawa Miyu	Kuriyama Rina
+0:42:04.34	0:42:05.38	intro	Member	よろしくお願いします	unsure	unsure	0.618	0.063	Izawa Miyu	Kuriyama Rina
+0:42:09.85	0:42:10.17	intro	Member	ありがとうございます	unsure	unsure	0.228	0.024	Fukui Karen	Izawa Miyu
+0:42:10.77	0:42:12.47	intro	Akiyoshi Yuka	以上のメンバーでチームKIV	Akiyoshi Yuka	medium	0.682	0.138	Fukui Karen	Akiyoshi Yuka
+0:42:12.47	0:42:16.40	intro	Akiyoshi Yuka	ここにだって天使はここにいる公園をお届けします	Akiyoshi Yuka	medium	0.827	0.205	Imamura Maria	Akiyoshi Yuka
+0:42:17.42	0:42:20.14	intro	Akiyoshi Yuka	皆さん仕事収めたよーって人	Akiyoshi Yuka	medium	0.638	0.197	Ishii Ayane	Akiyoshi Yuka
+0:42:23.06	0:42:25.02	intro	Akiyoshi Yuka	まだまだ頑張るよーって人？	Akiyoshi Yuka	medium	0.488	0.151	Takemoto Kurumi	Akiyoshi Yuka
+0:42:25.02	0:42:26.56	intro	Crowd	はーい！	unsure	unsure	0.231	0.009	Takemoto Kurumi	Nagano Rara
+0:42:26.56	0:42:27.52	intro	Member	ありがとうございます	unsure	unsure	0.241	0.052	Nagano Rara	Fukui Karen
+0:42:29.15	0:42:30.87	intro	Akiyoshi Yuka	いろんな方がね今日来てくれてますが	Akiyoshi Yuka	medium	0.58	0.11	Imamura Maria	Akiyoshi Yuka
+0:42:30.87	0:42:33.73	intro	Akiyoshi Yuka	この時間だけは声をいっぱい出して	Akiyoshi Yuka	medium	0.75	0.248	Imamura Maria	Akiyoshi Yuka
+0:42:33.73	0:42:35.75	intro	Akiyoshi Yuka	楽しい時間を過ごしていきましょう	Akiyoshi Yuka	medium	0.756	0.208	Imamura Maria	Akiyoshi Yuka
+0:42:36.33	0:42:38.77	intro	Akiyoshi Yuka	それではここからは様々なユニットの登場です	Akiyoshi Yuka	medium	0.764	0.11	Imamura Maria	Akiyoshi Yuka
+0:42:38.77	0:42:40.11	intro	Akiyoshi Yuka	まずはこのユニットから	Akiyoshi Yuka	medium	0.696	0.157	Tachibana Kokoro	Akiyoshi Yuka
+0:47:33.60	0:47:34.82	u1_mc	Ishii Ayane	イエーイ	unsure	unsure	0.305	0.115	Eguchi Kokoha	Ishii Ayane
+0:47:37.86	0:47:41.18	u1_mc	Eguchi Kokoha	約1年ぶりに夢のdead bodyを披露させていただきました	Eguchi Kokoha	medium	0.653	0.265	Izawa Miyu	Eguchi Kokoha
+0:47:43.62	0:47:43.90	u1_mc	Member	ありがとうございます	unsure	unsure	0.207	0.032	Nagano Rara	Fukui Karen
+0:47:44.70	0:47:46.58	u1_mc	Eguchi Kokoha	ここからも一緒に楽しんでいきましょう	Eguchi Kokoha	medium	0.62	0.229	Izawa Miyu	Eguchi Kokoha
+0:47:46.86	0:47:48.46	u1_mc	Eguchi Kokoha	続いてのユニットはこちらの曲です	Eguchi Kokoha	medium	0.767	0.151	Imamura Maria	Eguchi Kokoha
+0:47:48.46	0:47:48.96	u1_mc	Member	どうぞ	unsure	unsure	0.021	0.039	Fukui Karen	Takemoto Kurumi
+0:52:24.38	0:52:25.18	u2_mc	Member	えーと	unsure	unsure	0.38	0.026	Nagano Rara	Ihara Hanna
+0:52:30.02	0:52:32.41	u2_mc	Ihara Hanna	年内最後のダジャレ	Ihara Hanna	medium	0.717	0.173	Akiyoshi Yuka	Ihara Hanna
+0:52:36.72	0:52:38.04	u2_mc	Ihara Hanna	この朝に食べたアサリ	Ihara Hanna	medium	0.677	0.132	Akiyoshi Yuka	Ihara Hanna
+0:52:38.04	0:52:39.40	u2_mc	Ihara Hanna	あっさりしてんな	Ihara Hanna	medium	0.613	0.149	Matsumoto Moka	Ihara Hanna
+1:05:25.50	1:05:28.64	mc2	Nagano Rara	夢のデッドボディ 何度も狙え	Nagano Rara	medium	0.692	0.259	Eura Yuka	Nagano Rara
+1:05:29.23	1:05:33.23	mc2	Nagano Rara	おNEWの上履き この世界が雪の中に埋もれる前に	Nagano Rara	medium	0.78	0.184	Eura Yuka	Nagano Rara
+1:05:34.19	1:05:34.95	mc2	Nagano Rara	ジッパー	Nagano Rara	medium	0.409	0.131	Ishii Ayane	Nagano Rara
+1:05:36.16	1:05:38.10	mc2	Yasui Hina	どうした？何があったの？	Yasui Hina	medium	0.582	0.124	Fukui Karen	Yasui Hina
+1:05:39.43	1:05:42.11	mc2	Nagano Rara	続けて聞いていただきましたがどうでしたか?	Nagano Rara	medium	0.701	0.232	Eura Yuka	Nagano Rara
+1:05:46.04	1:05:46.40	mc2	Member	ありがとうございます	unsure	unsure	0.084	0.007	Nagano Rara	Fukui Karen
+1:05:47.17	1:05:50.57	mc2	Nagano Rara	はいここからはこの5人でお話ししていこうと思うんですが	Nagano Rara	medium	0.853	0.372	Eura Yuka	Nagano Rara
+1:05:50.95	1:05:52.55	mc2	Nagano Rara	まず私いいですか?	Nagano Rara	medium	0.568	0.178	Matsumoto Moka	Nagano Rara
+1:05:52.85	1:05:55.71	mc2	Nagano Rara	ちょっと私最近悩んでることがあって	Nagano Rara	medium	0.783	0.235	Eura Yuka	Nagano Rara
+1:05:55.71	1:05:56.29	mc2	Nagano Rara	何?	unsure	unsure	0.393	0.198	Izawa Miyu	Nagano Rara
+1:05:56.55	1:05:58.37	mc2	Nagano Rara	なんかちょっと老化?	Nagano Rara	medium	0.571	0.235	Fukui Karen	Nagano Rara
+1:06:00.32	1:06:01.12	mc2	Member	老化?	unsure	unsure	0.308	0.026	Yasui Hina	Takemoto Kurumi
+1:06:01.12	1:06:01.96	mc2	Fukui Karen	その年で?	Fukui Karen	medium	0.41	0.066	Ihara Hanna	Fukui Karen
+1:06:02.02	1:06:02.86	mc2	Member	え?その年で?	unsure	unsure	0.35	0.004	Takemoto Kurumi	Yasui Hina
+1:06:02.88	1:06:03.32	mc2	Member	何歳?	unsure	unsure	0.23	0.027	Fukui Karen	Nagano Rara
+1:06:03.32	1:06:06.72	mc2	Nagano Rara	16歳なんですけど、原因は3つぐらいあって、	Nagano Rara	medium	0.783	0.391	Eura Yuka	Nagano Rara
+1:06:06.94	1:06:10.54	mc2	Nagano Rara	ちょっとまず1つ目は口元がちょっとゆるいんですよ、私。	Nagano Rara	medium	0.833	0.399	Eura Yuka	Nagano Rara
+1:06:11.98	1:06:16.84	mc2	Nagano Rara	ということと、髪の毛がちょっと少ない。	Nagano Rara	medium	0.709	0.237	Eura Yuka	Nagano Rara
+1:06:18.58	1:06:19.48	mc2	Nagano Rara	どうですか、皆さん。	unsure	unsure	0.357	0.196	Ishii Ayane	Nagano Rara
+1:06:21.00	1:06:22.78	mc2	Fukui Karen	やめなさい!やめなさい!	unsure	unsure	0.288	0.12	Imamura Maria	Fukui Karen
+1:06:25.32	1:06:26.68	mc2	Nagano Rara	あ、すいません。間違えました。	Nagano Rara	medium	0.616	0.22	Izawa Miyu	Nagano Rara
+1:06:26.68	1:06:28.00	mc2	Fukui Karen	口がゆるいはどういうこと?	Fukui Karen	medium	0.599	0.132	Kuriyama Rina	Fukui Karen
+1:06:28.56	1:06:32.58	mc2	Nagano Rara	なんか、ちょっと結構私、寝てる時とかによだれが。	Nagano Rara	medium	0.742	0.345	Ishii Ayane	Nagano Rara
+1:06:33.34	1:06:34.40	mc2	Member	そうなんですよ。	unsure	unsure	0.337	0.027	Morisaki Saaya	Ihara Hanna
+1:06:34.70	1:06:39.48	mc2	Eura Yuka	私一個あって、ララが結構どこでもすぐ寝るんですよ。	Eura Yuka	medium	0.829	0.202	Fukui Karen	Eura Yuka
+1:06:40.08	1:06:42.60	mc2	Eura Yuka	寝るのはいいんですよ。寝るから育つしね。	Eura Yuka	medium	0.743	0.258	Fukui Karen	Eura Yuka
+1:06:42.74	1:06:46.08	mc2	Eura Yuka	だけど、寝るのはどうぞって感じなんだけど、	Eura Yuka	medium	0.792	0.203	Fukui Karen	Eura Yuka
+1:06:46.40	1:06:49.22	mc2	Eura Yuka	寝てるときにふと横を見ると、	Eura Yuka	medium	0.817	0.206	Yasui Hina	Eura Yuka
+1:06:49.28	1:06:52.48	mc2	Eura Yuka	よだれがトローンってついてたり、	Eura Yuka	medium	0.682	0.111	Yasui Hina	Eura Yuka
+1:06:52.54	1:06:54.54	mc2	Eura Yuka	たまに調子いいときは、	Eura Yuka	medium	0.643	0.208	Fukui Karen	Eura Yuka
+1:06:54.60	1:06:59.46	mc2	Nagano Rara	ここによだれの湖が。	Nagano Rara	medium	0.495	0.138	Eura Yuka	Nagano Rara
+1:06:59.46	1:07:01.52	mc2	Member	できてるんですよ	unsure	unsure	0.297	0.055	Ishii Ayane	Fukui Karen
+1:07:01.75	1:07:04.73	mc2	Matsumoto Moka	確かに私結構ララと一緒に	Matsumoto Moka	medium	0.783	0.327	Ihara Hanna	Matsumoto Moka
+1:07:05.00	1:07:08.92	mc2	Matsumoto Moka	家に帰ったりとかすることが多くて、確かにね、よだれ垂れてるのね。	Matsumoto Moka	medium	0.796	0.414	Tachibana Kokoro	Matsumoto Moka
+1:07:09.12	1:07:10.28	mc2	Matsumoto Moka	でもなんかやっぱり、	Matsumoto Moka	medium	0.609	0.116	Kuriyama Rina	Matsumoto Moka
+1:07:10.28	1:07:13.70	mc2	Matsumoto Moka	よだれ垂れてたら恥ずかしいかなとかちょっと思っちゃって、	Matsumoto Moka	medium	0.691	0.312	Fukui Karen	Matsumoto Moka
+1:07:13.86	1:07:18.22	mc2	Matsumoto Moka	私がララに言ったことないけど、こっそりよだれ掃除してた。	Matsumoto Moka	medium	0.619	0.249	Ihara Hanna	Matsumoto Moka
+1:07:18.68	1:07:18.70	mc2	Member	えぇ!?	unsure	unsure				
+1:07:20.52	1:07:23.90	mc2	Matsumoto Moka	よだれ掃除してたって、だからあんま気づく、	Matsumoto Moka	medium	0.663	0.227	Ihara Hanna	Matsumoto Moka
+1:07:24.60	1:07:27.90	mc2	Matsumoto Moka	まぁでも頻繁だから気づいてるかもしれないけど。	Matsumoto Moka	medium	0.753	0.256	Tachibana Kokoro	Matsumoto Moka
+1:07:28.20	1:07:29.88	mc2	Member	え、よだれ拭いてあげるって言った?今。	unsure	unsure	0.613	0.043	Morisaki Saaya	Fukui Karen
+1:07:30.00	1:07:32.34	mc2	Matsumoto Moka	よだれ拭いて掃除してあげるんですよ。	Matsumoto Moka	medium	0.725	0.332	Ihara Hanna	Matsumoto Moka
+1:07:33.24	1:07:33.84	mc2	Member	赤ちゃん?	unsure	unsure	0.221	0.063	Kuriyama Rina	Fukui Karen
+1:07:34.26	1:07:35.20	mc2	Matsumoto Moka	そうなんですよ	Matsumoto Moka	medium	0.513	0.098	Ihara Hanna	Matsumoto Moka
+1:07:35.20	1:07:35.70	mc2	Member	ペンギン	unsure	unsure	0.233	0.002	Fukui Karen	Nagano Rara
+1:07:35.70	1:07:37.82	mc2	Matsumoto Moka	服もやっぱ可愛いの着てたりするから	Matsumoto Moka	medium	0.643	0.324	Ihara Hanna	Matsumoto Moka
+1:07:38.38	1:07:40.62	mc2	Matsumoto Moka	汚れちゃうと嫌かなと思って	Matsumoto Moka	medium	0.658	0.335	Ihara Hanna	Matsumoto Moka
+1:07:41.12	1:07:41.80	mc2	Member	そうだから	unsure	unsure	0.315	0.063	Fukui Karen	Matsumoto Moka
+1:07:41.80	1:07:42.42	mc2	Matsumoto Moka	優しい	unsure	unsure	0.348	0.134	Fukui Karen	Matsumoto Moka
+1:07:42.80	1:07:43.40	mc2	Member	本当に	unsure	unsure	0.331	0.084	Nagano Rara	Matsumoto Moka
+1:07:43.40	1:07:45.16	mc2	Nagano Rara	めっちゃヤバい人じゃん	Nagano Rara	medium	0.622	0.306	Fukui Karen	Nagano Rara
+1:07:45.80	1:07:46.50	mc2	Member	もうさ	unsure	unsure	0.377	0.004	Nagano Rara	Eura Yuka
+1:07:46.50	1:07:49.38	mc2	Eura Yuka	今年のご褒美よだれかけとかがいいんだよ	Eura Yuka	medium	0.706	0.11	Yasui Hina	Eura Yuka
+1:07:50.34	1:07:51.42	mc2	Member	いいじゃんいいじゃん	unsure	unsure	0.436	0.012	Fukui Karen	Yasui Hina
+1:07:51.42	1:07:52.94	mc2	Fukui Karen	買ってあげるよ	Fukui Karen	medium	0.552	0.068	Yasui Hina	Fukui Karen
+1:07:52.94	1:07:55.54	mc2	Nagano Rara	本当にでも私も自分で思うんですよ	Nagano Rara	medium	0.714	0.259	Eura Yuka	Nagano Rara
+1:07:55.54	1:07:57.90	mc2	Nagano Rara	でもよだれかけじゃ多分収まらないので	Nagano Rara	medium	0.776	0.347	Eura Yuka	Nagano Rara
+1:07:58.84	1:08:03.44	mc2	Nagano Rara	だから多分、赤ちゃんがさ、よく食べたものさ、こう、こう、	Nagano Rara	medium	0.772	0.351	Ihara Hanna	Nagano Rara
+1:08:03.48	1:08:04.96	mc2	Member	あ、ポケットみたいなね。	unsure	unsure	0.273	0.053	Matsumoto Moka	Eura Yuka
+1:08:05.06	1:08:07.12	mc2	Nagano Rara	そっちじゃないと無理なんじゃないかなって。	Nagano Rara	medium	0.538	0.139	Fukui Karen	Nagano Rara
+1:08:07.12	1:08:07.96	mc2	Fukui Karen	そんな出るの?	unsure	unsure	0.348	0.103	Imamura Maria	Fukui Karen
+1:08:08.06	1:08:08.68	mc2	Member	そんなに?	unsure	unsure	0.269	0.025	Fukui Karen	Nagano Rara
+1:08:08.70	1:08:09.22	mc2	Member	すごいね。	unsure	unsure	0.306	0.025	Eura Yuka	Fukui Karen
+1:08:09.46	1:08:11.10	mc2	Nagano Rara	っていうこともあるんですよ。	Nagano Rara	medium	0.658	0.343	Eura Yuka	Nagano Rara
+1:08:11.24	1:08:14.72	mc2	Eura Yuka	でも、この話を私たちが言いたいからとかじゃなくて、	Eura Yuka	medium	0.797	0.187	Fukui Karen	Eura Yuka
+1:08:14.76	1:08:17.42	mc2	Eura Yuka	ララが言いたそうにしてきたから言ったわけであって、	Eura Yuka	medium	0.723	0.109	Fukui Karen	Eura Yuka
+1:08:17.58	1:08:19.36	mc2	Eura Yuka	私たちが触れるみたいなわけじゃないんですよ。	Eura Yuka	medium	0.537	0.17	Akiyoshi Yuka	Eura Yuka
+1:08:20.42	1:08:22.46	mc2	Eura Yuka	清楚系じゃないんでって言ってたもんね。	Eura Yuka	medium	0.69	0.218	Yasui Hina	Eura Yuka
+1:08:22.54	1:08:24.74	mc2	Nagano Rara	そう。ちょっとやっぱ、清楚系ではないから、	Nagano Rara	medium	0.661	0.293	Eura Yuka	Nagano Rara
+1:08:25.16	1:08:27.06	mc2	Matsumoto Moka	あ、もう自分で清楚系じゃないんだ。	Matsumoto Moka	medium	0.562	0.152	Fukui Karen	Matsumoto Moka
+1:08:27.44	1:08:32.24	mc2	Nagano Rara	もう清楚系じゃないから別によだれ垂れてるからとか言ってもいいかなとか思っちゃったり	Nagano Rara	medium	0.857	0.43	Eura Yuka	Nagano Rara
+1:08:32.94	1:08:38.80	mc2	Eura Yuka	でも今日にゃんにゃん頑張るんですよ	Eura Yuka	medium	0.744	0.105	Nagano Rara	Eura Yuka
+1:08:39.20	1:08:43.82	mc2	Nagano Rara	にゃんにゃんって頑張るんですけど	Nagano Rara	medium	0.68	0.135	Fukui Karen	Nagano Rara
+1:08:44.40	1:08:48.50	mc2	Nagano Rara	こんなことも言っちゃったので後戻しつかないかもなんですけど	Nagano Rara	medium	0.804	0.402	Eura Yuka	Nagano Rara
+1:08:49.74	1:08:51.08	mc2	Nagano Rara	そうなんですよ実は	Nagano Rara	medium	0.687	0.36	Ihara Hanna	Nagano Rara
+1:08:51.08	1:08:52.72	mc2	Fukui Karen	今日はテンションが高いんだじゃあ	Fukui Karen	medium	0.636	0.055	Yasui Hina	Fukui Karen
+1:08:53.86	1:08:56.22	mc2	Fukui Karen	最初のデッドボディーのあれからね	Fukui Karen	medium	0.797	0.221	Ihara Hanna	Fukui Karen
+1:08:56.22	1:08:57.08	mc2	Member	確かにかっこよかった	unsure	unsure	0.306	0.045	Imamura Maria	Izawa Miyu
+1:08:57.76	1:08:59.62	mc2	Matsumoto Moka	ちょっとあれはびっくりしちゃったけど	Matsumoto Moka	medium	0.57	0.286	Fukui Karen	Matsumoto Moka
+1:08:59.62	1:09:03.78	mc2	Matsumoto Moka	確かに何度も狙い私たち今日7期生が多くて	Matsumoto Moka	medium	0.796	0.275	Ihara Hanna	Matsumoto Moka
+1:09:05.00	1:09:09.00	mc2	Matsumoto Moka	私、石井と、この3人と石井がいたんですけど	Matsumoto Moka	medium	0.804	0.372	Ihara Hanna	Matsumoto Moka
+1:09:09.54	1:09:14.42	mc2	Matsumoto Moka	そう、なんか石井が誰が一番、なんか、はしゃげるか勝負しようって言って	Matsumoto Moka	medium	0.783	0.362	Ihara Hanna	Matsumoto Moka
+1:09:14.42	1:09:16.78	mc2	Matsumoto Moka	私、勝負してたら帽子取れちゃって	Matsumoto Moka	medium	0.608	0.372	Ihara Hanna	Matsumoto Moka
+1:09:16.78	1:09:17.34	mc2	Member	えぇ?	unsure	unsure	0.191	0.053	Ishii Ayane	Nagano Rara
+1:09:17.62	1:09:20.14	mc2	Matsumoto Moka	あの、自分もびっくりしちゃったんですけど	Matsumoto Moka	medium	0.612	0.28	Nagano Rara	Matsumoto Moka
+1:09:20.48	1:09:22.34	mc2	Matsumoto Moka	でも私逆に毛量多いから	Matsumoto Moka	medium	0.626	0.394	Nagano Rara	Matsumoto Moka
+1:09:22.34	1:09:22.66	mc2	Member	うん	unsure	unsure	0.216	0.062	Takemoto Kurumi	Akiyoshi Yuka
+1:09:22.66	1:09:24.66	mc2	Matsumoto Moka	布団じゃって、ごめんね、なんか	Matsumoto Moka	medium	0.596	0.3	Ihara Hanna	Matsumoto Moka
+1:09:25.12	1:09:25.44	mc2	Member	え?	unsure	unsure	0.241	0.028	Nagano Rara	Fukui Karen
+1:09:25.44	1:09:25.82	mc2	Member	あ、なんか	unsure	unsure	0.143	0.044	Fukui Karen	Nagano Rara
+1:09:25.82	1:09:27.56	mc2	Member	あ、お供えがついてる	unsure	unsure	0.377	0.066	Fukui Karen	Nagano Rara
+1:09:27.56	1:09:28.82	mc2	Nagano Rara	喧嘩売られてますよ、皆さん	Nagano Rara	medium	0.596	0.17	Fukui Karen	Nagano Rara
+1:09:30.26	1:09:30.90	mc2	Member	それはなんか	unsure	unsure	0.348	0.006	Ihara Hanna	Morisaki Saaya
+1:09:31.68	1:09:34.03	mc2	Nagano Rara	でも、喧嘩売られてますよ、皆さん	Nagano Rara	medium	0.425	0.071	Fukui Karen	Nagano Rara
+1:09:34.03	1:09:35.23	mc2	Nagano Rara	ララさん、どう思います?	Nagano Rara	medium	0.599	0.197	Fukui Karen	Nagano Rara
+1:09:36.65	1:09:37.95	mc2	Member	ちょっと大丈夫ですかね?	unsure	unsure	0.264	0.012	Takemoto Kurumi	Nagano Rara
+1:09:38.75	1:09:39.49	mc2	Member	良いと思います。	unsure	unsure	0.476	0.039	Izawa Miyu	Fukui Karen
+1:09:40.35	1:09:42.89	mc2	Nagano Rara	良かった良かった。そうなんですよ、本当に。	Nagano Rara	medium	0.515	0.205	Ihara Hanna	Nagano Rara
+1:09:42.91	1:09:46.09	mc2	Nagano Rara	でも私、本当にね、すぐ寝ちゃう癖があってね。	Nagano Rara	medium	0.843	0.419	Eura Yuka	Nagano Rara
+1:09:46.33	1:09:50.05	mc2	Eura Yuka	そう。で、私もう一個不満があって、	Eura Yuka	medium	0.735	0.126	Nagano Rara	Eura Yuka
+1:09:50.15	1:09:51.61	mc2	Member	不満?不満なんだよ。	unsure	unsure	0.381	0.017	Matsumoto Moka	Yasui Hina
+1:09:51.83	1:09:52.83	mc2	Member	さっき言っちゃったやん。	unsure	unsure	0.315	0.063	Imamura Maria	Fukui Karen
+1:09:53.47	1:09:54.91	mc2	Eura Yuka	顔なんかもあざとい。	Eura Yuka	medium	0.641	0.133	Fukui Karen	Eura Yuka
+1:09:55.05	1:09:56.25	mc2	Eura Yuka	あざとされちゃうからもね。	Eura Yuka	medium	0.533	0.172	Nagano Rara	Eura Yuka
+1:09:56.37	1:09:56.99	mc2	Member	そうそうそう。	unsure	unsure	0.2	0.02	Eura Yuka	Nagano Rara
+1:09:56.99	1:09:58.47	mc2	Member	で、もう一個あって、	unsure	unsure	0.505	0.041	Fukui Karen	Eura Yuka
+1:09:58.47	1:10:02.91	mc2	Eura Yuka	で、よくララとかと7期生結構お泊りをするんですよね。	Eura Yuka	medium	0.859	0.212	Fukui Karen	Eura Yuka
+1:10:03.95	1:10:06.85	mc2	Eura Yuka	で、その時にゲーム夜してる時とか、	Eura Yuka	medium	0.81	0.216	Yasui Hina	Eura Yuka
+1:10:06.95	1:10:11.21	mc2	Eura Yuka	ララがちょっと眠いから10分だけ仮眠させてとか言ってくるんですよ。	Eura Yuka	medium	0.848	0.24	Fukui Karen	Eura Yuka
+1:10:11.41	1:10:13.95	mc2	Eura Yuka	だから、OK、寝なって言って寝させるんですけど、	Eura Yuka	medium	0.839	0.235	Yasui Hina	Eura Yuka
+1:10:14.09	1:10:17.07	mc2	Eura Yuka	10分後起こすとなんかキレ出すんですよ。	Eura Yuka	medium	0.699	0.059	Fukui Karen	Eura Yuka
+1:10:17.21	1:10:17.95	mc2	Member	えぇー。	unsure	unsure	0.293	0.04	Tanaka Iori	Yasui Hina
+1:10:18.73	1:10:21.19	mc2	Eura Yuka	もう、やめてみたいなしてまた寝るんですよ。	Eura Yuka	medium	0.69	0.237	Takemoto Kurumi	Eura Yuka
+1:10:21.57	1:10:23.45	mc2	Eura Yuka	そんなちょっとやめてほしいなーみたいな。	Eura Yuka	medium	0.677	0.257	Imamura Maria	Eura Yuka
+1:10:23.49	1:10:25.75	mc2	Nagano Rara	やばいじゃん。ガチ不満じゃん。本当に。	Nagano Rara	medium	0.678	0.304	Fukui Karen	Nagano Rara
+1:10:27.07	1:10:30.73	mc2	Nagano Rara	でも私結構それは自分でも本当に思ってたので	Nagano Rara	medium	0.859	0.317	Eura Yuka	Nagano Rara
+1:10:30.73	1:10:33.31	mc2	Nagano Rara	結構ママとかおじいちゃんとかにいつも	Nagano Rara	medium	0.72	0.296	Tachibana Kokoro	Nagano Rara
+1:10:33.31	1:10:37.51	mc2	Nagano Rara	なんてもう起きる時ぐらい自分でちゃんと起きんさーみたいな	Nagano Rara	medium	0.771	0.331	Eura Yuka	Nagano Rara
+1:10:37.51	1:10:41.27	mc2	Nagano Rara	言われるので私16歳にもなったんで	Nagano Rara	medium	0.775	0.365	Eura Yuka	Nagano Rara
+1:10:41.69	1:10:44.57	mc2	Nagano Rara	あの子起きたら切れてません	Nagano Rara	medium	0.692	0.283	Eura Yuka	Nagano Rara
+1:10:46.35	1:10:49.15	mc2	Member	今まで?成長したね	unsure	unsure	0.418	0.036	Nagano Rara	Matsumoto Moka
+1:10:49.15	1:10:51.41	mc2	Nagano Rara	成長したからまたエフランチ行って	Nagano Rara	medium	0.733	0.366	Eura Yuka	Nagano Rara
+1:10:51.41	1:10:53.41	mc2	Matsumoto Moka	お泊まりしてない?確認してみようよ	Matsumoto Moka	medium	0.719	0.282	Fukui Karen	Matsumoto Moka
+1:10:53.41	1:10:54.71	mc2	Eura Yuka	そうねじゃあ来てね	Eura Yuka	medium	0.726	0.212	Fukui Karen	Eura Yuka
+1:10:54.73	1:10:56.69	mc2	Nagano Rara	って感じでですね	Nagano Rara	medium	0.626	0.229	Fukui Karen	Nagano Rara
+1:10:56.69	1:10:57.71	mc2	Nagano Rara	はい、皆さん	Nagano Rara	medium	0.629	0.144	Eura Yuka	Nagano Rara
+1:10:58.17	1:10:59.21	mc2	Nagano Rara	あの、皆さんね	Nagano Rara	medium	0.516	0.212	Ihara Hanna	Nagano Rara
+1:10:59.21	1:11:02.43	mc2	Nagano Rara	皆さん不満は試させないであげましょう	Nagano Rara	medium	0.726	0.265	Eura Yuka	Nagano Rara
+1:11:03.65	1:11:07.33	mc2	Nagano Rara	はい、続いては後半戦ですが、皆さん楽しんでいきますか	Nagano Rara	medium	0.849	0.276	Eura Yuka	Nagano Rara
+1:11:10.32	1:11:10.76	mc2	Member	ありがとうございます	unsure	unsure	0.274	0.054	Nagano Rara	Fukui Karen
+1:11:11.36	1:11:13.28	mc2	Nagano Rara	続いての曲はこちらからです	Nagano Rara	medium	0.809	0.327	Eura Yuka	Nagano Rara
+1:11:13.28	1:11:13.86	mc2	Member	どうぞ	unsure	unsure	0.423	0.07	Fukui Karen	Nagano Rara
+1:23:54.42	1:23:57.26	mc3	Imamura Maria	なんて似合わない3曲を続けて聴いていただきましたが	Imamura Maria	medium	0.84	0.195	Kuriyama Rina	Imamura Maria
+1:23:57.26	1:23:59.64	mc3	Imamura Maria	ここでは感想を聞いていきたいと思います	Imamura Maria	medium	0.742	0.088	Izawa Miyu	Imamura Maria
+1:24:00.68	1:24:01.68	mc3	Member	じゃあはんちゃん	unsure	unsure	0.429	0.045	Imamura Maria	Kuriyama Rina
+1:24:01.68	1:24:02.34	mc3	Member	はい	unsure	unsure	0.368	0.002	Imamura Maria	Akiyoshi Yuka
+1:24:03.88	1:24:05.24	mc3	Ihara Hanna	皆さん今日は寒い中	Ihara Hanna	medium	0.764	0.171	Imamura Maria	Ihara Hanna
+1:24:05.24	1:24:06.76	mc3	Ihara Hanna	遊んでない	Ihara Hanna	medium	0.657	0.175	Yasui Hina	Ihara Hanna
+1:24:07.96	1:24:09.60	mc3	Ihara Hanna	寒い中来てくださってありがとうございました	Ihara Hanna	medium	0.665	0.122	Morisaki Saaya	Ihara Hanna
+1:24:14.45	1:24:14.85	mc3	Member	ありがとうございます	unsure	unsure	0.186	0.0	Nagano Rara	Fukui Karen
+1:24:17.05	1:24:20.87	mc3	Ihara Hanna	今年はもう残り2回のここてんになっちゃったんですけど	Ihara Hanna	medium	0.835	0.241	Akiyoshi Yuka	Ihara Hanna
+1:24:20.87	1:24:25.33	mc3	Ihara Hanna	私は個人的に今日のユニットが何度も狙えだったんですけど	Ihara Hanna	medium	0.81	0.245	Akiyoshi Yuka	Ihara Hanna
+1:24:25.33	1:24:27.47	mc3	Ihara Hanna	私以外みんな7期生で	Ihara Hanna	medium	0.806	0.247	Akiyoshi Yuka	Ihara Hanna
+1:24:27.47	1:24:28.63	mc3	Member	そうなんですよ	unsure	unsure	0.279	0.08	Eura Yuka	Ihara Hanna
+1:24:28.63	1:24:30.71	mc3	Ihara Hanna	なので先輩一人っていうので	Ihara Hanna	medium	0.733	0.251	Morisaki Saaya	Ihara Hanna
+1:24:30.71	1:24:32.79	mc3	Ihara Hanna	すごい緊張もあったんですけど	Ihara Hanna	medium	0.768	0.228	Kuriyama Rina	Ihara Hanna
+1:24:32.79	1:24:35.17	mc3	Ihara Hanna	最後に年内最後のダジャレ言えて	Ihara Hanna	medium	0.866	0.271	Akiyoshi Yuka	Ihara Hanna
+1:24:35.17	1:24:39.69	mc3	Ihara Hanna	なんかかっこいい先輩の背中を見せられたのかなって	Ihara Hanna	medium	0.785	0.158	Morisaki Saaya	Ihara Hanna
+1:24:42.70	1:24:45.32	mc3	Ihara Hanna	思ったので今後後輩たちにも	Ihara Hanna	medium	0.781	0.206	Akiyoshi Yuka	Ihara Hanna
+1:24:45.32	1:24:47.70	mc3	Ihara Hanna	ダジャレ言ってほしいなって思いました	Ihara Hanna	medium	0.811	0.28	Matsumoto Moka	Ihara Hanna
+1:24:47.70	1:24:49.06	mc3	Ihara Hanna	今日は一日ありがとうございました	Ihara Hanna	medium	0.671	0.177	Fukui Karen	Ihara Hanna
+1:24:53.20	1:24:54.52	mc3	Member	続いて栗名ちゃん	unsure	unsure	0.679	0.045	Imamura Maria	Izawa Miyu
+1:24:56.82	1:24:58.14	mc3	Kuriyama Rina	皆さん今日はありがとうございます	Kuriyama Rina	medium	0.665	0.12	Izawa Miyu	Kuriyama Rina
+1:25:02.67	1:25:05.89	mc3	Kuriyama Rina	早いものでもうあと何日でしょうかね	Kuriyama Rina	medium	0.788	0.315	Izawa Miyu	Kuriyama Rina
+1:25:05.89	1:25:07.61	mc3	Kuriyama Rina	今年が終わってしまうんですよ	Kuriyama Rina	medium	0.708	0.223	Izawa Miyu	Kuriyama Rina
+1:25:08.29	1:25:10.55	mc3	Kuriyama Rina	なのでこのここてんも残り2回ということで	Kuriyama Rina	medium	0.789	0.267	Izawa Miyu	Kuriyama Rina
+1:25:12.03	1:25:14.51	mc3	Kuriyama Rina	年の瀬に向けてラストスパートをかけつつ	Kuriyama Rina	medium	0.82	0.323	Imamura Maria	Kuriyama Rina
+1:25:14.51	1:25:16.31	mc3	Kuriyama Rina	さらに私の誕生日に向けて	Kuriyama Rina	medium	0.787	0.282	Izawa Miyu	Kuriyama Rina
+1:25:16.91	1:25:19.57	mc3	Kuriyama Rina	今日明日と大いに盛り上がっていただいて	Kuriyama Rina	medium	0.794	0.276	Imamura Maria	Kuriyama Rina
+1:25:19.97	1:25:22.29	mc3	Kuriyama Rina	1年の最高の締めくくりにできたらいいなと思います	Kuriyama Rina	medium	0.872	0.232	Izawa Miyu	Kuriyama Rina
+1:25:22.29	1:25:23.11	mc3	Kuriyama Rina	今日はありがとうございました	Kuriyama Rina	medium	0.569	0.093	Izawa Miyu	Kuriyama Rina
+1:25:29.64	1:25:32.62	mc3	Imamura Maria	早いものですが続いてが最後の曲になります	Imamura Maria	medium	0.673	0.118	Izawa Miyu	Imamura Maria
+1:25:35.63	1:25:35.99	mc3	Member	ありがとうございます	unsure	unsure	0.288	0.008	Fukui Karen	Izawa Miyu
+1:25:35.99	1:25:38.71	mc3	Imamura Maria	ありがとうございます。それでは聞いてください。	Imamura Maria	medium	0.794	0.058	Izawa Miyu	Imamura Maria
+1:25:40.00	1:25:40.88	mc3	Member	ドガとバレリーナ	unsure	unsure	0.677	0.043	Izawa Miyu	Imamura Maria
+1:32:03.57	1:32:05.81	encore_break	Member	よっしゃー！アンコールいくぞー！	unsure	unsure	0.259	0.063	Yasui Hina	Takemoto Kurumi
+1:36:35.62	1:36:36.34	encore_break	Member	アンコールありがとうございます	unsure	unsure	0.294	0.007	Ihara Hanna	Fukui Karen
+1:36:36.88	1:36:39.08	encore_break	Takemoto Kurumi	ここからも一緒に盛り上がっていきましょう	Takemoto Kurumi	medium	0.666	0.247	Imamura Maria	Takemoto Kurumi
+1:36:39.08	1:36:40.04	encore_break	Member	いきますよ	unsure	unsure	0.312	0.064	Eura Yuka	Takemoto Kurumi
+1:36:50.96	1:36:51.64	encore_break	Member	ラスト！	unsure	unsure	0.175	0.015	Fukui Karen	Morisaki Saaya
+1:36:52.82	1:36:54.76	encore_break	Member	アンコール、いくぞ！	unsure	unsure	0.316	0.067	Ishii Ayane	Takemoto Kurumi
+1:41:13.56	1:41:17.16	mc4	Fukui Karen	はい、情熱ハイウェイを聴いていただきました	Fukui Karen	medium	0.787	0.186	Yasui Hina	Fukui Karen
+1:41:17.29	1:41:18.40	mc4	Member	ありがとうございます	unsure	unsure	0.555	0.155	Ihara Hanna	Fukui Karen
+1:41:27.53	1:41:31.13	mc4	Fukui Karen	ということで前半はこの8人で話していきたいと思うんですけど	Fukui Karen	medium	0.741	0.073	Yasui Hina	Fukui Karen
+1:41:31.13	1:41:32.17	mc4	Fukui Karen	JCちゃん	Fukui Karen	medium	0.691	0.083	Yasui Hina	Fukui Karen
+1:41:32.17	1:41:32.71	mc4	Member	はい	unsure	unsure	0.228	0.039	Ishii Ayane	Izawa Miyu
+1:41:33.43	1:41:34.89	mc4	Ishii Ayane	私のお話は	Ishii Ayane	medium	0.698	0.206	Eura Yuka	Ishii Ayane
+1:41:34.89	1:41:37.69	mc4	Ishii Ayane	江口心々華さんとこの間の公演で	Ishii Ayane	medium	0.837	0.322	Eura Yuka	Ishii Ayane
+1:41:37.69	1:41:39.47	mc4	Ishii Ayane	写真を撮ってたんですよ	Ishii Ayane	medium	0.721	0.313	Eura Yuka	Ishii Ayane
+1:41:40.17	1:41:43.97	mc4	Ishii Ayane	私って結構距離を近く撮っちゃうタイプの人間で	Ishii Ayane	medium	0.749	0.212	Akiyoshi Yuka	Ishii Ayane
+1:41:44.33	1:41:45.05	mc4	Ishii Ayane	その時も	Ishii Ayane	medium	0.608	0.18	Tachibana Kokoro	Ishii Ayane
+1:41:45.47	1:41:47.49	mc4	Ishii Ayane	ココハさん写真撮りましょうって言って	Ishii Ayane	medium	0.754	0.324	Eura Yuka	Ishii Ayane
+1:41:47.49	1:41:48.91	mc4	Ishii Ayane	こうやって撮ってたんですよ	Ishii Ayane	medium	0.637	0.202	Eura Yuka	Ishii Ayane
+1:41:49.29	1:41:50.57	mc4	Ishii Ayane	はいそこで問題です	Ishii Ayane	medium	0.518	0.203	Imamura Maria	Ishii Ayane
+1:41:51.69	1:41:52.41	mc4	Member	急に	unsure	unsure	0.386	0.043	Akiyoshi Yuka	Eguchi Kokoha
+1:41:52.41	1:41:54.37	mc4	Member	ココハさんはそこでなんて言ったでしょう	unsure	unsure	0.664	0.049	Akiyoshi Yuka	Ishii Ayane
+1:41:54.83	1:41:55.83	mc4	Eguchi Kokoha	なんて言ったか?	Eguchi Kokoha	medium	0.533	0.168	Akiyoshi Yuka	Eguchi Kokoha
+1:41:56.41	1:42:01.99	mc4	Eguchi Kokoha	え、なんか言ったこの、え、なんか可愛いとか、ありがとうとか、そう思いますよね。	Eguchi Kokoha	medium	0.71	0.182	Akiyoshi Yuka	Eguchi Kokoha
+1:42:02.11	1:42:02.33	mc4	Member	うん。	unsure	unsure	0.129	0.014	Tanaka Iori	Fukui Karen
+1:42:02.43	1:42:03.19	mc4	Member	え、なんだろう。	unsure	unsure	0.224	0.008	Nagano Rara	Eura Yuka
+1:42:03.19	1:42:05.65	mc4	Ishii Ayane	正解は、え、仲良しみたい。	Ishii Ayane	medium	0.662	0.256	Eura Yuka	Ishii Ayane
+1:42:07.63	1:42:08.23	mc4	Member	あれは、	unsure	unsure	0.295	0.01	Fukui Karen	Yasui Hina
+1:42:08.41	1:42:09.57	mc4	Member	荒くないです。	unsure	unsure	0.339	0.021	Morisaki Saaya	Fukui Karen
+1:42:11.04	1:42:11.40	mc4	Member	あれ?	unsure	unsure	0.254	0.068	Takemoto Kurumi	Yasui Hina
+1:42:11.68	1:42:11.96	mc4	Member	荒くないです。	unsure	unsure	0.132	0.005	Fukui Karen	Nagano Rara
+1:42:12.81	1:42:16.05	mc4	Member	ね、ひどい、だれ先輩、その先輩。	unsure	unsure	0.57	0.046	Imamura Maria	Eguchi Kokoha
+1:42:16.17	1:42:16.31	mc4	Member	だれ?	unsure	unsure	0.109	0.018	Fukui Karen	Nagano Rara
+1:42:16.81	1:42:19.33	mc4	Member	確かに、確かに言ったかも。	unsure	unsure	0.503	0.023	Eguchi Kokoha	Tachibana Kokoro
+1:42:19.65	1:42:21.31	mc4	Yasui Hina	言ってきましたもん、やばい。	Yasui Hina	medium	0.507	0.085	Fukui Karen	Yasui Hina
+1:42:21.39	1:42:24.01	mc4	Ishii Ayane	私もびっくりして、え、と思って。	Ishii Ayane	medium	0.473	0.092	Akiyoshi Yuka	Ishii Ayane
+1:42:24.79	1:42:29.53	mc4	Eguchi Kokoha	なんかね、距離がすごい近かったから、やっぱ仲良しみたいだなって思って。	Eguchi Kokoha	medium	0.734	0.238	Yasui Hina	Eguchi Kokoha
+1:42:30.13	1:42:31.03	mc4	Member	仲良いですよね。	unsure	unsure	0.306	0.026	Morisaki Saaya	Izawa Miyu
+1:42:31.33	1:42:36.09	mc4	Ishii Ayane	だからもう分かりました。年内までにめちゃくちゃ遊び誘いますね。	Ishii Ayane	medium	0.781	0.257	Tachibana Kokoro	Ishii Ayane
+1:42:36.47	1:42:37.11	mc4	Member	あと数日。	unsure	unsure	0.272	0.095	Eura Yuka	Nagano Rara
+1:42:39.45	1:42:40.17	mc4	Member	来年?	unsure	unsure	0.507	0.042	Akiyoshi Yuka	Ishii Ayane
+1:42:40.29	1:42:43.73	mc4	Ishii Ayane	来年、そうね。めちゃくちゃあの、もうマブ立ちになれるくらい。	Ishii Ayane	medium	0.777	0.287	Tachibana Kokoro	Ishii Ayane
+1:42:45.45	1:42:47.13	mc4	Ishii Ayane	期待しといてください、皆さん。	Ishii Ayane	medium	0.61	0.112	Tachibana Kokoro	Ishii Ayane
+1:42:48.03	1:42:50.65	mc4	Takemoto Kurumi	でも、そんなあーたんにちょっと文句があるんですけど。	Takemoto Kurumi	medium	0.767	0.202	Akiyoshi Yuka	Takemoto Kurumi
+1:42:51.75	1:42:52.15	mc4	Member	何?	unsure	unsure	0.088	0.048	Fukui Karen	Nagano Rara
+1:42:52.83	1:42:55.99	mc4	Takemoto Kurumi	普通 楽屋とか入った時に	Takemoto Kurumi	medium	0.797	0.213	Akiyoshi Yuka	Takemoto Kurumi
+1:42:56.43	1:42:58.73	mc4	Takemoto Kurumi	先輩と後輩が混じり合ったら	Takemoto Kurumi	medium	0.708	0.252	Akiyoshi Yuka	Takemoto Kurumi
+1:42:58.73	1:43:01.97	mc4	Takemoto Kurumi	なんか おはようとか おはようございますとか言うんですよ	Takemoto Kurumi	medium	0.716	0.23	Akiyoshi Yuka	Takemoto Kurumi
+1:43:01.97	1:43:02.97	mc4	Takemoto Kurumi	そしたら私が	Takemoto Kurumi	medium	0.6	0.21	Akiyoshi Yuka	Takemoto Kurumi
+1:43:03.00	1:43:07.42	mc4	Takemoto Kurumi	座ってたんですよね楽屋でそしたら隣にあーたんがこう来てそしたら	Takemoto Kurumi	medium	0.742	0.161	Akiyoshi Yuka	Takemoto Kurumi
+1:43:14.31	1:43:17.27	mc4	Takemoto Kurumi	どうもーみたいな感じで無言で手を	Takemoto Kurumi	medium	0.486	0.107	Imamura Maria	Takemoto Kurumi
+1:43:17.36	1:43:21.46	mc4	Takemoto Kurumi	振ってきていやいやそれはないでしょって私はいいんですけどね	Takemoto Kurumi	medium	0.643	0.141	Akiyoshi Yuka	Takemoto Kurumi
+1:43:21.46	1:43:22.42	mc4	Eguchi Kokoha	ちょっと舐めてるね	Eguchi Kokoha	medium	0.534	0.094	Imamura Maria	Eguchi Kokoha
+1:43:24.10	1:43:29.54	mc4	Ishii Ayane	本当に最近くるみさんにちょっとあーたんうざーいって言われる人とかどうなの?	Ishii Ayane	medium	0.668	0.223	Eguchi Kokoha	Ishii Ayane
+1:43:29.64	1:43:35.78	mc4	Ishii Ayane	でもさっき一緒になる機会があってその時にあーたん最近おとなしいね	Ishii Ayane	medium	0.768	0.238	Tachibana Kokoro	Ishii Ayane
+1:43:36.84	1:43:38.56	mc4	Matsumoto Moka	ちょっと求めちゃってるんですか	Matsumoto Moka	medium	0.555	0.074	Fukui Karen	Matsumoto Moka
+1:43:39.58	1:43:40.52	mc4	Member	見違ってる	unsure	unsure	0.237	0.05	Tanaka Iori	Ishii Ayane
+1:43:40.52	1:43:41.88	mc4	Ishii Ayane	簡単に言って	unsure	unsure	0.399	0.13	Akiyoshi Yuka	Ishii Ayane
+1:43:41.88	1:43:43.80	mc4	Ishii Ayane	実は私を求めてるんですよ	Ishii Ayane	medium	0.562	0.18	Imamura Maria	Ishii Ayane
+1:43:43.80	1:43:44.94	mc4	Member	苦しげって	unsure	unsure	0.331	0.058	Akiyoshi Yuka	Nagano Rara
+1:43:44.94	1:43:45.52	mc4	Member	違うんですよ	unsure	unsure	0.27	0.071	Fukui Karen	Nagano Rara
+1:43:45.52	1:43:47.70	mc4	Takemoto Kurumi	なんか楽屋で今までだったら	Takemoto Kurumi	medium	0.589	0.164	Akiyoshi Yuka	Takemoto Kurumi
+1:43:47.70	1:43:50.16	mc4	Takemoto Kurumi	楽屋がねちょっとキュってなってたから	Takemoto Kurumi	medium	0.734	0.266	Akiyoshi Yuka	Takemoto Kurumi
+1:43:50.16	1:43:52.30	mc4	Takemoto Kurumi	結構一人でずっと	Takemoto Kurumi	medium	0.636	0.131	Akiyoshi Yuka	Takemoto Kurumi
+1:43:52.30	1:43:54.74	mc4	Takemoto Kurumi	あなたの声が聞こえるみたいな状況だったんですけど	Takemoto Kurumi	medium	0.622	0.079	Akiyoshi Yuka	Takemoto Kurumi
+1:43:55.16	1:43:57.72	mc4	Takemoto Kurumi	ちょっと今回楽屋が広いんですよね	Takemoto Kurumi	medium	0.681	0.25	Akiyoshi Yuka	Takemoto Kurumi
+1:43:57.72	1:43:59.54	mc4	Takemoto Kurumi	あなたの声が聞こえなくて	Takemoto Kurumi	medium	0.493	0.122	Ihara Hanna	Takemoto Kurumi
+1:43:59.54	1:44:01.56	mc4	Takemoto Kurumi	なんかおとなしいなって思って	Takemoto Kurumi	medium	0.643	0.215	Akiyoshi Yuka	Takemoto Kurumi
+1:44:01.56	1:44:02.10	mc4	Member	違いますよ	unsure	unsure	0.206	0.004	Takemoto Kurumi	Fukui Karen
+1:44:02.10	1:44:04.22	mc4	Ishii Ayane	くるみさんイヤホンしてるだけですよ	Ishii Ayane	medium	0.451	0.113	Izawa Miyu	Ishii Ayane
+1:44:05.34	1:44:07.04	mc4	Member	確かに確かにそうじゃない?	unsure	unsure	0.54	0.022	Ihara Hanna	Fukui Karen
+1:44:07.16	1:44:07.66	mc4	Member	ごめんなさい	unsure	unsure	0.292	0.009	Fukui Karen	Nagano Rara
+1:44:08.08	1:44:09.42	mc4	Member	ちゃんとノイズキャンセル	unsure	unsure	0.454	0.043	Takemoto Kurumi	Akiyoshi Yuka
+1:44:09.42	1:44:12.02	mc4	Member	ノイズって言わないでください	unsure	unsure	0.274	0.013	Akiyoshi Yuka	Ishii Ayane
+1:44:12.60	1:44:15.22	mc4	Yasui Hina	ノイズキャンセルしてたんでごめんなさい	Yasui Hina	medium	0.489	0.144	Fukui Karen	Yasui Hina
+1:44:16.00	1:44:17.10	mc4	Fukui Karen	じゃあマリアさんとか	Fukui Karen	medium	0.662	0.062	Yasui Hina	Fukui Karen
+1:44:17.10	1:44:23.18	mc4	Imamura Maria	はい私はさっき自己紹介虫でココッペに可愛い可愛いってずっと言ってるって話をしたんですけど	Imamura Maria	medium	0.908	0.25	Izawa Miyu	Imamura Maria
+1:44:23.56	1:44:28.44	mc4	Imamura Maria	いつもその可愛いって言ってるココッペの隣に何故か毎回カレンレンがいるんですよ	Imamura Maria	medium	0.884	0.222	Izawa Miyu	Imamura Maria
+1:44:29.12	1:44:34.68	mc4	Fukui Karen	マリアさんって私とココッペが2人でいて、もうココッペにだけ可愛いって言うんですよ	Fukui Karen	medium	0.664	0.103	Imamura Maria	Fukui Karen
+1:44:34.68	1:44:35.14	mc4	Member	あれ、	unsure	unsure	0.029	0.013	Fukui Karen	Nagano Rara
+1:44:37.08	1:44:41.24	mc4	Imamura Maria	それで、最近かれんれんがなんか私可愛いって言われてないみたいなすごい	Imamura Maria	medium	0.898	0.267	Izawa Miyu	Imamura Maria
+1:44:41.24	1:44:43.66	mc4	Imamura Maria	拗ねてだから今日めっちゃ可愛いっていっぱい褒めたの	Imamura Maria	medium	0.793	0.184	Izawa Miyu	Imamura Maria
+1:44:43.66	1:44:44.38	mc4	Member	だから怖いです	unsure	unsure	0.271	0.055	Fukui Karen	Imamura Maria
+1:44:46.04	1:44:48.18	mc4	Yasui Hina	なんで求めてたんじゃないの?	Yasui Hina	medium	0.562	0.146	Tanaka Iori	Yasui Hina
+1:44:48.30	1:44:49.30	mc4	Member	反省したのに	unsure	unsure	0.458	0.046	Ihara Hanna	Fukui Karen
+1:44:49.70	1:44:50.42	mc4	Member	そうなんすか?	unsure	unsure	0.086	0.03	Izawa Miyu	Nagano Rara
+1:44:50.54	1:44:54.64	mc4	Imamura Maria	そう、で可愛いって言ったら言ったでなんかあんまりいい反応もしてくれなくて	Imamura Maria	medium	0.811	0.283	Eguchi Kokoha	Imamura Maria
+1:44:54.64	1:44:55.58	mc4	Member	どっちやねん	unsure	unsure	0.311	0.073	Matsumoto Moka	Tachibana Kokoro
+1:44:55.58	1:44:57.72	mc4	Imamura Maria	そうちょっと難しいと思って、可愛いねでも	Imamura Maria	medium	0.717	0.194	Morisaki Saaya	Imamura Maria
+1:44:58.12	1:45:00.56	mc4	Member	常に毎日言っていただけたらわかった	unsure	unsure	0.648	0.007	Fukui Karen	Izawa Miyu
+1:45:01.30	1:45:02.74	mc4	Imamura Maria	今日の髪型かわいいね	Imamura Maria	medium	0.723	0.201	Izawa Miyu	Imamura Maria
+1:45:02.74	1:45:03.30	mc4	Member	ありがとうございます	unsure	unsure	0.254	0.011	Fukui Karen	Tanaka Iori
+1:45:05.19	1:45:06.55	mc4	Fukui Karen	テンション上がってきたところで	Fukui Karen	medium	0.703	0.228	Izawa Miyu	Fukui Karen
+1:45:06.55	1:45:07.59	mc4	Fukui Karen	後半戦です	Fukui Karen	medium	0.522	0.14	Yasui Hina	Fukui Karen
+1:45:07.59	1:45:08.16	mc4	Member	後半戦に行きたいと思います	unsure	unsure	0.278	0.068	Ishii Ayane	Eura Yuka
+1:45:08.16	1:45:08.77	mc4	Member	どうぞ	unsure	unsure	0.472	0.007	Fukui Karen	Morisaki Saaya
+1:45:10.07	1:45:11.13	mc4	Member	イエーイ	unsure	unsure	0.225	0.004	Izawa Miyu	Fukui Karen
+1:45:11.13	1:45:12.89	mc4	Member	イエーイ	unsure	unsure	0.219	0.021	Akiyoshi Yuka	Fukui Karen
+1:45:14.39	1:45:15.69	mc4	Tanaka Iori	はい、後半組	Tanaka Iori	medium	0.573	0.133	Morisaki Saaya	Tanaka Iori
+1:45:15.82	1:45:18.46	mc4	Tanaka Iori	こちらのメンバーでお話ししていきたいと思いますが	Tanaka Iori	medium	0.81	0.211	Morisaki Saaya	Tanaka Iori
+1:45:18.46	1:45:19.72	mc4	Member	ゆなちどうですか?	unsure	unsure	0.482	0.042	Morisaki Saaya	Tanaka Iori
+1:45:20.34	1:45:23.80	mc4	Kuriyama Rina	私は先日の26日の劇場公演を	Kuriyama Rina	medium	0.828	0.238	Izawa Miyu	Kuriyama Rina
+1:45:24.44	1:45:26.74	mc4	Kuriyama Rina	元々メンバーじゃなくてお休みだったんですよ	Kuriyama Rina	medium	0.866	0.319	Imamura Maria	Kuriyama Rina
+1:45:26.74	1:45:27.84	mc4	Member	いなかったよね	unsure	unsure	0.183	0.001	Ishii Ayane	Eguchi Kokoha
+1:45:28.18	1:45:30.54	mc4	Kuriyama Rina	基本的に私がいつもやってるポジションって	Kuriyama Rina	medium	0.616	0.179	Yasui Hina	Kuriyama Rina
+1:45:31.16	1:45:32.58	mc4	Kuriyama Rina	固定で入ってるとこなので	Kuriyama Rina	medium	0.65	0.192	Izawa Miyu	Kuriyama Rina
+1:45:33.10	1:45:34.74	mc4	Kuriyama Rina	なかなか休むことがなくて	Kuriyama Rina	medium	0.703	0.265	Yasui Hina	Kuriyama Rina
+1:45:34.74	1:45:36.46	mc4	Kuriyama Rina	今まで大分のお仕事とかで	Kuriyama Rina	medium	0.811	0.214	Izawa Miyu	Kuriyama Rina
+1:45:36.46	1:45:38.30	mc4	Kuriyama Rina	来れないときに休んだりしてたんですよ	Kuriyama Rina	medium	0.835	0.312	Imamura Maria	Kuriyama Rina
+1:45:38.70	1:45:40.34	mc4	Kuriyama Rina	その日休みでマネージャーさんに	Kuriyama Rina	medium	0.792	0.133	Izawa Miyu	Kuriyama Rina
+1:45:40.34	1:45:41.58	mc4	Kuriyama Rina	なんでないんですかって言ったら	Kuriyama Rina	medium	0.739	0.181	Izawa Miyu	Kuriyama Rina
+1:45:41.58	1:45:43.30	mc4	Kuriyama Rina	お仕事の予定があります	Kuriyama Rina	medium	0.735	0.343	Ihara Hanna	Kuriyama Rina
+1:45:44.10	1:45:46.22	mc4	Member	予定がほぼ格で入ってます	unsure	unsure	0.543	0.039	Yasui Hina	Kuriyama Rina
+1:45:46.22	1:45:47.70	mc4	Kuriyama Rina	っていう話をいただいて	Kuriyama Rina	medium	0.622	0.06	Izawa Miyu	Kuriyama Rina
+1:45:48.14	1:45:49.90	mc4	Kuriyama Rina	じゃあ仕方ないかと思って	Kuriyama Rina	medium	0.506	0.097	Izawa Miyu	Kuriyama Rina
+1:45:50.34	1:45:52.50	mc4	Kuriyama Rina	そのお仕事の確定はいつ決まるのって言ったら	Kuriyama Rina	medium	0.814	0.275	Izawa Miyu	Kuriyama Rina
+1:45:52.50	1:45:53.80	mc4	Kuriyama Rina	ここだけの話	Kuriyama Rina	medium	0.639	0.208	Imamura Maria	Kuriyama Rina
+1:45:53.80	1:45:55.70	mc4	Kuriyama Rina	ショールームアワードがあるから	Kuriyama Rina	medium	0.657	0.106	Yasui Hina	Kuriyama Rina
+1:45:56.40	1:45:59.44	mc4	Kuriyama Rina	ちょっとここは結構濃厚だから	Kuriyama Rina	medium	0.569	0.085	Yasui Hina	Kuriyama Rina
+1:45:59.90	1:46:01.52	mc4	Kuriyama Rina	開けたよって言われたんですけど	Kuriyama Rina	medium	0.708	0.19	Izawa Miyu	Kuriyama Rina
+1:46:01.52	1:46:02.82	mc4	Kuriyama Rina	いざ蓋を開けてみると	Kuriyama Rina	medium	0.679	0.112	Izawa Miyu	Kuriyama Rina
+1:46:02.82	1:46:04.90	mc4	Kuriyama Rina	選ばれてなくてただの休みになっちゃってる	Kuriyama Rina	medium	0.752	0.155	Izawa Miyu	Kuriyama Rina
+1:46:04.90	1:46:05.46	mc4	Member	あれ?	unsure	unsure	0.132	0.01	Akiyoshi Yuka	Nagano Rara
+1:46:06.54	1:46:07.64	mc4	Member	お休みしてたの?	unsure	unsure	0.295	0.004	Fukui Karen	Ihara Hanna
+1:46:08.84	1:46:09.80	mc4	Member	何しとったんじゃん	unsure	unsure	0.262	0.063	Eura Yuka	Akiyoshi Yuka
+1:46:09.80	1:46:11.26	mc4	Akiyoshi Yuka	普通に落ち着いたの?	Akiyoshi Yuka	medium	0.482	0.191	Eura Yuka	Akiyoshi Yuka
+1:46:11.26	1:46:12.38	mc4	Kuriyama Rina	ガチで寝てました	Kuriyama Rina	medium	0.698	0.167	Ihara Hanna	Kuriyama Rina
+1:46:13.60	1:46:16.30	mc4	Member	本当に休みになっちゃって	unsure	unsure	0.601	0.029	Kuriyama Rina	Izawa Miyu
+1:46:16.30	1:46:20.58	mc4	Kuriyama Rina	しかもそのためにカレンレンが初めてのここのポジション覚えてくれて	Kuriyama Rina	medium	0.667	0.111	Izawa Miyu	Kuriyama Rina
+1:46:20.58	1:46:21.48	mc4	Member	確かに	unsure	unsure	0.161	0.057	Ihara Hanna	Fukui Karen
+1:46:21.48	1:46:23.66	mc4	Kuriyama Rina	あの1回のためだけに	Kuriyama Rina	medium	0.624	0.157	Ihara Hanna	Kuriyama Rina
+1:46:24.60	1:46:29.04	mc4	Kuriyama Rina	なので2027年は見てるかなSHOWROOMさんとかね見てたら	Kuriyama Rina	medium	0.798	0.263	Yasui Hina	Kuriyama Rina
+1:46:29.56	1:46:32.76	mc4	Kuriyama Rina	さすがにこの抑えるので日程は選んでください	Kuriyama Rina	medium	0.709	0.239	Yasui Hina	Kuriyama Rina
+1:46:33.72	1:46:36.02	mc4	Kuriyama Rina	なんか恥ずかしいですメンバーに言うのも	Kuriyama Rina	medium	0.501	0.107	Izawa Miyu	Kuriyama Rina
+1:46:36.02	1:46:38.46	mc4	Akiyoshi Yuka	来年もちゃんと仮抑えしてもらってね	Akiyoshi Yuka	medium	0.533	0.249	Ishii Ayane	Akiyoshi Yuka
+1:46:39.22	1:46:40.68	mc4	Kuriyama Rina	さすがに選んでほしいですね	Kuriyama Rina	medium	0.435	0.087	Eura Yuka	Kuriyama Rina
+1:46:41.62	1:46:43.26	mc4	Tanaka Iori	じゃあはんちゃんとかどうですか?	Tanaka Iori	medium	0.613	0.133	Yasui Hina	Tanaka Iori
+1:46:43.44	1:46:49.88	mc4	Ihara Hanna	私は2027年に頑張ろうって思ったことがあったんですけど	Ihara Hanna	medium	0.852	0.241	Akiyoshi Yuka	Ihara Hanna
+1:46:50.50	1:46:54.40	mc4	Ihara Hanna	英語を頑張りたいなって思ったんですけど	Ihara Hanna	medium	0.758	0.226	Akiyoshi Yuka	Ihara Hanna
+1:46:54.40	1:46:55.94	mc4	Ihara Hanna	それがなぜかっていうと	Ihara Hanna	medium	0.755	0.274	Morisaki Saaya	Ihara Hanna
+1:46:56.46	1:46:59.30	mc4	Ihara Hanna	前に大阪でイベントがあった時に	Ihara Hanna	medium	0.812	0.208	Akiyoshi Yuka	Ihara Hanna
+1:46:59.30	1:47:01.38	mc4	Member	その前にお仕事があったので	unsure	unsure	0.704	0.028	Akiyoshi Yuka	Ihara Hanna
+1:47:01.38	1:47:02.58	mc4	Ihara Hanna	大阪で前泊	Ihara Hanna	medium	0.768	0.231	Akiyoshi Yuka	Ihara Hanna
+1:47:03.00	1:47:04.04	mc4	Ihara Hanna	してたんですよ。	Ihara Hanna	medium	0.555	0.215	Imamura Maria	Ihara Hanna
+1:47:04.22	1:47:09.22	mc4	Ihara Hanna	で、大阪のホテルでエレベーターに乗ってたんですよ。	Ihara Hanna	medium	0.814	0.244	Akiyoshi Yuka	Ihara Hanna
+1:47:09.26	1:47:14.66	mc4	Ihara Hanna	そしたら、外国の方も乗ってきて、外国の方と私一人、	Ihara Hanna	medium	0.859	0.247	Akiyoshi Yuka	Ihara Hanna
+1:47:14.74	1:47:16.78	mc4	Ihara Hanna	二人だけだったんですよ、そのエレベーターが。	Ihara Hanna	medium	0.693	0.148	Matsumoto Moka	Ihara Hanna
+1:47:16.98	1:47:19.10	mc4	Ihara Hanna	そしたら、喋りかけられちゃって。	Ihara Hanna	medium	0.766	0.161	Akiyoshi Yuka	Ihara Hanna
+1:47:19.56	1:47:21.76	mc4	Ihara Hanna	それが、ホテル?	Ihara Hanna	medium	0.627	0.232	Akiyoshi Yuka	Ihara Hanna
+1:47:21.86	1:47:22.26	mc4	Member	みたいな。	unsure	unsure	0.152	0.023	Fukui Karen	Nagano Rara
+1:47:22.60	1:47:23.62	mc4	Ihara Hanna	ここホテルですか?	Ihara Hanna	medium	0.419	0.091	Akiyoshi Yuka	Ihara Hanna
+1:47:23.82	1:47:24.16	mc4	Member	みたいな。	unsure	unsure	0.335	0.039	Matsumoto Moka	Ihara Hanna
+1:47:24.30	1:47:30.18	mc4	Ihara Hanna	言われたんですけど、私が外国の方に喋りかけられるのが本当に初めてすぎて、	Ihara Hanna	medium	0.88	0.229	Akiyoshi Yuka	Ihara Hanna
+1:47:30.18	1:47:32.14	mc4	Ihara Hanna	なんてことあればいいか分かんなくて	Ihara Hanna	medium	0.707	0.192	Akiyoshi Yuka	Ihara Hanna
+1:47:32.14	1:47:33.66	mc4	Ihara Hanna	I am ホテル	Ihara Hanna	medium	0.594	0.09	Matsumoto Moka	Ihara Hanna
+1:47:33.66	1:47:35.92	mc4	Member	間違えてる	unsure	unsure	0.213	0.007	Tanaka Iori	Akiyoshi Yuka
+1:47:35.92	1:47:37.08	mc4	Member	私がホテルだ	unsure	unsure	0.19	0.029	Takemoto Kurumi	Izawa Miyu
+1:47:37.08	1:47:38.42	mc4	Member	めちゃめちゃ間違えてる	unsure	unsure	0.376	0.04	Tanaka Iori	Izawa Miyu
+1:47:38.42	1:47:41.00	mc4	Ihara Hanna	多分私はホテルですみたいな	Ihara Hanna	medium	0.731	0.243	Eura Yuka	Ihara Hanna
+1:47:41.00	1:47:42.18	mc4	Ihara Hanna	言っちゃったので	Ihara Hanna	medium	0.569	0.109	Fukui Karen	Ihara Hanna
+1:47:42.76	1:47:44.66	mc4	Ihara Hanna	外国の方もあきれて	Ihara Hanna	medium	0.711	0.104	Imamura Maria	Ihara Hanna
+1:47:45.16	1:47:45.52	mc4	Member	OK	unsure	unsure	0.204	0.018	Matsumoto Moka	Akiyoshi Yuka
+1:47:45.52	1:47:48.32	mc4	Ihara Hanna	って感じだったので	Ihara Hanna	medium	0.663	0.135	Akiyoshi Yuka	Ihara Hanna
+1:47:48.70	1:47:50.70	mc4	Ihara Hanna	いつ喋りかけられてもいいように	Ihara Hanna	medium	0.683	0.131	Fukui Karen	Ihara Hanna
+1:47:51.14	1:47:53.14	mc4	Ihara Hanna	勉強しておこうかなって思いました	Ihara Hanna	medium	0.716	0.285	Morisaki Saaya	Ihara Hanna
+1:47:53.62	1:47:55.00	mc4	Ihara Hanna	博多って多いじゃないですか	Ihara Hanna	medium	0.782	0.263	Imamura Maria	Ihara Hanna
+1:47:55.00	1:47:57.22	mc4	Ihara Hanna	外国の方が遊びに来ることが	Ihara Hanna	medium	0.615	0.077	Akiyoshi Yuka	Ihara Hanna
+1:47:57.22	1:48:00.02	mc4	Ihara Hanna	なのでちょっと今後頑張りたいなって思いました	Ihara Hanna	medium	0.764	0.181	Akiyoshi Yuka	Ihara Hanna
+1:48:01.52	1:48:03.48	mc4	Morisaki Saaya	英語はねノリでいけるからね	Morisaki Saaya	medium	0.63	0.168	Ihara Hanna	Morisaki Saaya
+1:48:03.48	1:48:04.76	mc4	Member	本当?いけるんですか?	unsure	unsure	0.193	0.09	Kuriyama Rina	Izawa Miyu
+1:48:05.28	1:48:09.40	mc4	Morisaki Saaya	私結構ノリで通過することよくあって	Morisaki Saaya	medium	0.692	0.153	Tanaka Iori	Morisaki Saaya
+1:48:09.78	1:48:11.20	mc4	Morisaki Saaya	あっち行ってあっち行ってあっちで	Morisaki Saaya	medium	0.681	0.176	Tanaka Iori	Morisaki Saaya
+1:48:12.26	1:48:13.30	mc4	Member	全然日本語	unsure	unsure	0.229	0.036	Izawa Miyu	Kuriyama Rina
+1:48:14.12	1:48:15.54	mc4	Member	びっくりになっちゃうから	unsure	unsure	0.241	0.034	Ihara Hanna	Imamura Maria
+1:48:15.54	1:48:16.56	mc4	Member	結構いけてます	unsure	unsure	0.533	0.029	Morisaki Saaya	Imamura Maria
+1:48:17.70	1:48:19.08	mc4	Morisaki Saaya	テンション感大事です	Morisaki Saaya	medium	0.671	0.077	Izawa Miyu	Morisaki Saaya
+1:48:19.08	1:48:19.68	mc4	Ihara Hanna	テンション感?	unsure	unsure	0.609	0.1	Imamura Maria	Ihara Hanna
+1:48:19.82	1:48:20.72	mc4	Member	大事です	unsure	unsure	0.533	0.014	Imamura Maria	Morisaki Saaya
+1:48:21.06	1:48:21.64	mc4	Member	OKOK	unsure	unsure	0.434	0.028	Akiyoshi Yuka	Ihara Hanna
+1:48:21.64	1:48:22.66	mc4	Morisaki Saaya	結構大事です	Morisaki Saaya	medium	0.458	0.056	Tanaka Iori	Morisaki Saaya
+1:48:23.72	1:48:26.42	mc4	Tanaka Iori	じゃあ皆さんも何かあった時はテンションでお任せしましょう	Tanaka Iori	medium	0.74	0.18	Imamura Maria	Tanaka Iori
+1:48:26.42	1:48:29.18	mc4	Tanaka Iori	続いてはこちらの曲です。どうぞ!	Tanaka Iori	medium	0.752	0.169	Morisaki Saaya	Tanaka Iori
+1:56:41.30	1:56:45.98	outro	Takemoto Kurumi	少し苦い人生相談不毛の土地を満開に2曲続けて聴いていただきましたが	Takemoto Kurumi	medium	0.7	0.288	Akiyoshi Yuka	Takemoto Kurumi
+1:56:45.98	1:56:47.70	outro	Takemoto Kurumi	皆さん盛り上がってます	Takemoto Kurumi	medium	0.447	0.201	Yasui Hina	Takemoto Kurumi
+1:56:51.13	1:56:54.32	outro	Takemoto Kurumi	皆さんこの後も、もっともっと声出せますか？	Takemoto Kurumi	medium	0.554	0.169	Ishii Ayane	Takemoto Kurumi
+1:56:56.96	1:56:59.28	outro	Takemoto Kurumi	すごいあったかいところなんですけれども	Takemoto Kurumi	medium	0.595	0.254	Eura Yuka	Takemoto Kurumi
+1:56:59.28	1:57:01.32	outro	Takemoto Kurumi	続いてが最後の曲になります	Takemoto Kurumi	medium	0.619	0.288	Akiyoshi Yuka	Takemoto Kurumi
+1:57:03.94	1:57:05.54	outro	Takemoto Kurumi	皆さん、寂しいですか？	Takemoto Kurumi	medium	0.606	0.267	Fukui Karen	Takemoto Kurumi
+1:57:07.60	1:57:10.36	outro	Takemoto Kurumi	じゃあその寂しさ、ぶつけられますか？	Takemoto Kurumi	medium	0.612	0.167	Ishii Ayane	Takemoto Kurumi
+1:57:10.76	1:57:11.68	outro	Member	イェーイ！	unsure	unsure	0.105	0.015	Izawa Miyu	Ishii Ayane
+1:57:12.14	1:57:14.92	outro	Takemoto Kurumi	もっともっとぶつけてきてくださーい！	Takemoto Kurumi	medium	0.438	0.164	Ishii Ayane	Takemoto Kurumi
+1:57:14.94	1:57:16.06	outro	Member	イェーイ！	unsure	unsure	0.011	0.007	Ishii Ayane	Fukui Karen
+1:57:16.06	1:57:17.44	outro	Member	その調子です！	unsure	unsure	0.241	0.009	Nagano Rara	Ishii Ayane
+1:57:17.44	1:57:18.66	outro	Takemoto Kurumi	それでは最後、聴いてください	Takemoto Kurumi	medium	0.584	0.144	Tanaka Iori	Takemoto Kurumi
+1:57:18.90	1:57:19.85	outro	Takemoto Kurumi	最強アイドル	Takemoto Kurumi	medium	0.46	0.144	Tanaka Iori	Takemoto Kurumi
+1:57:19.85	1:57:20.19	outro	Member	よろしく	unsure	unsure	0.307	0.027	Ishii Ayane	Izawa Miyu
+2:00:22.31	2:00:25.77	graduation	Imamura Maria	本日はご来場いただきまして、本当にありがとうございました	Imamura Maria	medium	0.666	0.079	Izawa Miyu	Imamura Maria
+2:00:27.25	2:00:27.65	graduation	Member	ありがとうございました	unsure	unsure	0.312	0.045	Yasui Hina	Morisaki Saaya
+2:00:37.93	2:00:39.49	graduation	Member	終演後は私たちが	unsure	unsure	0.55	0.045	Izawa Miyu	Imamura Maria
+2:00:39.62	2:00:42.26	graduation	Member	感謝の気持ちを込めましてお見送りさせていただきます	unsure	unsure	0.745	0.017	Izawa Miyu	Imamura Maria
+2:00:42.26	2:00:44.98	graduation	Imamura Maria	係の方のご案内があるまでその場でお待ちください	Imamura Maria	medium	0.686	0.085	Izawa Miyu	Imamura Maria
+2:00:45.42	2:00:48.28	graduation	Imamura Maria	そして入場時にくじをしたと思うんですが	Imamura Maria	medium	0.728	0.147	Izawa Miyu	Imamura Maria
+2:00:48.28	2:00:52.24	graduation	Imamura Maria	チェキが当たった方はぜひしっかりとお持ち帰りください	Imamura Maria	medium	0.75	0.076	Kuriyama Rina	Imamura Maria
+2:00:53.76	2:00:55.18	graduation	Imamura Maria	それでは最後の挨拶をしましょう	Imamura Maria	medium	0.631	0.053	Izawa Miyu	Imamura Maria
+2:00:55.18	2:00:56.10	graduation	Akiyoshi Yuka	すみません	Akiyoshi Yuka	medium	0.445	0.089	Fukui Karen	Akiyoshi Yuka
+2:00:57.62	2:01:00.54	graduation	Akiyoshi Yuka	ここで私秋吉ゆかから発表があります	Akiyoshi Yuka	medium	0.644	0.055	Tachibana Kokoro	Akiyoshi Yuka
+2:01:02.74	2:01:06.68	graduation	Akiyoshi Yuka	私秋吉ゆかはHKT48を卒業します	Akiyoshi Yuka	medium	0.73	0.172	Tachibana Kokoro	Akiyoshi Yuka
+2:01:13.30	2:01:14.80	graduation	Akiyoshi Yuka	AKB48が大好きだった	unsure	unsure	0.569	0.002	Tachibana Kokoro	Akiyoshi Yuka
+2:01:15.26	2:01:20.54	graduation	Akiyoshi Yuka	HKT48が大好きな小学生だった私です	Akiyoshi Yuka	medium	0.738	0.207	Tachibana Kokoro	Akiyoshi Yuka
+2:01:21.58	2:01:24.96	graduation	Akiyoshi Yuka	HKT48に入って約14年	Akiyoshi Yuka	medium	0.785	0.21	Tachibana Kokoro	Akiyoshi Yuka
+2:01:25.80	2:01:30.08	graduation	Akiyoshi Yuka	人生の半分以上をこの場所で過ごしてきました	Akiyoshi Yuka	medium	0.792	0.246	Tachibana Kokoro	Akiyoshi Yuka
+2:01:30.80	2:01:33.46	graduation	Akiyoshi Yuka	ここまで走り続けてこられたのは	Akiyoshi Yuka	medium	0.76	0.267	Tachibana Kokoro	Akiyoshi Yuka
+2:01:33.46	2:01:37.30	graduation	Akiyoshi Yuka	ファンの皆さんがずっとそばで支えてくれたからです	Akiyoshi Yuka	medium	0.829	0.224	Imamura Maria	Akiyoshi Yuka
+2:01:37.84	2:01:38.94	graduation	Akiyoshi Yuka	本当にありがとうございます	Akiyoshi Yuka	medium	0.671	0.195	Tachibana Kokoro	Akiyoshi Yuka
+2:01:49.31	2:01:52.56	graduation	Akiyoshi Yuka	何もわからない小学生だった私は	Akiyoshi Yuka	medium	0.826	0.258	Takemoto Kurumi	Akiyoshi Yuka
+2:01:52.56	2:01:55.54	graduation	Akiyoshi Yuka	最年少でHKT48に加入して	Akiyoshi Yuka	medium	0.741	0.175	Imamura Maria	Akiyoshi Yuka
+2:01:55.54	2:02:01.18	graduation	Akiyoshi Yuka	たくさんの先輩たちに囲まれてたくさんの経験をさせていただき	Akiyoshi Yuka	medium	0.842	0.281	Tachibana Kokoro	Akiyoshi Yuka
+2:02:01.18	2:02:03.98	graduation	Akiyoshi Yuka	そしていろんな方々に出会ってきました	Akiyoshi Yuka	medium	0.852	0.285	Imamura Maria	Akiyoshi Yuka
+2:02:05.24	2:02:08.53	graduation	Akiyoshi Yuka	今では一番先輩のメンバーになりました	Akiyoshi Yuka	medium	0.772	0.227	Ihara Hanna	Akiyoshi Yuka
+2:02:09.67	2:02:13.87	graduation	Akiyoshi Yuka	後輩のメンバーたちに自分のライブでの姿や	Akiyoshi Yuka	medium	0.809	0.301	Tachibana Kokoro	Akiyoshi Yuka
+2:02:13.87	2:02:17.95	graduation	Akiyoshi Yuka	個人で活動している姿を見てほしいという思いで	Akiyoshi Yuka	medium	0.786	0.245	Ihara Hanna	Akiyoshi Yuka
+2:02:17.95	2:02:23.80	graduation	Akiyoshi Yuka	そして多くの人のHKT48を知るきっかけになりたい	Akiyoshi Yuka	medium	0.818	0.254	Tachibana Kokoro	Akiyoshi Yuka
+2:02:23.80	2:02:26.20	graduation	Akiyoshi Yuka	と思い活動を続けてまいり	Akiyoshi Yuka	medium	0.723	0.124	Tachibana Kokoro	Akiyoshi Yuka
+2:02:26.96	2:02:29.58	graduation	Akiyoshi Yuka	マーキュリーのスタッフさん方や	Akiyoshi Yuka	medium	0.679	0.164	Tachibana Kokoro	Akiyoshi Yuka
+2:02:30.39	2:02:33.65	graduation	Akiyoshi Yuka	いろんなお仕事で出会った皆さんにも	Akiyoshi Yuka	medium	0.795	0.312	Tachibana Kokoro	Akiyoshi Yuka
+2:02:33.65	2:02:35.31	graduation	Akiyoshi Yuka	本当に感謝しています	Akiyoshi Yuka	medium	0.812	0.297	Tachibana Kokoro	Akiyoshi Yuka
+2:02:37.36	2:02:42.26	graduation	Akiyoshi Yuka	HKT48は私の青春そのものでした	Akiyoshi Yuka	medium	0.764	0.263	Tachibana Kokoro	Akiyoshi Yuka
+2:02:44.59	2:02:48.56	graduation	Akiyoshi Yuka	最初は小さな芽でしたが	Akiyoshi Yuka	medium	0.771	0.242	Ihara Hanna	Akiyoshi Yuka
+2:02:49.55	2:02:51.69	graduation	Akiyoshi Yuka	時には傷ついたりとか	Akiyoshi Yuka	medium	0.62	0.158	Ihara Hanna	Akiyoshi Yuka
+2:02:52.63	2:02:54.75	graduation	Akiyoshi Yuka	実らなかったりすることもありました	Akiyoshi Yuka	medium	0.78	0.237	Tachibana Kokoro	Akiyoshi Yuka
+2:02:55.39	2:02:58.63	graduation	Akiyoshi Yuka	それでもファンの皆さんが支え続けてくれて	Akiyoshi Yuka	medium	0.79	0.171	Ihara Hanna	Akiyoshi Yuka
+2:02:58.63	2:03:02.57	graduation	Akiyoshi Yuka	そして少しずつ根を張り枝を伸ばし	Akiyoshi Yuka	medium	0.772	0.225	Imamura Maria	Akiyoshi Yuka
+2:03:02.57	2:03:07.05	graduation	Akiyoshi Yuka	今では大きなみかんの木に成長することができました	Akiyoshi Yuka	medium	0.839	0.303	Ihara Hanna	Akiyoshi Yuka
+2:03:09.17	2:03:14.61	graduation	Akiyoshi Yuka	そんな中で自分の人生について考える時間が増えました	Akiyoshi Yuka	medium	0.844	0.252	Imamura Maria	Akiyoshi Yuka
+2:03:17.10	2:03:22.04	graduation	Akiyoshi Yuka	自分が一番下っ端の環境でもっともがいたり	Akiyoshi Yuka	medium	0.83	0.3	Tachibana Kokoro	Akiyoshi Yuka
+2:03:22.86	2:03:26.73	graduation	Akiyoshi Yuka	必死に挑戦する環境に	Akiyoshi Yuka	medium	0.684	0.225	Tachibana Kokoro	Akiyoshi Yuka
+2:03:26.73	2:03:29.54	graduation	Akiyoshi Yuka	自分の居場所を移したい	Akiyoshi Yuka	medium	0.649	0.219	Tachibana Kokoro	Akiyoshi Yuka
+2:03:29.54	2:03:31.28	graduation	Akiyoshi Yuka	一歩踏み出したいと思い	Akiyoshi Yuka	medium	0.775	0.231	Tachibana Kokoro	Akiyoshi Yuka
+2:03:32.01	2:03:34.33	graduation	Akiyoshi Yuka	HKT48の卒業を決断しました	Akiyoshi Yuka	medium	0.796	0.207	Imamura Maria	Akiyoshi Yuka
+2:03:36.08	2:03:39.56	graduation	Akiyoshi Yuka	大切なものを大切なままでいるために	Akiyoshi Yuka	medium	0.702	0.192	Ihara Hanna	Akiyoshi Yuka
+2:03:40.71	2:03:43.27	graduation	Akiyoshi Yuka	新しい環境に一歩踏み出して	Akiyoshi Yuka	medium	0.755	0.26	Takemoto Kurumi	Akiyoshi Yuka
+2:03:43.27	2:03:44.95	graduation	Akiyoshi Yuka	挑戦していきたいと思います	Akiyoshi Yuka	medium	0.716	0.135	Tachibana Kokoro	Akiyoshi Yuka
+2:03:47.28	2:03:49.54	graduation	Akiyoshi Yuka	皆さんの前で卒業発表したかったので	Akiyoshi Yuka	medium	0.797	0.225	Ihara Hanna	Akiyoshi Yuka
+2:03:50.94	2:03:56.22	graduation	Akiyoshi Yuka	この今ユナイテッドラボさんをお借りしている期間に卒業を発表させていただきました	Akiyoshi Yuka	medium	0.855	0.248	Tachibana Kokoro	Akiyoshi Yuka
+2:03:58.42	2:04:00.02	graduation	Akiyoshi Yuka	卒業の予定は	Akiyoshi Yuka	medium	0.682	0.158	Imamura Maria	Akiyoshi Yuka
+2:04:00.78	2:04:02.54	graduation	Akiyoshi Yuka	夏ごろを予定しています	Akiyoshi Yuka	medium	0.67	0.26	Imamura Maria	Akiyoshi Yuka
+2:04:04.52	2:04:04.92	graduation	Akiyoshi Yuka	そして	unsure	unsure	0.363	0.103	Imamura Maria	Akiyoshi Yuka
+2:04:05.68	2:04:07.66	graduation	Akiyoshi Yuka	私にはHKT48で	Akiyoshi Yuka	medium	0.668	0.137	Ihara Hanna	Akiyoshi Yuka
+2:04:07.66	2:04:09.22	graduation	Akiyoshi Yuka	叶えたい目標があります	Akiyoshi Yuka	medium	0.611	0.138	Ihara Hanna	Akiyoshi Yuka
+2:04:10.46	2:04:15.14	graduation	Akiyoshi Yuka	それは劇場公演に1000回出演することです	Akiyoshi Yuka	medium	0.769	0.25	Ihara Hanna	Akiyoshi Yuka
+2:04:18.64	2:04:19.04	graduation	Member	ありがとうございます	unsure	unsure	0.094	0.032	Eguchi Kokoha	Fukui Karen
+2:04:21.73	2:04:24.53	graduation	Akiyoshi Yuka	今新劇場もオープンしていない状況で	Akiyoshi Yuka	medium	0.836	0.288	Ihara Hanna	Akiyoshi Yuka
+2:04:25.26	2:04:26.44	graduation	Akiyoshi Yuka	自分の目標に	Akiyoshi Yuka	medium	0.671	0.251	Tachibana Kokoro	Akiyoshi Yuka
+2:04:26.44	2:04:28.22	graduation	Akiyoshi Yuka	どうやって向かっていけるのか	Akiyoshi Yuka	medium	0.699	0.196	Tachibana Kokoro	Akiyoshi Yuka
+2:04:28.22	2:04:29.82	graduation	Akiyoshi Yuka	自分でもまだ分かりません	Akiyoshi Yuka	medium	0.655	0.229	Matsumoto Moka	Akiyoshi Yuka
+2:04:30.66	2:04:34.54	graduation	Akiyoshi Yuka	でもでもいろんな苦境をコロナ禍とか	Akiyoshi Yuka	medium	0.746	0.248	Ihara Hanna	Akiyoshi Yuka
+2:04:34.54	2:04:38.56	graduation	Akiyoshi Yuka	いろんな苦境を乗り越えてきたのがHKT48だと思うので	Akiyoshi Yuka	medium	0.811	0.249	Tachibana Kokoro	Akiyoshi Yuka
+2:04:39.77	2:04:42.19	graduation	Akiyoshi Yuka	みんなでどうにかこう乗り越えて	Akiyoshi Yuka	medium	0.828	0.269	Tachibana Kokoro	Akiyoshi Yuka
+2:04:42.19	2:04:47.98	graduation	Akiyoshi Yuka	また新しい劇場でもたくさんメンバーのみんなもファンのみんなも	Akiyoshi Yuka	medium	0.883	0.29	Tachibana Kokoro	Akiyoshi Yuka
+2:04:47.98	2:04:51.78	graduation	Akiyoshi Yuka	一緒に笑い合える日々が続いていったらいいなと思います	Akiyoshi Yuka	medium	0.793	0.308	Tachibana Kokoro	Akiyoshi Yuka
+2:04:58.32	2:05:00.04	graduation	Akiyoshi Yuka	あとは言い残したことはないか	Akiyoshi Yuka	medium	0.708	0.254	Tachibana Kokoro	Akiyoshi Yuka
+2:05:03.06	2:05:07.60	graduation	Akiyoshi Yuka	なのでとにかくファンの皆さんにもメンバーのみんなにも	Akiyoshi Yuka	medium	0.798	0.28	Imamura Maria	Akiyoshi Yuka
+2:05:10.80	2:05:12.24	graduation	Akiyoshi Yuka	笑っててほしいし	Akiyoshi Yuka	medium	0.483	0.166	Takemoto Kurumi	Akiyoshi Yuka
+2:05:13.34	2:05:16.66	graduation	Akiyoshi Yuka	幸せでいてほしいなって心から思っているので	Akiyoshi Yuka	medium	0.625	0.245	Takemoto Kurumi	Akiyoshi Yuka
+2:05:18.10	2:05:21.52	graduation	Akiyoshi Yuka	最後の最後までHKTらしさを	Akiyoshi Yuka	medium	0.757	0.236	Tachibana Kokoro	Akiyoshi Yuka
+2:05:21.52	2:05:24.56	graduation	Akiyoshi Yuka	体現できる期間になったらいいなと思います	Akiyoshi Yuka	medium	0.76	0.33	Tachibana Kokoro	Akiyoshi Yuka
+2:05:25.70	2:05:28.90	graduation	Akiyoshi Yuka	最後まで秋吉ゆからしく駆け抜けていきますので	Akiyoshi Yuka	medium	0.785	0.215	Tachibana Kokoro	Akiyoshi Yuka
+2:05:29.34	2:05:31.42	graduation	Akiyoshi Yuka	今後とも応援よろしくお願いします	Akiyoshi Yuka	medium	0.743	0.257	Tachibana Kokoro	Akiyoshi Yuka
+2:05:31.98	2:05:32.36	graduation	Member	ありがとうございます	unsure	unsure	0.064	0.017	Akiyoshi Yuka	Nagano Rara
+2:05:39.10	2:05:40.50	graduation	Member	ありがとうございます	unsure	unsure	0.055	0.027	Fukui Karen	Nagano Rara
+2:05:43.04	2:05:46.72	graduation	Imamura Maria	ゆかちゃんはずっと先頭で引っ張ってくれていて	Imamura Maria	medium	0.78	0.193	Eguchi Kokoha	Imamura Maria
+2:05:47.12	2:05:49.48	graduation	Imamura Maria	チームKIVで一緒になってから	Imamura Maria	medium	0.765	0.171	Akiyoshi Yuka	Imamura Maria
+2:05:49.48	2:05:54.97	graduation	Imamura Maria	だから、よりゆかちゃんの活動に対する姿勢を近くで見ることができます。	Imamura Maria	medium	0.724	0.156	Eguchi Kokoha	Imamura Maria
+2:05:57.51	2:06:00.30	graduation	Imamura Maria	すごく先輩なのに	unsure	unsure	0.552	0.009	Eura Yuka	Imamura Maria
+2:06:02.68	2:06:05.46	graduation	Imamura Maria	誰よりも準備を怠らない姿とか	Imamura Maria	medium	0.732	0.146	Akiyoshi Yuka	Imamura Maria
+2:06:06.28	2:06:11.24	graduation	Imamura Maria	そういうところを見て私たちチームKIVもしっかりしないとって	Imamura Maria	medium	0.709	0.129	Akiyoshi Yuka	Imamura Maria
+2:06:11.24	2:06:13.16	graduation	Imamura Maria	たくさん思った場面がいっぱいあって	Imamura Maria	medium	0.647	0.114	Ihara Hanna	Imamura Maria
+2:06:14.36	2:06:17.10	graduation	Imamura Maria	たくさん教えていただいたものもたくさんあって	unsure	unsure	0.674	0.046	Akiyoshi Yuka	Imamura Maria
+2:06:19.09	2:06:22.69	graduation	Imamura Maria	なのでこうやってゆかちゃんの大きなみかんの下で	Imamura Maria	medium	0.716	0.112	Akiyoshi Yuka	Imamura Maria
+2:06:23.25	2:06:27.63	graduation	Imamura Maria	私たちもすごく楽しく過ごせてたのでいっぱい実ったね	unsure	unsure	0.683	0.022	Imamura Maria	Akiyoshi Yuka
+2:06:28.61	2:06:30.17	graduation	Imamura Maria	すごく寂しいんですけど	Imamura Maria	medium	0.73	0.183	Ihara Hanna	Imamura Maria
+2:06:30.83	2:06:33.53	graduation	Imamura Maria	夏までまだまだ吸収できるものも	Imamura Maria	medium	0.749	0.246	Akiyoshi Yuka	Imamura Maria
+2:06:33.53	2:06:35.13	graduation	Imamura Maria	いっぱいあると思うので	Imamura Maria	medium	0.609	0.104	Akiyoshi Yuka	Imamura Maria
+2:06:35.13	2:06:37.87	graduation	Imamura Maria	これからもぜひ育ててください	Imamura Maria	medium	0.678	0.212	Ihara Hanna	Imamura Maria
+2:06:37.87	2:06:39.35	graduation	Imamura Maria	よろしくお願いします	unsure	unsure	0.676	0.274	Eguchi Kokoha	Imamura Maria
+2:06:41.88	2:06:42.32	graduation	Member	ありがとうございます	unsure	unsure	0.122	0.016	Kuriyama Rina	Imamura Maria
+2:06:45.58	2:06:47.90	graduation	Imamura Maria	そしてこの劇場がない中で	Imamura Maria	medium	0.793	0.218	Tanaka Iori	Imamura Maria
+2:06:47.90	2:06:50.96	graduation	Imamura Maria	ファンの皆様には寂しいことが	Imamura Maria	medium	0.779	0.215	Kuriyama Rina	Imamura Maria
+2:06:50.96	2:06:53.20	graduation	Imamura Maria	たくさん続くと思うんですが	Imamura Maria	medium	0.768	0.207	Morisaki Saaya	Imamura Maria
+2:06:53.20	2:06:57.10	graduation	Imamura Maria	今スタッフさんもすごく頑張ってくださっている状況なので	Imamura Maria	medium	0.799	0.174	Eguchi Kokoha	Imamura Maria
+2:06:57.10	2:07:00.38	graduation	Imamura Maria	もう少しだけお待ちしていただけたらなと思います	Imamura Maria	medium	0.783	0.212	Kuriyama Rina	Imamura Maria
+2:07:00.38	2:07:01.14	graduation	Imamura Maria	思います	Imamura Maria	medium	0.518	0.094	Eguchi Kokoha	Imamura Maria
+2:07:01.92	2:07:03.70	graduation	Imamura Maria	そして劇場がオープンしたら	Imamura Maria	medium	0.711	0.209	Eguchi Kokoha	Imamura Maria
+2:07:03.70	2:07:05.62	graduation	Imamura Maria	皆様が後悔ないように	Imamura Maria	medium	0.654	0.161	Kuriyama Rina	Imamura Maria
+2:07:05.62	2:07:08.02	graduation	Imamura Maria	ゆかちゃんも卒業発表した	Imamura Maria	medium	0.794	0.186	Eguchi Kokoha	Imamura Maria
+2:07:08.02	2:07:09.46	graduation	Imamura Maria	みんなも後悔がないように	Imamura Maria	medium	0.726	0.151	Eguchi Kokoha	Imamura Maria
+2:07:09.46	2:07:11.96	graduation	Imamura Maria	過ごせるように私たちも全力で	Imamura Maria	medium	0.8	0.181	Kuriyama Rina	Imamura Maria
+2:07:11.96	2:07:13.02	graduation	Imamura Maria	頑張っていきますので	Imamura Maria	medium	0.784	0.181	Yasui Hina	Imamura Maria
+2:07:13.46	2:07:15.34	graduation	Imamura Maria	最後まで見守ってくださったら	Imamura Maria	medium	0.744	0.163	Izawa Miyu	Imamura Maria
+2:07:15.34	2:07:16.44	graduation	Imamura Maria	嬉しいなと思います	Imamura Maria	medium	0.632	0.061	Kuriyama Rina	Imamura Maria
+2:07:17.32	2:07:18.78	graduation	Imamura Maria	それでは最後の挨拶をしましょう	Imamura Maria	medium	0.573	0.078	Izawa Miyu	Imamura Maria
+2:07:20.78	2:07:21.96	graduation	Fukui Karen	せーの	Fukui Karen	medium	0.456	0.052	Takemoto Kurumi	Fukui Karen
+2:09:24.74	2:09:27.26	end_greetings	Akiyoshi Yuka	夏までたくさん時間はありますので	Akiyoshi Yuka	medium	0.717	0.177	Imamura Maria	Akiyoshi Yuka
+2:09:27.26	2:09:29.88	end_greetings	Akiyoshi Yuka	たくさん楽しい思い出を作っていきましょう	Akiyoshi Yuka	medium	0.788	0.285	Ishii Ayane	Akiyoshi Yuka
+2:09:30.66	2:09:31.70	end_greetings	Akiyoshi Yuka	ありがとうんしゅうみかん	Akiyoshi Yuka	medium	0.526	0.093	Tachibana Kokoro	Akiyoshi Yuka
+2:09:36.20	2:09:39.00	end_greetings	Member	ありがとうございましたー！またねー！	unsure	unsure	0.315	0.019	Akiyoshi Yuka	Tachibana Kokoro
+2:09:47.57	2:09:49.09	post_show	Member	公演終わりましたー!	unsure	unsure	0.336	0.013	Akiyoshi Yuka	Izawa Miyu
+2:09:51.38	2:09:53.14	post_show	Member	どうでしたか？みなさん	unsure	unsure	0.352	0.083	Eguchi Kokoha	Akiyoshi Yuka
+2:09:53.14	2:09:55.12	post_show	Kuriyama Rina	言いづらいですなんか	Kuriyama Rina	medium	0.43	0.106	Matsumoto Moka	Kuriyama Rina
+2:09:56.38	2:09:57.84	post_show	Akiyoshi Yuka	栗ちゃんがずっと泣いてて	Akiyoshi Yuka	medium	0.444	0.122	Tachibana Kokoro	Akiyoshi Yuka
+2:09:57.84	2:10:01.06	post_show	Member	そうなんです、私はもともとチームメイジの時から	unsure	unsure	0.411	0.048	Akiyoshi Yuka	Eguchi Kokoha
+2:10:01.46	2:10:05.02	post_show	Member	浴衣に結ばせてもらったと言っても過言ではないくらいお世話になったので	unsure	unsure	0.329	0.045	Nagano Rara	Kuriyama Rina
+2:10:05.02	2:10:05.56	post_show	Member	いやいや	unsure	unsure	0.299	0.057	Takemoto Kurumi	Akiyoshi Yuka
+2:10:05.56	2:10:06.90	post_show	Member	もうすごい寂しいです	unsure	unsure	0.361	0.028	Eguchi Kokoha	Akiyoshi Yuka
+2:10:07.66	2:10:09.50	post_show	Akiyoshi Yuka	そうなんです、誰にも言ってなかった	Akiyoshi Yuka	medium	0.538	0.215	Imamura Maria	Akiyoshi Yuka
+2:10:09.50	2:10:11.00	post_show	Akiyoshi Yuka	舞ちゃんにしか言ってなかったから	Akiyoshi Yuka	medium	0.46	0.079	Imamura Maria	Akiyoshi Yuka
+2:10:11.80	2:10:15.52	post_show	Akiyoshi Yuka	あきちゃんが辞めて寂しいですって栗ちゃんに言われて	Akiyoshi Yuka	medium	0.474	0.135	Imamura Maria	Akiyoshi Yuka
+2:10:16.64	2:10:19.24	post_show	Member	私もちょっと発表するなーって思って	unsure	unsure	0.315	0.015	Akiyoshi Yuka	Ihara Hanna
+2:10:19.24	2:10:22.12	post_show	Member	ひどい、こんなボロボロになって	unsure	unsure	0.291	0.004	Eura Yuka	Akiyoshi Yuka
+2:10:23.30	2:10:28.34	post_show	Akiyoshi Yuka	嬉しい そんな後輩たちに囲まれて 本日発表させていただきました	Akiyoshi Yuka	medium	0.583	0.194	Tachibana Kokoro	Akiyoshi Yuka
+2:10:30.78	2:10:33.18	post_show	Akiyoshi Yuka	なんか自分ごとじゃないみたいな気持ちだよ	Akiyoshi Yuka	medium	0.599	0.253	Ishii Ayane	Akiyoshi Yuka
+2:10:33.74	2:10:37.24	post_show	Imamura Maria	だって最強アイドルでめっちゃヘドバンしてたんですよ	Imamura Maria	medium	0.684	0.109	Kuriyama Rina	Imamura Maria
+2:10:37.74	2:10:42.24	post_show	Member	だからもう卒業しないと思ってたのに 急に発表したからびっくりした	unsure	unsure	0.491	0.02	Akiyoshi Yuka	Imamura Maria
+2:10:42.24	2:10:45.42	post_show	Akiyoshi Yuka	後ろ向いたタイミングで串を出してくる	Akiyoshi Yuka	medium	0.509	0.202	Tachibana Kokoro	Akiyoshi Yuka
+2:10:45.42	2:10:46.00	post_show	Member	何やってるんですか	unsure	unsure	0.283	0.09	Morisaki Saaya	Tachibana Kokoro
+2:10:47.42	2:10:48.84	post_show	Member	全然無事にやってない	unsure	unsure	0.234	0.04	Eguchi Kokoha	Imamura Maria
+2:10:48.84	2:10:50.28	post_show	Kuriyama Rina	あんま見たことないこんな人	Kuriyama Rina	medium	0.426	0.055	Akiyoshi Yuka	Kuriyama Rina
+2:10:51.32	2:10:52.18	post_show	Member	知らない	unsure	unsure	0.282	0.029	Imamura Maria	Akiyoshi Yuka
+2:10:52.18	2:10:53.34	post_show	Member	曲中でしょ?	unsure	unsure	0.252	0.018	Fukui Karen	Akiyoshi Yuka
+2:10:54.84	2:10:55.56	post_show	Member	やばい	unsure	unsure	0.217	0.01	Akiyoshi Yuka	Eguchi Kokoha
+2:10:55.56	2:10:58.62	post_show	Member	知らなかった	unsure	unsure	0.339	0.003	Tachibana Kokoro	Imamura Maria
+2:10:59.36	2:11:01.06	post_show	Akiyoshi Yuka	夏までたくさん時間あるので	Akiyoshi Yuka	medium	0.628	0.164	Imamura Maria	Akiyoshi Yuka
+2:11:01.50	2:11:04.74	post_show	Akiyoshi Yuka	劇場公演いっぱいできたらいいなって思います	Akiyoshi Yuka	medium	0.699	0.316	Tachibana Kokoro	Akiyoshi Yuka
+2:11:04.74	2:11:06.48	post_show	Kuriyama Rina	1000回あと何回くらいだった?	Kuriyama Rina	medium	0.414	0.145	Ihara Hanna	Kuriyama Rina
+2:11:06.66	2:11:08.26	post_show	Member	あと40回くらいだと思います	unsure	unsure	0.485	0.004	Ishii Ayane	Imamura Maria
+2:11:10.30	2:11:13.66	post_show	Kuriyama Rina	1ヶ月だから毎日全部出れば30回稼げますからね	Kuriyama Rina	medium	0.449	0.157	Akiyoshi Yuka	Kuriyama Rina
+2:11:13.66	2:11:16.42	post_show	Akiyoshi Yuka	確かに。 巻く可能性がありますね、卒業。	Akiyoshi Yuka	medium	0.523	0.17	Imamura Maria	Akiyoshi Yuka
+2:11:18.10	2:11:21.36	post_show	Member	ゴロゴロにしたからね、別に。 巻かなくていいじゃないですか。	unsure	unsure	0.453	0.045	Ishii Ayane	Kuriyama Rina
+2:11:21.94	2:11:23.18	post_show	Akiyoshi Yuka	一生懸命頑張ります。	unsure	unsure	0.375	0.131	Ihara Hanna	Akiyoshi Yuka
+2:11:23.54	2:11:28.78	post_show	Imamura Maria	続いて明日が年内ラストの公演ということで、ぜひ皆さん明日も見てください。	Imamura Maria	medium	0.754	0.22	Eguchi Kokoha	Imamura Maria
+2:11:30.48	2:11:31.52	post_show	Member	バイバーイ!	unsure	unsure	0.342	0.077	Imamura Maria	Eguchi Kokoha
