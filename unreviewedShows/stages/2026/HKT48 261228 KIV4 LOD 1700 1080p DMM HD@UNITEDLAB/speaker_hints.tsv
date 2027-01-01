@@ -16,7 +16,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:03:13.44	0:03:16.08	zenza_song_talk	Member	ええ？知ってるって言ってる！	unsure	unsure	0.301	0.037	Tsurukawa Nachi	Yamakawa Maria
 0:03:16.30	0:03:17.56	zenza_song_talk	Yamakawa Maria	それって美味しいよね	unsure	unsure	0.497	0.176	Tsurukawa Nachi	Yamakawa Maria
 0:03:17.56	0:03:19.78	zenza_song_talk	Tsurukawa Nachi	いやいやいや、食べ物じゃないし	Tsurukawa Nachi	medium	0.644	0.304	Yamakawa Maria	Tsurukawa Nachi
-0:03:19.78	0:03:22.20	zenza_song_talk	Tsurukawa Nachi	まだまだ、まりたんも一口で美味しい	unsure	unsure	0.518	0.241	Yamakawa Maria	Tsurukawa Nachi
+0:03:19.78	0:03:22.20	zenza_song_talk	Tsurukawa Nachi	まだまだまりたんもお子ちゃまだね	unsure	unsure	0.518	0.241	Yamakawa Maria	Tsurukawa Nachi
 0:03:23.40	0:03:27.84	zenza_song_talk	Member	隣のバナナは剥きにくい	unsure	unsure	0.303	0.091	Tsurukawa Nachi	Yamakawa Maria
 0:03:28.40	0:03:34.34	zenza_song_talk	Yamakawa Maria	守っているその皮が硬すぎる	unsure	unsure	0.345	0.141	Tsurukawa Nachi	Yamakawa Maria
 0:04:22.32	0:04:26.22	kage_ana	Member	チームKIV！ここにだって天使はいる公演、始まります！	unsure	unsure	0.46	0.037	Tanaka Iori	Yasui Hina
@@ -54,7 +54,7 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:23:16.45	0:23:17.77	intro	Member	じゃあみんなでハートで	unsure	unsure	0.557	0.047	Morisaki Saaya	Ihara Hanna
 0:23:17.77	0:23:18.37	intro	Member	ハート	unsure	unsure	0.536	0.078	Fukui Karen	Takemoto Kurumi
 0:23:29.22	0:23:30.46	intro	Takemoto Kurumi	じゃあ、なっちは？	Takemoto Kurumi	medium	0.627	0.057	Yasui Hina	Takemoto Kurumi
-0:23:34.38	0:23:36.16	intro	Eguchi Kokoha	ハトレア	unsure	unsure	0.39	0.199	Yasui Hina	Eguchi Kokoha
+0:23:34.38	0:23:36.16	intro	Tsurukawa Nachi	カトレアの花	unsure	unsure	0.39	0.199	Yasui Hina	Eguchi Kokoha
 0:23:44.50	0:23:45.30	intro	Takemoto Kurumi	じゃあ、もかぴは？	Takemoto Kurumi	medium	0.499	0.123	Akiyoshi Yuka	Takemoto Kurumi
 0:23:45.59	0:23:47.61	intro	Matsumoto Moka	私今日久しぶりの	Matsumoto Moka	medium	0.637	0.309	Ihara Hanna	Matsumoto Moka
 0:23:47.61	0:23:49.27	intro	Matsumoto Moka	ホコテンで初めて	Matsumoto Moka	medium	0.499	0.186	Nagano Rara	Matsumoto Moka

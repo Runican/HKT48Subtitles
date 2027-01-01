@@ -4,21 +4,21 @@ cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice
 0:25:46.06	0:25:50.40	intro	I hope she reads it soon so we can talk about it together.	早く読んで一緒に語りたいなって思います	Eguchi Kokoha	medium	?			0:25:46.06	1.0	2.0522	0.651468			e17_flag	overlap
 0:27:41.41	0:27:47.83	intro	That's a problem, so I want to save water, and that's why I want to buy a shower head.	だからそれが困るので節水をしたいなと思いましてシャワーヘッドを買いたいと思います	Takemoto Kurumi	medium	?			0:27:44.77	0.985	1.6173	0.482658			e17_flag	overlap
 0:32:41.39	0:32:46.29	intro	There are the famous gratin croquettes and plain croquettes,	有名なグラタンコロッケとかノーマルコロッケとかあると思うんですけど	Izawa Miyu	medium	?			0:32:41.53	0.988	1.3512	0.544924			e17_flag	overlap
-0:33:16.15	0:33:18.37	intro	It's "god cream croquettes," right?	神クリームコロッケだよね	Imamura Maria	medium	?			0:33:16.15	0.991	1.4396	0.527641			e17_flag	overlap
+0:33:16.15	0:33:18.37	intro	"It's ""god cream croquettes,"" right?"	神クリームコロッケだよね	Imamura Maria	medium	?			0:33:16.15	0.991	1.4396	0.527641			e17_flag	overlap
 0:35:23.71	0:35:30.19	intro	California is a famous place where there are supposedly lots of unicorns.	カルフォルニア州はユニコーンがいっぱいいるらしいんですっていう有名な場所なんですよ。	Yasui Hina	medium	?			0:35:23.71	0.984	3.4499	0.458029			e17_flag	overlap
 0:35:30.75	0:35:34.63	intro	So if we all look for the unicorns, maybe we'll find them right away.	だから警報をみんなで探したらすぐ見つかるんじゃないかな	Yasui Hina	medium	?			0:35:30.75	0.983	2.1342	0.460071			e17_flag	overlap
 0:35:35.37	0:35:37.95	intro	We've been searching for 14 years,	14年間ずっと探し続けてるんですけど	Member	unsure	?			0:35:35.56	0.996	1.8482	0.517658			e17_flag	overlap
 0:36:26.24	0:36:31.80	intro	together with the angels of Team KIV.	チームKIVの天使たちと一緒に食べたいということです。	Morisaki Saaya	medium	?			0:36:30.01	0.996	1.4455	0.604399			e17_flag	overlap
 1:06:25.32	1:06:26.68	mc2	Oh, sorry. I got it wrong.	あ、すいません。間違えました。	Nagano Rara	medium	?			1:06:25.32	0.66	0.8233				e17_flag	overlap
 1:06:54.60	1:06:59.46	mc2	there's a lake of drool right here.	ここによだれの湖が。	Nagano Rara	medium	?			1:06:55.45	0.993	1.3740	0.548757			e17_flag	overlap
-1:08:32.94	1:08:38.80	mc2	But today you're doing your best going "meow, meow," right?	でも今日にゃんにゃん頑張るんですよ	Eura Yuka	medium	?			1:08:32.94	0.998	2.1444	0.543989			e17_flag	overlap
-1:08:39.20	1:08:43.82	mc2	I'm doing my best going "meow, meow,"	にゃんにゃんって頑張るんですけど	Nagano Rara	medium	?			1:08:39.20	0.982	1.5659	0.471912			e17_flag	overlap
+1:08:32.94	1:08:38.80	mc2	"But today you're doing your best going ""meow, meow,"" right?"	でも今日にゃんにゃん頑張るんですよ	Eura Yuka	medium	?			1:08:32.94	0.998	2.1444	0.543989			e17_flag	overlap
+1:08:39.20	1:08:43.82	mc2	"I'm doing my best going ""meow, meow,"""	にゃんにゃんって頑張るんですけど	Nagano Rara	medium	?			1:08:39.20	0.982	1.5659	0.471912			e17_flag	overlap
 1:10:46.35	1:10:49.15	mc2	Until now? You've grown up.	今まで?成長したね	Member	unsure	?			1:10:46.35	0.986	1.6983	0.478833			e17_flag	overlap
 1:42:12.81	1:42:16.05	mc4	Hey, that's mean. Which senior, that senior?	ね、ひどい、だれ先輩、その先輩。	Member	unsure	?			1:42:12.81	0.976	1.2265	0.488760			e17_flag	overlap
 1:42:31.33	1:42:36.09	mc4	So, okay, I get it. I'll invite you out a ton before the end of the year.	だからもう分かりました。年内までにめちゃくちゃ遊び誘いますね。	Ishii Ayane	medium	?			1:42:31.33	0.989	1.3243	0.547022			e17_flag	overlap
 1:42:52.83	1:42:55.99	mc4	Normally, when you go into the dressing room,	普通 楽屋とか入った時に	Takemoto Kurumi	medium	?			1:42:52.83	0.981	1.3553	0.496561			e17_flag	overlap
 1:43:17.36	1:43:21.46	mc4	waved at me. No, no, that's not okay, right? I mean, I don't mind, but...	振ってきていやいやそれはないでしょって私はいいんですけどね	Takemoto Kurumi	medium	?			1:43:18.09	0.975	1.1309	0.530271			e17_flag	overlap
-1:43:24.10	1:43:29.54	mc4	Seriously, lately Kurumi-san says things like "Aa-tan's annoying." What's up with that?	本当に最近くるみさんにちょっとあーたんうざーいって言われる人とかどうなの?	Ishii Ayane	medium	?			1:43:24.10	0.995	2.1978	0.486282			e17_flag	overlap
+1:43:24.10	1:43:29.54	mc4	"Seriously, lately Kurumi-san says things like ""Aa-tan's annoying."" What's up with that?"	本当に最近くるみさんにちょっとあーたんうざーいって言われる人とかどうなの?	Ishii Ayane	medium	?			1:43:24.10	0.995	2.1978	0.486282			e17_flag	overlap
 1:44:09.42	1:44:12.02	mc4	Please don't call it noise.	ノイズって言わないでください	Member	unsure	?			1:44:09.84	0.977	1.4969	0.468695			e17_flag	overlap
 1:46:43.44	1:46:49.88	mc4	There was something I decided I want to work hard on in 2027.	私は2027年に頑張ろうって思ったことがあったんですけど	Ihara Hanna	medium	?			1:46:43.44	0.999	2.2416	0.572932			e17_flag	overlap
 1:46:50.50	1:46:54.40	mc4	I thought I want to work hard on English.	英語を頑張りたいなって思ったんですけど	Ihara Hanna	medium	?			1:46:52.71	0.997	1.6251	0.584371			e17_flag	overlap

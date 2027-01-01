@@ -2,7 +2,7 @@
 
 - **Title:** HKT48 261228 KIV4 LOD 1700 1080p DMM HD@UNITEDLAB
 - **Show:** HKT48 Team KIV 4th stage (Kokoten), Unitedlab, 2026-12-28.
-- **Status:** v01, unreviewed. 944 English cues. Gate passed with 0 overlaps and 0 early-start LEAD errors.
+- **Status:** v02, partial user review. 944 English cues. Gate passed with 0 overlaps and 0 early-start LEAD errors.
 - **Transcription:** faster-whisper large-v3 throughout, including recovery of missed speech. No separation fallback was used. The talk map was found without a stage template.
 
 ## Segments
@@ -71,3 +71,11 @@ The final speaker remap by Diarizer is still required because timings and Japane
 
 ## Final speaker check
 - Diarizer signed off the v01 remap (665 medium). 1:06:25.32 changed from Member to Nagano Rara on its medium hint (0.616/0.220); she also speaks on the next answer. 2:06:23.25 stays Imamura Maria because it sits inside her continuous speech. No timing or text changed.
+
+## v02 — user chat review (2027-01-01)
+- Built from v01 with `subs apply-review` using `review/v02_chat.jsonl` and `review/v02_resolve.json`; original v01 metadata and ASS BOM were preserved on unchanged cues.
+- Changed 0:03:19.78 to 「まだまだまりたんもお子ちゃまだね」 / "Mari-tan's still just a little kid, huh." (the user heard "okochaba"; お子ちゃま is the likely word).
+- Changed 0:23:34.38 to 「カトレアの花」 / "Cattleya flower." and changed its speaker from Eguchi Kokoha to Tsurukawa Nachi. The user identified Nachi, and the preceding cue asks Nacchi for her pose; Diarizer's weak unsure hint was Eguchi Kokoha (0.39). The members' repeated 「カトレア」 has no existing cue and was not added.
+- User-confirmed lines were left unchanged. 0:03:23.40 starts the restarted *Tonari no Banana*. 1:06:25.32 stays "Oh, sorry. I got it wrong.": Nagano Rara retracts her self-critical remarks after the other members tell her to stop.
+- Root `original.wav` is absent; segment audio remains. No new audio transcription was needed.
+- Pregate and `subs gate v02 --earlystart --promote` passed. Local root ASS promoted to v02. `subs cues-diff`: 2 Japanese text changes, 944 → 944 cues; Diarizer remap_v0x is required with both `versions/v02.ass` and `versions/v02_cues.json`. No hand-offs or git actions performed.
