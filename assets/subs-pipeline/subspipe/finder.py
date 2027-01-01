@@ -215,7 +215,7 @@ def speech_chars(items):
 
 
 # ---------------------------------------------------------------- main finder
-def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print, remote=None):
+def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print, remote=None, cues_mode="auto"):
     sfdir = w / "segment_finder"
     global LOW
     local = audio is not None and audio.exists() and audio.stat().st_size > 1000
@@ -277,6 +277,23 @@ def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print, remote
                       + (" + webrtcvad" if v is not None else "") + (" + sparse faster-whisper base probes" if pr and pr.available else ""))
         segs = emit_template(slots, bounds, m, r, v, islands, dur, tpl, pr, landmarks, limitations)
 
+    cue_changes = []
+    if cues_mode == "on" or (cues_mode == "auto" and use_quiet):
+        from . import finder_cues
+        scans = []
+        for n in ("finder_basescan.json", "scan_base.json", "basescan.json"):
+            if (sfdir / n).exists():
+                scans += json.loads((sfdir / n).read_text())
+        probes_cached = json.loads((sfdir / "finder_probes.json").read_text()) if (sfdir / "finder_probes.json").exists() else {}
+        if use_quiet:
+            items = finder_cues.transcript_items(scans or scan, probes_cached)
+        else:
+            items = finder_cues.transcript_items(None, probes_cached)
+        if items:
+            segs, cue_changes = finder_cues.refine(segs, items, tpl, match_song=match_song, log=log)
+            method.append("transcript-cue refinement (" + ("whole-show base scan" if use_quiet else "sparse probes") + f", {len(cue_changes)} changes)")
+        else:
+            limitations.append("transcript-cue refinement skipped: no base-scan or probe text available")
     segs.sort(key=lambda s: (s["start"], s["end"]))
     probe_s = round(pr.used, 1) if pr else 0.0
     audio_status = dict(local=local, remote=remote.rel if remote is not None else None, vad=vad_src,
@@ -292,7 +309,7 @@ def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print, remote
         limitations.append("VAD SKIPPED: no audio and no cached VAD")
     return dict(segments=segs, method="blind: " + "; ".join(method), template_id=(tpl or {}).get("id"),
                 limitations=limitations), landmarks, dict(features=src, contrast=con, quiet=use_quiet,
-                                                          probe_seconds=probe_s, dur=dur, islands=islands,
+                                                          probe_seconds=probe_s, dur=dur, islands=islands, cue_changes=cue_changes,
                                                           audio=audio_status)
 
 
@@ -669,6 +686,8 @@ def main(argv=None):
     ap.add_argument("--grade", help="human grade key (segments_def list, candidates JSON, or template grade_anchor_show); scored after the blind write")
     ap.add_argument("--candidates", help="score this candidates file instead of running the finder")
     ap.add_argument("--remote", help="relative media path on the user's PC (restricted SSH); crops are fetched with audio-flac-slice when the workdir has no audio (default: subs.json remote_media)")
+    ap.add_argument("--cue-refine", choices=["auto", "on", "off"], default="auto",
+                    help="transcript-cue refinement: auto = only on the quiet-acoustic fallback (default), on = also on sparse-probe shows, off = never")
     ap.add_argument("--allow-missing-audio", action="store_true", help="run from cached features even if VAD/probes cannot run (prints a loud LIMITATION)")
     a = ap.parse_args(argv)
     w = Path(a.workdir).resolve()
@@ -716,7 +735,7 @@ def main(argv=None):
             print(f"remote audio: {remote.rel} (crops via audio-flac-slice, cached in segment_finder/remote_crops/)")
         sfdir.mkdir(parents=True, exist_ok=True)
         try:
-            cands, landmarks, info = find(w, tpl, audio, probes=not a.no_probes, quiet=a.quiet_fallback, remote=remote)
+            cands, landmarks, info = find(w, tpl, audio, probes=not a.no_probes, quiet=a.quiet_fallback, remote=remote, cues_mode=a.cue_refine)
         except finder_remote.RemoteError as e:
             print(f"LIMITATION: remote audio failed: {e}")
             raise SystemExit(2)
@@ -731,6 +750,8 @@ def main(argv=None):
             (sfdir / "song_landmarks.json").write_text(json.dumps(landmarks, ensure_ascii=False, indent=1))
         print(f"wrote {cp}")
         summary(cands, info)
+        for c in info.get("cue_changes", []):
+            print("  cue:", c)
         prop = [[s.get("name") or s["type"], s["start"], s["end"]] for s in cands["segments"] if s["translate"]]
         if a.write:
             sd = w / "segments_def.json"

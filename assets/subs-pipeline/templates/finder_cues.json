@@ -1,0 +1,39 @@
+{
+  "_comment": "Generic JA idol-show MC cue lexicon for subs find-segments transcript-cue refinement. Regexes on normalized text (spaces/punctuation removed). No stage-specific entries.",
+  "lead_in": [
+    "聞いてください",
+    "きいてください",
+    "聴いてください",
+    "ご覧ください",
+    "次の曲は",
+    "続いての.{0,14}(曲|コーナー|ユニット|こちら)",
+    "続いては.{0,14}(曲|コーナー|ユニット|こちら)",
+    "(こちら|こっち)の曲です",
+    "こちらの曲から",
+    "曲からです",
+    "最後の曲(です|になります|は)"
+  ],
+  "lead_in_exclude": [
+    "聞いていただ",
+    "聞いてみ",
+    "聞いてほし",
+    "聞いてね",
+    "聞いてくれ"
+  ],
+  "song_announce_after": [
+    "聞いていただ",
+    "聴いていただ",
+    "お届けしました"
+  ],
+  "talk_start": [
+    "皆さんこんばんは",
+    "こんばんは",
+    "自己紹介"
+  ],
+  "song_min_s": 60,
+  "snap_window_s": 25,
+  "max_snap_s": 20,
+  "gap_song_s": 60,
+  "overrun_min_s": 20,
+  "overrun_max_s": 90
+}

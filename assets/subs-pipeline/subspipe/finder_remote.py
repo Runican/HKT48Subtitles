@@ -8,8 +8,22 @@ from __future__ import annotations
 import re, subprocess
 from pathlib import Path
 
-SSH_KEY = "/home/box/shared/ssh/tailscale_runican_ed25519"
-SSH_HOST = "user@your-pc.your-tailnet.ts.net"
+import os as _os
+# Host/key come from env or a local, unpublished config; never hardcode a private tailnet address.
+_CONF = _os.path.expanduser(_os.environ.get("SUBS_REMOTE_CONF", "/home/box/shared/ssh/subs_remote.env"))
+def _conf(name):
+    if _os.environ.get(name):
+        return _os.environ[name]
+    try:
+        for line in open(_CONF):
+            k, _, v = line.strip().partition("=")
+            if k == name:
+                return v.strip().strip('"')
+    except OSError:
+        pass
+    return None
+SSH_KEY = _conf("SUBS_REMOTE_KEY")
+SSH_HOST = _conf("SUBS_REMOTE_HOST")
 SAFE_PATH = re.compile(r"^[^;&|`$<>\n\r'\"\\]+$")
 
 
@@ -25,6 +39,8 @@ def check_rel(rel: str) -> str:
 
 
 def ssh(cmd: str, out_path: Path | None = None, timeout=900):
+    if not (SSH_KEY and SSH_HOST):
+        raise SystemExit("LIMITATION: remote audio needs SUBS_REMOTE_HOST and SUBS_REMOTE_KEY (env or %s)" % _CONF)
     args = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=20", "-i", SSH_KEY, SSH_HOST, cmd]
     if out_path is None:
         p = subprocess.run(args, capture_output=True, timeout=timeout)
