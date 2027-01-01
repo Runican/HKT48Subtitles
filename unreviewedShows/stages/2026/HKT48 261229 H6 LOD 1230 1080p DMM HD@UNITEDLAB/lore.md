@@ -1,0 +1,88 @@
+# 261229 Team H「目撃者」公演 12:30 — UNITEDLAB
+
+Checked 2027-01-01. Early baseline.
+
+## Cast — LOCK (official)
+Sources: https://www.hkt48.jp/schedule/2026/12 , https://www.hkt48.jp/schedule/2026/12/21571 and https://www.hkt48.jp/news/2026/12/11387 (Tuesday 2026/12/29, lobby 開場 10:30 / 開演 12:30 Japan time; doors to the performance area 30 minutes before the start; venue UNITEDLAB; Day 7 and final day of the 7-day December run 2026-12-23 through 2026-12-29). Officially listed as a regular チームH「目撃者」公演.
+
+16 billed, matching the cast list supplied for this show: 生野莉奈 Ikuno Rina · 石川歩実優 Ishikawa Amiyu · 石松結菜 Ishimatsu Yuina · 市村愛里 Ichimura Airi · 北川陽彩 Kitagawa Hiiro · 栗原紗英 Kurihara Sae · 渋井美奈 Shibui Mina · 豊永阿紀 Toyonaga Aki · 中野南実 Nakano Minami · 藤野心葉 Fujino Kokoha · 渕上舞 Fuchigami Mai · 松永悠良 Matsunaga Yui · 梁瀬鈴雅 Yanase Reia · 山内祐奈 Yamauchi Yuna · 吉田めい Yoshida Mei · 龍頭綺音 Ryuto Ayane.
+
+- **Cast changes — LOCK (official billing):** no change or absence notice was found for this show. The official news for 2026-12-29 is empty. https://www.hkt48.jp/news/2026/12
+- **石松結菜 Ishimatsu Yuina — LOCK (official billing); actual return PROV (fan reports):** she is listed on the official schedule. She was previously absent due to illness: replaced by 井澤美優 Izawa Miyu on 2026-12-25 (https://www.hkt48.jp/news/2026/12/11407), and absent with no substitute on 2026-12-27 (https://www.hkt48.jp/news/2026/12/11410). Fans reported after the 2026-12-29 matinee that she appeared. https://x.com/miotasusakurata/status/2137901087084720486 and https://x.com/MA28087/status/2138185916166676576 No official post found announces her return.
+- Izawa Miyu is not in this show's cast.
+- All 16 main members and both opening-act members match `assets/hkt48/cast_index.json`, including 龍頭綺音 **Ryuto Ayane**.
+
+## Stage Template
+- Existing template: `assets/hkt48/stage_templates/mokugekisha.json` (Team H 6th Stage「目撃者」). Standard setlist: https://www.hkt48.jp/setlist/teamh07 . The template is the standard baseline; this show's full setlist and encore order are unverified. The template warns that unit casts change often.
+
+## 影アナ & 前座
+- **影アナ — UNKNOWN.** No source found names who performed it.
+- **前座 (Opening Act) performers — LOCK (member posts):** 7th-gen trainees Yamakawa Maria (`山川万里愛`, Mari-tan) & Tsurukawa Nachi (`靏川那智`, Nacchi). Yamakawa wrote specifically about the matinee Team H show. https://x.com/maria_HKT48/status/2137807767922770103 Tsurukawa thanked fans for both shows that day. https://x.com/NachiNahiii/status/2137869722301669661 Fan report: https://x.com/MA28087/status/2138184653689532827
+- **Opening-act song — PROV:** probably **「ミニスカートの妖精」** (*Miniskirt no Yosei*), performed by the same pair on 2026-12-25 and 2026-12-27. Yamakawa called this her last "fairy" of the year (「今年最後の妖精さん」) after the matinee, but did not name the song. https://x.com/maria_HKT48/status/2137807767922770103
+- The two opening-act members are not on the official billing and are not main-show speakers unless the audio shows otherwise.
+
+## Units & Debuts
+Standard unit block from the template: M05 腕を組んで (3), M06 炎上路線 (2), M07 愛しさのアクセル (1), M08 ☆の向こう側 (4), M09 サボテンとゴールドラッシュ (6).
+
+**Units reported for this show — PROV (fan report):** one fan listed all five units from the DMM archive of the 2026-12-29 show. All 16 billed members appear once.
+- **M05 腕を組んで (3):** Fuchigami Mai, Nakano Minami, Ryuto Ayane. https://x.com/MA28087/status/2138193792373342234
+- **M06 炎上路線 (2):** Kitagawa Hiiro, Matsunaga Yui. https://x.com/MA28087/status/2138194567585570915 Another fan also mentioned Matsunaga in 「炎上路線」 after that day's show. https://x.com/miranisuta22/status/2137915911579545872
+- **M07 愛しさのアクセル (1):** Toyonaga Aki (solo). https://x.com/MA28087/status/2138195348451655951
+- **M08 ☆の向こう側 (4):** Kurihara Sae, Ikuno Rina, Yanase Reia, Ishikawa Amiyu. https://x.com/MA28087/status/2138196763047813395
+- **M09 サボテンとゴールドラッシュ (6):** Yamauchi Yuna, Ichimura Airi, Ishimatsu Yuina, Shibui Mina, Fujino Kokoha, Yoshida Mei. https://x.com/MA28087/status/2138197615254892736
+
+**Previous line-ups — historical reference only, not confirmed for this show:**
+- 2026-12-27: 腕を組んで — Fuchigami Mai, Yamauchi Yuna, Yanase Reia; 炎上路線 — Shibui Mina, Fujino Kokoha; 愛しさのアクセル — Kitagawa Hiiro; ☆の向こう側 — Kurihara Sae, Toyonaga Aki, Yanase Reia, Yoshida Mei; サボテンとゴールドラッシュ — Ichimura Airi, Ikuno Rina, Ishikawa Amiyu, Nakano Minami, Matsunaga Yui, Ryuto Ayane. Yanase performed two units to cover Ishimatsu's absence. See the 2026-12-27 Team H lore file.
+- 2026-12-25: Izawa Miyu replaced Ishimatsu in 炎上路線, with Ikuno Rina. https://x.com/hkt48_official_/status/2136412681959887058 The unit line-ups differ between these two shows. Ishimatsu's own "usual" unit for this run is unverified.
+
+**Group-song positions — PROV (same fan):** Team H shonichi → 12/29: 伊藤→石松, 渕上(梁瀬)→渕上, りの→吉田, 最上→北川, 市村→山内, 栗原→栗原, 石橋→渋井, 渡部→市村, 豊永→梁瀬, 矢吹→豊永, 小田→藤野, 堺→松永, 荒巻→生野, 運上→龍頭, 川平→石川, 山内→中野. https://x.com/MA28087/status/2138185916166676576 Ishimatsu took the first position, which Izawa took on 12/25 and which was left vacant on 12/27; the other positions match 12/27.
+- Original AKB48 Team A positions → 12/29, same source family: 岩佐→石松, with the remaining positions unchanged from 12/27. https://x.com/MA28087/status/2138185674532536705
+
+- **New positions / debuts — UNVERIFIED / TBD.** No source found reports a first-time unit, a new position, or a full stage debut for this show. Official new-position posts that evening were for the separate 17:00 Team KIV show. https://x.com/hkt48_official_/status/2137835164206293163
+
+## MC Topics & Encores
+- **白井審判 (Shirai Shinpan) — PROV (fan reports):** fans reported that 市村愛里 Ichimura Airi noticed 白井審判 in the audience, and that members checked who he was during the later MC. He was an audience member, not a billed performer. https://x.com/MA28087/status/2138211157072826500 and https://x.com/ryouibu_72022/status/2137838899179463085
+- **Encores and special songs — UNVERIFIED / TBD.** Do not carry over the Christmas songs or costumes from 2026-12-25, or the 2026-12-27 final song without checking.
+
+## Announcements & Milestones
+- **First of two shows — LOCK (official):** this was the 12:30 matinee. A separate Team KIV「ここにだって天使はいる」performance started at 17:00 at UNITEDLAB. https://www.hkt48.jp/schedule/2026/12/21572 and https://x.com/hkt48_official_/status/2137720082025570425
+- **Last Team H show of 2026 — LOCK (official):** the official account called this the last 「目撃者」 performance of the year and looked ahead to Team H next year. https://x.com/hkt48_official_/status/2137842971462815784
+- **Last day of the UNITEDLAB run — LOCK (official):** the official account announced 2026-12-29 as the final day of the UNITEDLAB performances. https://www.hkt48.jp/news/2026/12/11381 and https://x.com/hkt48_official_/status/2137720082025570425 This matinee was the last Team H show of that run; the 17:00 Team KIV show was the last performance overall, and the official account said afterwards that all 2026 performances had ended. https://x.com/hkt48_official_/status/2137885892270530892
+- **Year-end remarks — PROV (fan report):** one fan wrote that at both shows the captain gave a speech closing the year and looking toward the next, and that the two trainees joined the send-off (お見送り). https://x.com/4ywrg8/status/2137885417441784266 Team H's captain is Toyonaga Aki.
+- **Birthday — LOCK (official & member post):** 中野南実 Nakano Minami's birthday is December 29; she turned 18. https://www.hkt48.jp/profile/127 She wrote after the show that it was her birthday-day performance and that members and staff gave her a cake. https://x.com/hkt_minami/status/2137814605431026102
+  - **Surprise celebration — PROV (fan report):** one fan described a surprise celebration by Team H. https://x.com/K3Brm/status/2137889277161959632
+  - No other member of this cast, including the opening act, has a birthday on December 29 according to the official profiles. 栗山梨奈 Kuriyama Rina's December 30 birthday is not in this cast. https://www.hkt48.jp/schedule/2026/12
+- **Akiyoshi Yuka's graduation — LOCK (official context); mention on stage UNVERIFIED:** 秋吉優花 Akiyoshi Yuka (Team KIV) announced her graduation at the 2026-12-28 Team KIV show. She plans to graduate around summer 2027, aiming for her 1,000th theater performance. https://www.hkt48.jp/news/2026/12/11411 It may have been mentioned, but no source found confirms a mention at this show.
+- **Other graduations — context:** Toyonaga Aki announced her graduation on 2026-12-23 (activity ends around summer 2027). https://www.hkt48.jp/news/2026/12/11403 Kurihara Sae announced hers on 2026-10-31; her graduation photobook is due 2027-02-26. https://www.hkt48.jp/news/2026/12/11405
+- **Performance milestones and new announcements — UNKNOWN.** None found for this show.
+- **Greeting event:** none is listed for 2026-12-29 on the official schedule. The UNITEDLAB greeting event ran 2026-12-26 through 2026-12-28. https://www.hkt48.jp/news/2026/12/11408
+- **Other events the same day:** RKBラジオ「#キューパレ 坂田周大 山内祐奈のいいねちょうだい」 at 18:00 with Yamauchi Yuna, followed at 19:00 by HKTVR with Nakano Minami as the birthday guest. https://x.com/hkt48_official_/status/2137828257605280130 KBCラジオ「HKT48のももち浜ラジオ局」 was listed at 23:30. https://www.hkt48.jp/schedule/2026/12 No source found confirms these were mentioned on stage.
+- **Tickets:** front-block seats and general reserved seats for the 12:30 show were sold out as of the 2026-12-24 notice. https://www.hkt48.jp/news/2026/12/11404
+
+## Transcript Lore Checks
+1. **0:04:29, 0:04:37 — 影アナ — PROV (announcement); reader UNKNOWN.** 目撃者公演、始まりまーす! / HKT48 → **The Mokugekisha performance is starting!** / **HKT48**. This is the same offstage announcement, at the same point after the opening act, as on 2026-12-25 and 2026-12-27. The cue is currently placed in the opening-act outro segment. Different members have read it at different shows, including Yoshida Mei and Ishibashi Ibuki; no fixed reader or reader for this day was found. https://x.com/1209_daikun/status/2116318943547953227 and https://x.com/nekodaisukifur1/status/2117526536844984686
+2. **0:23:49 — PROV:** 結菜さん → **ゆいなさん** → **Yuina-san** (Ishimatsu Yuina, 石松結菜). 結菜 is Ishimatsu's name; Yamauchi Yuna is 山内祐奈, ゆうな. The response 「じゃあ、羊で。」 fits next year's Year of the Sheep, and Ishimatsu used a sheep emoji in her post after the show, which is only circumstantial. One conflicting transcription heard 「アリーナさん」. https://www.hkt48.jp/profile/102 and https://www.hkt48.jp/profile/52 and https://x.com/yuina_hkt48/status/2137891744255733765
+3. **1:11:03 — PROV:** コード → likely **コール** → **Can you do the calls even louder?** It follows a request to get excited and immediately precedes the next song. The same line was recorded on 2026-12-25 as 「もっともっと大きな声でコールできますか?」. No public source confirms this day's wording. https://www.hkt48.jp/setlist/teamh07
+4. **1:23:37–1:24:07 — 卒業トナカイ — LOCK (term and performers); exact wording of 1:23:40 PROV.** 卒業トナカイ → **graduation reindeer**. At the 2026-12-25 Team H Christmas performance, the members who had announced their graduations dressed as reindeer for that show. No source establishes 卒業トナカイ itself as a recurring tradition. The two Team H members were **栗原紗英 Kurihara Sae** and **豊永阿紀 Toyonaga Aki**. 「アキちゃんとアキちゃん」 is therefore probably **さえちゃんとあきちゃん** → **Sae-chan and Aki-chan**; the same conversation repeats those two names at 1:24:07. Akiyoshi Yuka is not called Aki-chan here: she was a separate graduation reindeer at the 2026-12-24 Team KIV Christmas Eve show, before announcing her own graduation. https://x.com/HaTetsu211/status/2136440526341824750 and https://x.com/tekitouyana/status/2136464547435389400 and https://x.com/Nori230105/status/2138016149199884753 and https://www.hkt48.jp/news/2026/12/11403 and https://www.hkt48.jp/news/2026/12/11411
+5. **1:31:23–1:31:26 — 白井審判 — LOCK; 旧神 — PROV.** 白井審判 → **Umpire Shirai**, NPB umpire **白井一行 Shirai Kazuyuki**. He was in the audience at this show with a homemade Ichimura Airi fan, and Ichimura recognized him. Keep the surname only in the subtitle. 旧神 is probably **球審** → **a home-plate umpire** → **one of the home-plate umpires in professional baseball**; both 旧神 and 球審 are read きゅうしん. The news article describes him only as an NPB umpire, so the specific word 球審 needs an ear check. https://www.daily.co.jp/baseball/2026/12/31/0021188415.shtml and https://x.com/airi_213_hkt48/status/2137814397187960915 and https://x.com/GcoHkt/status/2138220594315583516
+6. **1:32:13 — UNKNOWN:** 「すごい、でも返上されてるみたい」. This comes while the members are reacting to discovering Umpire Shirai in the audience. Literal 返上 means giving back or relinquishing and does not fit. 炎上 usually describes a controversy (炎上してる), whereas the tweet is later described as バズった (went viral); 炎上されてる would also be unusual. Nothing connects this line to the unit song 炎上路線. Other transcriptions repeat 返上. Needs an ear check; no English correction is recommended.
+7. **1:50:29 — PROV:** チームベース → possibly **チームH** → **Let's have fun with Team H until the end!** No Team Base nickname or fan term was found. Only one transcription pass recognized this line, and the sounds are not very close, so check the audio.
+8. **2:03:13 — UNKNOWN:** 「みんなその3日に気を付けてね」 → literal **Everyone, be careful during those three days.** It follows thanks to the audience at the back and standing audience, and precedes 「手洗いをしっかりね」 (wash your hands thoroughly), so it is probably a health warning. No preceding cue names any three days. Nothing supports 三が日 (January 1–3) or a specific event. Could also be a mishearing; needs an ear check.
+9. **2:05:32 — PROV:** The addressee is most likely **中野南実 Nakano Minami**, the only person in this cast born on December 29. She thanks everyone immediately afterward and says she performed on her birthday, matching her post. No evidence was found that any audience member shared the birthday. The exact words remain uncertain: earlier transcription 「ウィンランビー」 versus current 「じゃあまず、今日誕生日のみんなにおめでとう!」. Current wording → **First of all, happy birthday to everyone celebrating today!** Do not replace it with みーな without checking the audio. Birthday dates were checked against the official profiles of all 16 main members and both opening-act members. https://www.hkt48.jp/profile/127 and https://x.com/hkt_minami/status/2137814605431026102
+10. **2:06:00 — PROV:** ゆんにゃちゃん → likely **ゆいなちゃん** → **Welcome back, Yuina-chan!** (Ishimatsu Yuina). The next line refers to the time she was away. Ishimatsu was absent due to illness on 2026-12-25 and 2026-12-27 and returned for this show. No nickname ゆんにゃ was found for her or for Yamauchi Yuna; one alternate transcription heard 「お帰りよ、稲田」, so the exact spoken form needs an ear check. https://www.hkt48.jp/news/2026/12/11407 and https://www.hkt48.jp/news/2026/12/11410 and https://x.com/MXwjV6zcRgATW8i/status/2137906913601810756
+11. **2:06:42–2:06:52 — PROV (wordplay); speaker UNKNOWN.** 来年はめーいな羊年なので → **Next year is the Year of the Sheep, meee…**, and 来年私の年ですので → **Next year is my year.** Yoshida Mei later made the same play on her name and the sheep's bleat in her New Year post. This does not require the speaker to have been born in a sheep year: none of the 18 people in this show (main cast and opening act) was born in a sheep year (1991, 2003, 2015). Yoshida Mei was born in 2009; Toyonaga Aki, the captain reported to have given the year-end speech, was born in 1999. The closing lines are otherwise a continuous Team H year-end speech, so the speaker could be Yoshida Mei or another member. Needs a voice check. https://x.com/YoshidaMei_0507/status/2138651513778237840 and https://x.com/4ywrg8/status/2137885417441784266 and https://www.hkt48.jp/profile/132 and https://www.hkt48.jp/profile/67
+12. **2:07:03, 2:07:08 — KEEP-AS-SAID:** 良いお年寄りしてね / せーの、良いお年寄り! → **Be a good little old person, okay?** / **Ready — be good old people!** A playful twist on 良いお年を (Happy New Year!), immediately before 「ハッピーニューイヤー!」. It occurs twice, and the second time is a counted group cheer, which argues against a mishearing. No public source was found for this joke, and nothing establishes it as a recurring catchphrase.
+
+## Glossary & Lookalike Traps
+All 16 main members and both opening-act trainees are already in `assets/hkt48/cast_index.json`. Added to the glossary: 白井審判 → Umpire Shirai (Shirai Kazuyuki). Source: `assets/hkt48/sources/q-20270101-h6-mokugekisha-261229.md`.
+- Use **Tsurukawa Nachi** (`靏川那智`) as the full name. **Nacchi** (なっち) is her nickname. Write 靏川, not 鶴川.
+- Ishimatsu **Yuina** (ゆいちゃん; also written ゆいなちゃん) ≠ Yamauchi **Yuuna** (spoken nickname of Yamauchi **Yuna**).
+- Matsunaga **Yui** / **Yui-pan** ≠ Ishimatsu Yuina.
+- Fujino Kokoha (**Kokoha** / ここは / **Fujikoko**) ≠ Eguchi Kokoha (**Koko-chan**).
+- Ryuto Ayane (`龍頭綺音`; **Aya-chan**; one fan wrote りゅう) ≠ Ishii Ayane (**Aa-tan**). Bare あやね is ambiguous.
+- Yamakawa Maria (**Mari-tan**) ≠ Imamura Maria.
+- Kurihara **Sae-chan** / **Sae-san** / **Sae-onni** as spoken ≠ Morisaki Saaya or Sayashi.
+- If the previous day's graduation comes up, **Akiyoshi Yuka** (秋吉優花, ゆかちゃん) ≠ Eura Yuka (江浦優香). Neither is in this cast.
+- Keep this matinee separate from the same day's 17:00 Team KIV show when using posts as evidence.
+- Keep existing locks: Ishikawa **Amiyun**, Nakano **Mii-na**, Ichimura **Aichi**, Yanase **Reia**, Toyonaga **Aki**, and 新ポジ → **new position**.
+- Pair names not in the glossary: **しぶふじちゃん** (Shibui Mina & Fujino Kokoha), **れいあいちー** (Yanase Reia & Ichimura Airi), and **まりなち** (Yamakawa Maria & Tsurukawa Nachi). Their English forms are not established.

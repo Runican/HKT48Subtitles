@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:29:01.58	0:29:05.20	intro	The catering also had lots of local food,	ケータリングとかでもご当地のご飯がたくさん来ていて	Ryuto Ayane	medium	?			0:29:01.58	0.983	0.9847	0.566628			e17_flag	overlap
+0:33:40.26	0:33:43.14	intro	She got about 5,000, and I was like, "Why? Why? Why?"	5000ぐらい来ててなんでなんでなんでみたいな	Toyonaga Aki	medium	?			0:33:41.67	0.982	1.0371	0.527607			e17_flag	overlap
+0:39:27.15	0:39:31.43	intro	I put my hair in a ponytail—a ponytail.	ポニーテール ポニーテールにしたので	Ishikawa Amiyu	medium	?			0:39:29.24	0.989	1.3103	0.566584			e17_flag	overlap
+0:39:31.43	0:39:35.47	intro	It looks like a handle—it's cute! Looking from the side, it really is short, isn't it?	とってみたいで可愛いよ横から見たら 確かに短いんだよね	Yamauchi Yuna	medium	?			0:39:32.69	1.0	1.9353	0.574156			e17_flag	overlap
+0:41:02.80	0:41:06.82	intro	From 6 p.m., RKB Radio will be broadcasting "Sakata Shuuta and Yamauchi Yuuna's Give Me a Like"	18時から坂田集大山内優菜のいいねちょうだ	Yamauchi Yuna	medium	?			0:41:02.80	0.986	1.9025	0.425010			e17_flag	overlap
+0:41:06.82	0:41:10.60	intro	live,	いというRKBラジオが生放送であるので	Yamauchi Yuna	medium	?			0:41:06.89	0.988	1.2548	0.563519			e17_flag	overlap
+0:45:44.50	0:45:48.64	intro	so next year I'll work hard to reach 500!	来年は500個目指して頑張りたいと思います	Ishimatsu Yuina	medium	?			0:45:44.50	0.975	1.7256	0.378230			e17_flag	overlap
+0:47:02.31	0:47:05.33	intro	but people would say, "Well, she's a goofball, after all,"	それもくるくるパーだもんねみたいな感じで	Shibui Mina	medium	?			0:47:02.31	0.987	1.7690	0.430839			e17_flag	overlap
+0:47:05.33	0:47:09.17	intro	and I think they forgave me for some of it.	許してもらったところがあると思うんですよ	Shibui Mina	medium	?			0:47:05.36	0.998	2.6746	0.517380			e17_flag	overlap
+1:09:40.89	1:09:44.73	mc2	asked, "Would you like some candy?"	メイリマスカってやってかれて	Yamauchi Yuna	medium	?			1:09:43.20	0.994	1.4005	0.607212			e17_flag	overlap
+1:10:10.33	1:10:13.01	mc2	The taxi driver was shocked too.	運転手の方もさびっくりなのよ	Yamauchi Yuna	medium	?			1:10:10.94	0.977	0.9620	0.478432			e17_flag	overlap
+1:24:13.57	1:24:19.33	mc3	At first... Yuka-chan, who goes all out more than anyone in my generation, would give it everything, so Mai-chan should do it...	私は最初だけ同期で一番精一杯のゆかちゃんが体張ってやっちゃうからまいちゃんがやれば	Fuchigami Mai	medium	?			1:24:13.57	0.995	2.2611	0.461872			e17_flag	overlap
+1:25:13.70	1:25:19.46	mc3	On your birthday, you think someone might bring you a cake,	誕生日の時ってさ誰かがお祝いケーキ持ってきてくれるかもみたいな	Yamauchi Yuna	medium	?			1:25:13.70	0.98	1.5235	0.391665			e17_flag	overlap
+1:25:22.24	1:25:26.78	mc3	So Minami was saying she couldn't help looking forward to it,	それでみなみが楽しみ期待しちゃうみたいな	Yamauchi Yuna	medium	?			1:25:22.38	0.992	1.5362	0.543904			e17_flag	overlap
+1:25:34.86	1:25:37.52	mc3	Why on earth would you be expecting anything?	お前はなぜ期待すると思ってるんですか	Yamauchi Yuna	medium	?			1:25:34.86	0.991	2.1875	0.430725			e17_flag	overlap
+1:26:59.09	1:27:00.61	mc3	So you didn't do that, right, Minami-chan?	だからみなみちゃんしてないよね	Kitagawa Hiiro	medium	?			1:26:59.09	0.586	0.2545	0.118971			e17_flag	overlap
+1:27:37.72	1:27:42.70	mc3	For the second half, this group will be chatting with you.	後半組はこのメンバーでお話ししていきたいと思います	Ishikawa Amiyu	medium	?			1:27:37.87	0.976	0.8491	0.673044			e17_flag	overlap
+1:29:01.76	1:29:04.32	mc3	...and that's what they tell me.	って言われて	Member	unsure	?			1:29:01.83	0.984	1.5680	0.409600			e17_flag	overlap
+1:30:16.65	1:30:19.87	mc3	and thought, "No way, that has to be a lie."	いやさすがに嘘だろって思って	Yanase Reia	medium	?			1:30:16.65	0.997	1.7544	0.563139			e17_flag	overlap
+1:30:24.61	1:30:28.13	mc3	I thought that MC itself was shady!	もうそのMCがうさんくさいって思ってたんですよ	Yanase Reia	medium	?			1:30:25.02	0.996	1.5458	0.589282			e17_flag	overlap
+1:30:57.72	1:31:00.38	mc3	Actually, you're the original.	確かに元祖です	Toyonaga Aki	medium	?			1:30:57.72	0.993	1.7047	0.536111			e17_flag	overlap
+1:31:28.62	1:31:31.36	mc3	came to my online event.	私のオンラインに来てくださって	Ichimura Airi	medium	?			1:31:28.62	0.978	1.3346	0.394379			e17_flag	overlap
+1:32:51.30	1:32:53.54	mc3	Now I believe it!	今信じました	Member	unsure	?			1:32:51.30	0.981	1.8082	0.390682			e17_flag	overlap
+1:33:00.26	1:33:03.34	mc3	The baseball is huge!	野球のボールがすっごい	Ichimura Airi	medium	?			1:33:00.48	0.979	1.9455	0.377093			e17_flag	overlap
+1:33:06.80	1:33:10.14	mc3	All right, so, thank you for coming...	はいということでご来場いただき	Member	unsure	?			1:33:06.80	0.999	2.0672	0.549610			e17_flag	overlap

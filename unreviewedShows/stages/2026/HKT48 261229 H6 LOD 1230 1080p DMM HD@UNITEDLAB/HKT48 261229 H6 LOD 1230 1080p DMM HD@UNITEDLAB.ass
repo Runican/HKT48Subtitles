@@ -1,0 +1,966 @@
+﻿[Script Info]
+Title: HKT48 261229 H6 LOD 1230 1080p DMM HD@UNITEDLAB
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.22,0:00:15.28,Default,Yamakawa Maria,0,0,60,,It's about to begin. At Team H's show,
+Dialogue: 0,0:00:15.28,0:00:19.18,Default,Yamakawa Maria,0,0,60,,before the performance, we, the opening-act girls, will perform a song for you.
+Dialogue: 0,0:00:20.42,0:00:21.66,Default,Yamakawa Maria,0,0,60,,I'm Yamakawa Maria.
+Dialogue: 0,0:00:24.25,0:00:25.51,Default,Tsurukawa Nachi,0,0,60,,I'm Tsurukawa Nachi.
+Dialogue: 0,0:00:28.79,0:00:32.27,Default,Yamakawa Maria,0,0,60,,Now, please listen to Miniskirt no Yosei.
+Dialogue: 0,0:04:29.27,0:04:32.13,Default,Member,0,0,60,,The Mokugekisha performance is starting!
+Dialogue: 0,0:04:37.30,0:04:40.30,Default,Member,0,0,60,,HKT48
+Dialogue: 0,0:22:21.78,0:22:23.22,Default,Ryuto Ayane,0,0,60,,Good evening, everyone!
+Dialogue: 0,0:22:23.36,0:22:26.18,Default,Ryuto Ayane,0,0,60,,We're HKT48 Team H.
+Dialogue: 0,0:22:32.77,0:22:36.33,Default,Ryuto Ayane,0,0,60,,HKT48 Team H's Mokugekisha performance has begun!
+Dialogue: 0,0:22:40.06,0:22:43.36,Default,Ryuto Ayane,0,0,60,,First, you heard Mokugekisha, Zenbu Misete, Ibitsu na Shinju,
+Dialogue: 0,0:22:43.36,0:22:46.28,Default,Ryuto Ayane,0,0,60,,and Akogare no Popstar—four songs in a row.
+Dialogue: 0,0:22:46.28,0:22:48.00,Default,Ryuto Ayane,0,0,60,,Are you all having fun?
+Dialogue: 0,0:22:51.37,0:22:51.73,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:22:52.63,0:22:55.51,Default,Ryuto Ayane,0,0,60,,All right, without further ado, we'd like to take a commemorative photo here.
+Dialogue: 0,0:22:56.07,0:22:57.77,Default,Ryuto Ayane,0,0,60,,Photographer and fairies,
+Dialogue: 0,0:22:58.79,0:22:59.15,Default,Member,0,0,60,,over to you!
+Dialogue: 0,0:22:59.57,0:23:00.11,Default,Toyonaga Aki,0,0,60,,Come here.
+Dialogue: 0,0:23:01.15,0:23:02.77,Default,Toyonaga Aki,0,0,60,,Why don't you go to the middle?
+Dialogue: 0,0:23:05.19,0:23:07.57,Default,Toyonaga Aki,0,0,60,,Go on, go on! It's a happy occasion!
+Dialogue: 0,0:23:10.70,0:23:12.60,Default,Ryuto Ayane,0,0,60,,Now, birthday girl Minami-san,
+Dialogue: 0,0:23:13.84,0:23:15.12,Default,Ryuto Ayane,0,0,60,,Sorry!
+Dialogue: 0,0:23:16.53,0:23:19.43,Default,Ryuto Ayane,0,0,60,,So, birthday girl Minami-san, what pose would you like?
+Dialogue: 0,0:23:20.15,0:23:21.33,Default,Ishikawa Amiyu,0,0,60,,What should I do?
+Dialogue: 0,0:23:21.77,0:23:25.75,Default,Nakano Minami,0,0,60,,Well, since this is the last Mokugekisha show of the year, let's do the witness pose...
+Dialogue: 0,0:23:33.10,0:23:34.72,Default,Yanase Reia,0,0,60,,I'm glad it wasn't "twinkle."
+Dialogue: 0,0:23:34.72,0:23:36.20,Default,Member,0,0,60,,Is that okay?
+Dialogue: 0,0:23:36.20,0:23:36.78,Default,Member,0,0,60,,Twinkle, twinkle!
+Dialogue: 0,0:23:37.34,0:23:37.76,Default,Member,0,0,60,,Please!
+Dialogue: 0,0:23:43.96,0:23:46.10,Default,Member,0,0,60,,Twinkle, twinkle!
+Dialogue: 0,0:23:46.10,0:23:46.74,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:23:49.11,0:23:51.01,Default,Ryuto Ayane,0,0,60,,Thank you very much! Now, Yuina-san.
+Dialogue: 0,0:23:53.26,0:23:59.06,Default,Ishimatsu Yuina,0,0,60,,Um, let's do a sheep.
+Dialogue: 0,0:23:59.69,0:24:00.45,Default,Member,0,0,60,,Isn't that too early?
+Dialogue: 0,0:24:02.04,0:24:03.64,Default,Member,0,0,60,,Could it be a horse or a rabbit instead?
+Dialogue: 0,0:24:03.70,0:24:04.58,Default,Kurihara Sae,0,0,60,,Should we do a horse?
+Dialogue: 0,0:24:04.80,0:24:05.06,Default,Member,0,0,60,,A horse?
+Dialogue: 0,0:24:05.24,0:24:05.70,Default,Member,0,0,60,,That's true.
+Dialogue: 0,0:24:05.80,0:24:06.70,Default,Kurihara Sae,0,0,60,,Hiiro doesn't have to do anything.
+Dialogue: 0,0:24:15.14,0:24:15.46,Default,Member,0,0,60,,Everyone...
+Dialogue: 0,0:24:19.30,0:24:20.20,Default,Member,0,0,60,,Bye-bye!
+Dialogue: 0,0:24:21.54,0:24:22.74,Default,Member,0,0,60,,...thank you very much.
+Dialogue: 0,0:24:24.96,0:24:28.62,Default,Ryuto Ayane,0,0,60,,The photo we just took will be sold in the lobby after the show,
+Dialogue: 0,0:24:29.10,0:24:31.02,Default,Ryuto Ayane,0,0,60,,so please stop by and get one to remember today.
+Dialogue: 0,0:24:31.02,0:24:32.02,Default,Ryuto Ayane,0,0,60,,We appreciate your support!
+Dialogue: 0,0:24:38.81,0:24:41.55,Default,Ryuto Ayane,0,0,60,,Now, please let us introduce ourselves one by one.
+Dialogue: 0,0:24:41.93,0:24:42.89,Default,Ryuto Ayane,0,0,60,,Today's topic is...
+Dialogue: 0,0:24:45.49,0:24:47.53,Default,Ryuto Ayane,0,0,60,,looking back on 2026.
+Dialogue: 0,0:24:47.53,0:24:48.67,Default,Ryuto Ayane,0,0,60,,Now, starting with Minami.
+Dialogue: 0,0:24:49.73,0:24:51.41,Default,Nakano Minami,0,0,60,,When I point the mic at you, say "south"!
+Dialogue: 0,0:24:51.41,0:24:54.57,Default,Nakano Minami,0,0,60,,"South," "south-facing," "southwest," and after my name, please say "twinkle, twinkle!"
+Dialogue: 0,0:24:55.13,0:24:55.53,Default,Member,0,0,60,,Okay!
+Dialogue: 0,0:24:56.39,0:24:58.33,Default,Nakano Minami,0,0,60,,East, west, south, north—favorite direction?
+Dialogue: 0,0:24:58.69,0:24:59.09,Default,Crowd,0,0,60,,South!
+Dialogue: 0,0:24:59.85,0:25:00.87,Default,Nakano Minami,0,0,60,,Looking for a room?
+Dialogue: 0,0:25:01.23,0:25:02.33,Default,Crowd,0,0,60,,South-facing!
+Dialogue: 0,0:25:02.75,0:25:03.53,Default,Nakano Minami,0,0,60,,Looking for a cute girl?
+Dialogue: 0,0:25:03.87,0:25:04.79,Default,Crowd,0,0,60,,Southwest, go with Minami!
+Dialogue: 0,0:25:05.29,0:25:05.69,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:25:06.43,0:25:09.27,Default,Nakano Minami,0,0,60,,Hakata's Southern Cross! I'm Mii-na, also known as Nakano Minami!
+Dialogue: 0,0:25:09.27,0:25:10.37,Default,Crowd,0,0,60,,Twinkle, twinkle!
+Dialogue: 0,0:25:11.45,0:25:12.25,Default,Member,0,0,60,,Nice to meet you!
+Dialogue: 0,0:25:12.25,0:25:15.11,Default,Crowd,0,0,60,,Congratulations!
+Dialogue: 0,0:25:20.45,0:25:21.63,Default,Nakano Minami,0,0,60,,Thank you, and sorry.
+Dialogue: 0,0:25:21.75,0:25:22.15,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:25:23.30,0:25:24.32,Default,Member,0,0,60,,Just turned eighteen!
+Dialogue: 0,0:25:24.32,0:25:25.68,Default,Member,0,0,60,,Yes, I'm now an adult!
+Dialogue: 0,0:25:28.92,0:25:29.46,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:25:30.08,0:25:34.14,Default,Nakano Minami,0,0,60,,There's a lot I could say about my 2026,
+Dialogue: 0,0:25:34.14,0:25:36.20,Default,Nakano Minami,0,0,60,,but I think today stands out the most.
+Dialogue: 0,0:25:37.30,0:25:41.86,Default,Nakano Minami,0,0,60,,Last December 29th, we were actually supposed to have a theater show too.
+Dialogue: 0,0:25:41.86,0:25:45.62,Default,Nakano Minami,0,0,60,,My actual birthday coincided with the 100th performance,
+Dialogue: 0,0:25:46.06,0:25:47.76,Default,Nakano Minami,0,0,60,,but that show was canceled,
+Dialogue: 0,0:25:48.68,0:25:51.02,Default,Nakano Minami,0,0,60,,and I hoped we'd be able to do it next year,
+Dialogue: 0,0:25:51.02,0:25:52.46,Default,Nakano Minami,0,0,60,,and today we really did it.
+Dialogue: 0,0:25:52.46,0:25:54.68,Default,Nakano Minami,0,0,60,,So today, I want to look at lots of you in the audience
+Dialogue: 0,0:25:54.68,0:25:56.38,Default,Nakano Minami,0,0,60,,and make lots of memories.
+Dialogue: 0,0:25:56.38,0:25:57.56,Default,Nakano Minami,0,0,60,,Please support me throughout today's show!
+Dialogue: 0,0:25:57.56,0:25:57.78,Default,Member,0,0,60,,Please!
+Dialogue: 0,0:26:02.36,0:26:03.78,Default,Kitagawa Hiiro,0,0,60,,When I say "super,"
+Dialogue: 0,0:26:03.78,0:26:04.92,Default,Kitagawa Hiiro,0,0,60,,please say "hero"!
+Dialogue: 0,0:26:06.79,0:26:08.53,Default,Kitagawa Hiiro,0,0,60,,As bright as the sun,
+Dialogue: 0,0:26:08.53,0:26:09.91,Default,Kitagawa Hiiro,0,0,60,,Hakata's super...
+Dialogue: 0,0:26:10.04,0:26:11.34,Default,Crowd,0,0,60,,Hero!
+Dialogue: 0,0:26:12.83,0:26:16.49,Default,Kitagawa Hiiro,0,0,60,,I'm Kitagawa Hiiro, 22, from Fukuoka, and a member of Team H!
+Dialogue: 0,0:26:16.49,0:26:17.55,Default,Nakano Minami,0,0,60,,Hero!
+Dialogue: 0,0:26:18.09,0:26:18.31,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:26:22.19,0:26:26.23,Default,Kitagawa Hiiro,0,0,60,,My biggest memory of 2026 is definitely my first
+Dialogue: 0,0:26:26.23,0:26:30.63,Default,Kitagawa Hiiro,0,0,60,,tour, when I got to visit lots of different places.
+Dialogue: 0,0:26:30.63,0:26:34.57,Default,Kitagawa Hiiro,0,0,60,,Of all of those, at the Tokyo show, we all... Team...
+Dialogue: 0,0:26:34.57,0:26:39.81,Default,Kitagawa Hiiro,0,0,60,,Team H—I really remember everyone supporting Team H.
+Dialogue: 0,0:26:39.81,0:26:43.87,Default,Kitagawa Hiiro,0,0,60,,The part of our team-pitch segment where I introduced myself
+Dialogue: 0,0:26:43.87,0:26:48.53,Default,Kitagawa Hiiro,0,0,60,,was the part where I get to do "Hakata's superhero."
+Dialogue: 0,0:26:48.53,0:26:52.53,Default,Kitagawa Hiiro,0,0,60,,When I did that, Yuuna-chan, Aichi-san,
+Dialogue: 0,0:26:52.53,0:26:56.11,Default,Kitagawa Hiiro,0,0,60,,Ikuno-chan, and Aki-san helping with the microphone...
+Dialogue: 0,0:26:56.61,0:27:01.51,Default,Kitagawa Hiiro,0,0,60,,quite a lot of people put in a big effort to help, and they lifted me up!
+Dialogue: 0,0:27:01.51,0:27:06.29,Default,Kitagawa Hiiro,0,0,60,,I was up in the air and got to strike an actual superhero pose!
+Dialogue: 0,0:27:06.29,0:27:07.91,Default,Kitagawa Hiiro,0,0,60,,But it was so...
+Dialogue: 0,0:27:08.05,0:27:12.43,Default,Kitagawa Hiiro,0,0,60,,Even though Ikuno-chan is in the same generation, I wondered how I should feel about being lifted by my seniors...
+Dialogue: 0,0:27:12.43,0:27:12.95,Default,Member,0,0,60,,Yeah, right.
+Dialogue: 0,0:27:12.95,0:27:14.63,Default,Kitagawa Hiiro,0,0,60,,I really did think about that quite a bit.
+Dialogue: 0,0:27:14.77,0:27:19.61,Default,Kitagawa Hiiro,0,0,60,,So during rehearsals, I said I didn't necessarily have to be lifted up,
+Dialogue: 0,0:27:19.61,0:27:24.19,Default,Kitagawa Hiiro,0,0,60,,and that there were other ways I could be a superhero.
+Dialogue: 0,0:27:24.19,0:27:24.99,Default,Kitagawa Hiiro,0,0,60,,Yeah, cool.
+Dialogue: 0,0:27:24.99,0:27:28.23,Default,Kitagawa Hiiro,0,0,60,,Yes, that's what I suggested. But then Aichi-san said,
+Dialogue: 0,0:27:28.23,0:27:30.03,Default,Kitagawa Hiiro,0,0,60,,"No, Hiiro, you'd better fly here."
+Dialogue: 0,0:27:30.03,0:27:30.93,Default,Member,0,0,60,,Ha ha ha!
+Dialogue: 0,0:27:31.97,0:27:32.65,Default,Member,0,0,60,,Getting stiff...
+Dialogue: 0,0:27:33.61,0:27:35.91,Default,Kitagawa Hiiro,0,0,60,,Stop with that beat!
+Dialogue: 0,0:27:36.45,0:27:39.47,Default,Kurihara Sae,0,0,60,,Everyone was especially particular about the hero's angle, weren't they?
+Dialogue: 0,0:27:39.47,0:27:40.81,Default,Member,0,0,60,,That's right.
+Dialogue: 0,0:27:40.81,0:27:43.83,Default,Yamauchi Yuna,0,0,60,,Only those members had an extra rehearsal, after all.
+Dialogue: 0,0:27:44.41,0:27:45.37,Default,Member,0,0,60,,We did it over and over.
+Dialogue: 0,0:27:45.37,0:27:46.29,Default,Toyonaga Aki,0,0,60,,It was so embarrassing.
+Dialogue: 0,0:27:46.29,0:27:46.63,Default,Member,0,0,60,,Sorry.
+Dialogue: 0,0:27:46.63,0:27:48.63,Default,Toyonaga Aki,0,0,60,,"Only the superheroes, please stay behind!"
+Dialogue: 0,0:27:49.63,0:27:50.67,Default,Member,0,0,60,,Cool!
+Dialogue: 0,0:27:50.67,0:27:51.77,Default,Member,0,0,60,,That's right.
+Dialogue: 0,0:27:52.54,0:27:53.88,Default,Toyonaga Aki,0,0,60,,It turned into something like a sentai hero show.
+Dialogue: 0,0:27:53.88,0:27:55.40,Default,Kitagawa Hiiro,0,0,60,,Between the afternoon and evening shows,
+Dialogue: 0,0:27:56.22,0:27:57.52,Default,Kitagawa Hiiro,0,0,60,,during that short break,
+Dialogue: 0,0:27:57.52,0:27:59.74,Default,Kitagawa Hiiro,0,0,60,,they said, "Only the superheroes, please stay behind,"
+Dialogue: 0,0:27:59.74,0:28:03.24,Default,Kitagawa Hiiro,0,0,60,,and being called together like that was really embarrassing, but...
+Dialogue: 0,0:28:03.24,0:28:05.10,Default,Kitagawa Hiiro,0,0,60,,everyone is supporting me,
+Dialogue: 0,0:28:05.10,0:28:07.40,Default,Kitagawa Hiiro,0,0,60,,and that's how I get to stand on this stage.
+Dialogue: 0,0:28:07.40,0:28:09.52,Default,Kitagawa Hiiro,0,0,60,,It was a moment when I really felt that.
+Dialogue: 0,0:28:10.00,0:28:11.76,Default,Kitagawa Hiiro,0,0,60,,I had lots of fun in 2026 too!
+Dialogue: 0,0:28:11.84,0:28:13.46,Default,Kitagawa Hiiro,0,0,60,,Let's make lots of memories today as well.
+Dialogue: 0,0:28:13.66,0:28:14.36,Default,Member,0,0,60,,Please support me!
+Dialogue: 0,0:28:14.96,0:28:16.16,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:28:18.21,0:28:20.73,Default,Ryuto Ayane,0,0,60,,Sparkling eyes and round, chubby cheeks—who could it be?
+Dialogue: 0,0:28:21.17,0:28:22.03,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:28:23.12,0:28:23.44,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:28:24.00,0:28:27.40,Default,Ryuto Ayane,0,0,60,,My right cheek is full of charm, and my left cheek is full of power!
+Dialogue: 0,0:28:27.50,0:28:29.58,Default,Ryuto Ayane,0,0,60,,I'll deliver power to everyone again today!
+Dialogue: 0,0:28:31.00,0:28:31.32,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:28:32.08,0:28:34.58,Default,Ryuto Ayane,0,0,60,,I'm Ryuto Ayane, 16, from Nagasaki!
+Dialogue: 0,0:28:34.62,0:28:35.28,Default,Ryuto Ayane,0,0,60,,Nice to meet you!
+Dialogue: 0,0:28:35.72,0:28:36.52,Default,Crowd,0,0,60,,Aya-chan!
+Dialogue: 0,0:28:38.32,0:28:39.48,Default,Ryuto Ayane,0,0,60,,Thank you very much! Thank you very much!
+Dialogue: 0,0:28:39.48,0:28:39.74,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:28:40.82,0:28:43.96,Default,Ryuto Ayane,0,0,60,,I also made so many memories in 2026.
+Dialogue: 0,0:28:44.12,0:28:47.84,Default,Ryuto Ayane,0,0,60,,During the team-pitch segment Hiiro-san mentioned earlier, Mina-chan...
+Dialogue: 0,0:28:48.14,0:28:50.68,Default,Ryuto Ayane,0,0,60,,Shibui Mina-san gave me piggyback rides,
+Dialogue: 0,0:28:50.90,0:28:54.48,Default,Ryuto Ayane,0,0,60,,and I got to perform a solo, so it was a lot of fun, but...
+Dialogue: 0,0:28:54.48,0:28:58.22,Default,Ryuto Ayane,0,0,60,,what made me even happier
+Dialogue: 0,0:28:58.30,0:29:01.14,Default,Ryuto Ayane,0,0,60,,was being able to buy all kinds of souvenirs.
+Dialogue: 0,0:29:01.58,0:29:05.20,Default,Ryuto Ayane,0,0,60,,The catering also had lots of local food,
+Dialogue: 0,0:29:05.20,0:29:10.22,Default,Ryuto Ayane,0,0,60,,and as for souvenirs, I always buy things like Tokyo Banana in Tokyo,
+Dialogue: 0,0:29:10.22,0:29:12.98,Default,Ryuto Ayane,0,0,60,,but that day I bought other, different souvenirs,
+Dialogue: 0,0:29:12.98,0:29:15.88,Default,Ryuto Ayane,0,0,60,,and in Aichi I bought shrimp crackers and all sorts of things.
+Dialogue: 0,0:29:15.88,0:29:19.44,Default,Ryuto Ayane,0,0,60,,I spent about 10,000 yen on souvenirs alone, all together.
+Dialogue: 0,0:29:19.44,0:29:24.00,Default,Ryuto Ayane,0,0,60,,So I bought lots of souvenirs and ate lots of things, and everything was delicious.
+Dialogue: 0,0:29:24.00,0:29:29.22,Default,Ryuto Ayane,0,0,60,,Next time we go on tour, I'd like all the members to go to prefectures we haven't visited.
+Dialogue: 0,0:29:29.22,0:29:30.72,Default,Toyonaga Aki,0,0,60,,Don't go just for the souvenirs!
+Dialogue: 0,0:29:30.72,0:29:31.92,Default,Member,0,0,60,,No, no, no!
+Dialogue: 0,0:29:32.98,0:29:34.18,Default,Member,0,0,60,,That's definitely what that meant, though!
+Dialogue: 0,0:29:36.42,0:29:38.96,Default,Toyonaga Aki,0,0,60,,You mean you've already got all the souvenirs from the places we visited this time?
+Dialogue: 0,0:29:39.36,0:29:40.22,Default,Ryuto Ayane,0,0,60,,No, no, no!
+Dialogue: 0,0:29:40.22,0:29:42.92,Default,Ryuto Ayane,0,0,60,,For the memories with everyone, too,
+Dialogue: 0,0:29:42.92,0:29:45.94,Default,Ryuto Ayane,0,0,60,,I'd like to go on lots of different tours again.
+Dialogue: 0,0:29:45.94,0:29:48.18,Default,Ryuto Ayane,0,0,60,,I had a lot of fun in 2026 too!
+Dialogue: 0,0:29:48.18,0:29:49.26,Default,Ryuto Ayane,0,0,60,,Please support me today!
+Dialogue: 0,0:29:53.91,0:29:56.53,Default,Fuchigami Mai,0,0,60,,I'm from Fukuoka, and today I'll come visit you in your dreams again!
+Dialogue: 0,0:29:56.53,0:29:59.41,Default,Fuchigami Mai,0,0,60,,Hakata's Sleeping Beauty! I'm Mai-chan, Team H's Fuchigami Mai!
+Dialogue: 0,0:29:59.41,0:30:00.27,Default,Crowd,0,0,60,,Mai-chan!
+Dialogue: 0,0:30:03.25,0:30:04.31,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:30:04.39,0:30:06.65,Default,Fuchigami Mai,0,0,60,,I have lots of memories from this year,
+Dialogue: 0,0:30:06.65,0:30:09.85,Default,Fuchigami Mai,0,0,60,,and among them, I think all of us had many opportunities
+Dialogue: 0,0:30:10.00,0:30:11.86,Default,Fuchigami Mai,0,0,60,,to appear at outside events.
+Dialogue: 0,0:30:11.86,0:30:13.42,Default,Fuchigami Mai,0,0,60,,What made me especially happy
+Dialogue: 0,0:30:13.42,0:30:15.88,Default,Fuchigami Mai,0,0,60,,was September 9th at Mizuho PayPay Dome,
+Dialogue: 0,0:30:15.88,0:30:18.02,Default,Fuchigami Mai,0,0,60,,when all of us performed Melon Juice
+Dialogue: 0,0:30:18.02,0:30:19.22,Default,Fuchigami Mai,0,0,60,,and sang it together,
+Dialogue: 0,0:30:19.22,0:30:22.38,Default,Fuchigami Mai,0,0,60,,and sold collaboration food and things like that.
+Dialogue: 0,0:30:22.38,0:30:23.42,Default,Fuchigami Mai,0,0,60,,So many fans
+Dialogue: 0,0:30:23.42,0:30:26.16,Default,Fuchigami Mai,0,0,60,,came, and we were able to cheer them on a lot too.
+Dialogue: 0,0:30:26.16,0:30:27.26,Default,Fuchigami Mai,0,0,60,,That's a really special memory.
+Dialogue: 0,0:30:27.26,0:30:31.02,Default,Fuchigami Mai,0,0,60,,Personally, I resumed my activities in February this year,
+Dialogue: 0,0:30:31.02,0:30:32.38,Default,Fuchigami Mai,0,0,60,,and at the concert back then...
+Dialogue: 0,0:30:32.38,0:30:33.62,Default,Fuchigami Mai,0,0,60,,For the first time... Hansoru Tenshi...
+Dialogue: 0,0:30:33.62,0:30:34.94,Default,Fuchigami Mai,0,0,60,,They let me learn it,
+Dialogue: 0,0:30:34.94,0:30:37.08,Default,Fuchigami Mai,0,0,60,,and the video I used as a reference then
+Dialogue: 0,0:30:37.76,0:30:39.56,Default,Fuchigami Mai,0,0,60,,was one of everyone performing Hansoru Tenshi before,
+Dialogue: 0,0:30:39.56,0:30:44.96,Default,Fuchigami Mai,0,0,60,,a video a fan had filmed from far away at PayPay Dome. I watched it...
+Dialogue: 0,0:30:44.96,0:30:46.72,Default,Toyonaga Aki,0,0,60,,Yeah, that might be the easiest way to learn.
+Dialogue: 0,0:30:46.72,0:30:49.88,Default,Fuchigami Mai,0,0,60,,It was really easy to learn because it was filmed from a nice diagonal angle,
+Dialogue: 0,0:30:49.88,0:30:54.84,Default,Fuchigami Mai,0,0,60,,so I played it about 120 times. Thankfully, when I finally learned it—
+Dialogue: 0,0:30:55.28,0:30:59.46,Default,Fuchigami Mai,0,0,60,,I still hadn't danced it myself, and I really hoped I could someday,
+Dialogue: 0,0:30:59.46,0:31:02.88,Default,Fuchigami Mai,0,0,60,,and my wish actually came true this year, so it became a very special memory.
+Dialogue: 0,0:31:02.88,0:31:04.14,Default,Fuchigami Mai,0,0,60,,September 11th, please!
+Dialogue: 0,0:31:08.01,0:31:11.27,Default,Matsunaga Yui,0,0,60,,When Yui points the mic at you, say "mentaiko French bread" and "Yui-pan"!
+Dialogue: 0,0:31:13.13,0:31:14.33,Default,Matsunaga Yui,0,0,60,,What's Yui's favorite bread?
+Dialogue: 0,0:31:14.77,0:31:16.57,Default,Crowd,0,0,60,,Mentaiko French bread!
+Dialogue: 0,0:31:16.57,0:31:18.63,Default,Matsunaga Yui,0,0,60,,Which bread loves everyone?
+Dialogue: 0,0:31:18.63,0:31:19.75,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:31:20.83,0:31:25.01,Default,Matsunaga Yui,0,0,60,,Thank you very much! I'm Matsunaga Yui, 17, from Fukuoka! Nice to meet you!
+Dialogue: 0,0:31:25.55,0:31:26.29,Default,Crowd,0,0,60,,Yui-pan!
+Dialogue: 0,0:31:30.84,0:31:33.98,Default,Matsunaga Yui,0,0,60,,Looking back on my 2026...
+Dialogue: 0,0:31:33.98,0:31:38.54,Default,Matsunaga Yui,0,0,60,,I feel like I've been going out with my seniors more often.
+Dialogue: 0,0:31:38.54,0:31:39.54,Default,Matsunaga Yui,0,0,60,,The other day,
+Dialogue: 0,0:31:39.74,0:31:45.66,Default,Matsunaga Yui,0,0,60,,the four of us—me, Ryuto, Saaya-san, and Aichi-san—went out together,
+Dialogue: 0,0:31:46.00,0:31:49.06,Default,Matsunaga Yui,0,0,60,,and it was so much fun that we started talking about where to go next,
+Dialogue: 0,0:31:49.26,0:31:51.32,Default,Matsunaga Yui,0,0,60,,and decided to go eat monjayaki.
+Dialogue: 0,0:31:51.66,0:31:53.02,Default,Matsunaga Yui,0,0,60,,Then Ryuto said,
+Dialogue: 0,0:31:56.36,0:31:58.82,Default,Matsunaga Yui,0,0,60,,"There's no monjayaki in Nagasaki, so I want to go soon!"
+Dialogue: 0,0:31:59.80,0:32:00.56,Default,Member,0,0,60,,Liar!
+Dialogue: 0,0:32:01.60,0:32:02.72,Default,Member,0,0,60,,Don't say "liar"!
+Dialogue: 0,0:32:03.38,0:32:05.22,Default,Matsunaga Yui,0,0,60,,I think they probably do have it, though.
+Dialogue: 0,0:32:05.22,0:32:08.66,Default,Matsunaga Yui,0,0,60,,I want to take Ryuto there as soon as I can.
+Dialogue: 0,0:32:08.66,0:32:09.78,Default,Member,0,0,60,,Please support me throughout the day!
+Dialogue: 0,0:32:14.08,0:32:15.52,Default,Toyonaga Aki,0,0,60,,You're exaggerating way too much.
+Dialogue: 0,0:32:15.52,0:32:18.08,Default,Member,0,0,60,,So Nagasaki has neither motsunabe nor monjayaki, huh?
+Dialogue: 0,0:32:18.08,0:32:19.34,Default,Member,0,0,60,,How strange.
+Dialogue: 0,0:32:19.34,0:32:20.08,Default,Toyonaga Aki,0,0,60,,It makes you wonder, doesn't it?
+Dialogue: 0,0:32:20.08,0:32:23.68,Default,Toyonaga Aki,0,0,60,,The "A" in Aki stands for Asura, but my heart...
+Dialogue: 0,0:32:23.68,0:32:25.82,Default,Toyonaga Aki,0,0,60,,...I'm still in training, and I'm 27!
+Dialogue: 0,0:32:25.82,0:32:27.16,Default,Toyonaga Aki,0,0,60,,I'm Aki, also known as Toyonaga Aki!
+Dialogue: 0,0:32:31.69,0:32:33.06,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:32:33.14,0:32:35.40,Default,Toyonaga Aki,0,0,60,,We had our 15th anniversary and everything,
+Dialogue: 0,0:32:35.40,0:32:38.62,Default,Toyonaga Aki,0,0,60,,and I have so, so many memories from this year,
+Dialogue: 0,0:32:38.62,0:32:41.16,Default,Toyonaga Aki,0,0,60,,too many to tell you all about,
+Dialogue: 0,0:32:41.16,0:32:44.96,Default,Toyonaga Aki,0,0,60,,but the most recent one would definitely be my graduation announcement.
+Dialogue: 0,0:32:44.96,0:32:49.04,Default,Toyonaga Aki,0,0,60,,About everything surrounding that, there's something I just can't get over,
+Dialogue: 0,0:32:49.04,0:32:50.96,Default,Toyonaga Aki,0,0,60,,something I want to speak up about.
+Dialogue: 0,0:32:51.96,0:32:54.90,Default,Toyonaga Aki,0,0,60,,Thankfully, I received a really huge number of
+Dialogue: 0,0:32:55.30,0:32:58.46,Default,Toyonaga Aki,0,0,60,,reactions and messages from people,
+Dialogue: 0,0:32:58.46,0:33:04.20,Default,Toyonaga Aki,0,0,60,,but it took me quite a while to check social media after the announcement.
+Dialogue: 0,0:33:04.20,0:33:06.42,Default,Toyonaga Aki,0,0,60,,I was busy posting updates and things,
+Dialogue: 0,0:33:06.42,0:33:08.36,Default,Toyonaga Aki,0,0,60,,and finally thought, "Now I can look!"
+Dialogue: 0,0:33:08.36,0:33:11.46,Default,Toyonaga Aki,0,0,60,,Everyone was sad, which made me feel sorry, but...
+Dialogue: 0,0:33:11.46,0:33:13.92,Default,Toyonaga Aki,0,0,60,,it's nice to see people quoting you, isn't it?
+Dialogue: 0,0:33:13.92,0:33:17.16,Default,Toyonaga Aki,0,0,60,,I was happy that everyone was leaving all kinds of comments,
+Dialogue: 0,0:33:17.96,0:33:22.68,Default,Toyonaga Aki,0,0,60,,and I looked at the quote posts of HKT48's official tweet.
+Dialogue: 0,0:33:22.68,0:33:26.72,Default,Toyonaga Aki,0,0,60,,Then I saw that Kuriyama-san—Kuriyama Rina-chan—
+Dialogue: 0,0:33:26.72,0:33:29.38,Default,Toyonaga Aki,0,0,60,,had written something like, "I seriously hadn't heard anything about this!"
+Dialogue: 0,0:33:29.38,0:33:35.46,Default,Toyonaga Aki,0,0,60,,I thought, "Yeah, I figured this would make her really mad, knowing her personality,"
+Dialogue: 0,0:33:35.46,0:33:39.36,Default,Toyonaga Aki,0,0,60,,and I looked, thinking, "Sorry, sorry," and she'd gotten as many likes as my tweet!
+Dialogue: 0,0:33:40.26,0:33:43.14,Default,Toyonaga Aki,0,0,60,,She got about 5,000, and I was like, "Why? Why? Why?"
+Dialogue: 0,0:33:43.14,0:33:45.88,Default,Toyonaga Aki,0,0,60,,To put it bluntly, that's unbelievable, right?
+Dialogue: 0,0:33:46.78,0:33:47.56,Default,Member,0,0,60,,You said it!
+Dialogue: 0,0:33:47.56,0:33:50.62,Default,Toyonaga Aki,0,0,60,,I was wondering why, why, why,
+Dialogue: 0,0:33:50.62,0:33:52.54,Default,Toyonaga Aki,0,0,60,,and apparently there were various reasons,
+Dialogue: 0,0:33:52.54,0:33:55.34,Default,Toyonaga Aki,0,0,60,,but it seems my profile photo and...
+Dialogue: 0,0:33:55.34,0:33:57.16,Default,Toyonaga Aki,0,0,60,,the photo Kuriyama-san uses on Twitter—no, I mean...
+Dialogue: 0,0:33:57.16,0:34:00.00,Default,Toyonaga Aki,0,0,60,,the profile photo she uses on X
+Dialogue: 0,0:34:00.68,0:34:02.46,Default,Toyonaga Aki,0,0,60,,look similar if you squint at them.
+Dialogue: 0,0:34:03.70,0:34:06.56,Default,Toyonaga Aki,0,0,60,,So it probably looked like...
+Dialogue: 0,0:34:06.56,0:34:09.56,Default,Toyonaga Aki,0,0,60,,someone in the 48 Group who learned of her own graduation through social media,
+Dialogue: 0,0:34:10.18,0:34:11.74,Default,Toyonaga Aki,0,0,60,,and it unexpectedly went viral, so...
+Dialogue: 0,0:34:11.74,0:34:14.40,Default,Toyonaga Aki,0,0,60,,I felt like she'd stolen my thunder.
+Dialogue: 0,0:34:14.40,0:34:15.76,Default,Member,0,0,60,,...that's how I felt, though.
+Dialogue: 0,0:34:15.76,0:34:19.44,Default,Toyonaga Aki,0,0,60,,A lot of people around me went viral in 2026,
+Dialogue: 0,0:34:19.44,0:34:23.20,Default,Toyonaga Aki,0,0,60,,so in 2027, I want to do something that makes me go viral too!
+Dialogue: 0,0:34:23.20,0:34:24.60,Default,Toyonaga Aki,0,0,60,,Please support me throughout today's show!
+Dialogue: 0,0:34:28.88,0:34:30.78,Default,Kurihara Sae,0,0,60,,Hello, I'm from HKT48 Team H.
+Dialogue: 0,0:34:30.78,0:34:32.22,Default,Kurihara Sae,0,0,60,,I'm Sae-chan, also known as Kurihara Sae!
+Dialogue: 0,0:34:34.62,0:34:36.25,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:34:38.96,0:34:41.96,Default,Kurihara Sae,0,0,60,,As for HKT48,
+Dialogue: 0,0:34:41.96,0:34:43.56,Default,Kurihara Sae,0,0,60,,there was the tour,
+Dialogue: 0,0:34:44.10,0:34:45.34,Default,Kurihara Sae,0,0,60,,graduation announcements,
+Dialogue: 0,0:34:45.34,0:34:49.32,Default,Kurihara Sae,0,0,60,,and the announcement that I'd be releasing a photobook,
+Dialogue: 0,0:34:49.32,0:34:50.90,Default,Kurihara Sae,0,0,60,,so there's lots to talk about, but...
+Dialogue: 0,0:34:51.44,0:34:55.94,Default,Kurihara Sae,0,0,60,,for Team H, going cherry blossom viewing all together
+Dialogue: 0,0:34:55.94,0:34:58.68,Default,Kurihara Sae,0,0,60,,is something that really stuck in my memory.
+Dialogue: 0,0:34:59.10,0:35:00.20,Default,Kurihara Sae,0,0,60,,The reason is...
+Dialogue: 0,0:35:02.58,0:35:05.50,Default,Kurihara Sae,0,0,60,,Mai-chan showed up about three hours late,
+Dialogue: 0,0:35:07.00,0:35:10.52,Default,Kurihara Sae,0,0,60,,a bird pooped on Aki-chan,
+Dialogue: 0,0:35:12.59,0:35:15.03,Default,Kurihara Sae,0,0,60,,and while we were all worried about that, I glanced over
+Dialogue: 0,0:35:15.03,0:35:16.71,Default,Kurihara Sae,0,0,60,,Kokoha was playing Tsum Tsum, and things like that.
+Dialogue: 0,0:35:18.55,0:35:23.77,Default,Kurihara Sae,0,0,60,,In those few hours, we packed in so much,
+Dialogue: 0,0:35:23.77,0:35:27.05,Default,Kurihara Sae,0,0,60,,and I still remember that spring so vividly, but...
+Dialogue: 0,0:35:27.05,0:35:30.33,Default,Kurihara Sae,0,0,60,,we couldn't all go back then,
+Dialogue: 0,0:35:30.33,0:35:32.67,Default,Kurihara Sae,0,0,60,,and there are also members who newly joined,
+Dialogue: 0,0:35:32.67,0:35:34.85,Default,Kurihara Sae,0,0,60,,who joined Team H, so...
+Dialogue: 0,0:35:35.71,0:35:38.09,Default,Kurihara Sae,0,0,60,,before I graduate, I'd like us to go see the cherry blossoms!
+Dialogue: 0,0:35:38.09,0:35:39.71,Default,Member,0,0,60,,I want to, I want to, I want to!
+Dialogue: 0,0:35:40.17,0:35:41.83,Default,Kurihara Sae,0,0,60,,A mochi-pounding contest!
+Dialogue: 0,0:35:41.83,0:35:44.17,Default,Toyonaga Aki,0,0,60,,Sorry, sorry!
+Dialogue: 0,0:35:44.17,0:35:44.71,Default,Member,0,0,60,,What should we do?
+Dialogue: 0,0:35:44.71,0:35:46.95,Default,Toyonaga Aki,0,0,60,,Oh, then should we make the two winners buy the mortar and pestle?
+Dialogue: 0,0:35:47.41,0:35:47.97,Default,Member,0,0,60,,Sounds expensive.
+Dialogue: 0,0:35:47.97,0:35:49.21,Default,Kurihara Sae,0,0,60,,Huh? Oh, me?
+Dialogue: 0,0:35:52.01,0:35:53.19,Default,Member,0,0,60,,When you say "winners," is that what you mean?
+Dialogue: 0,0:35:53.35,0:35:54.45,Default,Yanase Reia,0,0,60,,Oh, no. No, no, no.
+Dialogue: 0,0:35:54.45,0:35:56.19,Default,Kurihara Sae,0,0,60,,Horse racing! People who won at horse racing!
+Dialogue: 0,0:35:56.19,0:35:57.99,Default,Toyonaga Aki,0,0,60,,...the mortar and pestle, from the winners...
+Dialogue: 0,0:35:57.99,0:36:01.57,Default,Kurihara Sae,0,0,60,,At some good time, among all 16 of us... I mean,
+Dialogue: 0,0:36:01.57,0:36:03.59,Default,Kurihara Sae,0,0,60,,I'd love for all 16 of us to do something together.
+Dialogue: 0,0:36:03.59,0:36:04.77,Default,Kurihara Sae,0,0,60,,Please support me today!
+Dialogue: 0,0:36:05.43,0:36:06.77,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:36:08.98,0:36:09.98,Default,Yanase Reia,0,0,60,,Yes! Pure,
+Dialogue: 0,0:36:10.00,0:36:12.54,Default,Yanase Reia,0,0,60,,proper, and beautiful, I can play 30 kinds of instruments!
+Dialogue: 0,0:36:12.54,0:36:14.48,Default,Yanase Reia,0,0,60,,The all-round Princess Reia of the Reiwa era!
+Dialogue: 0,0:36:14.48,0:36:17.04,Default,Yanase Reia,0,0,60,,I'm Yanase Reia, 20, from Kanagawa!
+Dialogue: 0,0:36:17.72,0:36:18.08,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:36:23.97,0:36:27.71,Default,Yanase Reia,0,0,60,,So many different things happened to me this year
+Dialogue: 0,0:36:28.09,0:36:30.43,Default,Yanase Reia,0,0,60,,that I can't look back on everything in this short time,
+Dialogue: 0,0:36:30.43,0:36:34.39,Default,Yanase Reia,0,0,60,,so please tune in tonight at 11:30 p.m.
+Dialogue: 0,0:36:34.39,0:36:37.03,Default,Yanase Reia,0,0,60,,to HKT48's Momochihama Radio Station,
+Dialogue: 0,0:36:37.03,0:36:39.71,Default,Yanase Reia,0,0,60,,where I've already talked a lot about looking back on this year.
+Dialogue: 0,0:36:39.71,0:36:42.21,Default,Yanase Reia,0,0,60,,I'd really like you to listen to that, but...
+Dialogue: 0,0:36:42.21,0:36:46.35,Default,Yanase Reia,0,0,60,,something recent that I didn't talk about there:
+Dialogue: 0,0:36:46.35,0:36:51.23,Default,Yanase Reia,0,0,60,,a video I posted on TikTok just went really viral.
+Dialogue: 0,0:36:51.23,0:36:54.51,Default,Yanase Reia,0,0,60,,I think it has about 50,000 likes now,
+Dialogue: 0,0:36:54.51,0:36:56.51,Default,Yanase Reia,0,0,60,,and it's almost at one million views,
+Dialogue: 0,0:36:56.51,0:36:59.51,Default,Yanase Reia,0,0,60,,so I'd be happy if everyone watched it a bit more before the year ends
+Dialogue: 0,0:36:59.51,0:37:02.87,Default,Yanase Reia,0,0,60,,and helped it reach one million views!
+Dialogue: 0,0:37:02.87,0:37:05.63,Default,Yanase Reia,0,0,60,,Let's give it everything today! Please support me!
+Dialogue: 0,0:37:09.54,0:37:11.70,Default,Member,0,0,60,,I'm going to see everyone!
+Dialogue: 0,0:37:11.70,0:37:15.02,Default,Ikuno Rina,0,0,60,,I love dancing, I love dancing, and I'll work really hard,
+Dialogue: 0,0:37:15.02,0:37:18.64,Default,Ikuno Rina,0,0,60,,so... I'm Ikuno Rina, 16, a first-year high school student... from high school!
+Dialogue: 0,0:37:18.74,0:37:19.28,Default,Ikuno Rina,0,0,60,,Nice to meet you!
+Dialogue: 0,0:37:19.72,0:37:20.40,Default,Crowd,0,0,60,,Ikuno!
+Dialogue: 0,0:37:21.88,0:37:22.20,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:37:24.10,0:37:29.64,Default,Ikuno Rina,0,0,60,,I think 2026 was a year when I could take on challenges and grow.
+Dialogue: 0,0:37:30.10,0:37:36.08,Default,Ikuno Rina,0,0,60,,Performing my first solo song, Itoshisa no Accel, was probably the biggest thing.
+Dialogue: 0,0:37:37.26,0:37:41.78,Default,Ikuno Rina,0,0,60,,I really didn't have much confidence when I joined HKT48,
+Dialogue: 0,0:37:42.68,0:37:46.72,Default,Ikuno Rina,0,0,60,,but performing Itoshisa no Accel gave me more confidence,
+Dialogue: 0,0:37:47.20,0:37:49.44,Default,Ikuno Rina,0,0,60,,and I got to perform Glory Rays too,
+Dialogue: 0,0:37:49.44,0:37:51.64,Default,Ikuno Rina,0,0,60,,which also gave me confidence, so...
+Dialogue: 0,0:37:52.20,0:37:56.26,Default,Ikuno Rina,0,0,60,,in 2027, I want to be able to say my name properly during my introduction,
+Dialogue: 0,0:37:56.84,0:37:57.48,Default,Toyonaga Aki,0,0,60,,That's true.
+Dialogue: 0,0:37:58.38,0:37:59.90,Default,Kurihara Sae,0,0,60,,You couldn't quite manage it today, huh?
+Dialogue: 0,0:38:00.28,0:38:01.82,Default,Ikuno Rina,0,0,60,,I did it really well yesterday!
+Dialogue: 0,0:38:02.58,0:38:03.40,Default,Toyonaga Aki,0,0,60,,Good at what?
+Dialogue: 0,0:38:04.74,0:38:06.70,Default,Ikuno Rina,0,0,60,,I still have room to grow, though.
+Dialogue: 0,0:38:07.28,0:38:08.02,Default,Ikuno Rina,0,0,60,,Room to grow, yes.
+Dialogue: 0,0:38:08.02,0:38:09.54,Default,Ikuno Rina,0,0,60,,And also,
+Dialogue: 0,0:38:10.05,0:38:13.61,Default,Ikuno Rina,0,0,60,,I'd like to try acting as well,
+Dialogue: 0,0:38:15.09,0:38:16.99,Default,Ikuno Rina,0,0,60,,so I'd be happy if everyone supported me.
+Dialogue: 0,0:38:16.99,0:38:18.73,Default,Ikuno Rina,0,0,60,,Please support me throughout today's show!
+Dialogue: 0,0:38:22.86,0:38:25.88,Default,Ishikawa Amiyu,0,0,60,,I'm Amiyun, also known as Ishikawa Amiyu, 15, from Fukuoka!
+Dialogue: 0,0:38:31.24,0:38:34.34,Default,Ishikawa Amiyu,0,0,60,,Looking back on my 2026,
+Dialogue: 0,0:38:34.34,0:38:36.62,Default,Ishikawa Amiyu,0,0,60,,I remember taking part in the tour.
+Dialogue: 0,0:38:36.62,0:38:39.94,Default,Ishikawa Amiyu,0,0,60,,At the Hiroshima stop of the tour, my graduation...
+Dialogue: 0,0:38:39.94,0:38:41.38,Default,Ishikawa Amiyu,0,0,60,,I got that wrong!
+Dialogue: 0,0:38:42.38,0:38:43.12,Default,Toyonaga Aki,0,0,60,,Seriously?
+Dialogue: 0,0:38:44.42,0:38:46.18,Default,Toyonaga Aki,0,0,60,,I missed that one!
+Dialogue: 0,0:38:46.82,0:38:48.20,Default,Member,0,0,60,,Didn't know that, huh?
+Dialogue: 0,0:38:48.66,0:38:49.54,Default,Member,0,0,60,,I didn't know.
+Dialogue: 0,0:38:51.86,0:38:53.58,Default,Ichimura Airi,0,0,60,,The one thing you absolutely shouldn't get wrong...
+Dialogue: 0,0:38:53.58,0:38:55.22,Default,Ichimura Airi,0,0,60,,You're going to take it slow.
+Dialogue: 0,0:38:55.24,0:38:56.02,Default,Member,0,0,60,,Sorry.
+Dialogue: 0,0:38:56.57,0:38:58.09,Default,Kurihara Sae,0,0,60,,Because Aki ended up saying it last...
+Dialogue: 0,0:38:58.09,0:38:59.63,Default,Member,0,0,60,,I'll say it slowly.
+Dialogue: 0,0:38:59.63,0:39:00.41,Default,Ishikawa Amiyu,0,0,60,,I'm sorry.
+Dialogue: 0,0:39:00.89,0:39:05.53,Default,Ishikawa Amiyu,0,0,60,,At the promotion announcement, I got to announce
+Dialogue: 0,0:39:05.53,0:39:07.07,Default,Member,0,0,60,,that I would be joining Team H,
+Dialogue: 0,0:39:07.07,0:39:08.43,Default,Ishikawa Amiyu,0,0,60,,and starting with the Tokyo show,
+Dialogue: 0,0:39:08.43,0:39:10.77,Default,Ishikawa Amiyu,0,0,60,,the show at the Tokyo venue,
+Dialogue: 0,0:39:11.27,0:39:13.73,Default,Ishikawa Amiyu,0,0,60,,I went on tour as a member of Team H.
+Dialogue: 0,0:39:13.73,0:39:17.23,Default,Ishikawa Amiyu,0,0,60,,During that team song, the team introductions where we pitched our team...
+Dialogue: 0,0:39:17.49,0:39:21.33,Default,Ishikawa Amiyu,0,0,60,,those introductions were the most fun, even back in rehearsals,
+Dialogue: 0,0:39:21.33,0:39:23.83,Default,Ishikawa Amiyu,0,0,60,,and they were so much fun that they're a memory
+Dialogue: 0,0:39:23.83,0:39:27.15,Default,Ishikawa Amiyu,0,0,60,,of 2026. Yes! Oh, and since this year is the Year of the Horse,
+Dialogue: 0,0:39:27.15,0:39:31.43,Default,Ishikawa Amiyu,0,0,60,,I put my hair in a ponytail—a ponytail.
+Dialogue: 0,0:39:31.43,0:39:35.47,Default,Yamauchi Yuna,0,0,60,,It looks like a handle—it's cute! Looking from the side, it really is short, isn't it?
+Dialogue: 0,0:39:35.47,0:39:37.37,Default,Yamauchi Yuna,0,0,60,,Turn to the side, turn to the side, turn to the side!
+Dialogue: 0,0:39:37.37,0:39:38.73,Default,Member,0,0,60,,It looks like a cup!
+Dialogue: 0,0:39:38.73,0:39:40.09,Default,Toyonaga Aki,0,0,60,,Cute!
+Dialogue: 0,0:39:41.29,0:39:43.25,Default,Ishikawa Amiyu,0,0,60,,So I'll do my best as a handle!
+Dialogue: 0,0:39:43.61,0:39:45.23,Default,Member,0,0,60,,Yes, please support me today too!
+Dialogue: 0,0:39:47.78,0:39:49.12,Default,Toyonaga Aki,0,0,60,,That's a big compliment, you know!
+Dialogue: 0,0:39:49.12,0:39:50.44,Default,Yamauchi Yuna,0,0,60,,This makes it hard to follow that.
+Dialogue: 0,0:39:50.44,0:39:52.92,Default,Yamauchi Yuna,0,0,60,,Hello, I'm from HKT48 Team H.
+Dialogue: 0,0:39:52.92,0:39:54.14,Default,Yamauchi Yuna,0,0,60,,I'm Yuuna, also known as Yamauchi Yuuna!
+Dialogue: 0,0:39:58.03,0:39:58.90,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:39:58.98,0:40:00.86,Default,Yamauchi Yuna,0,0,60,,Lots happened to me too, but
+Dialogue: 0,0:40:00.86,0:40:03.82,Default,Yamauchi Yuna,0,0,60,,there's one thing I regret.
+Dialogue: 0,0:40:04.30,0:40:05.86,Default,Yamauchi Yuna,0,0,60,,There was a day when Sae-chan
+Dialogue: 0,0:40:06.60,0:40:09.80,Default,Yamauchi Yuna,0,0,60,,told me she'd decided
+Dialogue: 0,0:40:10.00,0:40:11.46,Default,Yamauchi Yuna,0,0,60,,to graduate on a certain date,
+Dialogue: 0,0:40:11.46,0:40:14.30,Default,Yamauchi Yuna,0,0,60,,and that day just happened to be a tour rehearsal.
+Dialogue: 0,0:40:14.30,0:40:16.40,Default,Yamauchi Yuna,0,0,60,,She told me during a break,
+Dialogue: 0,0:40:16.40,0:40:18.74,Default,Yamauchi Yuna,0,0,60,,and I just burst into tears.
+Dialogue: 0,0:40:18.74,0:40:20.96,Default,Yamauchi Yuna,0,0,60,,But right after that, we were learning choreography.
+Dialogue: 0,0:40:21.44,0:40:23.14,Default,Yamauchi Yuna,0,0,60,,Emotionally, it's impossible, right?
+Dialogue: 0,0:40:23.14,0:40:23.62,Default,Toyonaga Aki,0,0,60,,Yeah, right.
+Dialogue: 0,0:40:23.62,0:40:26.26,Default,Yamauchi Yuna,0,0,60,,But I couldn't let the junior members find out,
+Dialogue: 0,0:40:26.26,0:40:28.06,Default,Yamauchi Yuna,0,0,60,,so I pulled my mask up this high,
+Dialogue: 0,0:40:28.06,0:40:29.82,Default,Ichimura Airi,0,0,60,,Yeah, right.
+Dialogue: 0,0:40:29.82,0:40:32.98,Default,Yamauchi Yuna,0,0,60,,and put on glasses, and I could barely see anything
+Dialogue: 0,0:40:32.98,0:40:34.16,Default,Yamauchi Yuna,0,0,60,,while I was dancing.
+Dialogue: 0,0:40:34.16,0:40:36.02,Default,Yamauchi Yuna,0,0,60,,It was Cinderella Nante Inai,
+Dialogue: 0,0:40:36.02,0:40:38.22,Default,Yamauchi Yuna,0,0,60,,the song with Sae-chan as center.
+Dialogue: 0,0:40:38.22,0:40:40.06,Default,Yamauchi Yuna,0,0,60,,Seriously bad timing, right?
+Dialogue: 0,0:40:40.06,0:40:40.84,Default,Ichimura Airi,0,0,60,,Seriously.
+Dialogue: 0,0:40:40.84,0:40:41.52,Default,Member,0,0,60,,That's bad, yeah.
+Dialogue: 0,0:40:42.08,0:40:44.64,Default,Yamauchi Yuna,0,0,60,,That rehearsal video is almost completely useless!
+Dialogue: 0,0:40:45.08,0:40:47.22,Default,Yamauchi Yuna,0,0,60,,Reina-chan couldn't tell where she was supposed to be, or who was in front...
+Dialogue: 0,0:40:47.22,0:40:49.36,Default,Member,0,0,60,,I felt so bad for her.
+Dialogue: 0,0:40:49.36,0:40:50.44,Default,Yamauchi Yuna,0,0,60,,Yeah, I felt bad for her.
+Dialogue: 0,0:40:50.44,0:40:52.00,Default,Member,0,0,60,,It's your own fault?
+Dialogue: 0,0:40:52.00,0:40:56.68,Default,Yamauchi Yuna,0,0,60,,If that video exists, I'd like it deleted, please.
+Dialogue: 0,0:40:57.18,0:40:58.78,Default,Yamauchi Yuna,0,0,60,,Oh, by the way, today...
+Dialogue: 0,0:40:58.78,0:40:59.46,Default,Yamauchi Yuna,0,0,60,,What?
+Dialogue: 0,0:41:00.12,0:41:01.90,Default,Yamauchi Yuna,0,0,60,,This is the afternoon show, right?
+Dialogue: 0,0:41:02.80,0:41:06.82,Default,Yamauchi Yuna,0,0,60,,From 6 p.m., RKB Radio will be broadcasting "Sakata Shuuta and Yamauchi Yuuna's Give Me a Like"
+Dialogue: 0,0:41:06.82,0:41:10.60,Default,Yamauchi Yuna,0,0,60,,live,
+Dialogue: 0,0:41:10.60,0:41:14.26,Default,Yamauchi Yuna,0,0,60,,so please join in with live comments and send us messages!
+Dialogue: 0,0:41:14.26,0:41:16.72,Default,Kurihara Sae,0,0,60,,After Yuuna-chan comes Reia's radio show.
+Dialogue: 0,0:41:16.72,0:41:17.28,Default,Member,0,0,60,,That's right.
+Dialogue: 0,0:41:17.70,0:41:20.62,Default,Yamauchi Yuna,0,0,60,,So I hope you'll listen to them one after the other.
+Dialogue: 0,0:41:20.62,0:41:21.42,Default,Yamauchi Yuna,0,0,60,,Got it, everyone?
+Dialogue: 0,0:41:23.18,0:41:23.98,Default,Yamauchi Yuna,0,0,60,,Please tune in!
+Dialogue: 0,0:41:23.98,0:41:24.18,Default,Member,0,0,60,,Please!
+Dialogue: 0,0:41:30.79,0:41:32.81,Default,Ichimura Airi,0,0,60,,Safety first and health first! Everyone's...
+Dialogue: 0,0:41:32.81,0:41:33.67,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:41:35.06,0:41:38.59,Default,Ichimura Airi,0,0,60,,Thank you very much! I'm Aichi, also known as Ichimura Airi, from Kanagawa!
+Dialogue: 0,0:41:43.14,0:41:43.62,Default,Ichimura Airi,0,0,60,,Thank you very much!
+Dialogue: 0,0:41:44.26,0:41:45.56,Default,Ichimura Airi,0,0,60,,Yes, for me,
+Dialogue: 0,0:41:45.56,0:41:48.18,Default,Ichimura Airi,0,0,60,,in 2026 there was, of course, the tour,
+Dialogue: 0,0:41:48.18,0:41:50.12,Default,Ichimura Airi,0,0,60,,and in Hiroshima,
+Dialogue: 0,0:41:50.12,0:41:51.90,Default,Ichimura Airi,0,0,60,,I performed Zipper as a solo,
+Dialogue: 0,0:41:51.90,0:41:53.58,Default,Ichimura Airi,0,0,60,,among other things,
+Dialogue: 0,0:41:54.16,0:41:55.30,Default,Ichimura Airi,0,0,60,,and in Aichi,
+Dialogue: 0,0:41:55.90,0:41:58.16,Default,Ichimura Airi,0,0,60,,we also sent Ibuki off,
+Dialogue: 0,0:41:58.16,0:41:59.20,Default,Ichimura Airi,0,0,60,,but...
+Dialogue: 0,0:41:59.98,0:42:02.06,Default,Ichimura Airi,0,0,60,,at the Aichi show,
+Dialogue: 0,0:42:02.48,0:42:05.78,Default,Ichimura Airi,0,0,60,,the names were really confusing,
+Dialogue: 0,0:42:05.78,0:42:07.34,Default,Ichimura Airi,0,0,60,,and things got kind of complicated.
+Dialogue: 0,0:42:07.34,0:42:09.86,Default,Ichimura Airi,0,0,60,,Every time Aki-san or Maria-san
+Dialogue: 0,0:42:10.00,0:42:14.54,Default,Ichimura Airi,0,0,60,,hyped up the crowd with, "Can you get excited, Aichi?"
+Dialogue: 0,0:42:14.54,0:42:18.82,Default,Ichimura Airi,0,0,60,,I'd be like, "Which Aichi do they mean?"
+Dialogue: 0,0:42:18.82,0:42:21.26,Default,Ichimura Airi,0,0,60,,and I ended up reacting to every single one.
+Dialogue: 0,0:42:21.26,0:42:22.46,Default,Member,0,0,60,,Isn't that a little self-conscious?
+Dialogue: 0,0:42:23.22,0:42:24.78,Default,Ichimura Airi,0,0,60,,Hey, hey, hey, hey!
+Dialogue: 0,0:42:25.14,0:42:28.34,Default,Member,0,0,60,,But normally you'd be able to tell, wouldn't you?
+Dialogue: 0,0:42:28.34,0:42:30.50,Default,Ichimura Airi,0,0,60,,No, no, no, that's just it—I couldn't tell!
+Dialogue: 0,0:42:30.50,0:42:32.72,Default,Ichimura Airi,0,0,60,,And even starting from rehearsals...
+Dialogue: 0,0:42:33.40,0:42:35.24,Default,Ichimura Airi,0,0,60,,They kept saying it, again and again.
+Dialogue: 0,0:42:35.24,0:42:36.58,Default,Member,0,0,60,,Sorry, sorry, sorry.
+Dialogue: 0,0:42:36.58,0:42:40.57,Default,Ichimura Airi,0,0,60,,Even from rehearsals, I felt like things were being handled pretty carelessly,
+Dialogue: 0,0:42:41.05,0:42:43.19,Default,Ichimura Airi,0,0,60,,and I never knew when it would come.
+Dialogue: 0,0:42:43.19,0:42:44.03,Default,Fujino Kokoha,0,0,60,,People get carried away, don't they?
+Dialogue: 0,0:42:44.03,0:42:46.35,Default,Ichimura Airi,0,0,60,,And she always covers for me properly.
+Dialogue: 0,0:42:47.88,0:42:49.36,Default,Ichimura Airi,0,0,60,,She's a good junior member.
+Dialogue: 0,0:42:49.36,0:42:52.36,Default,Ichimura Airi,0,0,60,,So it really was a lot of fun,
+Dialogue: 0,0:42:52.36,0:42:56.50,Default,Ichimura Airi,0,0,60,,and the fans gave me lots of Aichi calls.
+Dialogue: 0,0:42:56.50,0:42:59.34,Default,Ichimura Airi,0,0,60,,It might have been the peak of my life as an idol—
+Dialogue: 0,0:42:59.34,0:43:01.60,Default,Ichimura Airi,0,0,60,,they gave me calls that amazing.
+Dialogue: 0,0:43:01.60,0:43:04.60,Default,Ichimura Airi,0,0,60,,Today is the last Team H show of the year,
+Dialogue: 0,0:43:04.60,0:43:07.06,Default,Ichimura Airi,0,0,60,,so will everyone give me lots of Aichi calls?
+Dialogue: 0,0:43:08.48,0:43:12.34,Default,Ichimura Airi,0,0,60,,Let's get excited! Please support me!
+Dialogue: 0,0:43:17.56,0:43:19.92,Default,Yoshida Mei,0,0,60,,Okay, when I ask you something, answer "Mei-mei"!
+Dialogue: 0,0:43:19.92,0:43:20.86,Default,Yoshida Mei,0,0,60,,Please!
+Dialogue: 0,0:43:21.58,0:43:22.22,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:43:22.68,0:43:23.64,Default,Yoshida Mei,0,0,60,,Who loves melon?
+Dialogue: 0,0:43:23.64,0:43:24.52,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:43:24.52,0:43:25.60,Default,Yoshida Mei,0,0,60,,Who's always full of energy?
+Dialogue: 0,0:43:25.60,0:43:26.28,Default,Crowd,0,0,60,,Seimei!
+Dialogue: 0,0:43:26.28,0:43:27.32,Default,Yoshida Mei,0,0,60,,Who's cheerful and smiling?
+Dialogue: 0,0:43:27.32,0:43:27.96,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:43:27.96,0:43:28.52,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:43:28.90,0:43:31.34,Default,Yoshida Mei,0,0,60,,I'm from Yamaguchi, a second-year high school student, and 17 years old.
+Dialogue: 0,0:43:31.34,0:43:32.50,Default,Yoshida Mei,0,0,60,,I'm Mei-mei, also known as Yoshida Mei!
+Dialogue: 0,0:43:32.50,0:43:33.36,Default,Yoshida Mei,0,0,60,,Nice to meet you!
+Dialogue: 0,0:43:33.94,0:43:34.68,Default,Crowd,0,0,60,,Mei-mei!
+Dialogue: 0,0:43:35.02,0:43:35.34,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:43:37.90,0:43:38.30,Default,Yoshida Mei,0,0,60,,Thank you very much!
+Dialogue: 0,0:43:40.00,0:43:42.56,Default,Yoshida Mei,0,0,60,,Looking back on my 2026,
+Dialogue: 0,0:43:42.56,0:43:49.04,Default,Yoshida Mei,0,0,60,,the biggest thing for me too was being promoted to Team H on the Hiroshima tour.
+Dialogue: 0,0:43:49.04,0:43:54.60,Default,Yoshida Mei,0,0,60,,I'd always thought Team H had a lot of really funny people.
+Dialogue: 0,0:43:54.60,0:43:56.34,Default,Yoshida Mei,0,0,60,,That's what I thought,
+Dialogue: 0,0:43:56.34,0:44:01.02,Default,Yoshida Mei,0,0,60,,but after joining, it was dozens of times more fun than I'd imagined.
+Dialogue: 0,0:44:01.60,0:44:04.34,Default,Yoshida Mei,0,0,60,,There's never a moment without laughter backstage,
+Dialogue: 0,0:44:04.34,0:44:07.18,Default,Yoshida Mei,0,0,60,,so in 2027, I'm going to be the one making people laugh...
+Dialogue: 0,0:44:07.18,0:44:09.00,Default,Member,0,0,60,,Oh, amazing!
+Dialogue: 0,0:44:09.64,0:44:10.44,Default,Member,0,0,60,,Really?
+Dialogue: 0,0:44:11.14,0:44:12.42,Default,Ichimura Airi,0,0,60,,Um, can I come along with you?
+Dialogue: 0,0:44:13.68,0:44:14.46,Default,Member,0,0,60,,That's amazing!
+Dialogue: 0,0:44:14.46,0:44:15.46,Default,Yoshida Mei,0,0,60,,I'll do my best.
+Dialogue: 0,0:44:15.46,0:44:17.64,Default,Yoshida Mei,0,0,60,,I'll do my very best today too.
+Dialogue: 0,0:44:17.64,0:44:18.44,Default,Yoshida Mei,0,0,60,,Please support me!
+Dialogue: 0,0:44:21.75,0:44:24.25,Default,Fujino Kokoha,0,0,60,,Okay, when I say "Ready," please say "Kokoha"!
+Dialogue: 0,0:44:24.93,0:44:25.65,Default,Crowd,0,0,60,,Yes!
+Dialogue: 0,0:44:25.65,0:44:27.51,Default,Fujino Kokoha,0,0,60,,Where is this place? Who am I?
+Dialogue: 0,0:44:27.71,0:44:28.47,Default,Fujino Kokoha,0,0,60,,Ready—
+Dialogue: 0,0:44:28.47,0:44:29.73,Default,Crowd,0,0,60,,Kokoha!
+Dialogue: 0,0:44:30.37,0:44:30.73,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:44:31.37,0:44:34.87,Default,Fujino Kokoha,0,0,60,,I'm Fujino Kokoha, 18, a third-year high school student from Fukuoka!
+Dialogue: 0,0:44:34.87,0:44:36.63,Default,Crowd,0,0,60,,Kokoha!
+Dialogue: 0,0:44:39.24,0:44:39.60,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:44:39.60,0:44:39.84,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:44:41.26,0:44:45.72,Default,Fujino Kokoha,0,0,60,,On the tour, I got to be the cat we did in Osaka,
+Dialogue: 0,0:44:46.24,0:44:49.22,Default,Fujino Kokoha,0,0,60,,and I also got to play Kuidaore Taro.
+Dialogue: 0,0:44:49.74,0:44:53.46,Default,Fujino Kokoha,0,0,60,,I was pretty nervous about it right up until the performance,
+Dialogue: 0,0:44:53.46,0:44:57.40,Default,Fujino Kokoha,0,0,60,,but people really liked it and said Kuidaore Taro suited me.
+Dialogue: 0,0:44:57.84,0:45:01.20,Default,Fujino Kokoha,0,0,60,,So in 2027, maybe I'll even be
+Dialogue: 0,0:45:01.20,0:45:03.68,Default,Fujino Kokoha,0,0,60,,right there in Osaka—with that kind of enthusiasm,
+Dialogue: 0,0:45:03.68,0:45:06.90,Default,Fujino Kokoha,0,0,60,,I'd really like to make my way out there, and I'm looking forward to it.
+Dialogue: 0,0:45:06.90,0:45:08.54,Default,Fujino Kokoha,0,0,60,,Please support me throughout the day!
+Dialogue: 0,0:45:12.16,0:45:14.18,Default,Ishimatsu Yuina,0,0,60,,Worried face and droopy eyes are my charm points!
+Dialogue: 0,0:45:14.18,0:45:15.02,Default,Ishimatsu Yuina,0,0,60,,Always smiling...
+Dialogue: 0,0:45:15.02,0:45:16.10,Default,Ishimatsu Yuina,0,0,60,,Yuina!
+Dialogue: 0,0:45:16.52,0:45:19.98,Default,Ishimatsu Yuina,0,0,60,,It's Yuina! I'm Ishimatsu Yuina, a third-year junior high student!
+Dialogue: 0,0:45:19.98,0:45:20.80,Default,Ishimatsu Yuina,0,0,60,,Nice to meet you!
+Dialogue: 0,0:45:21.20,0:45:21.90,Default,Crowd,0,0,60,,Yuina!
+Dialogue: 0,0:45:24.50,0:45:24.86,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:45:26.82,0:45:29.40,Default,Ishimatsu Yuina,0,0,60,,Looking back on my year,
+Dialogue: 0,0:45:29.40,0:45:31.00,Default,Ishimatsu Yuina,0,0,60,,I have quite a lot of memories.
+Dialogue: 0,0:45:31.00,0:45:34.10,Default,Ishimatsu Yuina,0,0,60,,I got to go to lots of places on tour,
+Dialogue: 0,0:45:34.10,0:45:36.80,Default,Ishimatsu Yuina,0,0,60,,but the biggest one was definitely getting to eat lots of
+Dialogue: 0,0:45:36.80,0:45:38.98,Default,Ishimatsu Yuina,0,0,60,,fried chicken lunch boxes.
+Dialogue: 0,0:45:40.78,0:45:43.62,Default,Ishimatsu Yuina,0,0,60,,I haven't counted, but I've probably eaten about 100,
+Dialogue: 0,0:45:44.50,0:45:48.64,Default,Ishimatsu Yuina,0,0,60,,so next year I'll work hard to reach 500!
+Dialogue: 0,0:45:48.64,0:45:49.98,Default,Member,0,0,60,,That's more than one a day!
+Dialogue: 0,0:45:51.04,0:45:51.98,Default,Member,0,0,60,,Are you going to eat two?
+Dialogue: 0,0:45:52.00,0:45:52.64,Default,Ishimatsu Yuina,0,0,60,,I'll do my best!
+Dialogue: 0,0:45:52.64,0:45:54.18,Default,Ishimatsu Yuina,0,0,60,,Please support me throughout today's show!
+Dialogue: 0,0:45:58.06,0:46:00.74,Default,Shibui Mina,0,0,60,,I love cherry tomatoes, smiles, and laughter!
+Dialogue: 0,0:46:00.74,0:46:03.06,Default,Shibui Mina,0,0,60,,Mina will make everyone smile, so keep watching me!
+Dialogue: 0,0:46:03.06,0:46:06.46,Default,Shibui Mina,0,0,60,,I'm Shibui Mina, 17, a third-year high school student from Tokyo!
+Dialogue: 0,0:46:10.53,0:46:10.93,Default,Shibui Mina,0,0,60,,Thank you very much!
+Dialogue: 0,0:46:12.01,0:46:14.97,Default,Shibui Mina,0,0,60,,My memories of the 15th anniversary tour...
+Dialogue: 0,0:46:15.45,0:46:17.41,Default,Shibui Mina,0,0,60,,Like in Tengoku Yarou,
+Dialogue: 0,0:46:17.41,0:46:19.87,Default,Shibui Mina,0,0,60,,I became Shibuko instead of the Glico mascot,
+Dialogue: 0,0:46:20.45,0:46:24.59,Default,Shibui Mina,0,0,60,,and at the tour finale, I got to play the captain of the goofballs.
+Dialogue: 0,0:46:25.33,0:46:29.15,Default,Shibui Mina,0,0,60,,I thought that really suited me,
+Dialogue: 0,0:46:29.15,0:46:29.79,Default,Ichimura Airi,0,0,60,,So confident!
+Dialogue: 0,0:46:29.79,0:46:31.81,Default,Shibui Mina,0,0,60,,I thought it really suited me,
+Dialogue: 0,0:46:31.81,0:46:35.93,Default,Shibui Mina,0,0,60,,and after the show I save all the photos the fan photographers take,
+Dialogue: 0,0:46:35.93,0:46:38.59,Default,Shibui Mina,0,0,60,,and when I looked, my mouth was open in every single one!
+Dialogue: 0,0:46:39.35,0:46:41.37,Default,Member,0,0,60,,Your mouth is open in all of them, and so are your eyes!
+Dialogue: 0,0:46:41.37,0:46:42.93,Default,Shibui Mina,0,0,60,,And my nostrils are open too!
+Dialogue: 0,0:46:43.59,0:46:48.63,Default,Shibui Mina,0,0,60,,It made me realize all over again how expressive I am,
+Dialogue: 0,0:46:49.41,0:46:55.23,Default,Shibui Mina,0,0,60,,so next year, I want to keep being a goofball too!
+Dialogue: 0,0:46:55.23,0:46:57.05,Default,Member,0,0,60,,Devoting yourself to being a goofball?
+Dialogue: 0,0:46:58.01,0:46:59.03,Default,Shibui Mina,0,0,60,,A goofball inside my head!
+Dialogue: 0,0:46:59.73,0:47:01.57,Default,Shibui Mina,0,0,60,,I messed up in various ways this year too,
+Dialogue: 0,0:47:02.31,0:47:05.33,Default,Shibui Mina,0,0,60,,but people would say, "Well, she's a goofball, after all,"
+Dialogue: 0,0:47:05.33,0:47:09.17,Default,Shibui Mina,0,0,60,,and I think they forgave me for some of it.
+Dialogue: 0,0:47:09.17,0:47:10.27,Default,Ichimura Airi,0,0,60,,Yuuna-chan's going to get mad at you!
+Dialogue: 0,0:47:11.79,0:47:17.63,Default,Shibui Mina,0,0,60,,So next year too, so that you'll forgive me even if I oversleep or something...
+Dialogue: 0,0:47:18.11,0:47:19.03,Default,Shibui Mina,0,0,60,,...as a goofball...
+Dialogue: 0,0:47:20.93,0:47:21.95,Default,Member,0,0,60,,Just kidding, just kidding!
+Dialogue: 0,0:47:23.23,0:47:23.95,Default,Member,0,0,60,,Just kidding!
+Dialogue: 0,0:47:24.37,0:47:26.37,Default,Shibui Mina,0,0,60,,...I'll keep doing my best.
+Dialogue: 0,0:47:26.37,0:47:27.79,Default,Shibui Mina,0,0,60,,Please support me throughout the day!
+Dialogue: 0,0:47:28.17,0:47:29.29,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:47:31.47,0:47:36.73,Default,Shibui Mina,0,0,60,,This is the lineup for today's HKT48 Team H Mokugekisha performance.
+Dialogue: 0,0:47:37.41,0:47:38.67,Default,Shibui Mina,0,0,60,,Everyone, this is the last one this year!
+Dialogue: 0,0:47:38.67,0:47:41.39,Default,Shibui Mina,0,0,60,,Can you witness even more of us?
+Dialogue: 0,0:47:43.95,0:47:46.07,Default,Shibui Mina,0,0,60,,You're still not loud enough!
+Dialogue: 0,0:47:46.09,0:47:47.11,Default,Shibui Mina,0,0,60,,Can you give us more?
+Dialogue: 0,0:47:49.47,0:47:49.91,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:47:51.52,0:47:52.76,Default,Shibui Mina,0,0,60,,Next up, here come the units!
+Dialogue: 0,0:47:52.76,0:47:53.18,Default,Member,0,0,60,,Go ahead!
+Dialogue: 0,1:09:03.96,1:09:06.56,Default,Fujino Kokoha,0,0,60,,Enjou Rosen, Itoshisa no Accel, Hoshi no Mukougawa,
+Dialogue: 0,1:09:06.64,1:09:08.06,Default,Member,0,0,60,,Saboten to Gold Rush—
+Dialogue: 0,1:09:08.06,1:09:09.88,Default,Fujino Kokoha,0,0,60,,you've just heard five songs in a row.
+Dialogue: 0,1:09:10.64,1:09:10.98,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:09:14.59,1:09:17.95,Default,Fujino Kokoha,0,0,60,,All right, this group will be chatting with you for this MC.
+Dialogue: 0,1:09:18.47,1:09:18.81,Default,Member,0,0,60,,Yes!
+Dialogue: 0,1:09:19.77,1:09:24.55,Default,Yamauchi Yuna,0,0,60,,You know, there's something I want to talk about concerning Fujikoko.
+Dialogue: 0,1:09:24.65,1:09:24.93,Default,Member,0,0,60,,Yes.
+Dialogue: 0,1:09:25.21,1:09:25.91,Default,Member,0,0,60,,Can I tell it?
+Dialogue: 0,1:09:26.23,1:09:26.37,Default,Member,0,0,60,,Yeah.
+Dialogue: 0,1:09:27.11,1:09:27.87,Default,Fujino Kokoha,0,0,60,,I'm scared.
+Dialogue: 0,1:09:28.19,1:09:30.85,Default,Yamauchi Yuna,0,0,60,,This person is so rude, don't you think?
+Dialogue: 0,1:09:30.85,1:09:32.85,Default,Member,0,0,60,,She is rude. Really rude.
+Dialogue: 0,1:09:32.85,1:09:37.79,Default,Yamauchi Yuna,0,0,60,,So, there was this time we were riding in a taxi together.
+Dialogue: 0,1:09:37.79,1:09:40.89,Default,Yamauchi Yuna,0,0,60,,Then the taxi driver
+Dialogue: 0,1:09:40.89,1:09:44.73,Default,Yamauchi Yuna,0,0,60,,asked, "Would you like some candy?"
+Dialogue: 0,1:09:44.73,1:09:45.53,Default,Member,0,0,60,,How nice.
+Dialogue: 0,1:09:45.57,1:09:47.41,Default,Yamauchi Yuna,0,0,60,,We said, "Sure, we'll take some,"
+Dialogue: 0,1:09:47.41,1:09:52.11,Default,Yamauchi Yuna,0,0,60,,and the driver offered two big bags, saying, "Take whichever one you like."
+Dialogue: 0,1:09:52.11,1:09:54.31,Default,Ichimura Airi,0,0,60,,They let you choose.
+Dialogue: 0,1:09:54.31,1:09:57.57,Default,Yamauchi Yuna,0,0,60,,Normally you'd take one piece and say thank you.
+Dialogue: 0,1:09:58.35,1:10:00.29,Default,Yamauchi Yuna,0,0,60,,But this person took the whole big bag...
+Dialogue: 0,1:10:02.83,1:10:03.89,Default,Member,0,0,60,,Is there really anyone like that?
+Dialogue: 0,1:10:04.13,1:10:05.53,Default,Yamauchi Yuna,0,0,60,,And both bags, at that!
+Dialogue: 0,1:10:06.53,1:10:08.13,Default,Ichimura Airi,0,0,60,,Not as a joke—seriously?
+Dialogue: 0,1:10:08.13,1:10:09.41,Default,Yamauchi Yuna,0,0,60,,...and said, "Thank you very much!"
+Dialogue: 0,1:10:10.33,1:10:13.01,Default,Yamauchi Yuna,0,0,60,,The taxi driver was shocked too.
+Dialogue: 0,1:10:13.75,1:10:14.96,Default,Member,0,0,60,,Like, that's scary.
+Dialogue: 0,1:10:16.38,1:10:18.74,Default,Member,0,0,60,,Even I would have thought twice about that.
+Dialogue: 0,1:10:18.74,1:10:20.98,Default,Yamauchi Yuna,0,0,60,,I thought, "That's a bit rude,"
+Dialogue: 0,1:10:21.56,1:10:22.52,Default,Yamauchi Yuna,0,0,60,,so I gave them back.
+Dialogue: 0,1:10:22.52,1:10:24.90,Default,Yamauchi Yuna,0,0,60,,But the driver was such a nice person,
+Dialogue: 0,1:10:25.46,1:10:26.84,Default,Yamauchi Yuna,0,0,60,,and said, "Well, I'll leave these here,
+Dialogue: 0,1:10:26.84,1:10:28.88,Default,Yamauchi Yuna,0,0,60,,so take as many as you like."
+Dialogue: 0,1:10:28.88,1:10:29.76,Default,Member,0,0,60,,So nice!
+Dialogue: 0,1:10:29.76,1:10:32.12,Default,Yamauchi Yuna,0,0,60,,"Yay! All-you-can-take!"
+Dialogue: 0,1:10:37.95,1:10:39.73,Default,Yamauchi Yuna,0,0,60,,I just wanted to get out of the car...
+Dialogue: 0,1:10:41.19,1:10:42.47,Default,Yamauchi Yuna,0,0,60,,I wanted to hit her on the head...
+Dialogue: 0,1:10:43.93,1:10:45.66,Default,Fujino Kokoha,0,0,60,,But they were delicious, weren't they?
+Dialogue: 0,1:10:45.66,1:10:46.40,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:10:48.28,1:10:49.34,Default,Member,0,0,60,,It was really good.
+Dialogue: 0,1:10:49.97,1:10:51.94,Default,Ichimura Airi,0,0,60,,That one story really annoyed me.
+Dialogue: 0,1:10:54.97,1:10:59.27,Default,Fujino Kokoha,0,0,60,,Okay, everyone, this year—this is the last show of the year, but...
+Dialogue: 0,1:10:59.27,1:11:01.21,Default,Fujino Kokoha,0,0,60,,can you all keep the excitement going?
+Dialogue: 0,1:11:01.45,1:11:02.77,Default,Member,0,0,60,,Yay!
+Dialogue: 0,1:11:03.87,1:11:06.29,Default,Member,0,0,60,,Can you do the calls even louder?
+Dialogue: 0,1:11:08.60,1:11:10.94,Default,Fujino Kokoha,0,0,60,,Next up, we'll continue with this song. Enjoy!
+Dialogue: 0,1:22:59.73,1:23:03.25,Default,Kitagawa Hiiro,0,0,60,,You've just heard Ai wo Kure and Matenrou no Kyori, among three songs in a row.
+Dialogue: 0,1:23:04.17,1:23:05.39,Default,Kitagawa Hiiro,0,0,60,,Are you all having fun?
+Dialogue: 0,1:23:08.04,1:23:08.36,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:23:10.85,1:23:13.95,Default,Kitagawa Hiiro,0,0,60,,Now, this group will be chatting with you.
+Dialogue: 0,1:23:15.73,1:23:16.55,Default,Kitagawa Hiiro,0,0,60,,All right, Mai-san.
+Dialogue: 0,1:23:17.03,1:23:19.69,Default,Fuchigami Mai,0,0,60,,Yesterday, Akiyoshi Yuka-chan, who's from my generation,
+Dialogue: 0,1:23:19.69,1:23:21.75,Default,Fuchigami Mai,0,0,60,,announced her graduation,
+Dialogue: 0,1:23:21.75,1:23:23.69,Default,Fuchigami Mai,0,0,60,,and I have a story related to that.
+Dialogue: 0,1:23:23.69,1:23:25.27,Default,Fuchigami Mai,0,0,60,,Maybe it's not something to talk about while laughing...
+Dialogue: 0,1:23:27.13,1:23:30.17,Default,Fuchigami Mai,0,0,60,,I'd like to cheer everyone up a little, though.
+Dialogue: 0,1:23:30.17,1:23:33.87,Default,Fuchigami Mai,0,0,60,,The other day, Team H did a Christmas performance, right?
+Dialogue: 0,1:23:33.87,1:23:37.01,Default,Fuchigami Mai,0,0,60,,At that time, we were figuring out who would be the reindeer,
+Dialogue: 0,1:23:37.47,1:23:40.59,Default,Fuchigami Mai,0,0,60,,and it was decided that the graduating members would do it.
+Dialogue: 0,1:23:40.59,1:23:43.47,Default,Fuchigami Mai,0,0,60,,Sae-chan and Aki-chan were the graduation reindeer.
+Dialogue: 0,1:23:43.47,1:23:44.11,Default,Member,0,0,60,,That's right.
+Dialogue: 0,1:23:44.11,1:23:47.85,Default,Fuchigami Mai,0,0,60,,At that time, on Christmas Eve, Team KIV did the reindeer,
+Dialogue: 0,1:23:47.85,1:23:50.81,Default,Fuchigami Mai,0,0,60,,and it turns out Akiyoshi Yuka was a graduation reindeer too.
+Dialogue: 0,1:23:50.81,1:23:52.33,Default,Member,0,0,60,,That's right.
+Dialogue: 0,1:23:52.33,1:23:54.13,Default,Fuchigami Mai,0,0,60,,It was like a payoff of some foreshadowing.
+Dialogue: 0,1:23:54.71,1:23:58.53,Default,Fuchigami Mai,0,0,60,,The day before the graduation announcement, while eating with Yuka-chan,
+Dialogue: 0,1:23:58.53,1:24:03.61,Default,Fuchigami Mai,0,0,60,,Yuka-chan actually said something like, "Actually, I was a graduation reindeer too."
+Dialogue: 0,1:24:04.37,1:24:05.05,Default,Member,0,0,60,,That's true.
+Dialogue: 0,1:24:05.05,1:24:07.05,Default,Member,0,0,60,,What an amazing payoff...
+Dialogue: 0,1:24:07.05,1:24:11.39,Default,Kurihara Sae,0,0,60,,Mai-chan was the one who said Sae-chan and Aki-chan would be the best ones to do it.
+Dialogue: 0,1:24:11.99,1:24:13.57,Default,Member,0,0,60,,Huh? It was suddenly handed over to me...
+Dialogue: 0,1:24:13.57,1:24:19.33,Default,Fuchigami Mai,0,0,60,,At first... Yuka-chan, who goes all out more than anyone in my generation, would give it everything, so Mai-chan should do it...
+Dialogue: 0,1:24:19.33,1:24:21.43,Default,Fuchigami Mai,0,0,60,,They make it sound like I recommended Mai-chan, but I simply just didn't want to do it.
+Dialogue: 0,1:24:22.67,1:24:23.57,Default,Member,0,0,60,,So you didn't want to.
+Dialogue: 0,1:24:24.35,1:24:26.29,Default,Member,0,0,60,,I didn't want to, so... "I'll do it, I'll do it!"
+Dialogue: 0,1:24:27.25,1:24:30.97,Default,Fuchigami Mai,0,0,60,,But they were so cute, and I wanted to see it. It suited them.
+Dialogue: 0,1:24:31.85,1:24:34.41,Default,Kurihara Sae,0,0,60,,Mai-chan thinks she can get away with anything by saying "cute."
+Dialogue: 0,1:24:36.45,1:24:38.09,Default,Fuchigami Mai,0,0,60,,It's nice when unexpected people do it, isn't it?
+Dialogue: 0,1:24:38.09,1:24:38.91,Default,Member,0,0,60,,That's true.
+Dialogue: 0,1:24:39.25,1:24:40.81,Default,Yamauchi Yuna,0,0,60,,And they were dressed up a little stylishly, too.
+Dialogue: 0,1:24:41.33,1:24:42.43,Default,Yamauchi Yuna,0,0,60,,Did you see Aki-chan?
+Dialogue: 0,1:24:43.41,1:24:44.87,Default,Matsunaga Yui,0,0,60,,Aki-chan was like this here the whole time.
+Dialogue: 0,1:24:45.45,1:24:47.91,Default,Fuchigami Mai,0,0,60,,I've set this up now, so whoever's going to be the reindeer next year...
+Dialogue: 0,1:24:48.00,1:24:50.82,Default,Fuchigami Mai,0,0,60,,Everyone, please forget about it by next year.
+Dialogue: 0,1:24:50.82,1:24:52.52,Default,Fuchigami Mai,0,0,60,,The phrase "graduation reindeer."
+Dialogue: 0,1:24:52.52,1:24:54.28,Default,Fuchigami Mai,0,0,60,,That was fun too.
+Dialogue: 0,1:24:55.08,1:24:56.18,Default,Kitagawa Hiiro,0,0,60,,Now, Yuuna-chan.
+Dialogue: 0,1:24:56.18,1:25:00.44,Default,Yamauchi Yuna,0,0,60,,Once again, I'm going to talk about Fujikoko.
+Dialogue: 0,1:25:03.10,1:25:05.44,Default,Yamauchi Yuna,0,0,60,,I think even I realize how much I like her...
+Dialogue: 0,1:25:06.10,1:25:07.38,Default,Yamauchi Yuna,0,0,60,,No, I can't stand her!
+Dialogue: 0,1:25:07.38,1:25:10.84,Default,Yamauchi Yuna,0,0,60,,The other day, I was with Minami and Fujikoko.
+Dialogue: 0,1:25:10.84,1:25:13.32,Default,Yamauchi Yuna,0,0,60,,It's Minami's birthday today, right?
+Dialogue: 0,1:25:13.70,1:25:19.46,Default,Yamauchi Yuna,0,0,60,,On your birthday, you think someone might bring you a cake,
+Dialogue: 0,1:25:19.46,1:25:20.78,Default,Yamauchi Yuna,0,0,60,,or that there might be a surprise.
+Dialogue: 0,1:25:20.78,1:25:22.24,Default,Kurihara Sae,0,0,60,,We often do that during rehearsals.
+Dialogue: 0,1:25:22.24,1:25:26.78,Default,Yamauchi Yuna,0,0,60,,So Minami was saying she couldn't help looking forward to it,
+Dialogue: 0,1:25:26.78,1:25:29.48,Default,Yamauchi Yuna,0,0,60,,and I thought that was cute, and then
+Dialogue: 0,1:25:29.48,1:25:32.70,Default,Yamauchi Yuna,0,0,60,,Fujikoko, who was born in June, said, "I can't help expecting one too!"
+Dialogue: 0,1:25:32.70,1:25:33.92,Default,Member,0,0,60,,Why?
+Dialogue: 0,1:25:34.86,1:25:37.52,Default,Yamauchi Yuna,0,0,60,,Why on earth would you be expecting anything?
+Dialogue: 0,1:25:38.42,1:25:39.78,Default,Ikuno Rina,0,0,60,,Fujikoko was born in May.
+Dialogue: 0,1:25:39.78,1:25:40.38,Default,Yamauchi Yuna,0,0,60,,Oh, May.
+Dialogue: 0,1:25:40.38,1:25:41.20,Default,Member,0,0,60,,Ha ha ha!
+Dialogue: 0,1:25:41.20,1:25:42.40,Default,Member,0,0,60,,Yuuna-san!
+Dialogue: 0,1:25:45.36,1:25:47.26,Default,Member,0,0,60,,Huh? Doesn't she kind of seem like a June person?
+Dialogue: 0,1:25:48.02,1:25:48.60,Default,Member,0,0,60,,That kind of...
+Dialogue: 0,1:25:48.60,1:25:50.56,Default,Member,0,0,60,,But I want to confirm it...
+Dialogue: 0,1:25:50.56,1:25:53.58,Default,Kurihara Sae,0,0,60,,Yuuna-chan asked me what month, and I didn't know... but June? Oh no!
+Dialogue: 0,1:25:53.58,1:25:55.22,Default,Kitagawa Hiiro,0,0,60,,June is over.
+Dialogue: 0,1:25:55.22,1:25:56.10,Default,Kurihara Sae,0,0,60,,May?
+Dialogue: 0,1:25:57.52,1:25:59.26,Default,Kurihara Sae,0,0,60,,Seriously, without Ikuno, this MC...
+Dialogue: 0,1:25:59.26,1:26:00.22,Default,Member,0,0,60,,...couldn't go on, could it?
+Dialogue: 0,1:26:00.80,1:26:01.88,Default,Member,0,0,60,,Thank you, really.
+Dialogue: 0,1:26:03.62,1:26:04.62,Default,Kitagawa Hiiro,0,0,60,,That's right.
+Dialogue: 0,1:26:04.62,1:26:06.44,Default,Kitagawa Hiiro,0,0,60,,Um, Fujikoko...
+Dialogue: 0,1:26:06.44,1:26:08.16,Default,Kitagawa Hiiro,0,0,60,,Can I say something?
+Dialogue: 0,1:26:09.36,1:26:11.98,Default,Kitagawa Hiiro,0,0,60,,Fujikoko was saying she was looking forward to it too,
+Dialogue: 0,1:26:11.98,1:26:12.74,Default,Kitagawa Hiiro,0,0,60,,or something like that.
+Dialogue: 0,1:26:12.76,1:26:13.32,Default,Kitagawa Hiiro,0,0,60,,Can't help expecting it!
+Dialogue: 0,1:26:14.56,1:26:18.06,Default,Kitagawa Hiiro,0,0,60,,On Fujikoko's actual birthday, May 25th,
+Dialogue: 0,1:26:18.84,1:26:21.78,Default,Kitagawa Hiiro,0,0,60,,we were rehearsing for the revival of Kibou no Tsubomi—
+Dialogue: 0,1:26:21.78,1:26:23.36,Default,Kitagawa Hiiro,0,0,60,,we were in the middle of rehearsals.
+Dialogue: 0,1:26:24.44,1:26:27.12,Default,Kitagawa Hiiro,0,0,60,,All of us in the 6th gen properly celebrated her birthday, I'm sure,
+Dialogue: 0,1:26:27.12,1:26:28.86,Default,Kitagawa Hiiro,0,0,60,,and I thought, "You're greedy!"
+Dialogue: 0,1:26:28.86,1:26:31.30,Default,Member,0,0,60,,Right, you mean you'd already celebrated for her.
+Dialogue: 0,1:26:31.30,1:26:34.02,Default,Kitagawa Hiiro,0,0,60,,And those things are usually surprises,
+Dialogue: 0,1:26:35.24,1:26:37.80,Default,Kitagawa Hiiro,0,0,60,,so you don't know who's going to celebrate for you, right?
+Dialogue: 0,1:26:38.20,1:26:42.60,Default,Kitagawa Hiiro,0,0,60,,But when the 6th gen surprised her by bringing in the cake—ta-da!—
+Dialogue: 0,1:26:42.60,1:26:44.62,Default,Kitagawa Hiiro,0,0,60,,Kokoha started saying, "Wait a minute,"
+Dialogue: 0,1:26:44.62,1:26:47.48,Default,Kitagawa Hiiro,0,0,60,,and began rummaging through her own bag like this,
+Dialogue: 0,1:26:48.00,1:26:49.62,Default,Kitagawa Hiiro,0,0,60,,and pulled out something like a "Happy Birthday"...
+Dialogue: 0,1:26:49.62,1:26:51.90,Default,Member,0,0,60,,She brought one herself?
+Dialogue: 0,1:26:51.92,1:26:53.24,Default,Member,0,0,60,,She brought one!
+Dialogue: 0,1:26:53.24,1:26:54.30,Default,Member,0,0,60,,Brought her own!
+Dialogue: 0,1:26:54.30,1:26:55.48,Default,Member,0,0,60,,She really brought her own!
+Dialogue: 0,1:26:59.09,1:27:00.61,Default,Kitagawa Hiiro,0,0,60,,So you didn't do that, right, Minami-chan?
+Dialogue: 0,1:27:00.61,1:27:01.13,Default,Member,0,0,60,,You didn't, right?
+Dialogue: 0,1:27:02.03,1:27:02.97,Default,Member,0,0,60,,Brought one...
+Dialogue: 0,1:27:04.30,1:27:05.56,Default,Kurihara Sae,0,0,60,,There's no cake today, you know.
+Dialogue: 0,1:27:08.40,1:27:09.12,Default,Member,0,0,60,,I don't know.
+Dialogue: 0,1:27:09.12,1:27:10.24,Default,Yamauchi Yuna,0,0,60,,You never know, after all.
+Dialogue: 0,1:27:10.24,1:27:10.78,Default,Member,0,0,60,,You really never know.
+Dialogue: 0,1:27:10.78,1:27:15.00,Default,Kitagawa Hiiro,0,0,60,,So, Team H has learned a lot from this captain,
+Dialogue: 0,1:27:15.00,1:27:17.28,Default,Kitagawa Hiiro,0,0,60,,and we'd all like to keep growing from here on.
+Dialogue: 0,1:27:17.28,1:27:18.76,Default,Kitagawa Hiiro,0,0,60,,Now, over to the second group!
+Dialogue: 0,1:27:21.78,1:27:26.00,Default,Member,0,0,60,,Congratulations!
+Dialogue: 0,1:27:31.01,1:27:32.29,Default,Toyonaga Aki,0,0,60,,She's got it properly, doesn't she?
+Dialogue: 0,1:27:35.48,1:27:37.72,Default,Toyonaga Aki,0,0,60,,We don't know anything, so let's stay like this.
+Dialogue: 0,1:27:37.72,1:27:42.70,Default,Ishikawa Amiyu,0,0,60,,For the second half, this group will be chatting with you.
+Dialogue: 0,1:27:46.59,1:27:48.47,Default,Ishikawa Amiyu,0,0,60,,First, Aki-san, please go ahead.
+Dialogue: 0,1:27:49.71,1:27:52.13,Default,Toyonaga Aki,0,0,60,,Recently, I've been with Ryuto...
+Dialogue: 0,1:27:52.13,1:27:53.43,Default,Toyonaga Aki,0,0,60,,Hey, stop giggling!
+Dialogue: 0,1:27:55.87,1:27:57.09,Default,Toyonaga Aki,0,0,60,,Who started all this, anyway?
+Dialogue: 0,1:27:58.97,1:28:02.49,Default,Toyonaga Aki,0,0,60,,I've been going out with Ryuto a lot lately,
+Dialogue: 0,1:28:03.09,1:28:06.33,Default,Toyonaga Aki,0,0,60,,and yesterday I went to a café with Hiiro and Ryuto too.
+Dialogue: 0,1:28:07.39,1:28:11.27,Default,Toyonaga Aki,0,0,60,,They came shopping with me for a while, and then we went to the café.
+Dialogue: 0,1:28:12.15,1:28:14.05,Default,Toyonaga Aki,0,0,60,,You order one after another in places like that, right?
+Dialogue: 0,1:28:14.57,1:28:16.69,Default,Toyonaga Aki,0,0,60,,I was really thirsty, so I went first
+Dialogue: 0,1:28:17.21,1:28:19.43,Default,Toyonaga Aki,0,0,60,,and said, "I'll have a Grande iced tea."
+Dialogue: 0,1:28:19.43,1:28:22.71,Default,Toyonaga Aki,0,0,60,,Hiiro said, "Then I'll have a Short hojicha," and all that time,
+Dialogue: 0,1:28:22.71,1:28:24.55,Default,Toyonaga Aki,0,0,60,,Ryuto was still trying to decide.
+Dialogue: 0,1:28:24.55,1:28:27.11,Default,Toyonaga Aki,0,0,60,,She was just stuck there, unable to decide,
+Dialogue: 0,1:28:27.11,1:28:29.89,Default,Toyonaga Aki,0,0,60,,taking so long that even the staff couldn't help smiling.
+Dialogue: 0,1:28:29.89,1:28:35.23,Default,Toyonaga Aki,0,0,60,,Finally she decided: "Then I'll have the same thing, but in a ski slope size!"
+Dialogue: 0,1:28:35.23,1:28:35.89,Default,Member,0,0,60,,Ski slope?
+Dialogue: 0,1:28:37.03,1:28:37.93,Default,Member,0,0,60,,Ski slope?
+Dialogue: 0,1:28:39.11,1:28:40.07,Default,Member,0,0,60,,Of course!
+Dialogue: 0,1:28:40.07,1:28:42.03,Default,Toyonaga Aki,0,0,60,,They don't have ski slopes in Nagasaki, do they?
+Dialogue: 0,1:28:42.81,1:28:44.07,Default,Member,0,0,60,,That's definitely...
+Dialogue: 0,1:28:44.07,1:28:45.05,Default,Member,0,0,60,,That's true.
+Dialogue: 0,1:28:45.63,1:28:47.13,Default,Toyonaga Aki,0,0,60,,They definitely don't have ski slopes!
+Dialogue: 0,1:28:47.13,1:28:48.05,Default,Member,0,0,60,,That's true.
+Dialogue: 0,1:28:48.88,1:28:50.60,Default,Ichimura Airi,0,0,60,,If you grew up somewhere snowy,
+Dialogue: 0,1:28:50.60,1:28:51.76,Default,Member,0,0,60,,There's definitely no snow there!
+Dialogue: 0,1:28:51.76,1:28:52.64,Default,Ichimura Airi,0,0,60,,...then I'd understand, but...
+Dialogue: 0,1:28:52.64,1:28:53.96,Default,Ryuto Ayane,0,0,60,,I sometimes get it a little wrong!
+Dialogue: 0,1:28:53.96,1:28:57.28,Default,Ryuto Ayane,0,0,60,,I often get it wrong at cafés in Nagasaki,
+Dialogue: 0,1:28:57.28,1:28:59.70,Default,Ryuto Ayane,0,0,60,,and when I say something like, "Oh, excuse me, I'll have this as a Grande too,"
+Dialogue: 0,1:28:59.70,1:29:00.46,Default,Ryuto Ayane,0,0,60,,when I say something like that,
+Dialogue: 0,1:29:00.82,1:29:01.76,Default,Ryuto Ayane,0,0,60,,they say, "A Grande, right?"
+Dialogue: 0,1:29:01.76,1:29:04.32,Default,Member,0,0,60,,...and that's what they tell me.
+Dialogue: 0,1:29:04.90,1:29:06.24,Default,Ryuto Ayane,0,0,60,,I get it wrong a lot.
+Dialogue: 0,1:29:06.24,1:29:07.60,Default,Member,0,0,60,,Seriously, it's so funny.
+Dialogue: 0,1:29:09.48,1:29:11.90,Default,Toyonaga Aki,0,0,60,,Lots happened yesterday too.
+Dialogue: 0,1:29:11.90,1:29:14.10,Default,Toyonaga Aki,0,0,60,,We ate a meal as well,
+Dialogue: 0,1:29:14.46,1:29:16.72,Default,Toyonaga Aki,0,0,60,,but it was raining yesterday, so Hiiro and I...
+Dialogue: 0,1:29:16.72,1:29:18.52,Default,Toyonaga Aki,0,0,60,,and Ryu didn't have an umbrella.
+Dialogue: 0,1:29:18.98,1:29:21.14,Default,Toyonaga Aki,0,0,60,,We held our umbrellas over her like this, one on each side.
+Dialogue: 0,1:29:21.16,1:29:21.58,Default,Member,0,0,60,,So nice.
+Dialogue: 0,1:29:21.82,1:29:25.24,Default,Toyonaga Aki,0,0,60,,Then Ryuto... something about Ryuto getting out from under them...
+Dialogue: 0,1:29:25.26,1:29:28.58,Default,Toyonaga Aki,0,0,60,,She clung to us and wouldn't move forward at all.
+Dialogue: 0,1:29:29.70,1:29:31.70,Default,Toyonaga Aki,0,0,60,,Hiiro was seriously angry, more than I'd ever seen,
+Dialogue: 0,1:29:31.78,1:29:32.68,Default,Member,0,0,60,,Hurry up!
+Dialogue: 0,1:29:34.08,1:29:36.78,Default,Ryuto Ayane,0,0,60,,No, I didn't have an umbrella and it was raining pretty hard,
+Dialogue: 0,1:29:37.18,1:29:39.82,Default,Ryuto Ayane,0,0,60,,so even though they're my seniors, I just didn't want to get wet.
+Dialogue: 0,1:29:40.48,1:29:43.38,Default,Yanase Reia,0,0,60,,No, no, no! First of all, bring an umbrella, you guys!
+Dialogue: 0,1:29:45.73,1:29:48.27,Default,Ichimura Airi,0,0,60,,Right, it doesn't rain in Nagasaki, after all.
+Dialogue: 0,1:29:48.27,1:29:48.99,Default,Member,0,0,60,,Ha ha ha!
+Dialogue: 0,1:29:48.99,1:29:51.43,Default,Member,0,0,60,,You're exaggerating a bit about Nagasaki.
+Dialogue: 0,1:29:52.75,1:29:54.25,Default,Member,0,0,60,,Isn't that too much of an exaggeration?
+Dialogue: 0,1:29:54.25,1:29:56.25,Default,Ryuto Ayane,0,0,60,,Yeah, Aichi-san exaggerates a little.
+Dialogue: 0,1:29:56.87,1:30:00.77,Default,Yanase Reia,0,0,60,,Speaking of Aichi-san exaggerating, something occurred to me yesterday.
+Dialogue: 0,1:30:01.33,1:30:05.31,Default,Yanase Reia,0,0,60,,Or it was the day before yesterday—Aichi-san, during the MC at Mokugekisha here,
+Dialogue: 0,1:30:06.35,1:30:09.43,Default,Yanase Reia,0,0,60,,talked about a greeting event where she talks with fans,
+Dialogue: 0,1:30:09.43,1:30:14.37,Default,Yanase Reia,0,0,60,,and said a fan told her, "I love your shady MCs, Aichi."
+Dialogue: 0,1:30:14.37,1:30:16.65,Default,Yanase Reia,0,0,60,,I heard that from the wings,
+Dialogue: 0,1:30:16.65,1:30:19.87,Default,Yanase Reia,0,0,60,,and thought, "No way, that has to be a lie."
+Dialogue: 0,1:30:19.87,1:30:21.87,Default,Yanase Reia,0,0,60,,I can't imagine a fan using the word
+Dialogue: 0,1:30:21.87,1:30:24.61,Default,Yanase Reia,0,0,60,,"shady" to an idol.
+Dialogue: 0,1:30:24.61,1:30:28.13,Default,Yanase Reia,0,0,60,,I thought that MC itself was shady!
+Dialogue: 0,1:30:28.87,1:30:30.83,Default,Yanase Reia,0,0,60,,But when I got home
+Dialogue: 0,1:30:31.33,1:30:34.87,Default,Yanase Reia,0,0,60,,and looked at the chat replies from fans,
+Dialogue: 0,1:30:34.87,1:30:39.73,Default,Yanase Reia,0,0,60,,among replies like "Today's Mokugekisha MC was the best,"
+Dialogue: 0,1:30:39.73,1:30:42.71,Default,Yanase Reia,0,0,60,,one said, "I'm the one who told Aichi I like her shady MCs."
+Dialogue: 0,1:30:44.31,1:30:45.03,Default,Member,0,0,60,,It's true!
+Dialogue: 0,1:30:45.03,1:30:46.19,Default,Member,0,0,60,,It was true?
+Dialogue: 0,1:30:46.69,1:30:47.57,Default,Toyonaga Aki,0,0,60,,And it was Niiyama-san, too.
+Dialogue: 0,1:30:49.04,1:30:51.12,Default,Yanase Reia,0,0,60,,When I saw it was true, I believed her for the first time.
+Dialogue: 0,1:30:51.66,1:30:52.66,Default,Member,0,0,60,,I believed her!
+Dialogue: 0,1:30:53.08,1:30:54.96,Default,Ichimura Airi,0,0,60,,I only ever tell the truth!
+Dialogue: 0,1:30:54.96,1:30:56.28,Default,Toyonaga Aki,0,0,60,,But you're an exaggerator too, Reia.
+Dialogue: 0,1:30:56.28,1:30:57.72,Default,Member,0,0,60,,That's true, that's true.
+Dialogue: 0,1:30:57.72,1:31:00.38,Default,Toyonaga Aki,0,0,60,,Actually, you're the original.
+Dialogue: 0,1:31:00.38,1:31:02.16,Default,Ichimura Airi,0,0,60,,The original?
+Dialogue: 0,1:31:03.72,1:31:05.70,Default,Yanase Reia,0,0,60,,Precisely because I have a habit of exaggerating,
+Dialogue: 0,1:31:05.70,1:31:07.94,Default,Yanase Reia,0,0,60,,I figured Aichi-san probably had that habit too,
+Dialogue: 0,1:31:08.32,1:31:09.06,Default,Member,0,0,60,,But she doesn't...
+Dialogue: 0,1:31:09.06,1:31:10.04,Default,Ichimura Airi,0,0,60,,I'm realistic!
+Dialogue: 0,1:31:11.40,1:31:13.08,Default,Ichimura Airi,0,0,60,,Seriously, this year...
+Dialogue: 0,1:31:13.08,1:31:14.64,Default,Ichimura Airi,0,0,60,,there were members who went viral,
+Dialogue: 0,1:31:14.64,1:31:16.86,Default,Ichimura Airi,0,0,60,,several of them, as was mentioned earlier,
+Dialogue: 0,1:31:16.86,1:31:20.64,Default,Ichimura Airi,0,0,60,,and there really were true stories that sounded like lies.
+Dialogue: 0,1:31:20.64,1:31:22.82,Default,Ichimura Airi,0,0,60,,I also had an online talk event,
+Dialogue: 0,1:31:23.26,1:31:26.88,Default,Ichimura Airi,0,0,60,,and a home-plate umpire in pro baseball,
+Dialogue: 0,1:31:26.88,1:31:28.62,Default,Ichimura Airi,0,0,60,,Umpire Shirai,
+Dialogue: 0,1:31:28.62,1:31:31.36,Default,Ichimura Airi,0,0,60,,came to my online event.
+Dialogue: 0,1:31:31.36,1:31:33.66,Default,Ichimura Airi,0,0,60,,When I posted about it on social media,
+Dialogue: 0,1:31:33.66,1:31:35.58,Default,Ichimura Airi,0,0,60,,it went viral.
+Dialogue: 0,1:31:37.40,1:31:38.20,Default,Member,0,0,60,,You know...
+Dialogue: 0,1:31:39.56,1:31:43.26,Default,Ichimura Airi,0,0,60,,There was a fan with "Aichi" written on it—my fan—
+Dialogue: 0,1:31:43.70,1:31:46.58,Default,Ichimura Airi,0,0,60,,and I thought I'd never really seen that fan before.
+Dialogue: 0,1:31:46.58,1:31:49.18,Default,Ichimura Airi,0,0,60,,I wondered if someone had made a new one for me.
+Dialogue: 0,1:31:49.18,1:31:53.04,Default,Ichimura Airi,0,0,60,,When I looked at his face, he seemed familiar.
+Dialogue: 0,1:31:53.04,1:31:56.52,Default,Ichimura Airi,0,0,60,,It had "Aichi" on it, and a huge baseball too...
+Dialogue: 0,1:31:56.52,1:31:59.76,Default,Ichimura Airi,0,0,60,,It's a fan with "Aichi" and a baseball emoji on it,
+Dialogue: 0,1:31:59.76,1:32:02.24,Default,Ichimura Airi,0,0,60,,so I asked, "Could you be Umpire Shirai?"
+Dialogue: 0,1:32:09.14,1:32:10.18,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,1:32:13.08,1:32:14.80,Default,Ryuto Ayane,0,0,60,,Amazing, but it seems like it's been given back.
+Dialogue: 0,1:32:18.92,1:32:20.46,Default,Member,0,0,60,,Huh? Wait, really?
+Dialogue: 0,1:32:20.68,1:32:21.66,Default,Member,0,0,60,,He came!
+Dialogue: 0,1:32:24.00,1:32:28.53,Default,Ichimura Airi,0,0,60,,He told me, "Someday I'd like to go to an HKT event in person too."
+Dialogue: 0,1:32:28.53,1:32:30.61,Default,Ichimura Airi,0,0,60,,That's what we talked about.
+Dialogue: 0,1:32:31.76,1:32:33.08,Default,Member,0,0,60,,No way, this is too much!
+Dialogue: 0,1:32:33.08,1:32:34.60,Default,Member,0,0,60,,Come on, you guys, come out!
+Dialogue: 0,1:32:34.60,1:32:35.76,Default,Member,0,0,60,,He's coming, though...
+Dialogue: 0,1:32:36.28,1:32:36.98,Default,Member,0,0,60,,No way!
+Dialogue: 0,1:32:37.46,1:32:38.58,Default,Toyonaga Aki,0,0,60,,At the very end of the year like this?
+Dialogue: 0,1:32:38.74,1:32:39.06,Default,Member,0,0,60,,Amazing!
+Dialogue: 0,1:32:40.06,1:32:42.44,Default,Member,0,0,60,,You never told us you were coming!
+Dialogue: 0,1:32:43.14,1:32:43.88,Default,Member,0,0,60,,I'm so happy!
+Dialogue: 0,1:32:43.88,1:32:46.01,Default,Yanase Reia,0,0,60,,Aichi-san's tweet that went viral...
+Dialogue: 0,1:32:46.01,1:32:47.79,Default,Yanase Reia,0,0,60,,the tweet saying Umpire Shirai came, too...
+Dialogue: 0,1:32:48.00,1:32:49.90,Default,Yanase Reia,0,0,60,,No, no, no, it's true!
+Dialogue: 0,1:32:50.50,1:32:51.30,Default,Member,0,0,60,,Because it's true!
+Dialogue: 0,1:32:51.30,1:32:53.54,Default,Member,0,0,60,,Now I believe it!
+Dialogue: 0,1:32:55.12,1:32:55.46,Default,Member,0,0,60,,So happy!
+Dialogue: 0,1:32:55.46,1:32:58.10,Default,Toyonaga Aki,0,0,60,,But he's got this look like he doesn't want to be recognized.
+Dialogue: 0,1:32:58.10,1:32:59.18,Default,Member,0,0,60,,The writing on that fan isn't very bold...
+Dialogue: 0,1:33:00.26,1:33:03.34,Default,Ichimura Airi,0,0,60,,The baseball is huge!
+Dialogue: 0,1:33:03.34,1:33:05.74,Default,Member,0,0,60,,Wow, this is amazing. I'm so happy!
+Dialogue: 0,1:33:05.74,1:33:06.80,Default,Toyonaga Aki,0,0,60,,We're so grateful.
+Dialogue: 0,1:33:06.80,1:33:10.14,Default,Member,0,0,60,,All right, so, thank you for coming...
+Dialogue: 0,1:33:10.14,1:33:10.94,Default,Ishikawa Amiyu,0,0,60,,Thank you very much!
+Dialogue: 0,1:33:15.68,1:33:18.76,Default,Member,0,0,60,,All right, everyone, please come out!
+Dialogue: 0,1:33:26.20,1:33:27.92,Default,Ishikawa Amiyu,0,0,60,,Next is the final song.
+Dialogue: 0,1:33:27.92,1:33:30.08,Default,Ishikawa Amiyu,0,0,60,,I might have gotten that wrong.
+Dialogue: 0,1:33:30.08,1:33:31.20,Default,Toyonaga Aki,0,0,60,,It's okay.
+Dialogue: 0,1:33:32.00,1:33:34.34,Default,Toyonaga Aki,0,0,60,,Anyone would be flustered in this atmosphere.
+Dialogue: 0,1:33:37.22,1:33:37.98,Default,Member,0,0,60,,Please listen.
+Dialogue: 0,1:33:37.98,1:33:39.22,Default,Ishikawa Amiyu,0,0,60,,Inochi no Imi!
+Dialogue: 0,1:45:33.50,1:45:36.50,Default,Crowd,0,0,60,,Go! Go!
+Dialogue: 0,1:50:29.26,1:50:32.08,Default,Member,0,0,60,,Let's have fun with Team H until the end!
+Dialogue: 0,1:53:48.44,1:53:49.70,Default,Member,0,0,60,,Thank you for calling for an encore!
+Dialogue: 0,1:53:59.86,1:54:02.28,Default,Toyonaga Aki,0,0,60,,You've just heard two songs in a row, including Zutto Zutto,
+Dialogue: 0,1:54:02.28,1:54:05.18,Default,Toyonaga Aki,0,0,60,,and now I'd like to hear your thoughts on today's show.
+Dialogue: 0,1:54:05.18,1:54:06.32,Default,Toyonaga Aki,0,0,60,,So, first...
+Dialogue: 0,1:54:06.88,1:54:07.40,Default,Member,0,0,60,,Aichi!
+Dialogue: 0,1:54:07.60,1:54:07.96,Default,Member,0,0,60,,Yes!
+Dialogue: 0,1:54:09.58,1:54:12.00,Default,Ichimura Airi,0,0,60,,Thank you so much for coming today.
+Dialogue: 0,1:54:16.47,1:54:17.13,Default,Member,0,0,60,,Today...
+Dialogue: 0,1:54:17.13,1:54:18.51,Default,Toyonaga Aki,0,0,60,,You're talking to everyone, right?
+Dialogue: 0,1:54:18.51,1:54:19.75,Default,Ichimura Airi,0,0,60,,Yes! Of course!
+Dialogue: 0,1:54:19.75,1:54:20.39,Default,Member,0,0,60,,That's right.
+Dialogue: 0,1:54:20.39,1:54:22.25,Default,Toyonaga Aki,0,0,60,,It's just that he's right in front of us.
+Dialogue: 0,1:54:22.25,1:54:26.23,Default,Ichimura Airi,0,0,60,,Thank you for doing the calls so enthusiastically too.
+Dialogue: 0,1:54:28.22,1:54:28.58,Default,Member,0,0,60,,Oh, really...
+Dialogue: 0,1:54:29.72,1:54:30.48,Default,Ichimura Airi,0,0,60,,Seriously...
+Dialogue: 0,1:54:30.48,1:54:32.48,Default,Ichimura Airi,0,0,60,,Right up to the last show of the year,
+Dialogue: 0,1:54:32.48,1:54:35.58,Default,Ichimura Airi,0,0,60,,I think everything was a lot of fun, and
+Dialogue: 0,1:54:35.58,1:54:38.30,Default,Ichimura Airi,0,0,60,,looking back on this past year,
+Dialogue: 0,1:54:38.30,1:54:41.56,Default,Ichimura Airi,0,0,60,,there were some really difficult times too, but
+Dialogue: 0,1:54:41.56,1:54:43.38,Default,Ichimura Airi,0,0,60,,when I look back now,
+Dialogue: 0,1:54:43.38,1:54:45.08,Default,Ichimura Airi,0,0,60,,I think I got to laugh a lot
+Dialogue: 0,1:54:45.08,1:54:48.06,Default,Ichimura Airi,0,0,60,,with everyone in Team H.
+Dialogue: 0,1:54:48.06,1:54:51.62,Default,Ichimura Airi,0,0,60,,I saw members of my generation graduate,
+Dialogue: 0,1:54:51.62,1:54:52.84,Default,Ichimura Airi,0,0,60,,and in Team H,
+Dialogue: 0,1:54:52.84,1:54:56.56,Default,Ichimura Airi,0,0,60,,I ended up being the only 5th gen member,
+Dialogue: 0,1:54:56.56,1:54:58.34,Default,Ichimura Airi,0,0,60,,but with my juniors
+Dialogue: 0,1:54:58.34,1:55:04.76,Default,Ichimura Airi,0,0,60,,and the seniors who are still here, I talked a lot, both at shows and backstage.
+Dialogue: 0,1:55:04.76,1:55:10.64,Default,Ichimura Airi,0,0,60,,It was a year full of laughter, and it was because of our fans' energy and support
+Dialogue: 0,1:55:10.64,1:55:15.72,Default,Ichimura Airi,0,0,60,,that I was able to laugh so much and work so hard. Thank you so much
+Dialogue: 0,1:55:15.72,1:55:19.22,Default,Ichimura Airi,0,0,60,,for today! Let's meet again next year with smiles! Thank you very much!
+Dialogue: 0,1:55:23.87,1:55:26.11,Default,Toyonaga Aki,0,0,60,,And Minami... What?
+Dialogue: 0,1:55:27.78,1:55:28.50,Default,Member,0,0,60,,What?
+Dialogue: 0,1:55:30.43,1:55:33.53,Default,Nakano Minami,0,0,60,,Thank you for coming today, and thank you to everyone watching the stream.
+Dialogue: 0,1:55:37.91,1:55:38.15,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:55:38.76,1:55:42.30,Default,Nakano Minami,0,0,60,,Today, December 29th, I turned 18,
+Dialogue: 0,1:55:42.38,1:55:47.26,Default,Nakano Minami,0,0,60,,and on my actual birthday, with so many people watching,
+Dialogue: 0,1:55:47.26,1:55:51.22,Default,Nakano Minami,0,0,60,,I got to perform with everyone in Team H, and it was so much fun.
+Dialogue: 0,1:55:51.30,1:55:55.20,Default,Nakano Minami,0,0,60,,As Aichi-san said, lots of things happened this year,
+Dialogue: 0,1:55:55.28,1:55:57.24,Default,Nakano Minami,0,0,60,,and I think I kept some fans waiting
+Dialogue: 0,1:55:57.28,1:55:59.90,Default,Nakano Minami,0,0,60,,and made them feel really frustrated, but
+Dialogue: 0,1:56:00.00,1:56:02.26,Default,Nakano Minami,0,0,60,,next year, let's all smile a lot,
+Dialogue: 0,1:56:02.36,1:56:03.80,Default,Nakano Minami,0,0,60,,and make it a year full of smiles!
+Dialogue: 0,1:56:03.96,1:56:04.86,Default,Nakano Minami,0,0,60,,Thank you for today!
+Dialogue: 0,1:56:10.47,1:56:15.23,Default,Toyonaga Aki,0,0,60,,As you two said, 2026 was our 15th anniversary,
+Dialogue: 0,1:56:15.23,1:56:17.77,Default,Toyonaga Aki,0,0,60,,and we got to tour around the country.
+Dialogue: 0,1:56:17.77,1:56:20.69,Default,Toyonaga Aki,0,0,60,,Even with all sorts of feelings of your own,
+Dialogue: 0,1:56:20.69,1:56:23.03,Default,Toyonaga Aki,0,0,60,,you've supported us day after day,
+Dialogue: 0,1:56:23.03,1:56:26.11,Default,Toyonaga Aki,0,0,60,,and thanks to that, I think we've made it through the whole year.
+Dialogue: 0,1:56:26.83,1:56:32.65,Default,Toyonaga Aki,0,0,60,,Next year, we'll try to bring you lots and lots of new, happy news.
+Dialogue: 0,1:56:32.65,1:56:36.51,Default,Toyonaga Aki,0,0,60,,There's a single coming too, and I'm sure many exciting things are waiting, so...
+Dialogue: 0,1:56:36.51,1:56:41.87,Default,Toyonaga Aki,0,0,60,,Mokugekisha is supposed to be a really cool performance, but
+Dialogue: 0,1:56:41.87,1:56:45.67,Default,Toyonaga Aki,0,0,60,,when I look back and think about how today's show went,
+Dialogue: 0,1:56:45.67,1:56:49.15,Default,Toyonaga Aki,0,0,60,,I mostly remember the times we burst out laughing.
+Dialogue: 0,1:56:49.15,1:56:54.37,Default,Toyonaga Aki,0,0,60,,I think that's what it means to create Mokugekisha with this Team H,
+Dialogue: 0,1:56:54.37,1:56:58.83,Default,Toyonaga Aki,0,0,60,,and this year, we've powered it up again and welcomed new members,
+Dialogue: 0,1:56:58.83,1:57:00.23,Default,Toyonaga Aki,0,0,60,,and there were graduations too,
+Dialogue: 0,1:57:00.23,1:57:04.47,Default,Toyonaga Aki,0,0,60,,but because of that, I feel like we're all becoming stronger together.
+Dialogue: 0,1:57:04.47,1:57:09.77,Default,Toyonaga Aki,0,0,60,,Please look forward to Team H and HKT48 in 2027,
+Dialogue: 0,1:57:09.77,1:57:13.65,Default,Toyonaga Aki,0,0,60,,and continue to support HKT48!
+Dialogue: 0,1:57:14.95,1:57:15.67,Default,Member,0,0,60,,Please!
+Dialogue: 0,1:57:23.48,1:57:26.08,Default,Toyonaga Aki,0,0,60,,Now, this is the final Mokugekisha performance of the year.
+Dialogue: 0,1:57:26.78,1:57:28.56,Default,Toyonaga Aki,0,0,60,,Can everyone raise your voices?
+Dialogue: 0,1:57:31.21,1:57:34.81,Default,Toyonaga Aki,0,0,60,,You probably won't shout this loudly again this year! Can you give it everything?
+Dialogue: 0,1:57:37.69,1:57:39.35,Default,Toyonaga Aki,0,0,60,,Now, please listen to our final song.
+Dialogue: 0,1:57:39.95,1:57:40.57,Default,Member,0,0,60,,Pioneer!
+Dialogue: 0,2:01:33.94,2:01:36.82,Default,Ryuto Ayane,0,0,60,,Thank you very much for coming today!
+Dialogue: 0,2:01:47.22,2:01:49.84,Default,Ryuto Ayane,0,0,60,,After this, to express our gratitude, we,
+Dialogue: 0,2:01:50.00,2:01:52.44,Default,Ryuto Ayane,0,0,60,,the members, will see you off.
+Dialogue: 0,2:01:52.56,2:01:55.40,Default,Ryuto Ayane,0,0,60,,Please wait where you are until a staff member gives you directions.
+Dialogue: 0,2:01:55.92,2:01:57.64,Default,Ryuto Ayane,0,0,60,,Now, let's say our final goodbye.
+Dialogue: 0,2:01:59.70,2:02:00.58,Default,Member,0,0,60,,Ready—
+Dialogue: 0,2:02:02.62,2:02:04.34,Default,Member,0,0,60,,Your 18th birthday!
+Dialogue: 0,2:02:05.18,2:02:06.10,Default,Member,0,0,60,,Ready—
+Dialogue: 0,2:02:06.48,2:02:07.64,Default,Crowd,0,0,60,,Congratulations!
+Dialogue: 0,2:02:20.00,2:02:20.72,Default,Crowd,0,0,60,,Congratulations!
+Dialogue: 0,2:02:48.56,2:02:51.98,Default,Ishimatsu Yuina,0,0,60,,Thank you to everyone in the back too!
+Dialogue: 0,2:03:09.06,2:03:10.74,Default,Member,0,0,60,,Thank you to everyone in the standing area too!
+Dialogue: 0,2:03:13.34,2:03:16.20,Default,Member,0,0,60,,Everyone, be careful during those three days, okay?
+Dialogue: 0,2:03:20.58,2:03:22.60,Default,Member,0,0,60,,Wash your hands thoroughly, okay?
+Dialogue: 0,2:03:24.38,2:03:25.12,Default,Member,0,0,60,,Got it?
+Dialogue: 0,2:03:26.38,2:03:26.96,Default,Member,0,0,60,,Got it?
+Dialogue: 0,2:03:58.74,2:04:01.00,Default,Member,0,0,60,,Thank you for this whole year too!
+Dialogue: 0,2:04:13.32,2:04:15.76,Default,Member,0,0,60,,Who loved Team H this year?
+Dialogue: 0,2:04:17.36,2:04:19.40,Default,Member,0,0,60,,Who's going to love us even more next year?
+Dialogue: 0,2:04:20.76,2:04:22.08,Default,Toyonaga Aki,0,0,60,,We love you too!
+Dialogue: 0,2:04:25.60,2:04:26.82,Default,Member,0,0,60,,Then, everyone together...
+Dialogue: 0,2:04:26.82,2:04:29.56,Default,Yanase Reia,0,0,60,,Shall we all say goodbye together?
+Dialogue: 0,2:04:29.56,2:04:30.80,Default,Toyonaga Aki,0,0,60,,Is it okay after we all say goodbye together?
+Dialogue: 0,2:04:38.46,2:04:40.84,Default,Member,0,0,60,,Wait, wait, I'm going to scream!
+Dialogue: 0,2:04:51.44,2:04:53.92,Default,Member,0,0,60,,Bye-bye!
+Dialogue: 0,2:04:58.12,2:04:59.44,Default,Member,0,0,60,,Happy New Year!
+Dialogue: 0,2:04:59.44,2:05:01.62,Default,Member,0,0,60,,Happy New Year!
+Dialogue: 0,2:05:21.22,2:05:22.64,Default,Member,0,0,60,,The performance is over!
+Dialogue: 0,2:05:25.02,2:05:27.72,Default,Toyonaga Aki,0,0,60,,We've wrapped up this year's performances!
+Dialogue: 0,2:05:32.08,2:05:36.72,Default,Toyonaga Aki,0,0,60,,First, congratulations to everyone whose birthday is today!
+Dialogue: 0,2:05:37.14,2:05:37.54,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,2:05:38.10,2:05:39.50,Default,Member,0,0,60,,Congratulations!
+Dialogue: 0,2:05:41.76,2:05:43.58,Default,Nakano Minami,0,0,60,,There was a performance on my actual birthday,
+Dialogue: 0,2:05:43.58,2:05:46.72,Default,Nakano Minami,0,0,60,,and wrapping up the performance with everyone was so much fun!
+Dialogue: 0,2:05:48.84,2:05:50.48,Default,Member,0,0,60,,It's a happy birthday.
+Dialogue: 0,2:05:56.70,2:05:57.68,Default,Member,0,0,60,,Yuina-chan!
+Dialogue: 0,2:05:59.40,2:06:00.14,Default,Member,0,0,60,,Welcome back!
+Dialogue: 0,2:06:00.14,2:06:01.82,Default,Member,0,0,60,,Welcome back, Yuina-chan!
+Dialogue: 0,2:06:01.82,2:06:05.02,Default,Member,0,0,60,,We'll tell you what we were doing while you were away, Yuina-chan.
+Dialogue: 0,2:06:07.82,2:06:10.52,Default,Member,0,0,60,,Yuina-chan, we're waiting for you! We're waiting!
+Dialogue: 0,2:06:11.36,2:06:12.50,Default,Member,0,0,60,,I'm back!
+Dialogue: 0,2:06:19.50,2:06:23.06,Default,Ichimura Airi,0,0,60,,No, but I thought she'd laugh at us, but she... thought about it.
+Dialogue: 0,2:06:25.36,2:06:26.36,Default,Member,0,0,60,,Because it's the last one.
+Dialogue: 0,2:06:26.44,2:06:31.40,Default,Toyonaga Aki,0,0,60,,All 16 of us made it safely to the end of the year together,
+Dialogue: 0,2:06:31.46,2:06:34.14,Default,Toyonaga Aki,0,0,60,,and although there'll be various changes next year too,
+Dialogue: 0,2:06:34.28,2:06:39.86,Default,Toyonaga Aki,0,0,60,,we'll be ourselves, Team H—excited and having fun, chattering away, lively and loud—
+Dialogue: 0,2:06:40.00,2:06:41.14,Default,Member,0,0,60,,and we'll do our best!
+Dialogue: 0,2:06:42.30,2:06:47.04,Default,Toyonaga Aki,0,0,60,,Next year is the Year of the Sheep, meee… so...
+Dialogue: 0,2:06:52.54,2:06:54.84,Default,Yoshida Mei,0,0,60,,Next year is my year, so...
+Dialogue: 0,2:07:00.00,2:07:03.22,Default,Toyonaga Aki,0,0,60,,So, please keep an eye on Team H next year too!
+Dialogue: 0,2:07:03.64,2:07:05.40,Default,Toyonaga Aki,0,0,60,,Now, be a good little old person, okay? (twist on "Happy New Year")
+Dialogue: 0,2:07:05.60,2:07:06.00,Default,Member,0,0,60,,Yes!
+Dialogue: 0,2:07:07.02,2:07:08.62,Default,Member,0,0,60,,Look forward to the next performance!
+Dialogue: 0,2:07:08.70,2:07:10.96,Default,Member,0,0,60,,Ready? Good old people!
+Dialogue: 0,2:07:13.36,2:07:14.60,Default,Toyonaga Aki,0,0,60,,Happy New Year!

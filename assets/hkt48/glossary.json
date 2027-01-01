@@ -7467,6 +7467,24 @@
       "locked": true,
       "updated": "2026-12-29T12:53:37+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "shirai-kazuyuki",
+      "ja": [
+        "白井審判",
+        "白井一行",
+        "白井審判員"
+      ],
+      "en": "Umpire Shirai",
+      "en_full": "Shirai Kazuyuki (NPB umpire)",
+      "type": "term",
+      "team": null,
+      "reject": [],
+      "note": "NPB professional baseball umpire. Use Umpire Shirai when addressed or referred to as 白井審判; do not add the given name unless it is spoken.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-01T13:51:00+01:00",
+      "updated_by": "verifier"
     }
   ],
   "updated": "2026-12-29T12:53:37+01:00"
