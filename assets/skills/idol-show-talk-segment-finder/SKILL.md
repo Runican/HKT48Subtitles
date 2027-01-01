@@ -31,8 +31,10 @@ Stage templates live in `assets/hkt48/stage_templates/`. Each holds ordered song
 
 ## Scripted first pass
 Run `subs find-segments` in the show workdir first (toolkit `assets/subs-pipeline/`, see README). It scripts the default method below plus the quiet fallback, caches RMS/VAD, writes the candidates files and prints a per-slot confidence table. Reuse it; don't write per-show finder scripts.
-- Measured 2027-01-01 against delivered maps: mean IoU 0.90-0.92 on regular H6 stages, 0.73-0.83 on others, 0.39 on the quiet Otonoha show.
-- Known weak spots to review by ear/crop: short dips and post-song sketches, the tail (it may propose end-greeting slots; keep them `translate: false`), outro on Himawari, and quiet acoustic shows (there, do the fallback manually if its map looks off).
+- It refuses to run without audio (exit 3, LIMITATION line); if the workdir has no `original.wav`, use `--remote <relative-path>` to fetch only the needed crops from the user's PC via `audio-flac-slice`. Never report finder results from a run where VAD/probes did not run.
+- Undecided short dips (8-50 s) are kept as low-confidence translate candidates, like the workers did; large-v3 confirms or drops them. Drops only on clear no-speech or sung-lyric evidence.
+- Measured 2027-01-01 (with audio): mean IoU 0.90-0.92 on regular H6 stages, 0.73-0.83 on others, 0.45 on the quiet Otonoha show; 261229 matched all 12 worker translate slots.
+- Known weak spots to review: short-dip edges are narrower than the true talk, extra low-confidence dips at song transitions, the tail (it may split end greetings into close/outro when base probes come back garbled), Himawari outro, and quiet acoustic shows.
 - If you improve a heuristic, change the toolkit code, not a throwaway script, so the public repo stays reproducible.
 
 ## Default method (v3)

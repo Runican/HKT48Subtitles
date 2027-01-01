@@ -11,6 +11,7 @@ Copies segment_finder caches of 261229 H6 (Mokugekisha) and 250424 Himawari into
   - segments_def.json is only written with --write, never overwritten without --force
   - --grade scores after the blind write and writes score_vs_grade_vN.json + REPORT_vN.md
   - no stage template: energy discovery with a limitation note
+  - no audio and no --remote: refuses with a loud LIMITATION unless --allow-missing-audio
 """
 import json, shutil, subprocess
 from pathlib import Path
@@ -23,8 +24,11 @@ T = Path("/workspace/tmp/finder-test/tests")
 FAILS = []
 
 
-def run(*args, cwd):
-    r = subprocess.run([SUBS, "find-segments", *args], cwd=cwd, capture_output=True, text=True)
+ALLOW = ("--allow-missing-audio",)   # cached-feature copies have no audio; the guard is tested separately
+
+
+def run(*args, cwd, allow=True):
+    r = subprocess.run([SUBS, "find-segments", *(ALLOW if allow else ()), *args], cwd=cwd, capture_output=True, text=True)
     return r.returncode, r.stdout + r.stderr
 
 
@@ -106,6 +110,20 @@ def main():
     cn = nt / "segment_finder" / "candidates_v1.json"
     check("no template: energy discovery", rc == 0 and cn.exists()
           and any("no stage template" in x for x in json.loads(cn.read_text())["limitations"]), out[-300:])
+
+    g = fresh("h6")
+    rc, out = run("--template", "mokugekisha", cwd=g, allow=False)
+    check("no audio: refuses (exit 3)", rc == 3, f"rc={rc} {out[-200:]}")
+    check("no audio: loud LIMITATION first", out.lstrip().startswith("LIMITATION:") and "probes" in out, out[:200])
+    check("no audio: no candidates written", not list((g / "segment_finder").glob("candidates_v*.json")))
+    rc, out = run("--template", "mokugekisha", cwd=g)
+    check("--allow-missing-audio runs with loud LIMITATION", rc == 0 and "LIMITATION" in out
+          and list((g / "segment_finder").glob("candidates_v*.json")), out[:300])
+    if list((g / "segment_finder").glob("candidates_v1.json")):
+        c = json.loads((g / "segment_finder" / "candidates_v1.json").read_text())
+        check("candidates record audio status", c.get("audio", {}).get("probes", "").startswith(("skipped", "off"))),
+    rc, out = run("--template", "mokugekisha", "--remote", "../escape.mp4", cwd=g, allow=False)
+    check("unsafe remote path refused", rc == 2 and "LIMITATION" in out, f"rc={rc} {out[:200]}")
 
     print("ALL PASS" if not FAILS else f"{len(FAILS)} FAIL: {FAILS}")
     return 1 if FAILS else 0

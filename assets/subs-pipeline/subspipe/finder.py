@@ -10,6 +10,7 @@ import numpy as np
 
 from .common import fmt
 from .finder_features import HOP, load_features, music_score, contrast, talk_runs, vad_at, smooth
+from . import finder_remote
 
 TEMPLATE_DIR = Path("/home/box/shared/repos/HKT48Subtitles/assets/hkt48/stage_templates")
 NEG = -1e18
@@ -111,12 +112,28 @@ def overlaps(a, b, c, d):
 
 # ---------------------------------------------------------------- probes
 class Prober:
-    def __init__(self, wav: Path, cache: Path, model_name="base", budget=PROBE_BUDGET_S, log=print):
+    def __init__(self, wav: Path, cache: Path, model_name="base", budget=PROBE_BUDGET_S, log=print, remote=None):
         self.wav, self.cache, self.model_name, self.budget, self.log = wav, cache, model_name, budget, log
         self.done = json.loads(cache.read_text()) if cache.exists() else {}
         self.used = 0.0
         self.model = None
-        self.available = wav is not None and wav.exists() and wav.stat().st_size > 1000
+        self.remote = remote
+        self.local = wav is not None and wav.exists() and wav.stat().st_size > 1000
+        self.available = self.local or remote is not None
+        self.calls = 0
+        self.errors = []
+
+    def read(self, a, b):
+        if self.local:
+            import soundfile as sf
+            with sf.SoundFile(str(self.wav)) as f:
+                sr = f.samplerate
+                f.seek(int(a * sr))
+                x = f.read(int((b - a) * sr), dtype="float32")
+            if x.ndim > 1:
+                x = x.mean(1)
+            return x, sr
+        return self.remote.read(a, b)
 
     def probe(self, a, b, vad=True):
         key = f"{a:.1f}-{b:.1f}" + ("" if vad else "!")
@@ -127,13 +144,12 @@ class Prober:
         if self.model is None:
             from faster_whisper import WhisperModel
             self.model = WhisperModel(self.model_name, device="cpu", compute_type="int8", cpu_threads=6)
-        import soundfile as sf
-        with sf.SoundFile(str(self.wav)) as f:
-            sr = f.samplerate
-            f.seek(int(a * sr))
-            x = f.read(int((b - a) * sr), dtype="float32")
-        if x.ndim > 1:
-            x = x.mean(1)
+        try:
+            x, sr = self.read(a, b)
+        except Exception as e:          # remote fetch failure: report, do not pretend the probe ran
+            self.errors.append(f"{key}: {e}")
+            return None
+        self.calls += 1
         segs, _ = self.model.transcribe(x, language="ja", beam_size=1, vad_filter=vad,
                                         vad_parameters={"min_silence_duration_ms": 300},
                                         condition_on_previous_text=False)
@@ -199,10 +215,24 @@ def speech_chars(items):
 
 
 # ---------------------------------------------------------------- main finder
-def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print):
+def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print, remote=None):
     sfdir = w / "segment_finder"
     global LOW
-    r, low, v, dur, src = load_features(sfdir, audio, log=log)
+    local = audio is not None and audio.exists() and audio.stat().st_size > 1000
+    tmp_full = None
+    if not local and remote is not None and not (sfdir / "rms_0p5.json").exists():
+        tmp_full = Path("/workspace/tmp") / f"finder_remote_{w.name}.flac"
+        tmp_full.parent.mkdir(parents=True, exist_ok=True)
+        remote.full(tmp_full)
+        audio = tmp_full
+        local = True
+    try:
+        r, low, v, dur, src = load_features(sfdir, audio if local else None, log=log)
+    finally:
+        if tmp_full is not None:
+            tmp_full.unlink(missing_ok=True)
+            audio = None
+            local = False
     LOW = low
     dur = max(dur, len(r) * HOP)
     m = music_score(r, low)
@@ -221,9 +251,15 @@ def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print):
         m = scan_music_score(scan, len(r), m)
         method.append("quiet-acoustic fallback: whole-show faster-whisper base scan")
     islands, music = talk_runs(m)
-    pr = Prober(audio, sfdir / "finder_probes.json", log=log) if probes else None
-    if pr is not None and not pr.available:
-        limitations.append("audio not on disk: lyric probes and probe checks skipped (cached features only)")
+    rc = remote if (remote is not None and not local) else None
+    pr = Prober(audio, sfdir / "finder_probes.json", log=log, remote=rc) if probes else None
+    crop_vad = {}
+    if rc is not None and pr is not None:
+        pr.crop_vad = crop_vad
+    vad_src = "full-show webrtcvad" if local else ("cached " + ("vad_1s.json" if (sfdir / "vad_1s.json").exists() else
+              "vad_10s.json (10 s resolution)") if v is not None else "none")
+    if rc is not None:
+        vad_src += " + webrtcvad on remote crops"
     landmarks = []
     segs = []
 
@@ -243,9 +279,21 @@ def find(w: Path, tpl, audio: Path, probes=True, quiet="auto", log=print):
 
     segs.sort(key=lambda s: (s["start"], s["end"]))
     probe_s = round(pr.used, 1) if pr else 0.0
+    audio_status = dict(local=local, remote=remote.rel if remote is not None else None, vad=vad_src,
+                        probes=("off (--no-probes)" if pr is None else
+                                ("ran" if pr.available and not pr.errors else "skipped")),
+                        probe_calls=pr.calls if pr else 0, probe_errors=(pr.errors[:5] if pr else []),
+                        remote_slices=(remote.fetched if remote is not None else 0))
+    if pr is not None and pr.errors:
+        limitations.append(f"{len(pr.errors)} probe crops could not be read: " + "; ".join(pr.errors[:3]))
+    if pr is None or not pr.available:
+        limitations.append("PROBES SKIPPED" + (" (--no-probes)" if pr is None else ": no audio on disk and no --remote source"))
+    if v is None:
+        limitations.append("VAD SKIPPED: no audio and no cached VAD")
     return dict(segments=segs, method="blind: " + "; ".join(method), template_id=(tpl or {}).get("id"),
                 limitations=limitations), landmarks, dict(features=src, contrast=con, quiet=use_quiet,
-                                                          probe_seconds=probe_s, dur=dur, islands=islands)
+                                                          probe_seconds=probe_s, dur=dur, islands=islands,
+                                                          audio=audio_status)
 
 
 def emit_template(slots, bounds, m, r, v, islands, dur, tpl, pr, landmarks, limitations):
@@ -299,6 +347,11 @@ def emit_template(slots, bounds, m, r, v, islands, dur, tpl, pr, landmarks, limi
             continue
         if typ in ("encore_call",):
             add(t["id"], typ, a, b, "med", False, "encore break: skip crowd-only chants")
+            if b - a > 60:
+                ta = max(a, b - 40)
+                segs.append(dict(name="encore_tail", type="talk", start=round(ta, 1), end=round(b, 1), confidence="low",
+                                 translate=True,
+                                 note="tail of the encore break, to catch spoken encore hype before the encore starts (low)"))
             # tail of the encore break: spoken encore hype just before the encore songs
             if False and b - a > 60:
                 add("encore_tail", "talk", max(a, b - 40), b, "low", True,
@@ -354,10 +407,12 @@ def block_extras(t, a, b, m, r, v, pr, segs, landmarks, limitations):
         else:
             i += 1
     bid = t["id"]
-    if bid == "song_block_A":
-        return          # song transitions inside block A look like talk dips; only the opening talk is kept
+    for x, y in short_bass_dips(a, b):
+        if not any(x < y2 and y > x2 for x2, y2 in inside):
+            inside.append((x, y))
+    inside.sort()
     for x, y in inside:
-        vv = vad_at(v, x, y)
+        vv = crop_vad_at(pr, v, x, y)
         rr = float(np.median(r[int(x / HOP):int(y / HOP)]))
         if rr < -50:
             continue
@@ -379,19 +434,74 @@ def block_extras(t, a, b, m, r, v, pr, segs, landmarks, limitations):
         if pr is not None and pr.available:
             items = pr.probe(max(0, x - 3), y + 3, vad=False)
             speech = speech_chars(items)
-        if vv is None and speech is None:
-            continue        # no speech-density evidence: skill says do not translate a post-song sketch
-        ok = (vv is None or vv >= 0.35) and (speech is None or speech >= 4)
-        if not ok:
-            continue
         opening = name in ("zenza_intro", "opening_talk")
         conv = conversational(items) if speech is not None else 0
         spoken = conv >= 3
+        ev = (f"; VAD {vv:.2f}" if vv is not None else "; VAD n/a") + (f"; probe JA chars {speech}" if speech is not None else "; probe n/a") \
+             + (f"; conversational markers {conv}" if speech is not None else "")
+        # drop only on clear evidence of no speech or of music (lyrics); otherwise keep as a low-confidence
+        # translate candidate, as the per-show workers did: the later large-v3 pass confirms or drops it cheaply
+        if vv is not None and vv < 0.15 and (speech is None or speech < 4):
+            limitations.append(f"dip {hms(x)}-{hms(y)} dropped: no speech (VAD {vv:.2f})")
+            continue
+        if speech is not None and speech >= 12 and conv == 0 and not opening:
+            segs.append(dict(name=name, type="post_song_sketch" if name.endswith("_mc") and name != "encore_mc" else "talk",
+                             start=round(x, 1), end=round(y, 1), confidence="low", translate=False,
+                             note=note + ev + "; dropped from translate: probe text reads as sung lyrics"))
+            continue
+        conf = "med" if (opening or spoken) else "low"
         segs.append(dict(name=name, type="post_song_sketch" if name.endswith("_mc") and name != "encore_mc" else "talk",
-                         start=round(x, 1), end=round(y, 1), confidence="med" if (opening or spoken) else "low", translate=opening or spoken,
-                         note=note + (f"; VAD {vv:.2f}" if vv is not None else "") + (f"; probe JA chars {speech}" if speech is not None else "")
-              + (f"; conversational markers {conv}" if speech is not None else "")
-              + ("" if opening or spoken else "; review-only (translate false): probe text reads as lyrics/song bed")))
+                         start=round(x, 1), end=round(y, 1), confidence=conf, translate=True,
+                         note=note + ev + ("; spoken" if spoken else "" if opening else
+                                           "; inconclusive VAD/probe: kept low-confidence for the large-v3 pass")))
+
+
+def short_bass_dips(a, b):
+    """Brief bass dropouts (2-45 s) inside a song block, where the 8 s smoothing hides short talk dips.
+    A frame counts when the 1.5 s smoothed low-band share is < 0.25 while the 8 s smoothed share
+    within 12 s before and after reaches > 0.45 (music on both sides)."""
+    s3 = smooth(LOW, 3)
+    s16 = smooth(LOW, 16)
+    n = len(LOW)
+    i0, i1 = int((a + 5) / HOP), int((b - 5) / HOP)
+    hits = []
+    for i in range(max(i0, 0), min(i1, n)):
+        if s3[i] >= 0.25:
+            continue
+        L = s16[max(0, i - 24):max(0, i - 4)]
+        R = s16[min(n, i + 4):min(n, i + 24)]
+        if len(L) and len(R) and np.percentile(L, 75) > 0.45 and np.percentile(R, 75) > 0.45:
+            hits.append(i)
+    runs = []
+    for i in hits:
+        if runs and (i - runs[-1][1]) * HOP <= 5:
+            runs[-1][1] = i + 1
+        else:
+            runs.append([i, i + 1])
+    out = []
+    for i, j in runs:
+        if not 3 <= (j - i) * HOP <= 45:      # core at least 3 s; widened below
+            continue
+        # widen to the shoulders where the short-smoothed bass share stays below 0.35
+        while i > i0 and s3[i - 1] < 0.35 and (j - i) * HOP < 45:
+            i -= 1
+        while j < i1 and s3[j] < 0.35 and (j - i) * HOP < 45:
+            j += 1
+        if (j - i) * HOP >= 6:
+            out.append((round(i * HOP, 1), round(j * HOP, 1)))
+    return out
+
+
+def crop_vad_at(pr, v, x, y):
+    """VAD speech fraction: from a remote crop when the audio is remote, else from the full-show VAD."""
+    rc = getattr(pr, "remote", None) if pr is not None else None
+    if rc is not None and not getattr(pr, "local", False):
+        try:
+            cx, sr = rc.read(x, y)
+            return finder_remote.vad_fraction(cx, sr)
+        except Exception:
+            pass
+    return vad_at(v, x, y)
 
 
 def probe_bounds(pr, a, b, landmarks, tpl, name):
@@ -526,6 +636,11 @@ def write_report(path_json: Path, path_md: Path, res, cand_file, grade_file):
 
 # ---------------------------------------------------------------- CLI
 def summary(cands, info):
+    au = info.get("audio") or {}
+    if au:
+        print(f"audio: {'local' if au['local'] else ('remote ' + au['remote']) if au['remote'] else 'none (cached features)'}; "
+              f"VAD: {au['vad']}; probes: {au['probes']} ({au['probe_calls']} new crops)"
+              + (f"; remote slices fetched {au['remote_slices']}" if au["remote"] else ""))
     print(f"features: {info['features']}; low-band contrast IQR {info['contrast']['iqr']}"
           + ("; quiet-acoustic fallback used" if info["quiet"] else "") + f"; probe audio {info['probe_seconds']} s")
     print(f"{'slot':16s} {'type':16s} {'start':>8s} {'end':>8s} {'dur':>6s} conf transl")
@@ -553,6 +668,8 @@ def main(argv=None):
     ap.add_argument("--force", action="store_true", help="with --write, overwrite an existing segments_def.json")
     ap.add_argument("--grade", help="human grade key (segments_def list, candidates JSON, or template grade_anchor_show); scored after the blind write")
     ap.add_argument("--candidates", help="score this candidates file instead of running the finder")
+    ap.add_argument("--remote", help="relative media path on the user's PC (restricted SSH); crops are fetched with audio-flac-slice when the workdir has no audio (default: subs.json remote_media)")
+    ap.add_argument("--allow-missing-audio", action="store_true", help="run from cached features even if VAD/probes cannot run (prints a loud LIMITATION)")
     a = ap.parse_args(argv)
     w = Path(a.workdir).resolve()
     sfdir = w / "segment_finder"
@@ -572,8 +689,41 @@ def main(argv=None):
         audio = Path(a.audio) if a.audio else w / cfg.get("audio", "original.wav")
         if not audio.is_absolute():
             audio = w / audio
+        local = audio.exists() and audio.stat().st_size > 1000
+        remote = None
+        rel = a.remote or cfg.get("remote_media")
+        if not local and rel:
+            try:
+                remote = finder_remote.RemoteCrops(rel, sfdir / "remote_crops")
+            except finder_remote.RemoteError as e:
+                print(f"LIMITATION: {e}")
+                raise SystemExit(2)
+        missing = []
+        if not local and remote is None:
+            if a.no_probes or not (sfdir / "finder_probes.json").exists():
+                missing.append("probes")
+            if not any((sfdir / f).exists() for f in ("vad_1s.json", "vad_10s.json")):
+                missing.append("VAD")
+        if not local and remote is None and not a.no_probes and (sfdir / "finder_probes.json").exists():
+            print("LIMITATION: no audio on disk; probes can only reuse cached finder_probes.json, new probe crops are skipped")
+        if missing and not a.allow_missing_audio:
+            print(f"LIMITATION: no audio ({audio}) and no --remote source: {' and '.join(missing)} cannot run. "
+                  "Refusing to write a map without them; pass --remote <relative-path> or --allow-missing-audio.")
+            raise SystemExit(3)
+        if missing:
+            print(f"LIMITATION: running WITHOUT {' and '.join(missing)} (--allow-missing-audio): cached features only")
+        if remote is not None:
+            print(f"remote audio: {remote.rel} (crops via audio-flac-slice, cached in segment_finder/remote_crops/)")
         sfdir.mkdir(parents=True, exist_ok=True)
-        cands, landmarks, info = find(w, tpl, audio, probes=not a.no_probes, quiet=a.quiet_fallback)
+        try:
+            cands, landmarks, info = find(w, tpl, audio, probes=not a.no_probes, quiet=a.quiet_fallback, remote=remote)
+        except finder_remote.RemoteError as e:
+            print(f"LIMITATION: remote audio failed: {e}")
+            raise SystemExit(2)
+        au = info["audio"]
+        cands["audio"] = au
+        if au["probes"] != "ran" or au["vad"] == "none":
+            print(f"LIMITATION: VAD {au['vad']}; probes {au['probes']}")
         ver = next_version(sfdir)
         cp = sfdir / f"candidates_v{ver}.json"
         cp.write_text(json.dumps(cands, ensure_ascii=False, indent=1))
@@ -682,6 +832,7 @@ def tail_rebuild(slots, bounds, segs, m, r, dur):
 
 
 GREET = re.compile(r"ありがとう|お見送り|ご来場|案内があるまで")
+SENDOFF = re.compile(r"お見送り|ご来場")
 OUTRO_CUE = re.compile(r"終わりました|次回|次の公演|次の子|またお会い")
 
 
@@ -717,6 +868,18 @@ def tail_probe(slots, bounds, segs, pr, dur):
                 s["note"] += "; tail probe reads as song (finale lyrics)"
             s.update(name="end_greetings", type="end_greetings", translate=False, confidence="med")
     cue = next((w for w in wins if w["outro"] > 0), None)
+    sendoff = next((w for w in wins if SENDOFF.search(w["text"])), None)
+    if cue is None and sendoff is not None:
+        # send-off announcement heard, but no outro cue anywhere after the finale (e.g. 261229):
+        # the whole tail is the end-greeting span, skipped; endscan checks deviant speech
+        tail_now = [s for s in segs if s["start"] >= start - 1 and (s["name"] in ("close", "outro") or s["type"] in ("outro", "end_greetings"))]
+        if tail_now:
+            a0 = min(s["start"] for s in tail_now)
+            segs[:] = [s for s in segs if s not in tail_now]
+            segs.append(dict(name="end_greetings", type="end_greetings", start=round(a0, 1), end=round(dur, 1),
+                             confidence="med", translate=False,
+                             note=f"send-off announcement at {hms(sendoff['a'])} and no outro cue after the finale: end greetings (skip)"))
+        return
     if cue is None:
         return
     outro = [s for s in tail if s["type"] == "outro"]
