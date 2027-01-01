@@ -25,6 +25,78 @@ from audio_sources import AudioSource  # noqa: E402
 TOOL_VERSION = "1.0"
 
 
+AUDIO_VERDICT = "NEEDS AUDIO: ask Stage Manager for the ranges above, then rerun with --audio-dir"
+
+
+def verdict(reasons):
+    flat = [" ".join(str(r).split()) for r in reasons]
+    return "NEEDS DIARIZER: yes: " + ", ".join(flat) if flat else "NEEDS DIARIZER: no"
+
+
+def plural(n, one, many=None):
+    return f"{n} {one if n == 1 else (many or one + 's')}"
+
+
+def alignment_ambiguities(old, new, mapping):
+    """Clusters where cues were both added and removed close together (within 10 s)."""
+    events = []
+    for ps, ns in mapping:
+        for i in (ps if not ns else []):
+            events.append((old[i]["start"], old[i]["end"], "removed"))
+        for j in (ns if not ps else []):
+            events.append((new[j]["start"], new[j]["end"], "added"))
+    fixed = [(new[ns[0]]["start"], new[ns[0]]["end"]) for ps, ns in mapping
+             if events and len(ps) == 1 and len(ns) == 1
+             and (old[ps[0]]["start"], old[ps[0]]["end"], old[ps[0]]["text_ja"])
+             == (new[ns[0]]["start"], new[ns[0]]["end"], new[ns[0]]["text_ja"])]
+    clusters = []
+    for e in sorted(events):
+        # do not join clusters across an exactly preserved cue
+        if clusters:
+            c = clusters[-1]
+            end = c["end_s"]
+            separated = e[0] - end > 10 or any(
+                end <= t0 and t1 <= e[0] for t0, t1 in fixed)
+            if not separated:
+                c["events"].append(e)
+                c["end_s"] = max(end, e[1])
+                continue
+        clusters.append(dict(events=[e], end_s=e[1]))
+    out = []
+    for c in clusters:
+        ev = c["events"]
+        na = sum(e[2] == "added" for e in ev)
+        nr = sum(e[2] == "removed" for e in ev)
+        if na and nr:
+            out.append(f"{fmt(ev[0][0])}-{fmt(c['end_s'])}: {na} added and {nr} removed cues close together")
+    return out
+
+
+def guest_related(d, guests, gw):
+    prev = d.get("previous")
+    if d["segment"] in gw or d["current_tag"] in guests or d["pool_changed"]:
+        return True
+    return any(x["tag"] in guests for x in (prev or []))
+
+
+def guest_change_list(d, H0):
+    prev = [H0[i + 1] for i in d["old_idx"]]
+    ch = []
+    if d["kind"] == "added":
+        ch.append("added")
+    if d["action"] == "reembedded":
+        ch.append("re-embedded")
+    if any(p[3] != d["current_tag"] for p in prev) and (
+            len(prev) == 1 or all(p[3] != d["current_tag"] for p in prev)):
+        ch.append("retagged")
+    if d["ja_changed"]:
+        ch.append("text changed")
+    if prev and "hint" in d and any((p[5], p[6]) != (d["hint"], d["confidence"]) for p in prev) and (
+            len(prev) == 1 or all((p[5], p[6]) != (d["hint"], d["confidence"]) for p in prev)):
+        ch.append("hint changed")
+    return ch
+
+
 def vnum(v):
     m = re.fullmatch(r"v(\d+)", v or "")
     return int(m[1]) if m else None
@@ -115,6 +187,12 @@ def main(argv=None):
                     help="rescore E17 rank of retimed overlap flags (needs .venv_osd + pyannote)")
     ap.add_argument("--replay-embeddings", default=None,
                     help="regression only: JSON {start|end: embedding} used instead of audio")
+    def arg_error(message):
+        ap.print_usage(sys.stderr)
+        stop("invalid arguments: " + message)
+        ap.exit(2)
+
+    ap.error = arg_error
     a = ap.parse_args(argv)
     t_start = time.time()
     try:
@@ -124,8 +202,18 @@ def main(argv=None):
     try:
         return run(a, t_start)
     except RemapError as e:
-        print("STOP: " + e.msg)
+        stop(e.msg)
         return e.code or 2
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        stop(f"unexpected {type(e).__name__}: {e}")
+        return 1
+
+
+def stop(msg):
+    print("STOP: " + msg)
+    print(verdict([msg]))
 
 
 def run(a, t_start):
@@ -313,6 +401,8 @@ def run(a, t_start):
                             start=row[0], end=row[1], segment=row[2], current_tag=row[3], ja_text=row[4]))
     need = [d for d in details if d["action"] == "reembedded"]
 
+    alignment_warn = alignment_ambiguities(old, new, mapping)
+
     # ---------- audio planning ----------
     replay = json.loads(Path(a.replay_embeddings).read_text()) if a.replay_embeddings else None
     audio = None
@@ -328,6 +418,53 @@ def run(a, t_start):
                        merged=diffcounts["merged"], resplit=diffcounts["resplit"], unchanged=diffcounts["same"])
     acts = Counter(d["action"] for d in details)
 
+    if a.dry_run or missing:
+        # Preliminary verdict: only what is known before scoring.
+        early = []
+        kept_dis = [d for d in details if d["action"] == "carried" and not d["blocked"]
+                    and H0[d["old_idx"][0] + 1][6] == "medium"
+                    and H0[d["old_idx"][0] + 1][5] != d["current_tag"]]
+        if kept_dis:
+            early.append(plural(len(kept_dis), "medium disagreement"))
+        dem = [d for d in details if d["action"] == "carried" and d["blocked"] and d["prev_medium"]]
+        if dem:
+            early.append(plural(len(dem), "demotion"))
+        if base_ov_p.exists():
+            try:
+                bo = rd(base_ov_p)
+            except Exception:
+                bo = []
+            by_old = {}
+            for d in details:
+                for i in d["old_idx"]:
+                    by_old.setdefault(i, []).append(d)
+            idx_old = {}
+            for i, h in enumerate(H0[1:]):
+                idx_old.setdefault((h[0], h[1]), i)
+            nret, ndrop = 0, 0
+            for r in bo[1:]:
+                i = idx_old.get((r[0], r[1]))
+                ds = by_old.get(i, []) if i is not None else []
+                if not ds:
+                    ndrop += 1
+                elif any((d["start"], d["end"]) != (r[0], r[1]) or d["kind"] in ("merged", "resplit") for d in ds):
+                    nret += 1
+            if nret:
+                early.append(plural(nret, "retimed overlap flag"))
+            if ndrop:
+                early.append(plural(ndrop, "dropped overlap flag"))
+        else:
+            early.append("missing base overlap file")
+        ng = sum(1 for d in details
+                 if (d["segment"] in GW or d["current_tag"] in GUESTS or d["pool_changed"]
+                     or any(H0[i + 1][3] in GUESTS for i in d["old_idx"]))
+                 and guest_change_list(d, H0))
+        if ng:
+            early.append(plural(ng, "changed guest cue"))
+        if base_warn:
+            early.append("base cues warning")
+        if alignment_warn:
+            early.append("alignment ambiguity")
     if a.dry_run or missing:
         L = [f"remap {S.name}: {base_label} -> {to} ({len(old)} -> {len(new)} cues)" + (" [dry-run]" if a.dry_run else "")]
         L.append("diff: " + ", ".join(f"{k} {v}" for k, v in diff_report.items()))
@@ -347,7 +484,15 @@ def run(a, t_start):
         else:
             L.append("no audio needed" if not need else "replay embeddings supplied")
         print("\n".join(L[:30]))
-        return 3 if missing else 0
+        if len(L) > 30:
+            print(f"... {len(L) - 30} more lines not shown")
+        if missing:
+            print(AUDIO_VERDICT)
+            if early:
+                print(verdict(early))
+            return 3
+        print(verdict(early))
+        return 0
 
     # ---------- overwrite guard ----------
     if not a.force:
@@ -609,6 +754,60 @@ def run(a, t_start):
     hash_ok = H_end == H_start and sorted(H_end["bank"]) == sorted(str(p) for p in BANK.rglob("*") if p.is_file())
     (work / "hashes_end.json").write_text(json.dumps(dict(H_end, git=G_end), indent=1), encoding="utf-8")
 
+    # ---------- who needs to review ----------
+    warnings_now = []
+    if base_warn:
+        warnings_now.append("base cues warning")
+    centroid_warning = cok is None or cok != cn
+    if centroid_warning:
+        warnings_now.append("centroids not verified against Pass D" if cok is None
+                            else f"centroids reproduce only {cok}/{cn} Pass D rows")
+    if alignment_warn:
+        warnings_now.append("alignment ambiguity")
+    skipped_ov = [o for o in ov_changes if o["retimed"] and not o["rescored"]]
+    if skipped_ov:
+        why = (ov_check or {}).get("skipped", "disabled" if a.overlap_rescore == "never" else "no result for some flags")
+        warnings_now.append(f"overlap rescoring skipped for {plural(len(skipped_ov), 'flag')} ({why})")
+    dropped_ov = [n for n in ov_notes if "flag dropped" in n]
+    if dropped_ov:
+        warnings_now.append(plural(len(dropped_ov), "dropped overlap flag"))
+    if not base_ov_p.exists():
+        warnings_now.append("missing base overlap file")
+
+    guest_changed = []
+    guest_total = 0
+    guest_starts = {id(d): g for d, g in zip(guest_checks, guest_diag)}
+    for d in details:
+        if not guest_related(d, GUESTS, GW):
+            continue
+        guest_total += 1
+        ch = guest_change_list(d, H0)
+        if ch:
+            g = guest_starts.get(id(d)) or dict(start=d["start"], segment=d["segment"], tag=d["current_tag"],
+                                                hint=d["hint"], confidence=d["confidence"])
+            guest_changed.append(dict(g, previous_tags=[x["tag"] for x in d["previous"]], changes=ch))
+
+    reasons = []
+    for items, one, many in (
+            (disagree, "medium disagreement", "medium disagreements"),
+            (promotions, "promotion", "promotions"),
+            (demotions, "demotion", "demotions"),
+            (flips, "flip", "flips")):
+        if items:
+            reasons.append(plural(len(items), one, many))
+    n_retimed = sum(o["retimed"] for o in ov_changes)
+    if n_retimed:
+        reasons.append(plural(n_retimed, "retimed overlap flag"))
+    if weak_flags:
+        reasons.append(plural(len(weak_flags), "weak overlap flag"))
+    if guest_changed:
+        reasons.append(plural(len(guest_changed), "changed guest cue") + " at "
+                       + " / ".join(g["start"] for g in guest_changed[:4])
+                       + (f" / {len(guest_changed) - 4} more" if len(guest_changed) > 4 else ""))
+    reasons.extend(warnings_now)
+    if not hash_ok:
+        reasons.insert(0, "input, Pass D, bank or diar_common files changed during the run")
+
     ctx = dict(S=S, D=D, to=to, base_label=base_label, base_hints_p=base_hints_p, old=old, new=new, details=details,
                rows=rows, diff=diff_report, acts=acts, tiers=tiers, agree=agree, disagree=disagree,
                promotions=promotions, demotions=demotions, flips=flips, relabels=relabels, removed=removed,
@@ -639,14 +838,18 @@ def run(a, t_start):
                    model_loaded=bool(audio is not None and audio.loaded_model),
                    hashes_ok=hash_ok, git_start=G_start, git_end=G_end, base_warnings=base_warn,
                    top_candidate_note=top_note, outputs=out_sha, out_dir=str(out_dir), elapsed_s=elapsed,
-                   replay_embeddings=replay is not None)
+                   replay_embeddings=replay is not None, guest_cues_total=guest_total,
+                    guest_changed=guest_changed, alignment_warnings=alignment_warn, warnings=warnings_now,
+                    needs_diarizer=bool(reasons), needs_diarizer_reasons=[" ".join(r.split()) for r in reasons])
     (work / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     (work / f"remap_{to}.log").write_text("\n".join(log + [json.dumps(dict(elapsed_s=elapsed, outputs=out_sha))]) + "\n",
                                          encoding="utf-8")
     print(short_summary(summary))
     if not hash_ok:
         print("STOP: input, Pass D, bank or diar_common files changed during the run; outputs are not trustworthy")
+        print(verdict(summary["needs_diarizer_reasons"]))
         return 4
+    print(verdict(summary["needs_diarizer_reasons"]))
     return 0
 
 
@@ -680,15 +883,21 @@ def short_summary(s):
              + (": " + ", ".join(s["weak_overlaps"]) if s["weak_overlaps"] else ""))
     for n in s["overlap_notes"][:2]:
         L.append("  " + n)
-    if s["guest_checks"]:
-        L.append(f"guest-segment/guest-tag cues: {len(s['guest_checks'])}: "
-                 + ", ".join(f"{g['start']} {g['segment']} tag={g['tag']} hint={g['hint']}/{g['confidence']}"
-                             for g in s["guest_checks"][:4]) + (" ..." if len(s["guest_checks"]) > 4 else ""))
+    gc = s["guest_changed"]
+    L.append(f"guest cues: {s['guest_cues_total']} total, {len(gc)} changed:"
+             + (" " + ", ".join(f"{g['start']} {g['segment']} tag={g['tag']} hint={g['hint']}/{g['confidence']}"
+                                for g in gc[:4]) if gc else " none")
+             + (f" ... {len(gc) - 4} more in remap_{s['to']}_work/summary.json" if len(gc) > 4 else ""))
     if s["segment_relabels"]:
         L.append(f"segment relabels: {len(s['segment_relabels'])}: " + ", ".join(s["segment_relabels"][:4])
                  + (" ..." if len(s["segment_relabels"]) > 4 else ""))
     for w in s["base_warnings"]:
         L.append("note: " + w)
+    for w in s["alignment_warnings"]:
+        L.append("note: alignment ambiguity " + w)
+    for w in s["warnings"]:
+        if w.startswith("overlap rescoring skipped"):
+            L.append("note: " + w)
     if s["top_candidate_note"]:
         L.append("note: " + s["top_candidate_note"])
     L.append(f"audio: {s['audio'] or 'not loaded'}; model loaded: {s['model_loaded']}; centroids: "

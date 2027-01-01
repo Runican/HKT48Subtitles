@@ -65,7 +65,8 @@ In `--out` (default `<show>/diarization/`):
 
 stdout is a short summary (about 15–20 lines): diff counts, carried/re-embedded counts, tiers, disagreements,
 promotions, demotions, flips, overlap changes and weak flags, guest cues, segment relabels, audio source,
-hash status, output hashes. Everything else is in the files.
+hash status, output hashes, and a final verdict. The verdict and its reasons are also in `summary.json` as
+`needs_diarizer` and `needs_diarizer_reasons`. Everything else is in the files.
 
 ## Rules encoded
 
@@ -115,7 +116,7 @@ A relabel-only remap (no window changed) never opens audio and never loads the m
 - Audio missing for changed windows: exit 3 with ranges.
 - Base cues file re-saved after sign-off: a warning lists the cues whose tags differ; the signed-off base hints win.
 - Centroids missing and not rebuildable, or centroids that do not reproduce Pass D rows: stop or warn in the notes.
-- Alignment ambiguity with many added/removed cues close together: check `remap_<to>_detail.json` kinds.
+- Alignment ambiguity: added and removed cues within 10 s of each other, with no exactly preserved cue between them, produce a warning; check `remap_<to>_detail.json` kinds.
 - pyannote/`.venv_osd` missing: overlap ranks of retimed flags are not rescored (noted).
 
 ## What still needs judgement
@@ -123,21 +124,20 @@ A relabel-only remap (no window changed) never opens audio and never loads the m
 - Medium hints that disagree with the new tag.
 - Promotions, demotions and flips between speakers.
 - Overlap flags that were retimed or became weak.
-- Guest-segment and guest-tag cues (zenza guests, guests named outside zenza).
-- Warnings about the base cues file or centroids.
+- Guest-segment and guest-tag cues (zenza guests, guests named outside zenza) that were added, re-embedded, retagged or text-changed, or whose hint changed.
+- Warnings about the base cues file, centroids, alignment or overlaps, and skipped overlap rescoring.
 
-## Trigger guide (proposal, not approved)
+## Who runs it
 
-Once the user approves it, Subtitleist could run this command itself, without waking Diarizer, when the summary
-shows nothing that needs judgement:
+Approved by the user on 2027-01-01: Subtitleist runs this command itself after each new version that passed the
+gate, and reads the last stdout line.
 
-- exit 0, hashes start == end, no warnings;
-- no medium disagreements, no promotions, demotions or flips;
-- no overlap flag retimed or weakened;
-- no guest-segment or guest-tag cue changed.
+- `NEEDS DIARIZER: no`: Subtitleist uses the outputs directly. Diarizer does not need a message.
+- `NEEDS DIARIZER: yes: ...`: Subtitleist sends Diarizer the show, the version, and the summary (or the path of
+  `remap_<to>_work/summary.json`).
+- `NEEDS AUDIO: ...`: Subtitleist asks Stage Manager for the listed slices and reruns with `--audio-dir`.
 
-Diarizer should still be asked when any of those lists is non-empty, when the run stops (missing audio, hash
-mismatch, cues/ASS mismatch), or when the alignment looks odd. This is not approved yet; until then Diarizer runs remaps.
+Paths are box-specific (/workspace/work venvs and model), so this runs only on the shared box.
 
 ## Regression
 
