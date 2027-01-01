@@ -237,7 +237,11 @@ def glossary_reject_hits(cues, entries):
         if not ja or not en:
             continue
         for eid, jas, rejects, allowed_en in prepared:
-            if not any(j in ja for j in jas):
+            anchored_ja = ja
+            if eid == "imamura-maria":
+                # 山川まりあ is Yamakawa Maria, not a substring reference to Imamura Maria.
+                anchored_ja = re.sub(r"山川\s*(?:まりあ|マリア|麻莉愛)", "", ja)
+            if not any(j in anchored_ja for j in jas):
                 continue
             for r in rejects:
                 if len(r) <= 1:
