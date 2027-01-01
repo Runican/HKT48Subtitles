@@ -1,0 +1,11 @@
+{
+ "title": "HKT48 YYMMDD STAGE LOD HHMM 1080p DMM (Occasion)",
+ "dur": 0,
+ "audio": "original.wav",
+ "segments": "segments_def.json",
+ "silence": "silence_full.json",
+ "allow_gaps": "allow_gaps.json",
+ "glossary": "/home/box/shared/repos/HKT48Subtitles/assets/hkt48/glossary.json",
+ "repo_path": "shows/stages/YYYY/",
+ "cast": "show.json"
+}
