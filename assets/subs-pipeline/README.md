@@ -34,6 +34,7 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 |---|---|---|
 | `subs vmcheck` | before any heavy job | RAM/GPU + heavy processes with cwd; exit 1 = busy → pause, never downgrade |
 | `subs init` | setup | write `subs.json` |
+| `subs find-segments [--template T] [--quiet-fallback auto\|on\|off] [--grade KEY] [--write]` | before A | blind talk-segment finder: stage template + 0.5 s RMS/low-band energy + short webrtcvad + sparse faster-whisper **base** probes -> `segment_finder/candidates_vN.json`, `song_landmarks.json`; proposes `segments_def.json` (written only with `--write`) |
 | `subs prep [--src FILE]` | A | 16 kHz wav + sha, `silence_full.json`, segment cuts + `meta.json` |
 | `subs asr [seg..]` | B | large-v3 (fixed; no model flag), word timestamps, VAD on, resumable 120 s chunks; prints `DONE <seg>` |
 | `subs post-asr [seg..]` | C/D prep | segment silence → `cleanup_ja.py` → `build_cues_from_asr.py` → `find_gaps.py` → `ja_lists/<seg>.txt` |
@@ -147,7 +148,7 @@ reproduced the v01 ASS byte-for-byte (cue JSON differs only by 5 extra `ritual_o
 
 ## Not in the toolkit (on purpose)
 - Voice bank / repo index candidates: Diarizer owns them (`assets/diarization/scripts/bank_add.py`, `score_review.py`).
-- Talk-segment finder: separate skill (`idol-show-talk-segment-finder`), outputs `segments_def.json`.
+- Talk-segment finder judgement calls: `subs find-segments` proposes the map; a person still confirms short in-song dips and the tail before cutting.
 - Commit/push: manual, only after the user's go + Loremaster "synced" + Diarizer's last word.
 
 See `LESSONS.md` for the why behind each rule.
@@ -166,3 +167,38 @@ Fill `en`. To change a speaker, write `speaker=<Full Name>` in `note`; to correc
 **Status.** `subs status [--workdir DIR]` is read-only and prints at most about 10 lines: prep/ASR/post-ASR, recover and review-pack batches filled, pre-Diarizer cues, Diarizer hints, translation batches and translated cues, and per version (latest three) built, gate result and remap outputs, then the latest version, whether the root ASS matches it, and the obvious next step.
 
 **Diarizer remap.** After a version passes the gate, run the remap yourself: `subs diar-remap --ver vN` (add `--from passd` for the first remap after Pass D), which calls `/workspace/work/.venv_diar/bin/python /home/box/shared/diarizer/tools/remap/remap.py --show <workdir> --to vN` and repeats its last line. `NEEDS DIARIZER: no`: use the outputs. `NEEDS DIARIZER: yes: <reasons>`: send Diarizer `subs handoff remap-diarizer --ver vN`. `NEEDS AUDIO`: ask Stage Manager for the listed ranges and rerun with `--audio-dir DIR`. Exit 2: outputs already exist (`--force` overwrites). `STOP:` lines go to Diarizer. `--dry-run` plans only. `subs status` and `subs handoff publish` recognise the remap outputs.
+
+## Install
+
+```bash
+sudo apt install ffmpeg            # ffmpeg + ffprobe
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt    # torch + denoiser are only needed for thankyou-fix
+export PATH=$PWD/bin:$PATH
+subs check-deps
+```
+
+`bin/subs` uses `$SUBS_PYTHON`, else `/workspace/.venv/bin/python3` if it exists, else `python3`. The ASR model is fixed to faster-whisper **large-v3** (`subspipe/common.py`); the finder and endscan screener use **base** only as a filter, never as cue text. Models download from Hugging Face on first use (`HF_HOME`, here `/workspace/models/hf`). Stage templates and the glossary live in the HKT48Subtitles repo under `assets/hkt48/`.
+
+Other workflow helpers in the HKT48Subtitles repo:
+- `assets/scripts/`: the older per-step scripts the toolkit wraps or calls (`asr_all.py`, `cleanup_ja.py`, `build_cues_from_asr.py`, `find_gaps.py`, `check_cues.py`, `write_ass.py`, `voicing.py`, ...).
+- `assets/diarization/`: speaker-hint playbook, voice bank scripts and `requirements.txt`; `tools/remap/` is the post-gate speaker remap (`subs diar-remap`); `overlap_sep/` is the on-demand MossFormer2 overlap splitter.
+- `assets/skills/`: the three workflow skills.
+- `assets/subs-pipeline/`: mirror of this toolkit.
+
+## Talk-segment finder: `subs find-segments`
+
+```bash
+cd /workspace/work/<slug>          # needs original.wav (16 kHz mono) or cached segment_finder/rms_0p5.json
+subs find-segments                 # template from subs.json "stage_template" (path or name)
+subs find-segments --template mokugekisha --grade segments_def.json
+subs find-segments --write         # also write segments_def.json (refuses to overwrite; --force)
+```
+
+Blind by default: it never reads `segments_def.json` or a grade key before writing `segment_finder/candidates_vN.json` (`{segments:[{name,type,start,end,confidence,translate,note}], method, template_id, limitations}`). `--grade KEY` scores afterwards and writes `score_vs_grade_vN.json` + `REPORT_vN.md`. KEY can be a `segments_def.json` list, `{"translate": [...]}`, a candidates file, or a template with `grade_anchor_show`. Each grade segment takes its best IoU against one candidate or up to three consecutive translate candidates (paired MCs, photo+intro); a miss is IoU < 0.3; a translate candidate is a false positive when its best IoU < 0.3 and less than half of it lies inside grade segments.
+
+Method (skill `idol-show-talk-segment-finder`, v3): RMS and low-band (40-250 Hz) share every 0.5 s give a music/talk score; a dynamic-programming walk aligns the template timeline (song-block durations from song counts when the template has none); webrtcvad on 30 ms frames gives speech density; sparse faster-whisper **base** probes (VAD off, budget 20 min of audio) check the opening talk, short dips inside song blocks, boundaries (song landmarks by fuzzy fingerprint match) and the tail. Photo/intro split at the last sustained hush in the first 4 min of the opening talk. Short dips inside song blocks become translate segments only when the probe text is conversational (>= 3 markers such as です/ます/おめでとう); otherwise they stay as review-only `translate:false` candidates, because base cannot reliably separate talk from slow song beds. After the finale, tail islands whose probes are greeting rounds or finale lyrics become `end_greetings` (skip); an outro cue (終わりました / 次回 / 次の公演) starts the outro. `encore_call` and `end_greetings` are always `translate:false`.
+
+Quiet-acoustic shows (low-band contrast IQR < 0.22, or `--quiet-fallback on`) add one whole-show faster-whisper **base** scan (CPU int8, VAD on, min silence 500 ms, beam 1), cached as `segment_finder/finder_basescan.json` (an existing `scan_base.json` is reused). `--quiet-fallback off` disables it. `--no-probes` skips the sparse probes. Features are cached in `segment_finder/rms_0p5.json` and `vad_1s.json`, probes in `finder_probes.json`, so reruns take seconds. Without audio, cached features are used and probes are skipped (noted in `limitations`). Without a template, it falls back to energy talk islands, all low confidence.
+
+Tests: `python3 tests/test_finder.py` (copies with cached features under `/workspace/tmp/finder-test/tests/`).

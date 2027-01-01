@@ -3,6 +3,7 @@ import importlib, sys
 
 COMMANDS = {
     "init": ("init", "write a subs.json show config template into a workdir"),
+    "find-segments": ("finder", "blind talk-segment finder: template walk + energy + short VAD + sparse base probes -> segment_finder/candidates_vN.json"),
     "vmcheck": ("vmcheck", "free RAM/GPU + heavy processes; exit 1 if the VM is busy (pause, never downgrade)"),
     "prep": ("prep", "Pass A: 16 kHz mono wav, whole-show silence map, per-segment cuts + meta"),
     "asr": ("asr", "Pass B: large-v3 word-timestamp ASR per talk segment (resumable, background job)"),

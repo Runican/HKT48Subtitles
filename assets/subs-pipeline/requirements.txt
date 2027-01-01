@@ -1,0 +1,17 @@
+# subs-pipeline runtime dependencies (tested on Python 3.13.5, CPU only).
+#   python3 -m venv .venv && . .venv/bin/activate
+#   pip install -r requirements.txt
+# System: ffmpeg + ffprobe (decode to 16 kHz mono wav, probing).
+
+faster-whisper>=1.2      # ASR; the pipeline model is fixed to large-v3 (subspipe/common.py MODEL).
+                         # Also bundles Silero VAD (faster_whisper.vad) used by thankyou-fix.
+ctranslate2              # faster-whisper backend (installed with it)
+numpy
+soundfile                # wav reading (needs libsndfile, bundled in the wheel)
+scipy                    # thankyou-fix resampling
+webrtcvad-wheels         # imports as `webrtcvad`; find-segments short-VAD speech density
+
+# thankyou-fix only (speech denoiser dns64 + torch). Large downloads; not needed for the other commands.
+# bin/subs also looks for them in known side venvs when they are missing from the main one.
+torch
+denoiser

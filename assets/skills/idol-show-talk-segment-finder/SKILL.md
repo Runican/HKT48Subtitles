@@ -1,11 +1,6 @@
 ---
-name: Idol-show talk segment finder
-description: >-
-  Use when finding talk/MC/sketch time ranges in a long idol performance audio
-  without human segment timestamps, or when iterating a blind talk-map against a
-  known grade key. Default method: stage template + energy + short VAD + sparse
-  lyric probes. For quiet acoustic shows where the energy map shows no song/talk
-  contrast, use the whole-show base-scan fallback.
+name: "Idol-show talk segment finder"
+description: "Use when finding talk/MC/sketch time ranges in a long idol performance audio without human segment timestamps, or when iterating a blind talk-map against a known grade key. Start with the scripted `subs find-segments` first pass (stage template + energy + short VAD + sparse lyric probes), then review its weak spots. For quiet acoustic shows where the energy map shows no song/talk contrast, use the whole-show base-scan fallback."
 ---
 # Idol-show talk segment finder
 
@@ -33,6 +28,12 @@ Stage templates live in `assets/hkt48/stage_templates/`. Each holds ordered song
 - Walk the timeline **in order**.
 - After song block A, photo = the **earliest** bursty hush, not the longest hush in the show.
 - Stage-specific traps (e.g. a stage with no opening sketch, a birthday stretching the last MC, spoken letters inside song beds) belong in the template's finder hints and in `subs-pipeline/LESSONS.md` §9, not here.
+
+## Scripted first pass
+Run `subs find-segments` in the show workdir first (toolkit `/home/box/shared/subs-pipeline`, see README). It scripts the default method below plus the quiet fallback, caches RMS/VAD, writes the candidates files and prints a per-slot confidence table. Reuse it; don't write per-show finder scripts.
+- Measured 2027-01-01 against delivered maps: mean IoU 0.90-0.92 on regular H6 stages, 0.73-0.83 on others, 0.39 on the quiet Otonoha show.
+- Known weak spots to review by ear/crop: short dips and post-song sketches, the tail (it may propose end-greeting slots; keep them `translate: false`), outro on Himawari, and quiet acoustic shows (there, do the fallback manually if its map looks off).
+- If you improve a heuristic, change the toolkit code, not a throwaway script, so the public repo stays reproducible.
 
 ## Default method (v3)
 Reference: Himawarigumi grade, mean IoU ~0.86. Re-grade on new shows.
