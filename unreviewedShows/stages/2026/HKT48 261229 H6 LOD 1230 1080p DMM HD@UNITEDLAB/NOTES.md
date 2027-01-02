@@ -71,3 +71,11 @@ subs recover --workdir /workspace/work/hkt48_20261229_h6_mokugekisha_1230 --ver 
 - cues-diff vs versions/v01_pre_diar_cues.json: exit 1, 950 → 952; 6 timing-only changes, 1 timing+JA change, 2 added, 0 removed. Output: logs/cues_diff_v01.txt (also versions/v01_cues_diff.txt).
 - Next: parent sends both versions/v01.ass and versions/v01_cues.json to Diarizer for remap_v0x; keep original.wav until Diarizer signs off. Pass H remains for the later worker.
 - 2027-01-01 14:25: tag-only edit after remap sign-off: 0:00:11.22, 0:00:20.42 → Yamakawa Maria, 0:00:24.25 → Tsurukawa Nachi (self-naming / same sentence; Diarizer leans 0.595/0.567/0.598). No timing/text change.
+
+## v02 — review round 1 (2027-01-02)
+- Applied review/r1/review_decisions.jsonl (43 ops) with review/v02_resolve.json: one cue deleted, one inserted at 0:34:37.27 (Kurihara Sae; existing ASR has nothing there, so JA ありがとうございます is inferred from the user's English and her identical preceding thanks). No typos found in the user's English.
+- Partial review remains; publish under unreviewedShows/stages/2026/. Postmortem: POSTMORTEM.md.
+- subs gate v02 --promote: PASS, 952 cues, LEAD 0, 14 STUBs. Every final time, speaker and deletion matches the export.
+- Intro thank-you retimes are being handled by a separate toolkit change. Kurihara Sae thanks twice at 0:34:34 and 0:34:37 intentionally.
+- Closing 2:07:03 / 2:07:08: the user's 良いお年を supersedes the earlier Loremaster reading 良いお年寄り.
+- subs diar-remap --ver v02 used the existing segment audio. NEEDS DIARIZER: yes: 1 medium disagreement (0:40:45.08, user set Kurihara Sae, hint Yamauchi Yuna), 3 changed guest cues at 0:00:11.22 / 0:00:20.42 / 0:00:24.25 (the v01 tag edits), base cues warning.
