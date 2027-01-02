@@ -28,6 +28,92 @@ def _is_review_build(sh: Show, ver: str, stitched_data: dict) -> bool:
     return any(c.get("user_time") or c.get("review_note") or c.get("resolved") for c in cues)
 
 
+
+def _dlg_text(line):
+    return line.rstrip("\r\n").split(",", 9)[9] if line.count(",") >= 9 else None
+
+
+def _read_ass(ass):
+    raw = ass.read_bytes()
+    bom = raw.startswith(b"\xef\xbb\xbf")
+    lines = raw.decode("utf-8-sig").splitlines(keepends=True)
+    return lines, [i for i, l in enumerate(lines) if l.startswith("Dialogue:")], None, bom, None
+
+
+def plan_speakers(prev_cues, ass):
+    """Decide the speaker for each rebuilt Dialogue line. Returns (lines, idx, speakers, bom, how) where
+    speakers[j] is the speaker for line j (or None). Raises SystemExit when named cues cannot be matched."""
+    raw = ass.read_bytes()
+    bom = raw.startswith(b"\xef\xbb\xbf")
+    lines = raw.decode("utf-8-sig").splitlines(keepends=True)
+    idx = [i for i, l in enumerate(lines) if l.startswith("Dialogue:")]
+    P = prev_cues
+    if len(idx) != len(P):
+        named = sum(1 for c in P if (c.get("speaker") or c.get("name") or "Member") != "Member")
+        if named:
+            raise SystemExit(f"gate: STOP speaker carry-over: the rebuilt ASS has {len(idx)} lines but the previous "
+                             f"cues file has {len(P)} cues ({named} named); refusing to rebuild from the pre-onset ASS "
+                             "and lose speaker names")
+        return lines, idx, [None] * len(idx), bom, "skipped (cue counts differ, previous cues all Member)"
+    def en(c):
+        return str(c.get("en") or c.get("text_en") or c.get("text") or "")
+    texts = [_dlg_text(lines[i]) for i in idx]
+    # Same count: the gate itself zips ASS lines with cues by position, so position is the alignment.
+    # Later EN edits (subs set) change some texts without moving cues; only a wholesale mismatch is unsafe.
+    diff = sum(1 for j in range(len(P)) if texts[j] != en(P[j]))
+    by_pos = diff <= max(5, len(P) // 20)
+    mapping = {}
+    if by_pos:
+        mapping = {j: j for j in range(len(P))}
+    else:
+        from collections import defaultdict
+        m = defaultdict(list)
+        for j, c in enumerate(P):
+            m[en(c)].append(j)
+        unmatched = []
+        for j, t in enumerate(texts):
+            if t == en(P[j]):
+                mapping[j] = j
+            elif len(m.get(t, [])) == 1:
+                mapping[j] = m[t][0]
+            else:
+                unmatched.append(j)
+        if unmatched:
+            raise SystemExit(f"gate: STOP speaker carry-over: {len(unmatched)} rebuilt lines cannot be matched to the "
+                             f"previous cues (first ASS line #{unmatched[0] + 1}); refusing to lose speaker names")
+    spk = [(P[mapping[j]].get("speaker") or P[mapping[j]].get("name")) for j in range(len(idx))]
+    how = "by position" if by_pos else "by EN text"
+    if by_pos and diff:
+        how += f", {diff} line(s) with edited EN"
+    return lines, idx, spk, bom, how
+
+
+def carry_speakers(prev_cues, ass, stitched_cues, plan=None):
+    """Write the speakers from plan_speakers onto the rebuilt ASS and the stitched cues."""
+    # Always edit the rebuilt ASS itself (onset fix may have moved times); the plan only supplies speakers.
+    lines, idx, _, bom, _ = _read_ass(ass)
+    spk, how = (plan[2], plan[4]) if plan else plan_speakers(prev_cues, ass)[2::2]
+    if len(spk) != len(idx):
+        raise SystemExit(f"gate: STOP speaker carry-over: rebuilt {ass.name} has {len(idx)} lines, expected {len(spk)}")
+    if how.startswith("skipped"):
+        return "speaker carry-over: " + how
+    changed = 0
+    for j, i in enumerate(idx):
+        if not spk[j]:
+            continue
+        parts = lines[i].rstrip("\r\n").split(",", 9)
+        eol = lines[i][len(lines[i].rstrip("\r\n")):]
+        if parts[4] != spk[j]:
+            parts[4] = spk[j]; changed += 1
+            lines[i] = ",".join(parts) + eol
+        if j < len(stitched_cues):
+            stitched_cues[j]["name"] = spk[j]
+            if "speaker" in stitched_cues[j]:
+                stitched_cues[j]["speaker"] = spk[j]
+    ass.write_bytes((b"\xef\xbb\xbf" if bom else b"") + "".join(lines).encode("utf-8"))
+    return f"speaker carry-over: {changed} ASS Name field(s) restored from the previous cues ({how})"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="subs gate", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ver", help="version, e.g. v04")
@@ -52,6 +138,14 @@ def main(argv=None):
         stitched = sh.w / f"stitched_{a.ver}.json"
     S = json.load(open(stitched))
     is_review = _is_review_build(sh, a.ver, S)
+    # Speakers tagged after the first build live in versions/<ver>_cues.json, not in <ver>_pre_onset.ass.
+    prev_cues = None
+    _cj0 = V / f"{a.ver}_cues.json"
+    if _cj0.exists():
+        try:
+            prev_cues = json.load(open(_cj0, encoding="utf-8-sig")).get("cues")
+        except Exception:
+            prev_cues = None
 
     # Prepare documented inter-segment gaps before changing any subtitle timings.
     # Existing manual entries remain intact; generated entries never enter talk segments.
@@ -79,6 +173,14 @@ def main(argv=None):
         auto_gaps = current
     else:
         auto_gaps = None
+
+    # Check the speaker carry-over before the rebuild touches <ver>.ass, so a refusal leaves it unchanged.
+    speaker_plan = None
+    if pre.exists() and prev_cues is not None:
+        speaker_plan = plan_speakers(prev_cues, pre)
+        if len(speaker_plan[1]) != len(S["cues"]):
+            raise SystemExit(f"gate: STOP speaker carry-over: {pre.name} has {len(speaker_plan[1])} lines but "
+                             f"{stitched.name} has {len(S['cues'])} cues; refusing to rebuild and lose speaker names")
 
     og = script("onset_gate.py")
     fix_json = L / f"onset_{a.ver}_fix.json"
@@ -113,6 +215,8 @@ def main(argv=None):
     run([sys.executable, og, ass, *sh.asr_args()], cwd=sh.w, out=L / f"onset_gate_{a.ver}.txt", check=False)
     last = open(L / f"onset_gate_{a.ver}.txt").read().strip().splitlines()[-1]
     lead = int(re.search(r"LEAD (\d+)", last).group(1)); print(last)
+    if ran_pre and prev_cues is not None:
+        print(carry_speakers(prev_cues, ass, S["cues"], speaker_plan))
     D = [l for l in open(ass, encoding="utf-8-sig") if l.startswith("Dialogue:")]
     C = S["cues"]
     assert len(D) == len(C), (len(D), len(C))

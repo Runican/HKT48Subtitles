@@ -64,6 +64,7 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 | `subs set --ver V (--at T \| --key K) [--speaker N] [--ja T] [--en T]` / `--file TSV` | after gate | small edits applied to `stitched_<ver>.json`, `versions/<ver>_cues.json`, `versions/<ver>.ass` and the identical root ASS; ASS BOM/line endings kept |
 | `subs handoff passd\|lore\|publish\|remap-diarizer --ver V [-o FILE]` | handoffs | ready-to-send Markdown with paths, sha256s, counts, gate and cues-diff summary; prints only |
 | `subs status` | any time | read-only one-screen summary of where the workdir is and the next step |
+| `subs plan --workdir DIR [--phase NAME] [-o OUT] [--status]` | dispatch | fixed per-phase worker briefs: `1a`, `1b-pack`, `1b-verify-NN` (1-2 review batches each), `1b-apply`, `2`, `3`; `--status` prints the next phase |
 | `subs diar-remap --ver V [--from passd]` | after gate | thin wrapper around Diarizer's `remap.py`; echoes its last line |
 
 ## Recovery checkpoints and pre-gate gaps
@@ -253,3 +254,34 @@ Quiet-acoustic shows (low-band contrast IQR < 0.22, or `--quiet-fallback on`) ad
 `auto` applies it only on the quiet-acoustic fallback, where the whole-show base scan exists. On regular stages only sparse probe text exists, and forcing it with `--cue-refine on` gave no gain there (the probe-text boundaries already sit within a few seconds of the lead-in cues), so it stays off by default for them. Changes are printed as `cue:` lines and recorded in the segment notes and the method string. `--cue-refine off` disables it.
 
 Tests: `python3 tests/test_finder.py` (copies with cached features under `/workspace/tmp/finder-test/tests/`).
+
+## Phase briefs: `subs plan`
+
+`subs plan --workdir DIR [--phase NAME] [-o OUT] [--ver v01]` writes one ready-to-dispatch worker brief per phase from a fixed plan, filled from `subs.json` (title, slug = workdir name, cast, repo path) and the files present. Default `OUT` is `<workdir>/plan`. Without `--phase` it writes every brief; `--phase NAME` writes one. Phases:
+
+- `1a`: segment map, prep, `subs vmcheck`, large-v3 ASR only (pause if the VM is busy, never downgrade), `post-asr`, `init-allow-gaps`. Stops there.
+- `1b-pack`: `subs recover` + `subs review-pack`, exits as soon as the pack is written.
+- `1b-verify-NN`: one brief per 1-2 review-pack batches, computed from the actual `review/pack_v01_raw_NN.tsv` files (pairs 01-02, 03-04, ...; a lone last batch gets its own brief). `--phase 1b-verify` writes all of them; `--phase 1b-verify-04` writes the brief that contains batch 04. Never more than 2 batches per brief.
+- `1b-apply`: `subs review-apply`, empty-segment check, and `subs handoff passd` / `subs handoff lore` written to files. No messaging.
+- `2`: translation only (`tl-pack`, translate, `tl-apply`), stops after `tl-apply`.
+- `3`: build, `subs pregate` before gate #1, `subs gate --earlystart --promote`, `subs thankyou-retime --apply`, re-gate, then stop and report. No remap, no messaging.
+
+Every brief states its exact stop point, forbids per-show scripts (use toolkit commands; if one is missing or broken, stop and report), forbids messaging agents, and says what to report. Briefs are short (about 1.5-2 KB). `subs plan --workdir DIR --status` prints the next phase from the files present (`1a`, `1b-pack`, `1b-verify-NN` for the first unfilled pair, `1b-apply`, `2`, `3`, or `done`). `subs plan` only writes brief files.
+
+Dispatch: the parent gives each worker exactly one brief, verbatim, and starts the next brief only after the previous worker reports. Do not merge phases or give a verify worker more than its listed batches.
+
+## tl-apply key drift
+
+`subs tl-apply --ver V [--realign] [--draft FILE ...]` never shifts lines by position. It compares each batch row's JA (and start) with the cue its key names:
+
+- A row deleted with its key kept: refused, and every missing key is listed, so only those lines are re-translated and added back with their own key.
+- Rows deleted and later keys renumbered: the rows' JA no longer matches their keys. tl-apply refuses and reports the drift plus the keys that have no row once the rows are matched back by JA (+ start; repeated lines are separated by start, then by neighbours). `--realign` applies that mapping in memory (batch files are not rewritten) and regroups rows into their packed batches; it still refuses if keys remain missing.
+- A drifted row whose JA matches several cues, or none, is refused as unsafe rather than guessed.
+- `--draft FILE ...` takes separate translation drafts (`key`, `en`[, `note`], or `key`, `start`, `ja`, `en`[, `note`]) and maps them onto the packed batches in memory. With `ja`/`start` columns, shifted keys are matched by JA and the missing keys are named exactly (on 261229 KIV4: 659 and 939). Without JA, a draft whose keys run consecutively but has fewer rows than cues is refused with a warning that lines were omitted and later keys renumbered, because the missing lines cannot be identified from keys alone.
+
+If only the EN column was shifted while keys, JA and start stayed in place, the rows still match their cues and the drift cannot be detected; the tail rows then show blank EN.
+
+## Gate speaker carry-over
+
+A (re-)gate rebuilds `versions/<ver>.ass` from `versions/<ver>_pre_onset.ass`, which predates speaker tagging. When `versions/<ver>_cues.json` already exists, the gate now carries each cue's speaker from it onto the rebuilt ASS Name field and onto the cues written back, matching by position when the Dialogue text equals the cue EN, otherwise by unique EN text. The check runs before the rebuild, so if named cues cannot be matched (count mismatch or ambiguous text) the gate stops with `STOP speaker carry-over` and leaves `<ver>.ass` unchanged. A first gate with no previous `<ver>_cues.json` behaves as before. BOM and line endings are kept.
+

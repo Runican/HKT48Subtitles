@@ -34,6 +34,7 @@ COMMANDS = {
     "set": ("setcmd", "small post-gate edits (speaker/JA/EN) across stitched, cues, ASS and promoted root ASS"),
     "handoff": ("handoff", "print a ready-to-send handoff message: passd | lore | publish | remap-diarizer"),
     "status": ("status", "read-only one-screen summary of where a workdir is and the next step"),
+    "plan": ("plan", "write fixed per-phase worker briefs (1a, 1b-pack, 1b-verify-NN, 1b-apply, 2, 3); --status = next phase"),
     "diar-remap": ("diar_remap", "thin wrapper around Diarizer's remap.py for a gated version"),
 }
 

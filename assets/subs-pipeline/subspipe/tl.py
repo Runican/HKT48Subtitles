@@ -188,10 +188,188 @@ def locked_warnings(entries, ja, en):
     return out
 
 
+
+# ---------------------------------------------------------------- key drift
+def _nja(s):
+    return re.sub(r"[\s、。，．,.!?！？…・「」『』\"'~〜ー\-]+", "", str(s or ""))
+
+
+def _nsec(s):
+    try:
+        return V.seconds(str(s).strip())
+    except Exception:
+        return None
+
+
+def check_drift(batches, rows_by_file, C, by_key):
+    """Detect rows whose key no longer identifies their cue (deleted rows with renumbered keys, shifted keys,
+    edited keys). Returns (realign, problems, notes).
+    realign: {(file, row_index): true_key} for rows safely re-identified by JA (+ start / key as tie-breakers).
+    Rows are never moved by position, so a missing line cannot shift later lines."""
+    realign, problems, notes = {}, [], []
+    ja_index = {}
+    for i, c in enumerate(C):
+        ja_index.setdefault(_nja(c.get("text_ja")), []).append(key_of(c, i))
+    starts = {key_of(c, i): c["start"] for i, c in enumerate(C)}
+    jas = {key_of(c, i): _nja(c.get("text_ja")) for i, c in enumerate(C)}
+    for b in batches:
+        rows = rows_by_file.get(b["file"])
+        if rows is None:
+            continue
+        bad = []
+        for ri, r in enumerate(rows):
+            k = r["key"]
+            if k in by_key and r.get("ja", "").strip() and _nja(r["ja"]) != jas[k]:
+                bad.append(ri)
+            elif k in by_key and r.get("start", "").strip() and _nsec(r["start"]) is not None \
+                    and abs(_nsec(r["start"]) - starts[k]) > 0.05:
+                bad.append(ri)   # same JA as its key but a different start: repeated line, shifted
+        if not bad:
+            continue
+        # rows that still match their key anchor the others
+        anchor = {ri: r["key"] for ri, r in enumerate(rows) if ri not in bad and r["key"] in by_key}
+        taken = set(anchor.values())
+        pending = {}
+        for ri in bad:
+            r = rows[ri]
+            cands = list(ja_index.get(_nja(r["ja"]), []))
+            st = _nsec(r.get("start"))
+            if len(cands) > 1 and st is not None:
+                close = [k for k in cands if abs(starts[k] - st) <= 0.05]
+                if close:
+                    cands = close
+            if len(cands) > 1 and st is None and r["key"] in cands:
+                cands = [r["key"]]
+            pending[ri] = cands
+        # neighbour consistency: prefer candidates that keep file order with anchored rows
+        order = [key_of(c, i) for i, c in enumerate(C)]
+        pos = {k: i for i, k in enumerate(order)}
+        changed = True
+        while changed:
+            changed = False
+            known = dict(anchor); known.update({ri: c[0] for ri, c in pending.items() if len(c) == 1})
+            for ri, cands in pending.items():
+                if len(cands) <= 1:
+                    continue
+                prev = [known[j] for j in sorted(known) if j < ri]
+                nxt = [known[j] for j in sorted(known) if j > ri]
+                lo = pos[prev[-1]] if prev else -1
+                hi = pos[nxt[0]] if nxt else len(order)
+                f = [k for k in cands if lo < pos[k] < hi]
+                if len(f) == 1:
+                    pending[ri] = f; changed = True
+        moved = []
+        for ri, cands in pending.items():
+            r = rows[ri]
+            if len(cands) == 1:
+                realign[(b["file"], ri)] = cands[0]
+                if cands[0] != r["key"]:
+                    moved.append(f"row {ri + 2} key {r['key']} -> {cands[0]}")
+            else:
+                problems.append(f"{b['file']}: row {ri + 2} (key {r['key']}, start {r.get('start')}) JA {r['ja'][:30]!r} "
+                                + (f"matches several cues {cands[:6]}; cannot realign safely" if cands else
+                                   "matches no cue JA (JA edited? put corrections in note ja=)"))
+        if moved:
+            notes.append(f"{b['file']}: {len(bad)} row(s) carry a key that does not match their JA; "
+                         f"realigned by JA: " + "; ".join(moved[:12]) + (" ..." if len(moved) > 12 else ""))
+    return realign, problems, notes
+
+
+def read_draft(p):
+    """Draft rows: key, en[, note]  or  key, start, ja, en[, note]  (optional header)."""
+    rows = []
+    with open(p, encoding="utf-8-sig", newline="") as f:
+        for ln in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+            if not ln or not any(x.strip() for x in ln):
+                continue
+            if ln[0].strip().lower() == "key":
+                continue
+            if len(ln) >= 4 and _nsec(ln[1]) is not None:
+                rows.append(dict(key=ln[0].strip(), start=ln[1], ja=ln[2], en=ln[3], note=ln[4] if len(ln) > 4 else ""))
+            else:
+                rows.append(dict(key=ln[0].strip(), start="", ja="", en=ln[1] if len(ln) > 1 else "",
+                                 note=ln[2] if len(ln) > 2 else ""))
+    return rows
+
+
+def draft_fill(drafts, batches, D, C, by_key):
+    """Map separate translation drafts (key, en) onto the packed batches, in memory.
+    Returns (rows_by_file, problems, notes). Missing keys are reported exactly; nothing is shifted."""
+    problems, notes = [], []
+    rows_by_file = {}
+    for b in batches:
+        p = D / b["file"]
+        rows_by_file[b["file"]] = read_batch(p) if p.exists() else None
+    order = [k for b in batches for k in b["keys"]]
+    jas = {key_of(c, i): _nja(c.get("text_ja")) for i, c in enumerate(C)}
+    where = {k: (b["file"], j) for b in batches for j, k in enumerate(b["keys"])}
+    drows = []
+    for p in drafts:
+        drows += [dict(r, file=Path(p).name) for r in read_draft(p)]
+    assigned, unknown, dup = {}, [], []
+    has_ja = any(r["ja"].strip() for r in drows)
+    if has_ja:
+        fake = {"file": "draft", "keys": order}
+        rl, probs, nt = check_drift([fake], {"draft": drows}, C, by_key)
+        problems += [x.replace("draft:", "draft:", 1) for x in probs]
+        for ri, r in enumerate(drows):
+            k = rl.get(("draft", ri), r["key"])
+            if k not in by_key:
+                unknown.append(r["key"]); continue
+            if k in assigned:
+                dup.append(k); continue
+            assigned[k] = r
+    else:
+        for r in drows:
+            k = r["key"]
+            if k not in by_key:
+                unknown.append(k); continue
+            if k in assigned:
+                dup.append(k); continue
+            assigned[k] = r
+        missing = [k for k in order if k not in assigned]
+        if missing and not unknown:
+            present = [k for k in order if k in assigned]
+            numeric = all(k.isdigit() for k in order)
+            consecutive = numeric and [int(k) for k in present] == list(range(int(order[0]), int(order[0]) + len(present)))
+            if consecutive and len(drows) == len(present):
+                # Keys run on without a gap, so the omitted lines were renumbered away: the absent key
+                # numbers are only the tail and are NOT the missing lines.
+                problems.append(f"draft: {len(present)} rows for {len(order)} keys, and the draft keys run consecutively, "
+                                "so lines were omitted and later keys renumbered (shifted). The missing lines cannot be "
+                                "identified from keys alone; nothing was applied. Re-export the draft with start and ja "
+                                "columns (key, start, ja, en[, note]) so rows are matched by JA, or fill the batch files.")
+            else:
+                problems.append(f"draft: {len(missing)} key(s) have no draft row: {', '.join(missing)}. "
+                                "Translate only these keys and add them with their own key (never renumber).")
+    if unknown:
+        problems.append(f"draft: unknown keys {', '.join(unknown[:20])}")
+    if dup:
+        problems.append(f"draft: duplicate keys {', '.join(sorted(set(dup))[:20])}")
+    if not problems:
+        miss = [k for k in order if k not in assigned]
+        if miss:
+            problems.append(f"draft: {len(miss)} key(s) have no draft row: {', '.join(miss)}")
+    for k, r in assigned.items():
+        bf, j = where[k]
+        rows = rows_by_file.get(bf)
+        if rows is None or j >= len(rows):
+            problems.append(f"{bf}: cannot place draft key {k}"); continue
+        rows[j]["en"] = r["en"]
+        if r.get("note"):
+            rows[j]["note"] = r["note"]
+    notes.append(f"draft: {len(assigned)} of {len(order)} keys mapped" + (" (by JA where keys drifted)" if has_ja else ""))
+    return rows_by_file, problems, notes
+
+
 def apply(argv):
     ap = argparse.ArgumentParser(prog="subs tl-apply", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ver", required=True); ap.add_argument("--workdir", default=".")
     ap.add_argument("--force", action="store_true", help="overwrite existing translated cues / en_maps / edits.json")
+    ap.add_argument("--draft", nargs="+", help="separate translation draft TSV(s): key, en[, note] or key, start, ja, en[, note]; "
+                    "mapped onto the packed batches in memory (batches are not rewritten)")
+    ap.add_argument("--realign", action="store_true", help="accept rows whose key does not match their JA when the JA "
+                    "(+ start) identifies exactly one cue; without it such drift is reported and refused")
     a = ap.parse_args(argv)
     sh = V.ReadShow(a.workdir); W = sh.w
     D = W / "tl" / a.ver; man_p = D / "manifest.json"
@@ -204,16 +382,71 @@ def apply(argv):
     S = json.loads(src.read_text(encoding="utf-8-sig")); C = S["cues"]
     by_key = {key_of(c, i): i for i, c in enumerate(C)}
     errs, filled, ja_fix, cast = [], {}, {}, cast_of(sh)
+    drift_notes = []
+    rows_by_file = {}
+    if a.draft:
+        rows_by_file, dp, dn = draft_fill(a.draft, man["batches"], D, C, by_key)
+        drift_notes += dn
+        if dp:
+            print(f"tl-apply {a.ver}: REFUSED, draft key drift, {len(dp)} problem(s)"); [print("  " + e) for e in dp[:40]]
+            [print("  " + n) for n in dn]
+            sys.exit(1)
+    else:
+        for b in man["batches"]:
+            p = D / b["file"]
+            rows_by_file[b["file"]] = read_batch(p) if p.exists() else None
+    realign, dprobs, dn = check_drift(man["batches"], rows_by_file, C, by_key)
+    drift_notes += dn
+    if dprobs or (realign and not a.realign):
+        print(f"tl-apply {a.ver}: REFUSED, key drift in {len(realign) + len(dprobs)} row(s)")
+        if realign and not dprobs:
+            owner = {k for b in man["batches"] for k in b["keys"]}
+            have = set()
+            for bf, rows in rows_by_file.items():
+                for ri, r in enumerate(rows or []):
+                    have.add(realign.get((bf, ri), r["key"]))
+            lost = [k for b in man["batches"] for k in b["keys"] if k not in have]
+            if lost:
+                print(f"  keys with no row after realignment ({len(lost)}): {', '.join(lost)}; re-translate only these and add them with their own key")
+        [print("  " + n) for n in dn]
+        [print("  " + e) for e in dprobs[:40]]
+        if realign and not a.realign:
+            print("  every drifted row can be matched to exactly one cue by its JA; rerun with --realign to apply that mapping")
+        sys.exit(1)
+    if realign:
+        for (bf, ri), k in realign.items():
+            rows_by_file[bf][ri] = dict(rows_by_file[bf][ri], key=k)
+        # rows may have slid across batch files: put every row back into the batch that owns its key
+        owner = {k: b["file"] for b in man["batches"] for k in b["keys"]}
+        pool = [r for b in man["batches"] if rows_by_file.get(b["file"]) is not None for r in rows_by_file[b["file"]]]
+        regrouped = {b["file"]: [] for b in man["batches"] if rows_by_file.get(b["file"]) is not None}
+        stray = []
+        for r in pool:
+            bf = owner.get(r["key"])
+            if bf in regrouped:
+                regrouped[bf].append(r)
+            else:
+                stray.append(r["key"])
+        if stray:
+            print(f"tl-apply {a.ver}: REFUSED, rows with unknown keys after realign: {', '.join(stray[:20])}")
+            sys.exit(1)
+        rank = {k: i for i, k in enumerate(k for b in man["batches"] for k in b["keys"])}
+        for bf in regrouped:
+            regrouped[bf].sort(key=lambda r: rank[r["key"]])
+        rows_by_file.update(regrouped)
+        drift_notes.append("realigned rows regrouped into their packed batches (in memory; batch files unchanged)")
     for b in man["batches"]:
         p = D / b["file"]
-        if not p.exists():
+        rows = rows_by_file.get(b["file"])
+        if rows is None:
             errs.append(f"{b['file']}: missing"); continue
-        rows = read_batch(p)
         keys = [r["key"] for r in rows]
         if keys != b["keys"]:
             miss = [k for k in b["keys"] if k not in keys]; extra = [k for k in keys if k not in b["keys"]]
-            errs.append(f"{b['file']}: keys differ (rows {len(keys)} vs {len(b['keys'])}; missing {miss[:5]}; extra {extra[:5]}"
-                        + ("; order changed" if not miss and not extra else "") + ")")
+            errs.append(f"{b['file']}: keys differ (rows {len(keys)} vs {len(b['keys'])}; missing {len(miss)}: {', '.join(miss) or '-'}; "
+                        f"extra {len(extra)}: {', '.join(extra) or '-'}"
+                        + ("; order changed" if not miss and not extra else "") + ")"
+                        + ("; re-translate only the missing keys and add them with their own key (never renumber)" if miss else ""))
         for r in rows:
             k = r["key"]
             if k not in by_key:
@@ -289,6 +522,8 @@ def apply(argv):
     if skipped:
         (D / "skipped.tsv").write_text("key\tstart\treason\tja\n" + "".join("\t".join(map(clean, s)) + "\n" for s in skipped), encoding="utf-8")
     em = write_en_maps(sh, a.ver, S, out, skipped, a.force)
+    for n in drift_notes:
+        print("  " + n)
     print(f"tl-apply {a.ver}: {len(out)} translated, {len(skipped)} skipped, {len(changed_spk)} speaker changes, "
           f"{len(changed_ja)} JA corrections from notes")
     for s_ in changed_ja:
