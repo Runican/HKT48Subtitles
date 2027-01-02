@@ -1,0 +1,26 @@
+cue_start	cue_end	segment	text	ja_text	main_speaker	main_confidence	second_voice	change_from	change_to	change_time	conf	margin	sl	sr	n_cands	source_mode	cat
+0:25:04.70	0:25:08.40	intro	Let's start with Hiiro.	まずはひいろからお願いします	Ishibashi Ibuki	medium	?			0:25:05.11	0.996	2.2287	0.483180			e17_flag	overlap
+0:35:06.57	0:35:10.46	intro	I want to keep greeting Aichi lots from now on.	これからも愛知さんにたくさん挨拶したいなって思います	Ihara Hanna	medium	?			0:35:06.57	0.995	1.6449	0.551282			e17_flag	overlap
+0:36:14.66	0:36:17.98	intro	cheer for her properly.	対にしっかりと応援したいなって思います	Morisaki Saaya	medium	?			0:36:16.70	0.992	1.3737	0.641115			e17_flag	overlap
+0:42:36.44	0:42:39.42	intro	And the seriousness... it starts off all serious,	で なんか深刻さが オープニングされた	Member	unsure	?			0:42:37.41	0.99	1.4597	0.509405			e17_flag	overlap
+1:05:19.06	1:05:22.12	unit_mc	but nobody told me a hunter was coming!	でもハンター来るなんて聞いてないんだけど	Kurihara Sae	medium	?			1:05:19.06	0.995	1.9018	0.497458			e17_flag	overlap
+1:06:14.52	1:06:17.18	unit_mc	Someday, really, for a long time...	いつかね、本当にさ、ずっとさ	Ichimura Airi	medium	?			1:06:14.52	0.99	1.4258	0.512881			e17_flag	overlap
+1:07:06.12	1:07:10.14	unit_mc	So, anyway, I... Yueru-chan is graduating first, right?	それでね、その、私、ゆえるちゃんなんか卒業先じゃん	Sakamoto Rino	medium	?			1:07:06.12	0.992	1.4172	0.590447			e17_flag	overlap
+1:07:56.80	1:07:59.06	unit_mc	I'm happy. Super cute.	嬉しい 超可愛かったよ	Kurihara Sae	unsure	?			1:07:56.87	0.993	1.626	0.522839			e17_flag	overlap
+1:21:56.13	1:22:00.71	mc2	Reia! It seems Reia-chan and the people who love... are different, huh?	レイア!レイアちゃんと愛する人間は違うんだってね	Member	unsure	?			1:21:56.13	0.999	3.5493	0.533816			e17_flag	overlap
+1:22:23.49	1:22:27.52	mc2	Please, go ahead, senior, senior, senior!	やってください先輩先輩先輩	Ichimura Airi	medium	?			1:22:23.51	0.988	1.2659	0.589773			e17_flag	overlap
+1:22:45.33	1:22:49.19	mc2	You held back your laughter for me.	あの笑いを我慢してくれた	Yamauchi Yuna	medium	?			1:22:45.33	0.998	1.7568	0.589207			e17_flag	overlap
+1:23:23.05	1:23:27.19	mc2	and today Han-chan gave a wonderful birthday present.	今日はんちゃんがすごいお誕生日のプレゼントをお渡しして	Kitagawa Hiiro	medium	?			1:23:23.05	0.976	1.5513	0.385563			e17_flag	overlap
+1:24:08.26	1:24:13.26	mc2	On that paper it said, "Happy birthday, Aichi,"	あの紙に愛知さんお誕生日おめでとうって書いてあって	Ichimura Airi	medium	?			1:24:08.43	0.991	1.3946	0.580877			e17_flag	overlap
+1:24:33.86	1:24:37.18	mc2	and someone had worked really hard writing on... for the capsule toy,	すごいガチャガチャを一生懸命書いてて	Ichimura Airi	medium	?			1:24:33.86	0.994	2.1082	0.476437			e17_flag	overlap
+1:25:35.90	1:25:39.98	mc2	None of my generation came. Only Saaya came for me.	同期誰も来てなくてサーヤだけ来てくれて	Ichimura Airi	medium	?			1:25:35.90	0.986	1.6923	0.454349			e17_flag	overlap
+1:25:54.00	1:25:57.94	mc2	so I'll keep doing so. Thank you. Yes, the 6th	したいですしよろしくお願いしますありがとうございます そうですね6期	Ichimura Airi	medium	?			1:25:54.03	0.954	1.7029	0.318918			e17_flag	overlap
+1:28:02.48	1:28:07.76	mc2	and when she talks with the juniors, she becomes like the head of Ichimura Village,	後輩で話すときは一村五天みたいになっちゃうからさ	Sakamoto Rino	medium	?			1:28:02.48	0.999	2.2615	0.542182			e17_flag	overlap
+1:30:03.92	1:30:06.48	mc2	There was a lighting ceremony,	点灯式があったので	Kurihara Sae	medium	?			1:30:04.11	0.991	1.6217	0.490675			e17_flag	overlap
+1:53:35.65	1:53:39.79	mc3	Stop it! It's not a goodbye or anything. Everything's totally fine.	やめろ!バイバイとかじゃないのよ。全然いいから。	Ichimura Airi	medium	?			1:53:35.65	0.999	2.1500	0.570037			e17_flag	overlap
+2:00:09.47	2:00:14.12	mc3	Wouldn't it be someone who studies art skills somewhere?	やっぱり絵を学ぶスキルをどこかで学ぶ人じゃない?	Toyonaga Aki	medium	?			2:00:09.89	1.0	2.5390	0.577348			e17_flag	overlap
+2:03:01.62	2:03:05.08	mc3	I'm thinking of taking them somewhere and paying for everything.	ちゃんと全額おごりでどっか連れて行こうかなって	Ichimura Airi	medium	?			2:03:01.62	0.988	2.6678	0.409144			e17_flag	overlap
+2:03:05.16	2:03:07.76	mc3	You can't join, you can't join!	入れません入れません	Member	unsure	?			2:03:05.16	0.989	1.979	0.435151			e17_flag	overlap
+2:04:30.63	2:04:34.22	mc3	Seriously, if we're going to a dome, we can do it right away.	知りまじでドームに行くならすぐできるよ	Toyonaga Aki	medium	?			2:04:30.63	0.999	1.8717	0.679017			e17_flag	overlap
+2:04:35.08	2:04:38.94	mc3	KIV is also like, "We're aiming for a dome!"	KIVもなんかドーム目指すぜみたいな	Shibui Mina	medium	?			2:04:35.08	0.994	1.7049	0.521921			e17_flag	overlap
+2:37:04.08	2:37:10.48	insert	it was the best, and I got to say what I wanted in my speech,	最高で、スピーチも話したいこと話せたし	Ichimura Airi	medium	?			2:37:04.08	0.994	2.8596	0.46089			e17_flag	overlap

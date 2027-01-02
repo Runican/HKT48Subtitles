@@ -7536,6 +7536,119 @@
       "locked": true,
       "updated": "2027-01-02T15:14:13+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "song-zenjin-mitou",
+      "ja": [
+        "前人未踏"
+      ],
+      "en": "Zenjin Mitou",
+      "en_full": "Zenjin Mitou",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M02. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-ibitsu-na-shinju",
+      "ja": [
+        "いびつな真珠"
+      ],
+      "en": "Ibitsu na Shinju",
+      "en_full": "Ibitsu na Shinju",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M03. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-akogare-no-popstar",
+      "ja": [
+        "憧れのポップスター"
+      ],
+      "en": "Akogare no Popstar",
+      "en_full": "Akogare no Popstar",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M04. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-utsukushiki-mono",
+      "ja": [
+        "美しき者"
+      ],
+      "en": "Utsukushiki Mono",
+      "en_full": "Utsukushiki Mono",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M10. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-ai-wo-kure",
+      "ja": [
+        "アイヲクレ"
+      ],
+      "en": "Ai wo Kure",
+      "en_full": "Ai wo Kure",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M11. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-im-crying",
+      "ja": [
+        "I'm crying"
+      ],
+      "en": "I'm crying",
+      "en_full": "I'm crying",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M14. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "song-zutto-zutto",
+      "ja": [
+        "ずっと ずっと",
+        "ずっとずっと"
+      ],
+      "en": "Zutto Zutto",
+      "en_full": "Zutto Zutto",
+      "type": "song",
+      "team": null,
+      "reject": [],
+      "note": "Team H 6th Stage「目撃者」 M15. See sources/q-20270102-h6-mokugekisha-song-titles.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T20:21:59+01:00",
+      "updated_by": "verifier"
     }
   ],
   "updated": "2026-12-29T12:53:37+01:00"

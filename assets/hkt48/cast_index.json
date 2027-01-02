@@ -748,6 +748,36 @@
       "status": "graduate",
       "source": "https://www.hkt48.jp/news/2026/11/11367",
       "note": "Former Team H member. Graduation performance and activity ended 2026-11-03."
+    },
+    {
+      "id": "ito-yueru",
+      "en_full": "Ito Yueru",
+      "ja": "伊藤優絵瑠",
+      "nicks": [],
+      "team": null,
+      "gen": null,
+      "lookalikes": [],
+      "shows": [
+        "Mokugekisha"
+      ],
+      "status": "graduate",
+      "source": "https://www.hkt48.jp/news/2024/12/10197",
+      "note": "Former Team H member. Graduation performance and activity ended 2025-03-08."
+    },
+    {
+      "id": "kawahira-hijiri",
+      "en_full": "Kawahira Hijiri",
+      "ja": "川平聖",
+      "nicks": [],
+      "team": null,
+      "gen": null,
+      "lookalikes": [],
+      "shows": [
+        "Mokugekisha"
+      ],
+      "status": "graduate",
+      "source": "https://www.hkt48.jp/news/2024/12/10229",
+      "note": "Former Team H member. Graduation performance and activity ended 2025-03-22."
     }
   ]
 }
