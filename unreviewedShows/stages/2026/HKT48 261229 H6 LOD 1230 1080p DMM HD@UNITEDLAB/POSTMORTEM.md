@@ -34,3 +34,6 @@ Source: review/r1/review_decisions.jsonl. Times are the original v01 times. Conf
 - Intro thank-yous: most of the flagged intro thank-yous were misplaced, truncated, misattributed or false. These intro thank-you retimes are being handled by a separate toolkit change.
 - ASR near-mishearings: several lines shipped a literal translation of an odd ASR reading (1:32:13, 2:03:13, 2:07:03, 2:07:08), and three more had wrong names or a song title (0:31:39, 0:37:47, 0:40:45).
 - Unsure speaker hints: most corrected speaker tags had been left as Member because the voice hint was unsure; several were continuations of the neighbouring member's turn.
+
+## Review round 2 (2027-01-02, v03): re-review of 0:36:17
+- **0:36:17** `Thank you very much!` (Yanase Reia, v02 0:36:21.32) → `Reia-chan!` (Crowd, 0:36:17.52) + `Thank you!` ×2 (Yanase Reia, 0:36:21.14 and 0:36:22.19). **Why:** ASR collapsed a crowd name-call and a double ありがとうございます into one cheer-pinned thank-you; round 1 kept one. **Next time:** when `thankyou-retime` hears two ありがと in one gap, check for a double thanks before merging; the first hit here (~0:36:18.4) was actually the crowd's name call. Inserted thanks were tagged Crowd by the app's insert default; set to Yanase Reia (the member's thanks).

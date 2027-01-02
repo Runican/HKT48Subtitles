@@ -295,7 +295,9 @@ start	end	segment	current_tag	ja_text	hint_name	confidence	top_cos	margin	runner
 0:36:10.00	0:36:12.54	intro	Yanase Reia	正しく美しく弾ける楽器は30種類	Yanase Reia	medium	0.793	0.352	Kurihara Sae	Yanase Reia
 0:36:12.54	0:36:14.48	intro	Yanase Reia	オールマイティーな令和のレイヤ姫	Yanase Reia	medium	0.783	0.336	Kurihara Sae	Yanase Reia
 0:36:14.48	0:36:17.04	intro	Yanase Reia	神奈川県出身20歳の柳瀬レイヤです	Yanase Reia	medium	0.814	0.274	Yamauchi Yuna	Yanase Reia
-0:36:21.32	0:36:23.28	intro	Yanase Reia	ありがとうございます	unsure	unsure	0.587	0.191	Kurihara Sae	Yanase Reia
+0:36:17.52	0:36:19.08	intro	Crowd	れいあちゃん！	unsure	unsure	0.05	0.008	Ichimura Airi	Matsunaga Yui
+0:36:21.14	0:36:22.04	intro	Yanase Reia	ありがとうございます	unsure	unsure	0.348	0.093	Kurihara Sae	Yanase Reia
+0:36:22.19	0:36:23.19	intro	Yanase Reia	ありがとうございます	unsure	unsure	0.559	0.222	Kurihara Sae	Yanase Reia
 0:36:23.97	0:36:27.71	intro	Yanase Reia	私は今年本当にたくさんいろんなことがあって	Yanase Reia	medium	0.862	0.423	Yamauchi Yuna	Yanase Reia
 0:36:28.09	0:36:30.43	intro	Yanase Reia	ちょっとこの時間では振り返りきれないので	Yanase Reia	medium	0.855	0.393	Kurihara Sae	Yanase Reia
 0:36:30.43	0:36:34.39	intro	Yanase Reia	ぜひ今夜23時半から放送	Yanase Reia	medium	0.881	0.373	Kurihara Sae	Yanase Reia
