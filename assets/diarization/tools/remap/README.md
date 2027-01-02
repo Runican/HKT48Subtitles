@@ -137,6 +137,9 @@ gate, and reads the last stdout line.
   `remap_<to>_work/summary.json`).
 - `NEEDS AUDIO: ...`: Subtitleist asks Stage Manager for the listed slices and reruns with `--audio-dir`.
 
+A changed guest cue does not need Diarizer when only its tag and/or Japanese text changed, its window and hint are unchanged, and its tag equals its non-blank top_candidate and was not moved away from a guest.
+A base-cues warning about tags is only an info note when every differing base-cues tag equals that cue's non-blank top_candidate; base-cues count and timing mismatches still need Diarizer.
+
 Paths are box-specific (/workspace/work venvs and model), so this runs only on the shared box.
 
 ## Regression

@@ -24,6 +24,10 @@ CASES = [
          note="261228 audio is gone; re-embedded cues use the embeddings saved by the delivered remap"),
     dict(name="261228_v01", show="hkt48_20261228_kiv4_kokoten", to="v01", frm="passd", extra=[], dry_if_no_audio=True),
     dict(name="261229_v01", show="hkt48_20261229_h6_mokugekisha_1230", to="v01", frm="passd", extra=[]),
+    dict(name="261229_v02", show="hkt48_20261229_h6_mokugekisha_1230", to="v02", frm="v01", extra=[],
+         exact={"speaker_hints": "4c2a8a2cc7c0675d49cb1ca507ef67a21b76b958744a3591380d7209b8024dee",
+                "possible_overlaps": "a8d6d51219504d7a113f453a7f5a51768a7cb6b92669152f1c01f77d538b869a"},
+         verdict="NEEDS DIARIZER: yes: 1 medium disagreement"),
     dict(name="261227_v01", show="hkt48_20261227_h6_mokugekisha", to="v01", frm="passd", extra=[]),
     dict(name="261227_v02", show="hkt48_20261227_h6_mokugekisha", to="v02", frm="v01", extra=[]),
     dict(name="261226_v01", show="hkt48_20261226_kiv4_kokoten", to="v01", frm="passd", extra=[]),
@@ -146,6 +150,16 @@ def main():
                 d["cause"] = KNOWN.get((c["name"], kind, d["start"]), "UNEXPLAINED")
             cmp["unexplained"] = [d for d in cmp["diffs"] if d["cause"] == "UNEXPLAINED"]
             entry[kind] = cmp
+        if c.get("exact"):
+            bad_expect = []
+            for kind, expected in c["exact"].items():
+                mine = od / f"{kind}_{c['to']}.tsv"
+                if not mine.exists() or sha(mine) != expected:
+                    bad_expect.append(f"{kind} does not match expected sha256 {expected}")
+            last = r.stdout.splitlines()[-1] if r.stdout.splitlines() else ""
+            if c.get("verdict") and last != c["verdict"]:
+                bad_expect.append(f"verdict {last!r}, expected {c['verdict']!r}")
+            entry["expectation_failures"] = bad_expect
         fh = od / f"speaker_hints_review_fullname_{c['to']}.tsv"
         entry["fullname_identical_to_hints"] = fh.exists() and sha(fh) == sha(od / f"speaker_hints_{c['to']}.tsv")
         report.append(entry)
@@ -160,6 +174,10 @@ def main():
                       f"unexplained={len(x['unexplained'])}")
                 for d in x["diffs"]:
                     print(f"      {d['start']} {d['columns']} {d['mine_ref']} -> {d['cause']}")
+        for failure in entry.get("expectation_failures", []):
+            print(f"   EXPECTATION FAILED: {failure}")
+        if r.stdout.splitlines():
+            print("   " + r.stdout.splitlines()[-1])
     changed = []
     for show, h in before.items():
         now = show_hashes(W / show)
@@ -168,8 +186,9 @@ def main():
     (OUT / "regression_report.json").write_text(json.dumps(dict(report=report, show_files_changed=changed),
                                                            ensure_ascii=False, indent=1), encoding="utf-8")
     bad = [e["case"] for e in report if any(e.get(k, {}).get("unexplained") for k in ("speaker_hints", "possible_overlaps"))]
+    failed = [e["case"] for e in report if e.get("expectation_failures")]
     print("cases with unexplained differences:", bad or "none")
-    return 1 if bad or changed else 0
+    return 1 if bad or changed or failed else 0
 
 
 if __name__ == "__main__":

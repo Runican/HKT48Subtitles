@@ -97,6 +97,29 @@ def guest_change_list(d, H0):
     return ch
 
 
+def agrees_with_top(tag, top):
+    return bool(top and str(top).strip() and tag == top)
+
+
+def guest_agrees(d, H0, guests, top, hint, confidence):
+    """True for a carried tag/text-only change whose tag is the unchanged top candidate."""
+    if d["kind"] != "unchanged" or d["action"] != "carried" or len(d["old_idx"]) != 1:
+        return False
+    p = H0[d["old_idx"][0] + 1]
+    ch = guest_change_list(d, H0)
+    if not ch or not set(ch) <= {"retagged", "text changed"}:
+        return False
+    if (p[0], p[1]) != (d["start"], d["end"]) or d["seg_changed"] or d["pool_changed"]:
+        return False
+    if (p[5], p[6]) != (hint, confidence):
+        return False
+    if p[3] in guests and d["current_tag"] not in guests:
+        return False
+    if len(p) > 10 and p[10] != top:
+        return False
+    return agrees_with_top(d["current_tag"], top)
+
+
 def vnum(v):
     m = re.fullmatch(r"v(\d+)", v or "")
     return int(m[1]) if m else None
@@ -251,19 +274,24 @@ def run(a, t_start):
     base_has_top = base_hdr == HINT_HDR_11
     old = base_rows_to_cues(H0)
     base_warn = []
+    base_structural_warn = False
+    base_tag_changes = []
     if base_label != "passd":
         bc = S / "versions" / f"{base_label}_cues.json"
         if bc.exists():
             bcl = load_cues(bc)
             if len(bcl) != len(old):
+                base_structural_warn = True
                 base_warn.append(f"{bc.name} has {len(bcl)} cues, base hints have {len(old)}")
             else:
                 mism = [i for i, (c, o) in enumerate(zip(bcl, old))
                         if (fmt(c["start"]), fmt(c["end"])) != (fmt(o["start"]), fmt(o["end"]))]
                 tagm = [i for i, (c, o) in enumerate(zip(bcl, old)) if cue_speaker(c) != o["tag"]]
                 if mism:
+                    base_structural_warn = True
                     base_warn.append(f"{bc.name} timing differs from base hints on {len(mism)} cue(s)")
                 if tagm:
+                    base_tag_changes = [(i, cue_speaker(bcl[i])) for i in tagm]
                     base_warn.append(f"{bc.name} differs from the signed-off base hints (tags) on "
                                      + ", ".join(H0[i + 1][0] for i in tagm[:5]) + (" ..." if len(tagm) > 5 else "")
                                      + "; the base hints are authoritative")
@@ -339,6 +367,16 @@ def run(a, t_start):
             top_note = ("base file has 10 columns; top_candidate recovered from stored Pass D / earlier remap "
                         "scores for %d of %d base cues, else the carried medium hint, the re-embedded top, or blank"
                         % (len(top_src), len(H0) - 1))
+
+    def base_top(i):
+        h = H0[i + 1]
+        if base_has_top:
+            return h[10]
+        return top_src.get(i, "") or (h[5] if h[6] == "medium" else "")
+
+    # Count and timing mismatches still always need Diarizer.
+    base_needs = base_structural_warn or any(
+        not agrees_with_top(tag, base_top(i)) for i, tag in base_tag_changes)
 
     # ---------- decide actions ----------
     details = []
@@ -455,13 +493,21 @@ def run(a, t_start):
                 early.append(plural(ndrop, "dropped overlap flag"))
         else:
             early.append("missing base overlap file")
-        ng = sum(1 for d in details
-                 if (d["segment"] in GW or d["current_tag"] in GUESTS or d["pool_changed"]
-                     or any(H0[i + 1][3] in GUESTS for i in d["old_idx"]))
-                 and guest_change_list(d, H0))
+        ng = 0
+        for d in details:
+            if not ((d["segment"] in GW or d["current_tag"] in GUESTS or d["pool_changed"]
+                     or any(H0[i + 1][3] in GUESTS for i in d["old_idx"])) and guest_change_list(d, H0)):
+                continue
+            if d["action"] == "carried" and len(d["old_idx"]) == 1:
+                i = d["old_idx"][0]
+                p = H0[i + 1]
+                hint, conf = ("unsure", "unsure") if d["blocked"] and p[6] != "unsure" else (p[5], p[6])
+                if guest_agrees(d, H0, GUESTS, base_top(i), hint, conf):
+                    continue
+            ng += 1
         if ng:
             early.append(plural(ng, "changed guest cue"))
-        if base_warn:
+        if base_needs:
             early.append("base cues warning")
         if alignment_warn:
             early.append("alignment ambiguity")
@@ -756,7 +802,7 @@ def run(a, t_start):
 
     # ---------- who needs to review ----------
     warnings_now = []
-    if base_warn:
+    if base_needs:
         warnings_now.append("base cues warning")
     centroid_warning = cok is None or cok != cn
     if centroid_warning:
@@ -785,7 +831,10 @@ def run(a, t_start):
         if ch:
             g = guest_starts.get(id(d)) or dict(start=d["start"], segment=d["segment"], tag=d["current_tag"],
                                                 hint=d["hint"], confidence=d["confidence"])
-            guest_changed.append(dict(g, previous_tags=[x["tag"] for x in d["previous"]], changes=ch))
+            ok = guest_agrees(d, H0, GUESTS, d["top_candidate"], d["hint"], d["confidence"])
+            guest_changed.append(dict(g, previous_tags=[x["tag"] for x in d["previous"]], changes=ch,
+                                      agrees=ok, triggers=not ok))
+    guest_triggers = [g for g in guest_changed if g["triggers"]]
 
     reasons = []
     for items, one, many in (
@@ -800,10 +849,10 @@ def run(a, t_start):
         reasons.append(plural(n_retimed, "retimed overlap flag"))
     if weak_flags:
         reasons.append(plural(len(weak_flags), "weak overlap flag"))
-    if guest_changed:
-        reasons.append(plural(len(guest_changed), "changed guest cue") + " at "
-                       + " / ".join(g["start"] for g in guest_changed[:4])
-                       + (f" / {len(guest_changed) - 4} more" if len(guest_changed) > 4 else ""))
+    if guest_triggers:
+        reasons.append(plural(len(guest_triggers), "changed guest cue") + " at "
+                       + " / ".join(g["start"] for g in guest_triggers[:4])
+                       + (f" / {len(guest_triggers) - 4} more" if len(guest_triggers) > 4 else ""))
     reasons.extend(warnings_now)
     if not hash_ok:
         reasons.insert(0, "input, Pass D, bank or diar_common files changed during the run")
@@ -814,7 +863,7 @@ def run(a, t_start):
                ov_changes=ov_changes, ov_notes=ov_notes, weak=weak_flags, ov_check=ov_check, guest_diag=guest_diag,
                GUESTS=GUESTS, GW=GW, cent_src=cent_src, cent_ok=(cok, cn), audio=audio, audio_check=audio_check,
                hash_ok=hash_ok, H_start=H_start, base_warn=base_warn, top_note=top_note, replay=replay is not None,
-               base_has_top=base_has_top)
+               base_has_top=base_has_top, base_needs=base_needs)
     outputs["notes"].write_text(write_notes(ctx), encoding="utf-8")
     strip = lambda d: {k: v for k, v in d.items() if k != "row"}
     (work / f"remap_{to}_detail.json").write_text(json.dumps([strip(d) for d in details], ensure_ascii=False, indent=1),
@@ -839,7 +888,9 @@ def run(a, t_start):
                    hashes_ok=hash_ok, git_start=G_start, git_end=G_end, base_warnings=base_warn,
                    top_candidate_note=top_note, outputs=out_sha, out_dir=str(out_dir), elapsed_s=elapsed,
                    replay_embeddings=replay is not None, guest_cues_total=guest_total,
-                    guest_changed=guest_changed, alignment_warnings=alignment_warn, warnings=warnings_now,
+                    guest_changed=guest_changed, guest_trigger_count=len(guest_triggers),
+                    base_cues_info_only=bool(base_warn and not base_needs),
+                    alignment_warnings=alignment_warn, warnings=warnings_now,
                     needs_diarizer=bool(reasons), needs_diarizer_reasons=[" ".join(r.split()) for r in reasons])
     (work / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     (work / f"remap_{to}.log").write_text("\n".join(log + [json.dumps(dict(elapsed_s=elapsed, outputs=out_sha))]) + "\n",
@@ -884,15 +935,25 @@ def short_summary(s):
     for n in s["overlap_notes"][:2]:
         L.append("  " + n)
     gc = s["guest_changed"]
-    L.append(f"guest cues: {s['guest_cues_total']} total, {len(gc)} changed:"
+    n_guest_triggers = sum(g["triggers"] for g in gc)
+    # Keep the existing short list, but make sure a triggering cue is not hidden behind agreeing ones.
+    shown = gc[:4]
+    hidden_triggers = [g for g in gc[4:] if g["triggers"]]
+    if hidden_triggers and not any(g["triggers"] for g in shown):
+        shown = gc[:3] + hidden_triggers[:1]
+    L.append(f"guest cues: {s['guest_cues_total']} total, {len(gc)} changed, {n_guest_triggers} triggering:"
              + (" " + ", ".join(f"{g['start']} {g['segment']} tag={g['tag']} hint={g['hint']}/{g['confidence']}"
-                                for g in gc[:4]) if gc else " none")
+                                + (" (agrees)" if g["agrees"] else "")
+                                for g in shown) if gc else " none")
              + (f" ... {len(gc) - 4} more in remap_{s['to']}_work/summary.json" if len(gc) > 4 else ""))
     if s["segment_relabels"]:
         L.append(f"segment relabels: {len(s['segment_relabels'])}: " + ", ".join(s["segment_relabels"][:4])
                  + (" ..." if len(s["segment_relabels"]) > 4 else ""))
     for w in s["base_warnings"]:
-        L.append("note: " + w)
+        if s.get("base_cues_info_only"):
+            L.append("info: " + w + " (changed tags match top_candidate; does not need Diarizer)")
+        else:
+            L.append("note: " + w)
     for w in s["alignment_warnings"]:
         L.append("note: alignment ambiguity " + w)
     for w in s["warnings"]:
@@ -979,7 +1040,10 @@ def write_notes(c):
     if c["top_note"]:
         p(f"Note: {c['top_note']}.")
     for w in c["base_warn"]:
-        p(f"Note: {w}.")
+        if c.get("base_needs", True):
+            p(f"Note: {w}.")
+        else:
+            p(f"Info: {w}. Changed tags match top_candidate; does not need Diarizer.")
     p()
     t = c["tiers"]
     dis = c["disagree"]
