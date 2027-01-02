@@ -1,0 +1,973 @@
+﻿[Script Info]
+Title: HKT48 261229 KIV4 LOD 1700 1080p DMM HD@UNITEDLAB
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,56,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.78,0:00:10.02,Default,Member,0,0,60,,We're about to start.
+Dialogue: 0,0:00:10.10,0:00:12.06,Default,Member,0,0,60,,At Team KIV's show,
+Dialogue: 0,0:00:12.14,0:00:15.08,Default,Yamakawa Maria,0,0,60,,before the show, we, the opening-act girls,
+Dialogue: 0,0:00:15.16,0:00:16.90,Default,Yamakawa Maria,0,0,60,,will perform a song for you.
+Dialogue: 0,0:00:18.05,0:00:19.23,Default,Tsurukawa Nachi,0,0,60,,I'm Tsurukawa Nachi.
+Dialogue: 0,0:00:21.96,0:00:23.36,Default,Yamakawa Maria,0,0,60,,I'm Yamakawa Maria.
+Dialogue: 0,0:00:26.38,0:00:27.05,Default,Member,0,0,60,,Now then,
+Dialogue: 0,0:00:27.13,0:00:28.07,Default,Member,0,0,60,,please listen to
+Dialogue: 0,0:00:28.51,0:00:29.49,Default,Member,0,0,60,,Tonari no Banana
+Dialogue: 0,0:03:05.00,0:03:05.35,Default,Member,0,0,60,,Done!
+Dialogue: 0,0:03:05.43,0:03:08.64,Default,Tsurukawa Nachi,0,0,60,,Okay, on the count of three, let's share our thanks with everyone!
+Dialogue: 0,0:03:08.72,0:03:09.68,Default,Member,0,0,60,,Ready, go!
+Dialogue: 0,0:03:10.25,0:03:10.66,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:03:10.74,0:03:11.58,Default,Member,0,0,60,,Urayamashita!
+Dialogue: 0,0:03:12.70,0:03:15.35,Default,Tsurukawa Nachi,0,0,60,,By the way, who was it that built Kinkaku-ji?
+Dialogue: 0,0:03:15.48,0:03:17.48,Default,Member,0,0,60,,You're still doing that, even at the very end?
+Dialogue: 0,0:03:17.56,0:03:18.32,Default,Member,0,0,60,,Well, then...
+Dialogue: 0,0:04:16.76,0:04:17.74,Default,Tsurukawa Nachi,0,0,60,,Team KIV's
+Dialogue: 0,0:04:17.82,0:04:19.48,Default,Member,0,0,60,,Koko ni Datte Tenshi wa Iru show
+Dialogue: 0,0:04:19.56,0:04:20.66,Default,Member,0,0,60,,is about to begin.
+Dialogue: 0,0:04:22.62,0:04:23.80,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:04:31.16,0:04:31.96,Default,Member,0,0,60,,HKT48
+Dialogue: 0,0:12:57.00,0:13:01.54,Default,Member,0,0,60,,You're listening to this broadcast right now,
+Dialogue: 0,0:13:02.34,0:13:06.80,Default,Member,0,0,60,,and for some reason, it feels like my heart might fly away.
+Dialogue: 0,0:13:09.10,0:13:12.32,Default,Member,0,0,60,,Hi! Today's DJ is Fukui Karen!
+Dialogue: 0,0:13:13.76,0:13:15.42,Default,Fukui Karen,0,0,60,,This one's from a listener, pen name Tsu-san!
+Dialogue: 0,0:13:15.50,0:13:17.97,Default,Fukui Karen,0,0,60,,Thank you for all the fun shows this year.
+Dialogue: 0,0:13:18.46,0:13:21.38,Default,Fukui Karen,0,0,60,,So that today's show is the most exciting one of the year,
+Dialogue: 0,0:13:21.46,0:13:22.70,Default,Fukui Karen,0,0,60,,I'll do my best with the calls.
+Dialogue: 0,0:13:22.78,0:13:23.52,Default,Fukui Karen,0,0,60,,Thank you!
+Dialogue: 0,0:13:23.60,0:13:25.48,Default,Fukui Karen,0,0,60,,Together with all of you,
+Dialogue: 0,0:13:25.56,0:13:27.86,Default,Fukui Karen,0,0,60,,let's cheer louder than ever this year!
+Dialogue: 0,0:13:30.86,0:13:33.78,Default,Member,0,0,60,,The DJ will surely be listening.
+Dialogue: 0,0:22:17.02,0:22:18.82,Default,Takemoto Kurumi,0,0,60,,Good evening, everyone! We're HKT48
+Dialogue: 0,0:22:18.90,0:22:21.06,Default,Member,0,0,60,,Team KIV!
+Dialogue: 0,0:22:26.77,0:22:28.39,Default,Takemoto Kurumi,0,0,60,,HKT48 Team KIV's
+Dialogue: 0,0:22:28.47,0:22:30.23,Default,Takemoto Kurumi,0,0,60,,Koko ni Datte Tenshi wa Iru show,
+Dialogue: 0,0:22:30.31,0:22:32.17,Default,Takemoto Kurumi,0,0,60,,the last show of the year,
+Dialogue: 0,0:22:37.54,0:22:39.66,Default,Takemoto Kurumi,0,0,60,,Koko ni Da... Aoi Tsuki ga Miteru kara,
+Dialogue: 0,0:22:39.74,0:22:40.60,Default,Takemoto Kurumi,0,0,60,,Radio Name,
+Dialogue: 0,0:22:40.68,0:22:42.14,Default,Takemoto Kurumi,0,0,60,,Koko ni Datte Tenshi wa Iru,
+Dialogue: 0,0:22:42.22,0:22:44.16,Default,Takemoto Kurumi,0,0,60,,and Cattleya no Hana wo Miru Tabi ni Omoidasu.
+Dialogue: 0,0:22:44.24,0:22:46.70,Default,Takemoto Kurumi,0,0,60,,You've just heard four songs in a row.
+Dialogue: 0,0:22:46.78,0:22:48.72,Default,Takemoto Kurumi,0,0,60,,Is everyone getting excited?
+Dialogue: 0,0:22:52.10,0:22:53.32,Default,Member,0,0,60,,Amazing, isn't it?
+Dialogue: 0,0:22:53.52,0:22:55.38,Default,Takemoto Kurumi,0,0,60,,Everyone, today,
+Dialogue: 0,0:22:55.46,0:22:57.32,Default,Takemoto Kurumi,0,0,60,,please give it everything you've got,
+Dialogue: 0,0:22:57.40,0:22:59.20,Default,Takemoto Kurumi,0,0,60,,and let's get really excited!
+Dialogue: 0,0:22:59.28,0:23:00.52,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,0:23:01.16,0:23:03.28,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,0:23:07.91,0:23:10.77,Default,Takemoto Kurumi,0,0,60,,All right, now we'd like to take a commemorative photo.
+Dialogue: 0,0:23:10.85,0:23:12.89,Default,Member,0,0,60,,You two from the opening act, come on over!
+Dialogue: 0,0:23:12.97,0:23:14.69,Default,Member,0,0,60,,Come on, come on, come on!
+Dialogue: 0,0:23:21.72,0:23:22.46,Default,Member,0,0,60,,Zawachi.
+Dialogue: 0,0:23:22.54,0:23:24.96,Default,Member,0,0,60,,Well, since it's the last one,
+Dialogue: 0,0:23:28.14,0:23:28.72,Default,Member,0,0,60,,the horse's last...
+Dialogue: 0,0:23:28.80,0:23:29.30,Default,Member,0,0,60,,Horse.
+Dialogue: 0,0:23:29.38,0:23:30.04,Default,Member,0,0,60,,Okay!
+Dialogue: 0,0:23:30.56,0:23:32.10,Default,Member,0,0,60,,Neigh!
+Dialogue: 0,0:23:38.64,0:23:38.96,Default,Member,0,0,60,,Koko-chan.
+Dialogue: 0,0:23:39.04,0:23:41.40,Default,Eguchi Kokoha,0,0,60,,Like 2026...
+Dialogue: 0,0:23:49.46,0:23:50.58,Default,Member,0,0,60,,It's all backed up.
+Dialogue: 0,0:24:01.59,0:24:02.77,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:24:02.94,0:24:03.50,Default,Member,0,0,60,,Okay,
+Dialogue: 0,0:24:04.18,0:24:06.41,Default,Member,0,0,60,,our eyes met.
+Dialogue: 0,0:24:06.49,0:24:07.51,Default,Member,0,0,60,,They did.
+Dialogue: 0,0:24:07.59,0:24:08.35,Default,Member,0,0,60,,Okay.
+Dialogue: 0,0:24:08.64,0:24:12.29,Default,Ishii Ayane,0,0,60,,A pretty pathetic sound came out, though.
+Dialogue: 0,0:24:12.37,0:24:13.83,Default,Ishii Ayane,0,0,60,,Next year, after all,
+Dialogue: 0,0:24:14.14,0:24:17.08,Default,Ishii Ayane,0,0,60,,we'll do our best as sheep, with all our might, so
+Dialogue: 0,0:24:17.26,0:24:18.44,Default,Ishii Ayane,0,0,60,,let's go "meh"!
+Dialogue: 0,0:24:18.52,0:24:19.02,Default,Member,0,0,60,,Meh!
+Dialogue: 0,0:24:19.96,0:24:21.16,Default,Akiyoshi Yuka,0,0,60,,Together with the horse,
+Dialogue: 0,0:24:21.24,0:24:22.64,Default,Member,0,0,60,,a face like that.
+Dialogue: 0,0:24:22.72,0:24:23.44,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:24:23.98,0:24:24.38,Default,Member,0,0,60,,Huh?
+Dialogue: 0,0:24:25.48,0:24:26.89,Default,Member,0,0,60,,What do you mean, horns?
+Dialogue: 0,0:24:27.24,0:24:27.80,Default,Member,0,0,60,,Horns?
+Dialogue: 0,0:24:34.14,0:24:35.32,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:24:37.58,0:24:38.90,Default,Takemoto Kurumi,0,0,60,,Thank you, both of you!
+Dialogue: 0,0:24:38.98,0:24:39.70,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:24:41.64,0:24:42.23,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:24:42.57,0:24:43.86,Default,Akiyoshi Yuka,0,0,60,,Have a happy New Year!
+Dialogue: 0,0:24:45.54,0:24:46.25,Default,Member,0,0,60,,That's true.
+Dialogue: 0,0:24:46.49,0:24:48.11,Default,Takemoto Kurumi,0,0,60,,Okay, so this photo
+Dialogue: 0,0:24:48.19,0:24:50.43,Default,Takemoto Kurumi,0,0,60,,will be sold in the lobby after the show,
+Dialogue: 0,0:24:50.51,0:24:52.69,Default,Takemoto Kurumi,0,0,60,,so please stop by and get one as a keepsake of today.
+Dialogue: 0,0:24:52.77,0:24:54.00,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,0:24:54.87,0:24:56.10,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,0:25:01.45,0:25:03.65,Default,Takemoto Kurumi,0,0,60,,Now, we'd like to do our self-introductions.
+Dialogue: 0,0:25:03.73,0:25:05.15,Default,Takemoto Kurumi,0,0,60,,Today's topic is
+Dialogue: 0,0:25:08.44,0:25:11.52,Default,Takemoto Kurumi,0,0,60,,"If you had to describe this year in one kanji."
+Dialogue: 0,0:25:11.98,0:25:14.46,Default,Takemoto Kurumi,0,0,60,,All right, Akiyoshi-san, please start us off.
+Dialogue: 0,0:25:14.54,0:25:18.66,Default,Akiyoshi Yuka,0,0,60,,Okay, when I say "I want to be," please say "I want to be!" Okay?
+Dialogue: 0,0:25:19.56,0:25:20.36,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:25:20.76,0:25:23.70,Default,Akiyoshi Yuka,0,0,60,,I want to be a gentle flower blooming in Hakata!
+Dialogue: 0,0:25:24.26,0:25:25.18,Default,Member,0,0,60,,I want to be!
+Dialogue: 0,0:25:26.81,0:25:30.45,Default,Akiyoshi Yuka,0,0,60,,Thank you! I love acting and playing guitar. I'm Akiyoshi Yuka, aka Yuka-chan!
+Dialogue: 0,0:25:30.53,0:25:31.35,Default,Member,0,0,60,,Yuka-chan!
+Dialogue: 0,0:25:35.45,0:25:36.17,Default,Member,0,0,60,,Thank you very much, thank you very much!
+Dialogue: 0,0:25:36.25,0:25:39.95,Default,Akiyoshi Yuka,0,0,60,,Thank you! My kanji for this year is "happiness" (sachi).
+Dialogue: 0,0:25:43.14,0:25:45.98,Default,Akiyoshi Yuka,0,0,60,,This year there was the 15th anniversary concert,
+Dialogue: 0,0:25:46.06,0:25:51.34,Default,Akiyoshi Yuka,0,0,60,,and personally I appeared in stage plays and such, but from October this year,
+Dialogue: 0,0:25:51.92,0:25:55.44,Default,Akiyoshi Yuka,0,0,60,,I was chosen as a regular on KBC Radio's Happy Hour.
+Dialogue: 0,0:26:00.19,0:26:03.23,Default,Akiyoshi Yuka,0,0,60,,I became an AM radio personality,
+Dialogue: 0,0:26:03.31,0:26:05.25,Default,Akiyoshi Yuka,0,0,60,,and since it's Happy Hour, of course it's "happiness."
+Dialogue: 0,0:26:05.33,0:26:09.73,Default,Akiyoshi Yuka,0,0,60,,And yesterday I announced my graduation,
+Dialogue: 0,0:26:10.85,0:26:13.79,Default,Akiyoshi Yuka,0,0,60,,and far more than I imagined,
+Dialogue: 0,0:26:14.00,0:26:18.14,Default,Akiyoshi Yuka,0,0,60,,there was a big response, and everyone sent me so many warm comments,
+Dialogue: 0,0:26:18.22,0:26:22.44,Default,Akiyoshi Yuka,0,0,60,,so I think this year was a really, really happy year.
+Dialogue: 0,0:26:22.52,0:26:23.93,Default,Akiyoshi Yuka,0,0,60,,Please support me today!
+Dialogue: 0,0:26:29.42,0:26:31.96,Default,Eguchi Kokoha,0,0,60,,Everyone, please look for Koko!
+Dialogue: 0,0:26:32.54,0:26:34.68,Default,Member,0,0,60,,Where are you?
+Dialogue: 0,0:26:38.82,0:26:40.00,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:26:40.44,0:26:42.60,Default,Eguchi Kokoha,0,0,60,,I'm always waiting here, so come see me!
+Dialogue: 0,0:26:42.68,0:26:46.62,Default,Eguchi Kokoha,0,0,60,,I'm Koko-chan, Eguchi Kokoha, 19, from Nagasaki!
+Dialogue: 0,0:26:48.12,0:26:49.30,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:26:50.43,0:26:51.61,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:26:52.37,0:26:55.05,Default,Eguchi Kokoha,0,0,60,,My kanji for this year
+Dialogue: 0,0:26:55.13,0:26:57.65,Default,Eguchi Kokoha,0,0,60,,is the kanji for "shine" (kagayaku).
+Dialogue: 0,0:26:58.29,0:26:59.97,Default,Eguchi Kokoha,0,0,60,,After all, the tour,
+Dialogue: 0,0:27:00.05,0:27:02.09,Default,Eguchi Kokoha,0,0,60,,there was the 15th anniversary tour,
+Dialogue: 0,0:27:02.17,0:27:04.95,Default,Eguchi Kokoha,0,0,60,,and there have been theater shows here too,
+Dialogue: 0,0:27:05.03,0:27:07.07,Default,Eguchi Kokoha,0,0,60,,and I got to appear in all sorts of events,
+Dialogue: 0,0:27:07.15,0:27:09.75,Default,Eguchi Kokoha,0,0,60,,and I realized how much fun it is
+Dialogue: 0,0:27:09.83,0:27:11.11,Default,Eguchi Kokoha,0,0,60,,to stand on stage and shine,
+Dialogue: 0,0:27:11.19,0:27:13.01,Default,Eguchi Kokoha,0,0,60,,and that it's something I love.
+Dialogue: 0,0:27:13.09,0:27:15.45,Default,Eguchi Kokoha,0,0,60,,It was a year when I felt that all over again,
+Dialogue: 0,0:27:15.53,0:27:16.47,Default,Eguchi Kokoha,0,0,60,,so I chose "shine."
+Dialogue: 0,0:27:16.55,0:27:19.91,Default,Eguchi Kokoha,0,0,60,,Next year too, I want to glow like a firefly.
+Dialogue: 0,0:27:21.10,0:27:23.16,Default,Kuriyama Rina,0,0,60,,That's a pretty small light, isn't it?
+Dialogue: 0,0:27:23.24,0:27:24.90,Default,Member,0,0,60,,Something a bit bigger?
+Dialogue: 0,0:27:24.98,0:27:27.28,Default,Takemoto Kurumi,0,0,60,,Like a diamond?
+Dialogue: 0,0:27:27.36,0:27:28.90,Default,Eguchi Kokoha,0,0,60,,A diamond... well, let's see.
+Dialogue: 0,0:27:28.98,0:27:30.26,Default,Eguchi Kokoha,0,0,60,,I'll go with something like the sun.
+Dialogue: 0,0:27:30.34,0:27:31.52,Default,Member,0,0,60,,That's really great!
+Dialogue: 0,0:27:32.06,0:27:33.02,Default,Eguchi Kokoha,0,0,60,,Actually, maybe not.
+Dialogue: 0,0:27:33.10,0:27:35.80,Default,Eguchi Kokoha,0,0,60,,I love stars, so
+Dialogue: 0,0:27:36.56,0:27:39.56,Default,Eguchi Kokoha,0,0,60,,so I can become like a star of the first magnitude,
+Dialogue: 0,0:27:40.64,0:27:43.14,Default,Eguchi Kokoha,0,0,60,,I'll keep standing on the stage I love, lots of times,
+Dialogue: 0,0:27:43.22,0:27:44.52,Default,Eguchi Kokoha,0,0,60,,and do lots of idol activities!
+Dialogue: 0,0:27:44.60,0:27:45.84,Default,Eguchi Kokoha,0,0,60,,Thank you in advance!
+Dialogue: 0,0:27:50.17,0:27:52.52,Default,Takemoto Kurumi,0,0,60,,I want to wrap your heart up as Kuru-mi!
+Dialogue: 0,0:27:53.96,0:27:54.32,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:27:54.40,0:27:56.72,Default,Takemoto Kurumi,0,0,60,,I'm Takemoto Kurumi, aka Kuru-tan!
+Dialogue: 0,0:28:00.92,0:28:02.32,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:28:03.18,0:28:08.22,Default,Takemoto Kurumi,0,0,60,,If I had to describe this year in one kanji,
+Dialogue: 0,0:28:08.78,0:28:10.52,Default,Takemoto Kurumi,0,0,60,,it's "go around" (mawaru)...
+Dialogue: 0,0:28:10.60,0:28:12.16,Default,Takemoto Kurumi,0,0,60,,well, it's "shuu,"
+Dialogue: 0,0:28:12.24,0:28:13.26,Default,Takemoto Kurumi,0,0,60,,after all,
+Dialogue: 0,0:28:14.00,0:28:14.40,Default,Member,0,0,60,,Shuu.
+Dialogue: 0,0:28:14.70,0:28:16.60,Default,Member,0,0,60,,Shuu.
+Dialogue: 0,0:28:18.12,0:28:18.92,Default,Takemoto Kurumi,0,0,60,,S-Y-U.
+Dialogue: 0,0:28:19.36,0:28:20.28,Default,Member,0,0,60,,Shuu,
+Dialogue: 0,0:28:21.98,0:28:23.04,Default,Takemoto Kurumi,0,0,60,,you see.
+Dialogue: 0,0:28:23.12,0:28:25.58,Default,Takemoto Kurumi,0,0,60,,After all, there was the anniversary too,
+Dialogue: 0,0:28:25.66,0:28:26.74,Default,Takemoto Kurumi,0,0,60,,there was,
+Dialogue: 0,0:28:26.82,0:28:28.62,Default,Takemoto Kurumi,0,0,60,,and with the anniversary as the concept,
+Dialogue: 0,0:28:28.70,0:28:31.12,Default,Takemoto Kurumi,0,0,60,,we got to go on tour,
+Dialogue: 0,0:28:31.20,0:28:34.16,Default,Takemoto Kurumi,0,0,60,,and I think that was really big this year.
+Dialogue: 0,0:28:34.24,0:28:35.98,Default,Takemoto Kurumi,0,0,60,,Was it the first in three years? Four years?
+Dialogue: 0,0:28:36.06,0:28:38.36,Default,Takemoto Kurumi,0,0,60,,It was our first tour in about three or four years,
+Dialogue: 0,0:28:38.44,0:28:39.28,Default,Takemoto Kurumi,0,0,60,,sorry,
+Dialogue: 0,0:28:39.36,0:28:41.42,Default,Takemoto Kurumi,0,0,60,,it was that kind of tour,
+Dialogue: 0,0:28:41.50,0:28:43.36,Default,Takemoto Kurumi,0,0,60,,so I was really happy,
+Dialogue: 0,0:28:43.46,0:28:45.40,Default,Takemoto Kurumi,0,0,60,,and it was a different HKT, how should I put it,
+Dialogue: 0,0:28:45.48,0:28:51.42,Default,Takemoto Kurumi,0,0,60,,I think we were able to show everyone a fresh HKT48,
+Dialogue: 0,0:28:51.60,0:28:56.76,Default,Takemoto Kurumi,0,0,60,,so I want to keep leveling up and work hard so we can tour again.
+Dialogue: 0,0:28:57.18,0:28:59.83,Default,Takemoto Kurumi,0,0,60,,Oh, "this year." I made a mistake. Next year.
+Dialogue: 0,0:29:00.66,0:29:05.96,Default,Takemoto Kurumi,0,0,60,,Next year too, I want to work hard so I can go around to all of you with all my effort.
+Dialogue: 0,0:29:06.04,0:29:07.84,Default,Takemoto Kurumi,0,0,60,,Thank you so much for this year.
+Dialogue: 0,0:29:07.92,0:29:09.14,Default,Takemoto Kurumi,0,0,60,,Today I'll do my very best.
+Dialogue: 0,0:29:09.22,0:29:09.88,Default,Takemoto Kurumi,0,0,60,,Thank you in advance!
+Dialogue: 0,0:29:09.96,0:29:10.55,Default,Member,0,0,60,,Thank you!
+Dialogue: 0,0:29:14.84,0:29:17.64,Default,Izawa Miyu,0,0,60,,Okay, when I point the mic at you, please go "fuu!"
+Dialogue: 0,0:29:17.72,0:29:18.30,Default,Izawa Miyu,0,0,60,,Please!
+Dialogue: 0,0:29:20.38,0:29:21.86,Default,Izawa Miyu,0,0,60,,I'm in charge of warm smiles!
+Dialogue: 0,0:29:21.94,0:29:24.90,Default,Izawa Miyu,0,0,60,,I'll turn today into an eternal day!
+Dialogue: 0,0:29:25.96,0:29:27.14,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:29:27.48,0:29:29.72,Default,Izawa Miyu,0,0,60,,I'm from Fukuoka, born in summer, and twenty years old.
+Dialogue: 0,0:29:29.80,0:29:31.74,Default,Izawa Miyu,0,0,60,,I'm Izawa Miyu. Nice to meet you!
+Dialogue: 0,0:29:35.66,0:29:36.84,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:29:38.38,0:29:42.80,Default,Izawa Miyu,0,0,60,,Okay, for me, this year's kanji ended up being four characters, though.
+Dialogue: 0,0:29:42.88,0:29:43.84,Default,Member,0,0,60,,Ehhh!?
+Dialogue: 0,0:29:44.48,0:29:45.46,Default,Member,0,0,60,,Sixth?
+Dialogue: 0,0:29:46.02,0:29:47.80,Default,Takemoto Kurumi,0,0,60,,I'm still in my sixth year, but
+Dialogue: 0,0:29:47.88,0:29:49.34,Default,Izawa Miyu,0,0,60,,it's the end of the year, so please remember.
+Dialogue: 0,0:29:49.42,0:29:52.38,Default,Izawa Miyu,0,0,60,,If I had to describe this year in four kanji,
+Dialogue: 0,0:29:52.46,0:29:53.62,Default,Izawa Miyu,0,0,60,,it's "bi-ai"!
+Dialogue: 0,0:29:53.92,0:29:54.84,Default,Izawa Miyu,0,0,60,,you see.
+Dialogue: 0,0:29:54.92,0:29:55.82,Default,Izawa Miyu,0,0,60,,This is
+Dialogue: 0,0:29:57.20,0:29:58.88,Default,Izawa Miyu,0,0,60,,something I decided at the beginning of this year,
+Dialogue: 0,0:29:58.96,0:30:00.70,Default,Izawa Miyu,0,0,60,,when I did my New Year's calligraphy.
+Dialogue: 0,0:30:00.78,0:30:02.90,Default,Izawa Miyu,0,0,60,,It's my goal for this year.
+Dialogue: 0,0:30:03.30,0:30:05.60,Default,Izawa Miyu,0,0,60,,The "bi" of utsukushii (beautiful),
+Dialogue: 0,0:30:05.68,0:30:07.04,Default,Izawa Miyu,0,0,60,,the "ai" of egao (smile),
+Dialogue: 0,0:30:07.12,0:30:09.30,Default,Izawa Miyu,0,0,60,,a rolling pin for mochi,
+Dialogue: 0,0:30:09.38,0:30:13.92,Default,Izawa Miyu,0,0,60,,since it stretches, a rolling pin works, so it's "ba," and it's "ba," you see.
+Dialogue: 0,0:30:14.00,0:30:16.28,Default,Izawa Miyu,0,0,60,,I really like this goal,
+Dialogue: 0,0:30:17.42,0:30:19.36,Default,Izawa Miyu,0,0,60,,and I thought it was really good.
+Dialogue: 0,0:30:19.44,0:30:21.94,Default,Izawa Miyu,0,0,60,,It's true that this year I got to smile,
+Dialogue: 0,0:30:22.02,0:30:23.78,Default,Izawa Miyu,0,0,60,,and it became a good year,
+Dialogue: 0,0:30:23.86,0:30:26.58,Default,Izawa Miyu,0,0,60,,and I wanted to work hard to be beautiful,
+Dialogue: 0,0:30:26.66,0:30:29.62,Default,Izawa Miyu,0,0,60,,and like mochi, with both sweet things and spicy things,
+Dialogue: 0,0:30:29.70,0:30:32.92,Default,Izawa Miyu,0,0,60,,a performance that goes well with them,
+Dialogue: 0,0:30:33.80,0:30:35.10,Default,Izawa Miyu,0,0,60,,I worked hard to be able to do that,
+Dialogue: 0,0:30:35.18,0:30:38.18,Default,Izawa Miyu,0,0,60,,so I think it turned into a bit of a "bi-ai" year.
+Dialogue: 0,0:30:38.26,0:30:41.08,Default,Izawa Miyu,0,0,60,,I'll do my best today too. Thank you in advance!
+Dialogue: 0,0:30:45.45,0:30:48.33,Default,Oba Risaki,0,0,60,,When I point the mic at you, please say "Risaki!"
+Dialogue: 0,0:30:49.70,0:30:52.38,Default,Oba Risaki,0,0,60,,From morning till night, I want to fill it up with Risaki!
+Dialogue: 0,0:30:52.46,0:30:53.44,Default,Oba Risaki,0,0,60,,Good morning!
+Dialogue: 0,0:30:53.52,0:30:54.32,Default,Member,0,0,60,,Risaki!
+Dialogue: 0,0:30:54.76,0:30:55.48,Default,Member,0,0,60,,Good night!
+Dialogue: 0,0:30:55.56,0:30:56.24,Default,Member,0,0,60,,Risaki!
+Dialogue: 0,0:30:56.47,0:30:58.23,Default,Oba Risaki,0,0,60,,I caught everyone's hearts!
+Dialogue: 0,0:30:59.65,0:31:00.57,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:31:00.65,0:31:02.36,Default,Oba Risaki,0,0,60,,I'm Oba Risaki, 21 years old!
+Dialogue: 0,0:31:06.22,0:31:07.40,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:31:07.95,0:31:10.47,Default,Oba Risaki,0,0,60,,If I describe this year's kanji in one character,
+Dialogue: 0,0:31:10.55,0:31:11.87,Default,Oba Risaki,0,0,60,,it's "mother" (haha).
+Dialogue: 0,0:31:12.31,0:31:14.49,Default,Oba Risaki,0,0,60,,After all, Eura Yuka-chan of the 7th generation
+Dialogue: 0,0:31:14.57,0:31:15.59,Default,Oba Risaki,0,0,60,,calls me "Mommy,"
+Dialogue: 0,0:31:15.67,0:31:18.15,Default,Oba Risaki,0,0,60,,and I felt it was a year when I was a mother,
+Dialogue: 0,0:31:18.23,0:31:20.43,Default,Oba Risaki,0,0,60,,so next year, so I can become everyone's mother,
+Dialogue: 0,0:31:20.51,0:31:24.25,Default,Member,0,0,60,,I want to work hard on that kind of strength.
+Dialogue: 0,0:31:24.33,0:31:26.39,Default,Member,0,0,60,,Well then, please support me today!
+Dialogue: 0,0:31:32.63,0:31:33.93,Default,Matsumoto Moka,0,0,60,,Okay, when I lean my ear in,
+Dialogue: 0,0:31:34.01,0:31:36.21,Default,Matsumoto Moka,0,0,60,,please say "Moka-pi" and "You're cute!"
+Dialogue: 0,0:31:36.29,0:31:36.93,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:31:37.01,0:31:38.72,Default,Matsumoto Moka,0,0,60,,Born from a strawberry field,
+Dialogue: 0,0:31:39.07,0:31:40.01,Default,Member,0,0,60,,Moka-pi!
+Dialogue: 0,0:31:40.49,0:31:42.87,Default,Matsumoto Moka,0,0,60,,Am I as cute as a strawberry flower today too?
+Dialogue: 0,0:31:42.95,0:31:43.97,Default,Member,0,0,60,,You're cute!
+Dialogue: 0,0:31:44.49,0:31:46.83,Default,Matsumoto Moka,0,0,60,,From Kumamoto, 18 years old, Moka-pi,
+Dialogue: 0,0:31:46.91,0:31:47.77,Default,Matsumoto Moka,0,0,60,,I'm Matsumoto Moka!
+Dialogue: 0,0:31:47.85,0:31:48.87,Default,Matsumoto Moka,0,0,60,,Nice to meet you!
+Dialogue: 0,0:31:51.27,0:31:52.45,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:31:54.56,0:31:57.70,Default,Matsumoto Moka,0,0,60,,If I had to describe this year in one kanji,
+Dialogue: 0,0:31:57.78,0:32:00.07,Default,Matsumoto Moka,0,0,60,,it's the character for "laugh" (warau).
+Dialogue: 0,0:32:00.68,0:32:04.86,Default,Matsumoto Moka,0,0,60,,Since I joined HKT48 and was promoted to KIV,
+Dialogue: 0,0:32:04.94,0:32:07.22,Default,Matsumoto Moka,0,0,60,,my seniors are all really funny,
+Dialogue: 0,0:32:08.18,0:32:11.12,Default,Matsumoto Moka,0,0,60,,and they really make me laugh every day,
+Dialogue: 0,0:32:11.20,0:32:13.50,Default,Matsumoto Moka,0,0,60,,and I really laughed a lot,
+Dialogue: 0,0:32:14.00,0:32:18.12,Default,Matsumoto Moka,0,0,60,,so next year I'll work hard to become someone who makes people laugh even more.
+Dialogue: 0,0:32:18.20,0:32:20.20,Default,Matsumoto Moka,0,0,60,,Okay, please support me today too!
+Dialogue: 0,0:32:20.68,0:32:21.76,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:32:24.30,0:32:27.26,Default,Yasui Hina,0,0,60,,Okay, until February 9, Meat Day: beef tongue, pork tongue—
+Dialogue: 0,0:32:27.34,0:32:28.50,Default,Member,0,0,60,,Hina-tan!
+Dialogue: 0,0:32:29.11,0:32:31.81,Default,Yasui Hina,0,0,60,,Thank you! My charm point is being bright and energetic! I love meat!
+Dialogue: 0,0:32:31.89,0:32:35.29,Default,Yasui Hina,0,0,60,,From Fukuoka, first-year high school student, 15 years old—I'm Yasui Hina, aka Hina-tan!
+Dialogue: 0,0:32:35.37,0:32:36.29,Default,Member,0,0,60,,Hina-tan!
+Dialogue: 0,0:32:38.34,0:32:39.52,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:32:40.89,0:32:45.36,Default,Yasui Hina,0,0,60,,Hina's kanji... if I describe this year in one kanji, is it "spicy" (karai)?
+Dialogue: 0,0:32:45.53,0:32:45.81,Default,Member,0,0,60,,"Spicy"?
+Dialogue: 0,0:32:45.89,0:32:50.33,Default,Yasui Hina,0,0,60,,The reason is, the whole year was happy,
+Dialogue: 0,0:32:52.13,0:32:57.33,Default,Yasui Hina,0,0,60,,I was happy, so I chose that feeling, but
+Dialogue: 0,0:32:57.41,0:33:00.63,Default,Kuriyama Rina,0,0,60,,"Karai" is missing one stroke, isn't it?
+Dialogue: 0,0:33:00.71,0:33:03.05,Default,Morisaki Saaya,0,0,60,,"Spicy" and "happy" are different, you know.
+Dialogue: 0,0:33:03.13,0:33:04.01,Default,Tanaka Iori,0,0,60,,They look similar, though.
+Dialogue: 0,0:33:04.09,0:33:04.86,Default,Tanaka Iori,0,0,60,,Then, sacchi?
+Dialogue: 0,0:33:05.27,0:33:07.27,Default,Imamura Maria,0,0,60,,It ends up meaning "spicy," right?
+Dialogue: 0,0:33:08.37,0:33:09.25,Default,Member,0,0,60,,Are you okay?
+Dialogue: 0,0:33:09.65,0:33:10.75,Default,Kuriyama Rina,0,0,60,,Are you okay? Did something happen?
+Dialogue: 0,0:33:10.83,0:33:11.95,Default,Member,0,0,60,,Did something happen?
+Dialogue: 0,0:33:12.03,0:33:12.65,Default,Kuriyama Rina,0,0,60,,Shall we talk it through?
+Dialogue: 0,0:33:12.73,0:33:15.21,Default,Yasui Hina,0,0,60,,Nothing happened, but... "happy"?
+Dialogue: 0,0:33:15.29,0:33:16.00,Default,Member,0,0,60,,"Happiness"?
+Dialogue: 0,0:33:17.61,0:33:18.21,Default,Member,0,0,60,,"Happiness"?
+Dialogue: 0,0:33:18.29,0:33:19.00,Default,Member,0,0,60,,"Happiness"?
+Dialogue: 0,0:33:19.83,0:33:20.93,Default,Kuriyama Rina,0,0,60,,It sounds like English, "pretty"?
+Dialogue: 0,0:33:21.01,0:33:27.43,Default,Yasui Hina,0,0,60,,It's "happiness." I got to see everyone at K-H... and meet members on tour really often,
+Dialogue: 0,0:33:27.51,0:33:30.25,Default,Yasui Hina,0,0,60,,and every day was happy, so "happiness"?
+Dialogue: 0,0:33:30.71,0:33:31.03,Default,Member,0,0,60,,Happiness.
+Dialogue: 0,0:33:31.11,0:33:37.13,Default,Yasui Hina,0,0,60,,It was happiness, so I was going to say that since 2026 is the Year of the Horse, things went well (umaku), but
+Dialogue: 0,0:33:37.21,0:33:39.71,Default,Yasui Hina,0,0,60,,at the very, very end it was... so
+Dialogue: 0,0:33:40.33,0:33:43.59,Default,Yasui Hina,0,0,60,,in the Year of the Sheep, I want to work hard so things go really well!
+Dialogue: 0,0:33:43.67,0:33:45.21,Default,Yasui Hina,0,0,60,,Please support me today!
+Dialogue: 0,0:33:50.57,0:33:52.35,Default,Fukui Karen,0,0,60,,When you think of an angelic little devil—
+Dialogue: 0,0:33:52.43,0:33:53.69,Default,Member,0,0,60,,Karen-ren!
+Dialogue: 0,0:33:54.49,0:33:56.41,Default,Fukui Karen,0,0,60,,I want to be your angel!
+Dialogue: 0,0:33:57.11,0:33:58.29,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:33:58.38,0:34:01.26,Default,Fukui Karen,0,0,60,,I'm Fukui Karen from Nagasaki, 20 years old, aka Karen-ren!
+Dialogue: 0,0:34:01.34,0:34:02.28,Default,Member,0,0,60,,Karen!
+Dialogue: 0,0:34:05.38,0:34:06.78,Default,Fukui Karen,0,0,60,,Thank you very much!
+Dialogue: 0,0:34:07.67,0:34:10.89,Default,Fukui Karen,0,0,60,,If I had to describe this year in one kanji,
+Dialogue: 0,0:34:11.55,0:34:12.77,Default,Fukui Karen,0,0,60,,it's "swamp" (numa).
+Dialogue: 0,0:34:14.00,0:34:17.83,Default,Fukui Karen,0,0,60,,I'm a trend-chaser, and this year the popular capsule toys and
+Dialogue: 0,0:34:17.91,0:34:21.83,Default,Fukui Karen,0,0,60,,malatang and things like that, I really sank into the swamp
+Dialogue: 0,0:34:21.91,0:34:24.77,Default,Fukui Karen,0,0,60,,and got hooked,
+Dialogue: 0,0:34:24.85,0:34:27.89,Default,Fukui Karen,0,0,60,,so I think I need to be a little careful,
+Dialogue: 0,0:34:27.97,0:34:33.57,Default,Fukui Karen,0,0,60,,but next year I want to work hard so I can get all the fans hooked on my swamp!
+Dialogue: 0,0:34:33.65,0:34:35.25,Default,Fukui Karen,0,0,60,,Please support me today!
+Dialogue: 0,0:34:35.67,0:34:36.65,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:34:40.81,0:34:44.99,Default,Ishii Ayane,0,0,60,,Okay, when I point the mic at you, please say "Ayane iro" and "twenty"!
+Dialogue: 0,0:34:46.15,0:34:46.87,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:34:47.13,0:34:48.37,Default,Ishii Ayane,0,0,60,,Here we go!
+Dialogue: 0,0:34:48.45,0:34:50.18,Default,Ishii Ayane,0,0,60,,This tone is...?
+Dialogue: 0,0:34:50.26,0:34:51.68,Default,Member,0,0,60,,Ayane iro!
+Dialogue: 0,0:34:51.77,0:34:54.03,Default,Ishii Ayane,0,0,60,,And your heart too is...?
+Dialogue: 0,0:34:54.11,0:34:54.83,Default,Member,0,0,60,,Ayane iro!
+Dialogue: 0,0:34:54.91,0:34:56.09,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:34:56.55,0:34:57.73,Default,Ishii Ayane,0,0,60,,I'm from Fukuoka.
+Dialogue: 0,0:34:57.81,0:34:59.87,Default,Ishii Ayane,0,0,60,,I've been really well taken care of this year,
+Dialogue: 0,0:34:59.95,0:35:01.45,Default,Ishii Ayane,0,0,60,,twenty!
+Dialogue: 0,0:35:02.15,0:35:04.31,Default,Ishii Ayane,0,0,60,,I'm Ishii Ayane from Team KIV!
+Dialogue: 0,0:35:04.39,0:35:05.39,Default,Ishii Ayane,0,0,60,,Nice to meet you!
+Dialogue: 0,0:35:06.18,0:35:07.36,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:35:10.07,0:35:11.25,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:35:12.27,0:35:15.21,Default,Ishii Ayane,0,0,60,,My kanji for this year is
+Dialogue: 0,0:35:15.29,0:35:17.07,Default,Ishii Ayane,0,0,60,,"atara," as in...
+Dialogue: 0,0:35:17.15,0:35:18.27,Default,Ishii Ayane,0,0,60,,Oh, I got it wrong.
+Dialogue: 0,0:35:19.99,0:35:22.35,Default,Ishii Ayane,0,0,60,,It's "atara," as in atarashii, but
+Dialogue: 0,0:35:22.43,0:35:25.45,Default,Kuriyama Rina,0,0,60,,You don't usually say it like that. You say "shin," right?
+Dialogue: 0,0:35:25.53,0:35:30.37,Default,Ishii Ayane,0,0,60,,"New"... but Eura told me to say "atara," as in atarashii, so
+Dialogue: 0,0:35:31.11,0:35:32.23,Default,Ishii Ayane,0,0,60,,That was the first time you said it, wasn't it?
+Dialogue: 0,0:35:32.31,0:35:33.90,Default,Eura Yuka,0,0,60,,That way is funnier, right?
+Dialogue: 0,0:35:35.53,0:35:38.63,Default,Ishii Ayane,0,0,60,,But that "new" is "shin."
+Dialogue: 0,0:35:38.71,0:35:43.43,Default,Ishii Ayane,0,0,60,,The reason is, I got to start a new serial this year,
+Dialogue: 0,0:35:43.51,0:35:45.79,Default,Ishii Ayane,0,0,60,,and I'm a new adult too,
+Dialogue: 0,0:35:46.71,0:35:48.87,Default,Ishii Ayane,0,0,60,,and I newly started living independently,
+Dialogue: 0,0:35:48.95,0:35:52.29,Default,Ishii Ayane,0,0,60,,and I got into the new senbatsu,
+Dialogue: 0,0:35:52.37,0:35:54.87,Default,Ishii Ayane,0,0,60,,so with a really fresh feeling,
+Dialogue: 0,0:35:54.95,0:35:57.43,Default,Ishii Ayane,0,0,60,,I was able to work hard a lot this year,
+Dialogue: 0,0:35:57.51,0:35:59.29,Default,Ishii Ayane,0,0,60,,so next year, like a sheep,
+Dialogue: 0,0:35:59.37,0:36:01.09,Default,Ishii Ayane,0,0,60,,meh, meh, meh, meh,
+Dialogue: 0,0:36:01.17,0:36:03.09,Default,Ishii Ayane,0,0,60,,I want to work hard, all fluffy!
+Dialogue: 0,0:36:04.04,0:36:05.81,Default,Member,0,0,60,,Get it together!
+Dialogue: 0,0:36:05.89,0:36:09.11,Default,Member,0,0,60,,Please support me today!
+Dialogue: 0,0:36:14.75,0:36:17.81,Default,Morisaki Saaya,0,0,60,,Okay, everyone, please clap along and do the calls with me!
+Dialogue: 0,0:36:17.89,0:36:18.69,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:36:19.58,0:36:21.30,Default,Morisaki Saaya,0,0,60,,Ready, and—! Okay!
+Dialogue: 0,0:36:22.64,0:36:24.12,Default,Morisaki Saaya,0,0,60,,Looking sharp today—
+Dialogue: 0,0:36:24.20,0:36:24.42,Default,Member,0,0,60,,Saaya!
+Dialogue: 0,0:36:24.50,0:36:25.54,Default,Morisaki Saaya,0,0,60,,Coloring your mind—
+Dialogue: 0,0:36:25.62,0:36:26.08,Default,Member,0,0,60,,Saaya!
+Dialogue: 0,0:36:26.16,0:36:27.76,Default,Morisaki Saaya,0,0,60,,The last Kokoten of the year—
+Dialogue: 0,0:36:27.84,0:36:28.54,Default,Member,0,0,60,,Uu-!
+Dialogue: 0,0:36:28.62,0:36:29.80,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:36:30.33,0:36:31.32,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:36:31.40,0:36:35.60,Default,Morisaki Saaya,0,0,60,,I'm Morisaki Saaya from Team KIV, 21 years old, from Kumamoto!
+Dialogue: 0,0:36:35.68,0:36:36.34,Default,Crowd,0,0,60,,Okay!
+Dialogue: 0,0:36:41.72,0:36:42.90,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:36:43.08,0:36:45.52,Default,Morisaki Saaya,0,0,60,,Okay, my kanji for this year is
+Dialogue: 0,0:36:46.26,0:36:49.54,Default,Morisaki Saaya,0,0,60,,"omoi"... yes, um, "omoi."
+Dialogue: 0,0:36:51.24,0:36:51.92,Default,Member,0,0,60,,"Feelings"? Yes!
+Dialogue: 0,0:36:52.00,0:36:54.40,Default,Morisaki Saaya,0,0,60,,It's omoi.
+Dialogue: 0,0:36:54.74,0:36:57.16,Default,Morisaki Saaya,0,0,60,,Okay, for this year's New Year's calligraphy,
+Dialogue: 0,0:36:57.24,0:37:00.58,Default,Morisaki Saaya,0,0,60,,I wrote my feelings with all my heart (omoikkiri),
+Dialogue: 0,0:37:01.80,0:37:06.64,Default,Morisaki Saaya,0,0,60,,and I think I was able to convey lots of my feelings to all of you,
+Dialogue: 0,0:37:06.72,0:37:10.24,Default,Morisaki Saaya,0,0,60,,and I received lots of love from all of you too, so I was very happy,
+Dialogue: 0,0:37:10.32,0:37:14.80,Default,Morisaki Saaya,0,0,60,,so next year too, I want to convey my feelings with all my heart, even more than this year.
+Dialogue: 0,0:37:14.88,0:37:16.40,Default,Morisaki Saaya,0,0,60,,Please support me today!
+Dialogue: 0,0:37:18.04,0:37:19.28,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,0:37:22.08,0:37:23.60,Default,Eura Yuka,0,0,60,,When I lean my ear in,
+Dialogue: 0,0:37:23.68,0:37:25.48,Default,Eura Yuka,0,0,60,,please shout "Yuka," "yuka," and "Yuka!"
+Dialogue: 0,0:37:25.56,0:37:26.44,Default,Member,0,0,60,,Okay!
+Dialogue: 0,0:37:26.52,0:37:32.32,Default,Eura Yuka,0,0,60,,Okay, always cheerful—Yuka. This is the floor (yuka). And I am Yuka.
+Dialogue: 0,0:37:32.78,0:37:33.96,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:37:34.40,0:37:37.24,Default,Eura Yuka,0,0,60,,With a smile-ball, I want to score a goal in everyone's hearts!
+Dialogue: 0,0:37:37.32,0:37:39.41,Default,Member,0,0,60,,I'm from Fukuoka,
+Dialogue: 0,0:37:39.49,0:37:41.09,Default,Eura Yuka,0,0,60,,a third-year junior high student, 15 years old,
+Dialogue: 0,0:37:41.17,0:37:43.05,Default,Eura Yuka,0,0,60,,I'm Eura Yuka! Nice to meet you!
+Dialogue: 0,0:37:43.41,0:37:44.43,Default,Member,0,0,60,,Yuka!
+Dialogue: 0,0:37:48.61,0:37:51.21,Default,Eura Yuka,0,0,60,,If I had to describe this past year in kanji,
+Dialogue: 0,0:37:51.29,0:37:53.89,Default,Eura Yuka,0,0,60,,it's the character for "surpass" (koeru).
+Dialogue: 0,0:37:53.97,0:37:54.89,Default,Member,0,0,60,,After all,
+Dialogue: 0,0:37:54.97,0:37:58.27,Default,Eura Yuka,0,0,60,,in 2026, for example, no matter what wall I ran into,
+Dialogue: 0,0:37:58.35,0:38:01.43,Default,Eura Yuka,0,0,60,,I worked hard to overcome it,
+Dialogue: 0,0:38:01.87,0:38:05.59,Default,Eura Yuka,0,0,60,,and to always be able to surpass my past self,
+Dialogue: 0,0:38:05.67,0:38:09.67,Default,Eura Yuka,0,0,60,,I kept that in mind and worked hard,
+Dialogue: 0,0:38:10.09,0:38:13.27,Default,Eura Yuka,0,0,60,,so next year, so I can surpass who I am now even more,
+Dialogue: 0,0:38:14.24,0:38:18.88,Default,Eura Yuka,0,0,60,,I want to work as hard as I can toward my goal.
+Dialogue: 0,0:38:18.96,0:38:20.76,Default,Eura Yuka,0,0,60,,Please support me today!
+Dialogue: 0,0:38:27.58,0:38:29.23,Default,Tachibana Kokoro,0,0,60,,Always in everyone's hearts—
+Dialogue: 0,0:38:29.46,0:38:29.87,Default,Member,0,0,60,,Kokoro!
+Dialogue: 0,0:38:30.97,0:38:32.87,Default,Tachibana Kokoro,0,0,60,,With this smile, energy into everyone's hearts—
+Dialogue: 0,0:38:32.95,0:38:33.99,Default,Member,0,0,60,,Charge!
+Dialogue: 0,0:38:34.57,0:38:35.89,Default,Tachibana Kokoro,0,0,60,,I'll deliver lots of smiles!
+Dialogue: 0,0:38:35.97,0:38:38.21,Default,Tachibana Kokoro,0,0,60,,From Fukuoka, second-year high school student, 17 years old,
+Dialogue: 0,0:38:38.29,0:38:39.79,Default,Tachibana Kokoro,0,0,60,,I'm Tachibana Kokoro, aka Koko-ppe!
+Dialogue: 0,0:38:39.87,0:38:40.55,Default,Member,0,0,60,,Kokoro!
+Dialogue: 0,0:38:44.01,0:38:45.19,Default,Oba Risaki,0,0,60,,Thank you very much!
+Dialogue: 0,0:38:45.91,0:38:47.99,Default,Tachibana Kokoro,0,0,60,,My one kanji is
+Dialogue: 0,0:38:48.07,0:38:50.59,Default,Tachibana Kokoro,0,0,60,,"laugh" (warau) for me too.
+Dialogue: 0,0:38:50.97,0:38:53.45,Default,Tachibana Kokoro,0,0,60,,This year there were so many really fun things,
+Dialogue: 0,0:38:53.53,0:38:56.39,Default,Tachibana Kokoro,0,0,60,,so I think I was always laughing all the time,
+Dialogue: 0,0:38:56.93,0:39:01.35,Default,Tachibana Kokoro,0,0,60,,but lately my fellow members have been getting mad at me more and more, saying I laugh too much.
+Dialogue: 0,0:39:01.43,0:39:04.37,Default,Tachibana Kokoro,0,0,60,,I don't think you often get scolded for laughing,
+Dialogue: 0,0:39:04.45,0:39:08.27,Default,Tachibana Kokoro,0,0,60,,so I'll try not to laugh too much, and enjoy next year while laughing too!
+Dialogue: 0,0:39:08.35,0:39:10.33,Default,Tachibana Kokoro,0,0,60,,Please support me today too!
+Dialogue: 0,0:39:15.10,0:39:18.04,Default,Ihara Hanna,0,0,60,,When I point the mic at you, please shout "hanchaka-chan!"
+Dialogue: 0,0:39:18.12,0:39:18.53,Default,Member,0,0,60,,Please!
+Dialogue: 0,0:39:20.12,0:39:22.18,Default,Ihara Hanna,0,0,60,,Everyone's love, tied together with bonds—
+Dialogue: 0,0:39:22.26,0:39:23.78,Default,Fukui Karen,0,0,60,,Hanchaka-chan!
+Dialogue: 0,0:39:24.98,0:39:25.86,Default,Ihara Hanna,0,0,60,,Thank you, I heard you!
+Dialogue: 0,0:39:25.94,0:39:28.84,Default,Ihara Hanna,0,0,60,,From Oita, first-year high school student, 15 years old,
+Dialogue: 0,0:39:28.92,0:39:30.18,Default,Ihara Hanna,0,0,60,,a bit of a scatterbrain,
+Dialogue: 0,0:39:30.26,0:39:31.02,Default,Ihara Hanna,0,0,60,,I'm Ihara Hanna.
+Dialogue: 0,0:39:31.10,0:39:32.34,Default,Ihara Hanna,0,0,60,,Please call me Han-chan!
+Dialogue: 0,0:39:32.42,0:39:33.48,Default,Member,0,0,60,,Nice to meet you!
+Dialogue: 0,0:39:37.98,0:39:39.16,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:39:39.92,0:39:42.18,Default,Ihara Hanna,0,0,60,,My kanji for this year is
+Dialogue: 0,0:39:42.26,0:39:44.10,Default,Ihara Hanna,0,0,60,,"ugo," as in ugoku (to move).
+Dialogue: 0,0:39:44.18,0:39:46.70,Default,Member,0,0,60,,Ugo, ugo, ugo, ugo, ugo.
+Dialogue: 0,0:39:46.78,0:39:47.68,Default,Ihara Hanna,0,0,60,,Do you get it?
+Dialogue: 0,0:39:47.76,0:39:49.94,Default,Ihara Hanna,0,0,60,,Dou ka, dou ka... it's "dou," though.
+Dialogue: 0,0:39:50.40,0:39:52.22,Default,Kuriyama Rina,0,0,60,,Lots of people shorten it in weird ways, huh?
+Dialogue: 0,0:39:52.30,0:39:55.14,Default,Ihara Hanna,0,0,60,,What was it, "ugo"?
+Dialogue: 0,0:39:55.22,0:39:57.26,Default,Ihara Hanna,0,0,60,,Well, that's fine, but
+Dialogue: 0,0:39:57.34,0:39:59.68,Default,Ihara Hanna,0,0,60,,It's "dou," though, it's "dou," though.
+Dialogue: 0,0:39:59.76,0:40:01.00,Default,Ihara Hanna,0,0,60,,The reason is,
+Dialogue: 0,0:40:01.60,0:40:04.24,Default,Ihara Hanna,0,0,60,,I've been moving in the theater shows too,
+Dialogue: 0,0:40:04.32,0:40:08.28,Default,Ihara Hanna,0,0,60,,and I'm always moving around at home too.
+Dialogue: 0,0:40:08.36,0:40:11.10,Default,Ihara Hanna,0,0,60,,That's right, so even on my days off,
+Dialogue: 0,0:40:11.18,0:40:13.82,Default,Ihara Hanna,0,0,60,,I can't just sit still and relax,
+Dialogue: 0,0:40:13.90,0:40:14.25,Default,Member,0,0,60,,Thank you for watching.
+Dialogue: 0,0:40:14.33,0:40:14.68,Default,Ihara Hanna,0,0,60,,I can't, and
+Dialogue: 0,0:40:14.76,0:40:17.36,Default,Ihara Hanna,0,0,60,,I think, "I can do something in this time,"
+Dialogue: 0,0:40:17.44,0:40:18.50,Default,Ihara Hanna,0,0,60,,that's right.
+Dialogue: 0,0:40:18.96,0:40:20.14,Default,Ihara Hanna,0,0,60,,I'm impatient,
+Dialogue: 0,0:40:20.22,0:40:23.36,Default,Ihara Hanna,0,0,60,,and I'm the type who keeps pressing the elevator button like this,
+Dialogue: 0,0:40:23.44,0:40:25.00,Default,Ihara Hanna,0,0,60,,saying "hurry, hurry,"
+Dialogue: 0,0:40:25.08,0:40:26.16,Default,Ihara Hanna,0,0,60,,so I'm always moving,
+Dialogue: 0,0:40:26.24,0:40:29.08,Default,Ihara Hanna,0,0,60,,and this year, housework at home too,
+Dialogue: 0,0:40:29.16,0:40:31.16,Default,Ihara Hanna,0,0,60,,making bread and cooking too,
+Dialogue: 0,0:40:31.24,0:40:32.76,Default,Ihara Hanna,0,0,60,,I tried all sorts of things,
+Dialogue: 0,0:40:32.84,0:40:34.66,Default,Ihara Hanna,0,0,60,,and I was able to take lots of action,
+Dialogue: 0,0:40:34.74,0:40:37.72,Default,Ihara Hanna,0,0,60,,so next year too, I want to keep moving a lot and do my best!
+Dialogue: 0,0:40:37.80,0:40:39.56,Default,Ihara Hanna,0,0,60,,Okay, please support me today!
+Dialogue: 0,0:40:40.10,0:40:41.54,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:40:44.90,0:40:45.84,Default,Kuriyama Rina,0,0,60,,Yes, when you think of Oita—
+Dialogue: 0,0:40:45.92,0:40:52.42,Default,Kuriyama Rina,0,0,60,,When you think Oita: hot springs, shiitake, pears and kabosu! I'm from Oita, and my birthday is tomorrow: Kuriyama Rina!
+Dialogue: 0,0:40:56.03,0:40:57.53,Default,Kuriyama Rina,0,0,60,,Yes, I know. Thank you very much!
+Dialogue: 0,0:40:57.61,0:40:59.71,Default,Kuriyama Rina,0,0,60,,A pre-birthday celebration really gets everyone excited, doesn't it?
+Dialogue: 0,0:40:59.79,0:41:00.39,Default,Member,0,0,60,,It does!
+Dialogue: 0,0:41:00.57,0:41:01.17,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:41:01.25,0:41:06.75,Default,Kuriyama Rina,0,0,60,,For me, it's "tears" (namida). Of course there were lots of happy things too, but
+Dialogue: 0,0:41:07.07,0:41:11.19,Default,Kuriyama Rina,0,0,60,,yesterday there was Yuka's graduation announcement, and Nene-san graduated too,
+Dialogue: 0,0:41:11.27,0:41:14.74,Default,Kuriyama Rina,0,0,60,,and Aki-san announced it too, and Sae-san announced it too,
+Dialogue: 0,0:41:15.35,0:41:19.81,Default,Kuriyama Rina,0,0,60,,and I felt lonely and cried quite a lot,
+Dialogue: 0,0:41:19.89,0:41:22.51,Default,Kuriyama Rina,0,0,60,,so since I shed tears often,
+Dialogue: 0,0:41:22.59,0:41:26.55,Default,Kuriyama Rina,0,0,60,,next year, I want to be able to turn them into tears of joy,
+Dialogue: 0,0:41:26.63,0:41:28.25,Default,Kuriyama Rina,0,0,60,,and I feel I have to work hard for that,
+Dialogue: 0,0:41:28.33,0:41:31.85,Default,Kuriyama Rina,0,0,60,,and for that, first, I have one request for everyone today.
+Dialogue: 0,0:41:31.93,0:41:32.77,Default,Member,0,0,60,,What is it?
+Dialogue: 0,0:41:33.31,0:41:35.25,Default,Kuriyama Rina,0,0,60,,Well, tomorrow is my birthday, so
+Dialogue: 0,0:41:37.48,0:41:40.94,Default,Kuriyama Rina,0,0,60,,please say the words that follow this phrase, everyone, in a loud voice!
+Dialogue: 0,0:41:41.02,0:41:41.50,Default,Member,0,0,60,,Here we go!
+Dialogue: 0,0:41:41.58,0:41:45.34,Default,Kuriyama Rina,0,0,60,,I'll continue: Kurina-chan, tomorrow is your birthday—
+Dialogue: 0,0:41:45.76,0:41:46.98,Default,Member,0,0,60,,Congratulations!
+Dialogue: 0,0:41:49.74,0:41:50.64,Default,Member,0,0,60,,Applause!
+Dialogue: 0,0:41:55.24,0:41:57.44,Default,Member,0,0,60,,She's shedding tears of joy. Good.
+Dialogue: 0,0:41:57.52,0:42:00.74,Default,Kuriyama Rina,0,0,60,,Today feels like a birthday festival, doesn't it? I'm in a birthday-festival mood.
+Dialogue: 0,0:42:00.82,0:42:03.66,Default,Tanaka Iori,0,0,60,,Even Nakano-chan didn't get this much. That's true.
+Dialogue: 0,0:42:03.74,0:42:09.10,Default,Kuriyama Rina,0,0,60,,Because there's no cake or anything coming out. But just now I was able to shed really happy tears,
+Dialogue: 0,0:42:09.18,0:42:13.92,Default,Kuriyama Rina,0,0,60,,so that's the first happy tear, and next year I hope I can have even more happy things
+Dialogue: 0,0:42:14.00,0:42:15.44,Default,Kuriyama Rina,0,0,60,,and shed tears of joy.
+Dialogue: 0,0:42:15.86,0:42:17.18,Default,Kuriyama Rina,0,0,60,,Thank you in advance today!
+Dialogue: 0,0:42:17.26,0:42:18.54,Default,Crowd,0,0,60,,Yay!
+Dialogue: 0,0:42:21.40,0:42:22.92,Default,Tanaka Iori,0,0,60,,My birthday is August 31,
+Dialogue: 0,0:42:23.00,0:42:26.88,Default,Tanaka Iori,0,0,60,,Vegetable Day! What I (dago) love is cucumber! I'm Tanaka Iori from Kumamoto!
+Dialogue: 0,0:42:26.96,0:42:27.72,Default,Kuriyama Rina,0,0,60,,Iori!
+Dialogue: 0,0:42:29.88,0:42:31.06,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:42:32.36,0:42:35.28,Default,Tanaka Iori,0,0,60,,If I had to describe this year in one kanji,
+Dialogue: 0,0:42:35.36,0:42:36.44,Default,Tanaka Iori,0,0,60,,it's "horse" (uma).
+Dialogue: 0,0:42:36.52,0:42:38.64,Default,Tanaka Iori,0,0,60,,For this year's New Year's calligraphy,
+Dialogue: 0,0:42:38.72,0:42:39.94,Default,Tanaka Iori,0,0,60,,I wrote "Uma Musume" (horse girl),
+Dialogue: 0,0:42:40.02,0:42:42.31,Default,Tanaka Iori,0,0,60,,and there are various reasons for this.
+Dialogue: 0,0:42:42.68,0:42:45.36,Default,Tanaka Iori,0,0,60,,This year is the Year of the Horse, and I was born in the Year of the Horse,
+Dialogue: 0,0:42:45.44,0:42:47.52,Default,Tanaka Iori,0,0,60,,so that's one reason,
+Dialogue: 0,0:42:47.60,0:42:49.92,Default,Tanaka Iori,0,0,60,,and in February I ran a full marathon,
+Dialogue: 0,0:42:50.38,0:42:52.10,Default,Tanaka Iori,0,0,60,,so there was running too,
+Dialogue: 0,0:42:52.18,0:42:53.08,Default,Tanaka Iori,0,0,60,,so I chose the horse,
+Dialogue: 0,0:42:53.16,0:42:55.62,Default,Tanaka Iori,0,0,60,,and I wanted to gallop like a horse,
+Dialogue: 0,0:42:55.70,0:42:59.38,Default,Tanaka Iori,0,0,60,,and this year I safely galloped along like a horse, clip-clop, clip-clop,
+Dialogue: 0,0:42:59.46,0:43:01.24,Default,Tanaka Iori,0,0,60,,so next year, with a "meh"...
+Dialogue: 0,0:43:03.54,0:43:04.04,Default,Member,0,0,60,,Do your best!
+Dialogue: 0,0:43:04.12,0:43:06.06,Default,Kuriyama Rina,0,0,60,,You've already said "meh" plenty!
+Dialogue: 0,0:43:06.47,0:43:07.29,Default,Member,0,0,60,,Is there more?
+Dialogue: 0,0:43:07.89,0:43:08.27,Default,Member,0,0,60,,Meh!
+Dialogue: 0,0:43:09.63,0:43:09.95,Default,Member,0,0,60,,Wait.
+Dialogue: 0,0:43:11.53,0:43:13.29,Default,Ihara Hanna,0,0,60,,Yuri-san, "meow" is fine now, isn't it?
+Dialogue: 0,0:43:13.37,0:43:13.61,Default,Member,0,0,60,,That's right.
+Dialogue: 0,0:43:13.69,0:43:16.37,Default,Tanaka Iori,0,0,60,,Then I'll do my best with a "meow"!
+Dialogue: 0,0:43:16.45,0:43:18.29,Default,Member,0,0,60,,Okay, please support me today!
+Dialogue: 0,0:43:22.67,0:43:26.44,Default,Imamura Maria,0,0,60,,Okay, I'm Imamura Maria from Team KIV, 23 years old, from Gunma!
+Dialogue: 0,0:43:30.90,0:43:31.94,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:43:32.02,0:43:37.64,Default,Imamura Maria,0,0,60,,Okay, my kanji for this year is "ama," as in amaeru (to be spoiled).
+Dialogue: 0,0:43:37.82,0:43:42.28,Default,Imamura Maria,0,0,60,,This year I got to appear in stage plays and lots of other jobs,
+Dialogue: 0,0:43:42.36,0:43:46.14,Default,Imamura Maria,0,0,60,,and when we went on tour and there were quite a few nerve-wracking moments,
+Dialogue: 0,0:43:46.22,0:43:48.98,Default,Imamura Maria,0,0,60,,all sorts of people spoiled me.
+Dialogue: 0,0:43:49.06,0:43:53.78,Default,Imamura Maria,0,0,60,,Yes, and I think my mental age probably got lower this year,
+Dialogue: 0,0:43:54.32,0:43:57.28,Default,Imamura Maria,0,0,60,,to the point that the KIV manager calls me "baby."
+Dialogue: 0,0:43:58.08,0:43:59.28,Default,Imamura Maria,0,0,60,,They say, "Come here, baby."
+Dialogue: 0,0:43:59.36,0:44:02.46,Default,Imamura Maria,0,0,60,,I'm the captain, so I have to get it together,
+Dialogue: 0,0:44:02.54,0:44:07.19,Default,Imamura Maria,0,0,60,,and next year is the Year of the Sheep, and I'll be born in that year's zodiac,
+Dialogue: 0,0:44:07.30,0:44:09.28,Default,Imamura Maria,0,0,60,,yes, I'll be turning 24,
+Dialogue: 0,0:44:10.84,0:44:11.94,Default,Kuriyama Rina,0,0,60,,Is it that sad?
+Dialogue: 0,0:44:12.02,0:44:13.30,Default,Imamura Maria,0,0,60,,27 years old.
+Dialogue: 0,0:44:13.38,0:44:13.84,Default,Member,0,0,60,,I'm 6.
+Dialogue: 0,0:44:14.42,0:44:17.82,Default,Member,0,0,60,,That's why I said no. Even in the dressing room today, they made this mistake.
+Dialogue: 0,0:44:17.90,0:44:18.70,Default,Member,0,0,60,,26? Amazing.
+Dialogue: 0,0:44:19.05,0:44:22.47,Default,Imamura Maria,0,0,60,,I'll be turning 24, so I have to be quite responsible,
+Dialogue: 0,0:44:22.55,0:44:26.53,Default,Imamura Maria,0,0,60,,so next year, like a sheep, everyone,
+Dialogue: 0,0:44:26.61,0:44:29.43,Default,Imamura Maria,0,0,60,,so I can wrap everyone up warmly,
+Dialogue: 0,0:44:29.51,0:44:32.53,Default,Imamura Maria,0,0,60,,I want to spoil everyone a lot!
+Dialogue: 0,0:44:33.39,0:44:34.62,Default,Imamura Maria,0,0,60,,Thank you in advance!
+Dialogue: 0,0:44:39.99,0:44:43.97,Default,Kuriyama Rina,0,0,60,,Team KIV's Koko ni Datte Tenshi wa Iru is brought to you by these members.
+Dialogue: 0,0:44:44.05,0:44:47.76,Default,Kuriyama Rina,0,0,60,,Everyone, it's the last show of the year. Can you cheer loudly?
+Dialogue: 0,0:44:50.15,0:44:53.09,Default,Kuriyama Rina,0,0,60,,A voice worthy of the finale—can you give us more?
+Dialogue: 0,0:44:55.38,0:44:56.56,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:44:56.72,0:44:58.46,Default,Kuriyama Rina,0,0,60,,From here, various units will appear.
+Dialogue: 0,0:44:58.54,0:44:59.58,Default,Kuriyama Rina,0,0,60,,First, this song.
+Dialogue: 0,0:49:53.90,0:49:55.08,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,0:49:59.05,0:50:02.37,Default,Akiyoshi Yuka,0,0,60,,The next unit of the last show of the year is this song.
+Dialogue: 0,0:50:02.45,0:50:03.22,Default,Member,0,0,60,,Please enjoy!
+Dialogue: 0,0:54:37.50,0:54:39.21,Default,Izawa Miyu,0,0,60,,My ideal way to spend time is
+Dialogue: 0,0:54:39.74,0:54:41.16,Default,Izawa Miyu,0,0,60,,getting under the kotatsu,
+Dialogue: 0,0:54:41.24,0:54:42.72,Default,Izawa Miyu,0,0,60,,wearing Heattech,
+Dialogue: 0,0:54:42.80,0:54:44.06,Default,Izawa Miyu,0,0,60,,eating hot pot,
+Dialogue: 0,0:54:44.14,0:54:45.20,Default,Member,0,0,60,,all warm and cozy.
+Dialogue: 0,1:07:32.24,1:07:34.64,Default,Matsumoto Moka,0,0,60,,Yume no Dead Body, Nando mo Nerae!,
+Dialogue: 0,1:07:34.72,1:07:38.28,Default,Matsumoto Moka,0,0,60,,ONEW no Uwabaki, Kono Sekai ga Yuki no Naka ni Umoreru Mae ni,
+Dialogue: 0,1:07:38.36,1:07:40.96,Default,Matsumoto Moka,0,0,60,,and Zipper. You've just heard five songs in a row.
+Dialogue: 0,1:07:41.04,1:07:42.42,Default,Matsumoto Moka,0,0,60,,Is everyone having fun?
+Dialogue: 0,1:07:44.06,1:07:45.24,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:07:45.78,1:07:49.10,Default,Matsumoto Moka,0,0,60,,In this MC, we'd like to talk with these five, but
+Dialogue: 0,1:07:49.18,1:07:51.26,Default,Matsumoto Moka,0,0,60,,first, Ishii, you're in a new position.
+Dialogue: 0,1:07:51.34,1:07:52.74,Default,Member,0,0,60,,Yes, that's right.
+Dialogue: 0,1:07:53.34,1:07:57.92,Default,Ishii Ayane,0,0,60,,Today I got to perform in this yellow position in ONEW no Uwabaki.
+Dialogue: 0,1:07:58.00,1:07:59.98,Default,Member,0,0,60,,Yay!
+Dialogue: 0,1:08:00.68,1:08:01.86,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:08:02.98,1:08:04.14,Default,Ishii Ayane,0,0,60,,It was my first time,
+Dialogue: 0,1:08:04.22,1:08:06.90,Default,Ishii Ayane,0,0,60,,only at my birthday festival and one other time,
+Dialogue: 0,1:08:06.98,1:08:09.26,Default,Ishii Ayane,0,0,60,,I've actually only done ONEW no Uwabaki about twice,
+Dialogue: 0,1:08:09.34,1:08:10.10,Default,Member,0,0,60,,that's right.
+Dialogue: 0,1:08:10.72,1:08:13.42,Default,Ishii Ayane,0,0,60,,So really, at such a wonderful opportunity,
+Dialogue: 0,1:08:13.50,1:08:16.04,Default,Ishii Ayane,0,0,60,,I got to make my debut, and I'm really happy.
+Dialogue: 0,1:08:16.12,1:08:17.30,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:08:17.82,1:08:18.78,Default,Member,0,0,60,,Cute!
+Dialogue: 0,1:08:18.86,1:08:20.04,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:08:21.66,1:08:22.84,Default,Member,0,0,60,,So, what about Eura?
+Dialogue: 0,1:08:24.18,1:08:26.02,Default,Eura Yuka,0,0,60,,Today's self-introduction MC
+Dialogue: 0,1:08:26.10,1:08:29.86,Default,Eura Yuka,0,0,60,,was "If Mommy-chan had to describe herself in one kanji," right?
+Dialogue: 0,1:08:30.98,1:08:33.64,Default,Eura Yuka,0,0,60,,When I was thinking about what to choose,
+Dialogue: 0,1:08:33.72,1:08:38.08,Default,Eura Yuka,0,0,60,,I asked Mommy-chan once, "Mommy-chan, what will you choose?"
+Dialogue: 0,1:08:38.16,1:08:43.52,Default,Eura Yuka,0,0,60,,And she said, "Well, Mommy is the mommy of a baby, so
+Dialogue: 0,1:08:43.60,1:08:45.84,Default,Eura Yuka,0,0,60,,I think I'll go with 'mother.'"
+Dialogue: 0,1:08:46.58,1:08:49.64,Default,Eura Yuka,0,0,60,,So Mommy-chan said, "Then the baby is 'child,'
+Dialogue: 0,1:08:49.72,1:08:52.48,Default,Eura Yuka,0,0,60,,and Kurina-san is 'grandma.'"
+Dialogue: 0,1:08:53.60,1:08:54.38,Default,Member,0,0,60,,Yay!
+Dialogue: 0,1:08:54.92,1:08:58.06,Default,Eura Yuka,0,0,60,,And after Mommy-chan went off somewhere, Kurina-san said,
+Dialogue: 0,1:08:58.14,1:09:00.61,Default,Eura Yuka,0,0,60,,"Risaki, I can hear everything, you know."
+Dialogue: 0,1:09:01.20,1:09:05.08,Default,Oba Risaki,0,0,60,,Oh no, I thought Kurina-san wasn't there, so I said "grandma," and
+Dialogue: 0,1:09:05.78,1:09:06.80,Default,Member,0,0,60,,"She wasn't there, huh?"
+Dialogue: 0,1:09:06.88,1:09:09.14,Default,Eura Yuka,0,0,60,,she said, "She wasn't there, huh?"
+Dialogue: 0,1:09:09.22,1:09:11.96,Default,Oba Risaki,0,0,60,,Everyone said, "You're such a frenemy."
+Dialogue: 0,1:09:12.82,1:09:13.78,Default,Member,0,0,60,,That's true, but
+Dialogue: 0,1:09:13.86,1:09:15.44,Default,Member,0,0,60,,I don't think it's like that, though.
+Dialogue: 0,1:09:15.52,1:09:16.52,Default,Member,0,0,60,,That's right, but
+Dialogue: 0,1:09:18.16,1:09:21.42,Default,Eura Yuka,0,0,60,,so, with Risaki-san's slightly frenemy sense,
+Dialogue: 0,1:09:22.20,1:09:24.85,Default,Eura Yuka,0,0,60,,for the other three here, each one's feeling,
+Dialogue: 0,1:09:25.00,1:09:28.16,Default,Eura Yuka,0,0,60,,I wanted you to think about that kind of feeling.
+Dialogue: 0,1:09:28.24,1:09:29.42,Default,Member,0,0,60,,Scary, scary.
+Dialogue: 0,1:09:30.26,1:09:32.30,Default,Eura Yuka,0,0,60,,For me, it's this, right?
+Dialogue: 0,1:09:32.50,1:09:34.78,Default,Oba Risaki,0,0,60,,The "child" of kodomo (child),
+Dialogue: 0,1:09:35.22,1:09:36.34,Default,Eura Yuka,0,0,60,,because I'm a baby.
+Dialogue: 0,1:09:36.44,1:09:39.16,Default,Eura Yuka,0,0,60,,I wondered what the other three would be.
+Dialogue: 0,1:09:39.82,1:09:41.12,Default,Member,0,0,60,,She's "mirror."
+Dialogue: 0,1:09:42.26,1:09:44.67,Default,Oba Risaki,0,0,60,,She really looks in the mirror every day.
+Dialogue: 0,1:09:44.94,1:09:46.35,Default,Oba Risaki,0,0,60,,She looks in the mirror,
+Dialogue: 0,1:09:46.76,1:09:49.14,Default,Oba Risaki,0,0,60,,and she makes peace signs at the mirror, right?
+Dialogue: 0,1:09:49.22,1:09:51.88,Default,Oba Risaki,0,0,60,,So it's really a little creepy.
+Dialogue: 0,1:09:55.70,1:09:58.38,Default,Member,0,0,60,,But there's cuteness too, right? So, "mirror."
+Dialogue: 0,1:09:58.46,1:10:01.18,Default,Member,0,0,60,,"Mirror," huh. So then, is Moka-pi "belly"?
+Dialogue: 0,1:10:01.54,1:10:03.14,Default,Member,0,0,60,,"Belly"? What do you mean, "belly"?
+Dialogue: 0,1:10:03.22,1:10:04.14,Default,Oba Risaki,0,0,60,,Is Moka-pi the belly?
+Dialogue: 0,1:10:04.22,1:10:07.93,Default,Oba Risaki,0,0,60,,It's "belly," but Moka-pi, you can't do a belly dance, can you?
+Dialogue: 0,1:10:09.26,1:10:10.72,Default,Fukui Karen,0,0,60,,She's showing her belly right now, too.
+Dialogue: 0,1:10:10.80,1:10:14.36,Default,Matsumoto Moka,0,0,60,,Actually, apparently it's the same as Saaya-chan's,
+Dialogue: 0,1:10:14.44,1:10:15.09,Default,Member,0,0,60,,Is that so?
+Dialogue: 0,1:10:15.38,1:10:18.03,Default,Matsumoto Moka,0,0,60,,I didn't think this was a belly dance either,
+Dialogue: 0,1:10:18.26,1:10:22.38,Default,Matsumoto Moka,0,0,60,,but when I showed the members today, they said, "Huh? That's the same as Saa-chan's."
+Dialogue: 0,1:10:22.46,1:10:23.00,Default,Member,0,0,60,,Huh, really?
+Dialogue: 0,1:10:23.08,1:10:26.44,Default,Matsumoto Moka,0,0,60,,But you were good, as good as Saaya-chan.
+Dialogue: 0,1:10:26.52,1:10:28.16,Default,Member,0,0,60,,Huh, can you show us a little?
+Dialogue: 0,1:10:28.24,1:10:29.14,Default,Member,0,0,60,,Really?
+Dialogue: 0,1:10:29.50,1:10:30.44,Default,Member,0,0,60,,Oh, to number 0?
+Dialogue: 0,1:10:30.82,1:10:31.41,Default,Member,0,0,60,,Thank you.
+Dialogue: 0,1:10:31.82,1:10:33.80,Default,Matsumoto Moka,0,0,60,,Um, is it okay if I do it like this?
+Dialogue: 0,1:10:33.88,1:10:35.26,Default,Member,0,0,60,,Yeah, it's fine, it's fine.
+Dialogue: 0,1:10:35.34,1:10:36.76,Default,Member,0,0,60,,Isn't it amazing?
+Dialogue: 0,1:10:38.02,1:10:38.82,Default,Member,0,0,60,,You're doing waves.
+Dialogue: 0,1:10:38.90,1:10:44.21,Default,Matsumoto Moka,0,0,60,,Huh, when I did this, Ishii said it was like a Mellojoy, and there's a squishy toy.
+Dialogue: 0,1:10:44.29,1:10:46.25,Default,Member,0,0,60,,Isn't that a frenemy?
+Dialogue: 0,1:10:46.37,1:10:49.41,Default,Ishii Ayane,0,0,60,,No, um, she told me to bring my ear closer,
+Dialogue: 0,1:10:49.49,1:10:52.59,Default,Ishii Ayane,0,0,60,,and when I brought my ear closer, it went slosh, slosh.
+Dialogue: 0,1:10:52.67,1:10:53.03,Default,Member,0,0,60,,Right.
+Dialogue: 0,1:10:54.32,1:10:55.70,Default,Ishii Ayane,0,0,60,,So, it's really, and also,
+Dialogue: 0,1:10:55.78,1:10:57.86,Default,Ishii Ayane,0,0,60,,the texture is incredibly soft.
+Dialogue: 0,1:10:57.94,1:10:58.38,Default,Member,0,0,60,,Moka is...
+Dialogue: 0,1:10:58.46,1:10:59.50,Default,Member,0,0,60,,It's soft, isn't it?
+Dialogue: 0,1:10:59.58,1:11:03.10,Default,Member,0,0,60,,Have you touched it? I touched it earlier. Actually,
+Dialogue: 0,1:11:03.18,1:11:04.82,Default,Oba Risaki,0,0,60,,I touched it without realizing.
+Dialogue: 0,1:11:04.90,1:11:05.25,Default,Member,0,0,60,,Right.
+Dialogue: 0,1:11:05.72,1:11:07.00,Default,Oba Risaki,0,0,60,,Ishii-chan too,
+Dialogue: 0,1:11:07.08,1:11:08.40,Default,Oba Risaki,0,0,60,,there's a little bit of a frenemy side, right?
+Dialogue: 0,1:11:08.48,1:11:09.36,Default,Member,0,0,60,,Me?
+Dialogue: 0,1:11:09.44,1:11:10.82,Default,Member,0,0,60,,But Ishii-chan's feeling is
+Dialogue: 0,1:11:10.90,1:11:12.54,Default,Member,0,0,60,,after all, earlier,
+Dialogue: 0,1:11:12.62,1:11:13.98,Default,Oba Risaki,0,0,60,,I got permission too, but
+Dialogue: 0,1:11:14.06,1:11:15.78,Default,Member,0,0,60,,it's "mountain."
+Dialogue: 0,1:11:15.86,1:11:16.52,Default,Member,0,0,60,,"Mountain."
+Dialogue: 0,1:11:17.00,1:11:18.78,Default,Oba Risaki,0,0,60,,I won't say where, but
+Dialogue: 0,1:11:19.16,1:11:20.74,Default,Member,0,0,60,,really, in all sorts of ways,
+Dialogue: 0,1:11:20.82,1:11:22.80,Default,Oba Risaki,0,0,60,,I thought the mountain played an active role.
+Dialogue: 0,1:11:22.88,1:11:24.24,Default,Member,0,0,60,,Please don't say "played an active role."
+Dialogue: 0,1:11:24.32,1:11:25.42,Default,Member,0,0,60,,Yes, I really like it.
+Dialogue: 0,1:11:25.50,1:11:26.10,Default,Member,0,0,60,,Not "yay"!
+Dialogue: 0,1:11:26.18,1:11:26.79,Default,Ihara Hanna,0,0,60,,I like Ishii-chan.
+Dialogue: 0,1:11:26.87,1:11:28.81,Default,Member,0,0,60,,I like my frenemy, so I chose "mountain."
+Dialogue: 0,1:11:28.89,1:11:31.55,Default,Ishii Ayane,0,0,60,,No, but what's really incredibly rude is,
+Dialogue: 0,1:11:31.95,1:11:33.83,Default,Ishii Ayane,0,0,60,,earlier, behind the dressing room,
+Dialogue: 0,1:11:33.91,1:11:37.53,Default,Ishii Ayane,0,0,60,,she came up and said, "Ishii-chan, you look slimmer when you take your clothes off, don't you?"
+Dialogue: 0,1:11:37.61,1:11:38.61,Default,Fukui Karen,0,0,60,,That's a frenemy.
+Dialogue: 0,1:11:38.69,1:11:41.45,Default,Member,0,0,60,,No, that's not it. It's that you're slim to begin with, but
+Dialogue: 0,1:11:41.53,1:11:44.49,Default,Member,0,0,60,,I meant you'd look even slimmer when you take your clothes off.
+Dialogue: 0,1:11:44.57,1:11:46.63,Default,Ishii Ayane,0,0,60,,So you're saying I'm fat right now?
+Dialogue: 0,1:11:47.25,1:11:50.51,Default,Oba Risaki,0,0,60,,Yes, so people often suspect I'm a frenemy, but
+Dialogue: 0,1:11:50.99,1:11:54.93,Default,Member,0,0,60,,it's because I love everyone that I end up saying things like that.
+Dialogue: 0,1:11:55.03,1:11:57.91,Default,Matsumoto Moka,0,0,60,,It means you're watching everyone closely, right?
+Dialogue: 0,1:11:58.35,1:11:59.03,Default,Member,0,0,60,,Yes, but lately,
+Dialogue: 0,1:11:59.11,1:12:03.58,Default,Oba Risaki,0,0,60,,lately I feel like I'm getting pretty close with these three, and I'm happy.
+Dialogue: 0,1:12:04.63,1:12:06.04,Default,Ishii Ayane,0,0,60,,At the end of this year,
+Dialogue: 0,1:12:06.37,1:12:09.15,Default,Ishii Ayane,0,0,60,,next year, let's go out to eat a whole lot.
+Dialogue: 0,1:12:09.23,1:12:09.77,Default,Member,0,0,60,,Shall we?
+Dialogue: 0,1:12:10.33,1:12:11.49,Default,Ishii Ayane,0,0,60,,Surprisingly, with Risaki-san,
+Dialogue: 0,1:12:11.57,1:12:13.71,Default,Fukui Karen,0,0,60,,Risaki doesn't even go out with her fellow members.
+Dialogue: 0,1:12:13.79,1:12:14.75,Default,Member,0,0,60,,Is that so?
+Dialogue: 0,1:12:15.37,1:12:16.69,Default,Tachibana Kokoro,0,0,60,,So let's go a lot.
+Dialogue: 0,1:12:17.07,1:12:18.48,Default,Member,0,0,60,,That's definitely a lie.
+Dialogue: 0,1:12:18.95,1:12:21.29,Default,Eura Yuka,0,0,60,,But the two of us have gone together.
+Dialogue: 0,1:12:21.97,1:12:23.45,Default,Eura Yuka,0,0,60,,We took a "purokyuramu."
+Dialogue: 0,1:12:23.53,1:12:24.89,Default,Ihara Hanna,0,0,60,,I don't have one either, so
+Dialogue: 0,1:12:24.97,1:12:27.28,Default,Member,0,0,60,,I don't really remember, I don't remember.
+Dialogue: 0,1:12:27.36,1:12:29.11,Default,Eura Yuka,0,0,60,,We definitely went.
+Dialogue: 0,1:12:29.79,1:12:30.92,Default,Member,0,0,60,,Let's go, everyone.
+Dialogue: 0,1:12:31.00,1:12:31.90,Default,Member,0,0,60,,We did go, didn't we?
+Dialogue: 0,1:12:31.98,1:12:34.04,Default,Tachibana Kokoro,0,0,60,,Let's go, with Karen-chan treating.
+Dialogue: 0,1:12:35.24,1:12:38.18,Default,Member,0,0,60,,So, we'd like to go eat, with Karen-chan treating.
+Dialogue: 0,1:12:39.10,1:12:42.96,Default,Matsumoto Moka,0,0,60,,Team KIV's Koko ni Datte Tenshi wa Iru continues!
+Dialogue: 0,1:12:43.04,1:12:44.69,Default,Matsumoto Moka,0,0,60,,Is everyone getting excited?
+Dialogue: 0,1:12:45.72,1:12:49.52,Default,Matsumoto Moka,0,0,60,,Next up is this song. Please enjoy!
+Dialogue: 0,1:25:27.08,1:25:31.16,Default,Imamura Maria,0,0,60,,You've just heard three songs in a row: 100-nen Saki demo, Ribbon Nante Niawanai...
+Dialogue: 0,1:25:31.24,1:25:33.62,Default,Imamura Maria,0,0,60,,Here, we'd like to hear your thoughts.
+Dialogue: 0,1:25:34.14,1:25:36.04,Default,Imamura Maria,0,0,60,,So first, Kuru-tan, how was it?
+Dialogue: 0,1:25:36.38,1:25:39.79,Default,Takemoto Kurumi,0,0,60,,Yes, everyone, thank you for watching the last show today.
+Dialogue: 0,1:25:45.40,1:25:50.06,Default,Takemoto Kurumi,0,0,60,,We've been performing the Kokoten show for many years now,
+Dialogue: 0,1:25:50.56,1:25:54.60,Default,Takemoto Kurumi,0,0,60,,and I feel that year by year, we've really been growing,
+Dialogue: 0,1:25:54.68,1:25:57.46,Default,Takemoto Kurumi,0,0,60,,and we keep growing,
+Dialogue: 0,1:25:57.54,1:26:02.24,Default,Takemoto Kurumi,0,0,60,,and everyone's calls have been growing more and more too,
+Dialogue: 0,1:26:02.32,1:26:04.60,Default,Takemoto Kurumi,0,0,60,,everyone's volume, how should I put it,
+Dialogue: 0,1:26:04.68,1:26:08.90,Default,Takemoto Kurumi,0,0,60,,really, always warm calls,
+Dialogue: 0,1:26:10.98,1:26:11.86,Default,Member,0,0,60,,You're tired, huh?
+Dialogue: 0,1:26:11.94,1:26:12.98,Default,Member,0,0,60,,I'm tired.
+Dialogue: 0,1:26:13.06,1:26:16.69,Default,Takemoto Kurumi,0,0,60,,we get to receive those calls, so the Kokoten show
+Dialogue: 0,1:26:16.77,1:26:19.39,Default,Takemoto Kurumi,0,0,60,,I think we're always able to enjoy it,
+Dialogue: 0,1:26:19.47,1:26:22.05,Default,Takemoto Kurumi,0,0,60,,and today we were able to run through it like horses,
+Dialogue: 0,1:26:22.13,1:26:27.27,Default,Takemoto Kurumi,0,0,60,,so in 2027, like sheep,
+Dialogue: 0,1:26:30.13,1:26:31.59,Default,Takemoto Kurumi,0,0,60,,with all our might,
+Dialogue: 0,1:26:34.61,1:26:36.57,Default,Takemoto Kurumi,0,0,60,,I want to create memorable lines.
+Dialogue: 0,1:26:37.83,1:26:39.27,Default,Takemoto Kurumi,0,0,60,,Not just me,
+Dialogue: 0,1:26:39.35,1:26:40.70,Default,Akiyoshi Yuka,0,0,60,,but all of us together,
+Dialogue: 0,1:26:40.87,1:26:43.81,Default,Takemoto Kurumi,0,0,60,,all sorts of memorable lines here... memorable lines?
+Dialogue: 0,1:26:43.89,1:26:46.71,Default,Takemoto Kurumi,0,0,60,,memorable scenes, we want to create,
+Dialogue: 0,1:26:46.83,1:26:50.15,Default,Takemoto Kurumi,0,0,60,,so from now on, without looking away, if you support KIV,
+Dialogue: 0,1:26:50.23,1:26:55.55,Default,Takemoto Kurumi,0,0,60,,without looking away, if you keep supporting us, I'd be happy.
+Dialogue: 0,1:26:55.63,1:26:57.51,Default,Takemoto Kurumi,0,0,60,,It was fun. Thank you very much!
+Dialogue: 0,1:27:01.14,1:27:03.04,Default,Imamura Maria,0,0,60,,Next, how about you, Yuka-chan?
+Dialogue: 0,1:27:03.28,1:27:05.34,Default,Member,0,0,60,,Yes, thank you very much for today.
+Dialogue: 0,1:27:09.62,1:27:12.10,Default,Akiyoshi Yuka,0,0,60,,This year too, KIV had all sorts of things,
+Dialogue: 0,1:27:12.18,1:27:14.28,Default,Akiyoshi Yuka,0,0,60,,like doing dance songs on the tour,
+Dialogue: 0,1:27:15.00,1:27:18.62,Default,Akiyoshi Yuka,0,0,60,,and I think it was a year when our bonds gradually deepened,
+Dialogue: 0,1:27:18.70,1:27:20.62,Default,Akiyoshi Yuka,0,0,60,,so next year too, lots of fun things,
+Dialogue: 0,1:27:20.70,1:27:23.08,Default,Akiyoshi Yuka,0,0,60,,I want to do with all my might,
+Dialogue: 0,1:27:23.54,1:27:25.70,Default,Akiyoshi Yuka,0,0,60,,and today's last performance of the year, like this,
+Dialogue: 0,1:27:25.78,1:27:27.40,Default,Akiyoshi Yuka,0,0,60,,with all the members and all the fans,
+Dialogue: 0,1:27:27.48,1:27:29.84,Default,Akiyoshi Yuka,0,0,60,,I'm really happy we could do it.
+Dialogue: 0,1:27:30.26,1:27:31.14,Default,Akiyoshi Yuka,0,0,60,,After this too,
+Dialogue: 0,1:27:31.90,1:27:33.06,Default,Member,0,0,60,,with all our might,
+Dialogue: 0,1:27:33.92,1:27:36.04,Default,Member,0,0,60,,Oh no, that's the only phrase I have.
+Dialogue: 0,1:27:36.12,1:27:38.24,Default,Akiyoshi Yuka,0,0,60,,Let's cheer with all our might and have fun!
+Dialogue: 0,1:27:38.32,1:27:40.08,Default,Member,0,0,60,,Thank you very much for today!
+Dialogue: 0,1:27:45.62,1:27:46.96,Default,Imamura Maria,0,0,60,,Will Kurina-chan talk?
+Dialogue: 0,1:27:47.16,1:27:47.52,Default,Member,0,0,60,,No.
+Dialogue: 0,1:27:48.48,1:27:49.30,Default,Member,0,0,60,,What? What's wrong?
+Dialogue: 0,1:27:49.38,1:27:51.56,Default,Kuriyama Rina,0,0,60,,No, I think I've already done enough.
+Dialogue: 0,1:27:52.08,1:27:54.37,Default,Akiyoshi Yuka,0,0,60,,Want to say one thing? A memorable gag.
+Dialogue: 0,1:27:56.36,1:27:58.34,Default,Kuriyama Rina,0,0,60,,I'm not the gag person, you know.
+Dialogue: 0,1:27:59.61,1:28:01.38,Default,Kuriyama Rina,0,0,60,,Are you really going to do it?
+Dialogue: 0,1:28:02.60,1:28:04.20,Default,Akiyoshi Yuka,0,0,60,,You can't ring in the new year without seeing this.
+Dialogue: 0,1:28:04.28,1:28:05.54,Default,Takemoto Kurumi,0,0,60,,Can't ring in the new year.
+Dialogue: 0,1:28:05.62,1:28:07.74,Default,Kuriyama Rina,0,0,60,,This is the kind of thing Zawa does.
+Dialogue: 0,1:28:09.89,1:28:15.20,Default,Kuriyama Rina,0,0,60,,Sorry, Zawa, could you do one?
+Dialogue: 0,1:28:17.08,1:28:19.67,Default,Kuriyama Rina,0,0,60,,Sorry, Zawa, I'll do my best in the morning.
+Dialogue: 0,1:28:20.12,1:28:20.44,Default,Member,0,0,60,,Here.
+Dialogue: 0,1:28:21.28,1:28:21.52,Default,Member,0,0,60,,Me?
+Dialogue: 0,1:28:21.60,1:28:21.80,Default,Member,0,0,60,,Me?
+Dialogue: 0,1:28:22.12,1:28:23.06,Default,Member,0,0,60,,Yeah, go for it.
+Dialogue: 0,1:28:23.76,1:28:26.36,Default,Akiyoshi Yuka,0,0,60,,We're in the middle of the show right now, aren't we?
+Dialogue: 0,1:28:26.44,1:28:26.91,Default,Member,0,0,60,,Amazing.
+Dialogue: 0,1:28:30.30,1:28:31.88,Default,Akiyoshi Yuka,0,0,60,,No? Is it no good?
+Dialogue: 0,1:28:32.12,1:28:32.88,Default,Member,0,0,60,,Okay, got it.
+Dialogue: 0,1:28:33.46,1:28:33.93,Default,Member,0,0,60,,Amazing.
+Dialogue: 0,1:28:35.75,1:28:36.34,Default,Member,0,0,60,,Here I go.
+Dialogue: 0,1:28:37.23,1:28:39.35,Default,Kuriyama Rina,0,0,60,,I love you, baa!
+Dialogue: 0,1:28:41.87,1:28:42.59,Default,Member,0,0,60,,Good.
+Dialogue: 0,1:28:43.35,1:28:45.23,Default,Member,0,0,60,,Now we can ring in the new year.
+Dialogue: 0,1:28:45.90,1:28:47.36,Default,Member,0,0,60,,I really think this is fine.
+Dialogue: 0,1:28:47.44,1:28:51.38,Default,Imamura Maria,0,0,60,,It's that everyone was head over heels for Kurina-chan's line.
+Dialogue: 0,1:28:53.92,1:28:55.57,Default,Member,0,0,60,,Why did you drag me into it?
+Dialogue: 0,1:28:56.30,1:28:57.30,Default,Imamura Maria,0,0,60,,This will be the last song.
+Dialogue: 0,1:28:57.38,1:28:58.56,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:29:01.30,1:29:02.54,Default,Member,0,0,60,,Now, please listen to
+Dialogue: 0,1:29:03.20,1:29:04.61,Default,Member,0,0,60,,Degas and the Ballerina.
+Dialogue: 0,1:35:10.14,1:35:13.36,Default,Member,0,0,60,,Yuu-chan, let's go for the encore!
+Dialogue: 0,1:44:37.03,1:44:38.93,Default,Izawa Miyu,0,0,60,,You've just heard Jounetsu Highway.
+Dialogue: 0,1:44:39.01,1:44:41.07,Default,Izawa Miyu,0,0,60,,Everyone, thank you for the encore!
+Dialogue: 0,1:44:41.75,1:44:42.93,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:44:48.88,1:44:52.86,Default,Izawa Miyu,0,0,60,,The first-half group would like to talk with these members.
+Dialogue: 0,1:44:52.96,1:44:53.80,Default,Member,0,0,60,,Koko-chan.
+Dialogue: 0,1:44:54.12,1:44:54.44,Default,Member,0,0,60,,Yes.
+Dialogue: 0,1:44:54.74,1:44:57.34,Default,Eguchi Kokoha,0,0,60,,I have a story about yesterday.
+Dialogue: 0,1:44:57.52,1:45:03.68,Default,Eguchi Kokoha,0,0,60,,There was a show yesterday, and Maria-san's parents came to see it.
+Dialogue: 0,1:45:04.22,1:45:06.00,Default,Eguchi Kokoha,0,0,60,,They were watching from the audience,
+Dialogue: 0,1:45:06.08,1:45:11.70,Default,Eguchi Kokoha,0,0,60,,and rumor has it that Maria-san's mother is a fan of me.
+Dialogue: 0,1:45:12.60,1:45:17.36,Default,Eguchi Kokoha,0,0,60,,I'd heard that story, so I was really nervous while dancing, but
+Dialogue: 0,1:45:17.92,1:45:22.48,Default,Eguchi Kokoha,0,0,60,,at the send-off, Maria-san's mother was there too,
+Dialogue: 0,1:45:22.56,1:45:24.62,Default,Eguchi Kokoha,0,0,60,,and I wondered what she might say,
+Dialogue: 0,1:45:24.70,1:45:26.99,Default,Akiyoshi Yuka,0,0,60,,and she said, "Koko-chan, you're cute!"
+Dialogue: 0,1:45:30.79,1:45:36.59,Default,Ihara Hanna,0,0,60,,Maria-san's mother and family came to the send-off,
+Dialogue: 0,1:45:37.31,1:45:40.45,Default,Ihara Hanna,0,0,60,,and they brought sweets as a gift before the show.
+Dialogue: 0,1:45:40.53,1:45:44.39,Default,Ihara Hanna,0,0,60,,So when I said "Thank you for the sweets" as my greeting,
+Dialogue: 0,1:45:44.77,1:45:47.93,Default,Ihara Hanna,0,0,60,,she went "Ah! Oh!" and moved on to the next girl.
+Dialogue: 0,1:45:50.13,1:45:53.73,Default,Imamura Maria,0,0,60,,"I was really looking forward to meeting Koko-chan,
+Dialogue: 0,1:45:54.97,1:45:58.47,Default,Imamura Maria,0,0,60,,and I got carried away." Mom is really playful.
+Dialogue: 0,1:45:58.55,1:46:00.55,Default,Imamura Maria,0,0,60,,She was pretty casual, wasn't she?
+Dialogue: 0,1:46:01.11,1:46:03.85,Default,Imamura Maria,0,0,60,,Even when she was introduced as "Imamura's parent,"
+Dialogue: 0,1:46:03.93,1:46:05.70,Default,Member,0,0,60,,"Oh no! I got introduced!"
+Dialogue: 0,1:46:08.75,1:46:11.16,Default,Imamura Maria,0,0,60,,At the send-off too, she kept doing this,
+Dialogue: 0,1:46:12.12,1:46:14.21,Default,Member,0,0,60,,and that was really embarrassing.
+Dialogue: 0,1:46:14.29,1:46:16.33,Default,Member,0,0,60,,I'm glad.
+Dialogue: 0,1:46:16.41,1:46:18.17,Default,Imamura Maria,0,0,60,,She was all fluttery over Koko-chan too.
+Dialogue: 0,1:46:18.25,1:46:20.89,Default,Member,0,0,60,,She really felt like a fan,
+Dialogue: 0,1:46:20.97,1:46:22.53,Default,Member,0,0,60,,so I was really happy.
+Dialogue: 0,1:46:22.61,1:46:25.09,Default,Imamura Maria,0,0,60,,She didn't look at me at all.
+Dialogue: 0,1:46:25.95,1:46:27.81,Default,Member,0,0,60,,Unexpectedly, huh.
+Dialogue: 0,1:46:28.27,1:46:30.39,Default,Izawa Miyu,0,0,60,,So, how about you, Maria-san?
+Dialogue: 0,1:46:30.76,1:46:35.48,Default,Imamura Maria,0,0,60,,Well, I have a little announcement I'd like to make here.
+Dialogue: 0,1:46:36.30,1:46:42.00,Default,Imamura Maria,0,0,60,,The other day, I appeared on an NHK program called Rokusate!,
+Dialogue: 0,1:46:42.08,1:46:47.12,Default,Imamura Maria,0,0,60,,and amazingly, a national broadcast on December 31 has been decided!
+Dialogue: 0,1:46:48.02,1:46:48.49,Default,Member,0,0,60,,Amazing!
+Dialogue: 0,1:46:50.00,1:46:50.47,Default,Member,0,0,60,,Amazing!
+Dialogue: 0,1:46:52.43,1:46:55.53,Default,Imamura Maria,0,0,60,,I co-starred with Monaki,
+Dialogue: 0,1:46:55.61,1:46:58.53,Default,Imamura Maria,0,0,60,,and there's also a segment where I act as MC,
+Dialogue: 0,1:46:58.61,1:47:03.79,Default,Imamura Maria,0,0,60,,so everyone watching on DMM, even those who aren't in Fukuoka can watch,
+Dialogue: 0,1:47:03.87,1:47:05.64,Default,Imamura Maria,0,0,60,,so please, everyone, watch it!
+Dialogue: 0,1:47:07.43,1:47:07.90,Default,Member,0,0,60,,Amazing!
+Dialogue: 0,1:47:09.51,1:47:11.47,Default,Member,0,0,60,,I want to see it! I want to see it!
+Dialogue: 0,1:47:11.55,1:47:13.43,Default,Imamura Maria,0,0,60,,Oh wow, it's nationwide!
+Dialogue: 0,1:47:13.51,1:47:14.59,Default,Member,0,0,60,,That's amazing.
+Dialogue: 0,1:47:15.19,1:47:16.39,Default,Imamura Maria,0,0,60,,Was the beauty okay?
+Dialogue: 0,1:47:16.47,1:47:17.97,Default,Morisaki Saaya,0,0,60,,She was cute.
+Dialogue: 0,1:47:19.15,1:47:20.73,Default,Izawa Miyu,0,0,60,,So, on New Year's Eve,
+Dialogue: 0,1:47:20.81,1:47:22.05,Default,Izawa Miyu,0,0,60,,there's a program to watch.
+Dialogue: 0,1:47:22.13,1:47:22.77,Default,Izawa Miyu,0,0,60,,With that,
+Dialogue: 0,1:47:22.85,1:47:25.53,Default,Izawa Miyu,0,0,60,,next, I'd like to pass the baton to the second-half group.
+Dialogue: 0,1:47:25.61,1:47:26.27,Default,Member,0,0,60,,Please!
+Dialogue: 0,1:47:33.05,1:47:37.04,Default,Kuriyama Rina,0,0,60,,Okay, the second-half group will talk with these members.
+Dialogue: 0,1:47:37.12,1:47:38.44,Default,Kuriyama Rina,0,0,60,,So first, Eura.
+Dialogue: 0,1:47:38.52,1:47:39.70,Default,Eura Yuka,0,0,60,,Yes, um,
+Dialogue: 0,1:47:39.78,1:47:42.14,Default,Eura Yuka,0,0,60,,Tomorrow is Kurino-san's birthday, isn't it?
+Dialogue: 0,1:47:42.22,1:47:44.00,Default,Member,0,0,60,,That's right.
+Dialogue: 0,1:47:44.32,1:47:44.88,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,1:47:44.96,1:47:47.25,Default,Kuriyama Rina,0,0,60,,Oh no, it looks like I made you say it.
+Dialogue: 0,1:47:47.46,1:47:52.46,Default,Eura Yuka,0,0,60,,And, you know, Moka really loves Kurina-san, right?
+Dialogue: 0,1:47:52.80,1:47:57.76,Default,Eura Yuka,0,0,60,,And when we talked about how tomorrow is her birthday, Moka said to Kurina-san,
+Dialogue: 0,1:47:57.84,1:48:02.98,Default,Eura Yuka,0,0,60,,"Kurina-san, are you turning 27 tomorrow?" even though she's turning 26 tomorrow.
+Dialogue: 0,1:48:03.96,1:48:05.64,Default,Eura Yuka,0,0,60,,What a rude junior.
+Dialogue: 0,1:48:06.00,1:48:11.76,Default,Matsumoto Moka,0,0,60,,No, but that's not all. Risaki-chan too, even though it's tomorrow, said,
+Dialogue: 0,1:48:11.84,1:48:15.43,Default,Matsumoto Moka,0,0,60,,"Kurina-san, your birthday is the day after tomorrow, right?"
+Dialogue: 0,1:48:16.69,1:48:19.28,Default,Member,0,0,60,,So, shall the two of you apologize a little?
+Dialogue: 0,1:48:19.51,1:48:24.07,Default,Member,0,0,60,,We really love Kurina-san, and we respect her, so
+Dialogue: 0,1:48:24.79,1:48:27.06,Default,Member,0,0,60,,truly, from the bottom of our hearts, we apologize...
+Dialogue: 0,1:48:27.14,1:48:29.40,Default,Member,0,0,60,,Okay? Ready, go—sorry!
+Dialogue: 0,1:48:29.48,1:48:30.00,Default,Member,0,0,60,,Sorry!
+Dialogue: 0,1:48:34.86,1:48:38.40,Default,Kuriyama Rina,0,0,60,,If you don't forgive this, it's my fault... no.
+Dialogue: 0,1:48:39.99,1:48:43.64,Default,Kuriyama Rina,0,0,60,,Well, they were cute, so okay.
+Dialogue: 0,1:48:43.72,1:48:47.92,Default,Kuriyama Rina,0,0,60,,So, so, one of those two, today, my birthday message,
+Dialogue: 0,1:48:48.00,1:48:51.18,Default,Kuriyama Rina,0,0,60,,maybe sent it to the market? Do your best, please.
+Dialogue: 0,1:48:53.38,1:48:54.32,Default,Member,0,0,60,,Did you give up?
+Dialogue: 0,1:48:55.72,1:48:59.44,Default,Kuriyama Rina,0,0,60,,Let's do our best together. We'll do our best together. Eura is aiming for it, you know.
+Dialogue: 0,1:48:59.52,1:49:01.32,Default,Eura Yuka,0,0,60,,I'll be the first to get it.
+Dialogue: 0,1:49:01.40,1:49:03.58,Default,Eura Yuka,0,0,60,,You probably definitely won't get it.
+Dialogue: 0,1:49:03.88,1:49:04.82,Default,Member,0,0,60,,I'll do my best.
+Dialogue: 0,1:49:05.48,1:49:06.72,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,1:49:06.88,1:49:07.80,Default,Member,0,0,60,,So, Iori-chan.
+Dialogue: 0,1:49:07.88,1:49:10.08,Default,Tanaka Iori,0,0,60,,It's the end of the year again,
+Dialogue: 0,1:49:10.16,1:49:12.64,Default,Tanaka Iori,0,0,60,,and just the other day I went to a fortune teller,
+Dialogue: 0,1:49:12.72,1:49:15.20,Default,Tanaka Iori,0,0,60,,and for 2027 and beyond, my fortune,
+Dialogue: 0,1:49:15.28,1:49:17.68,Default,Tanaka Iori,0,0,60,,since the year is turning, I thought I'd ask,
+Dialogue: 0,1:49:17.76,1:49:18.52,Default,Member,0,0,60,,so I went and asked.
+Dialogue: 0,1:49:18.60,1:49:20.06,Default,Tanaka Iori,0,0,60,,And the fortune teller
+Dialogue: 0,1:49:20.14,1:49:22.54,Default,Tanaka Iori,0,0,60,,told me, "You're a late bloomer."
+Dialogue: 0,1:49:22.62,1:49:24.58,Default,Tanaka Iori,0,0,60,,I thought, so I'm a late bloomer.
+Dialogue: 0,1:49:24.66,1:49:27.00,Default,Tanaka Iori,0,0,60,,Even if it's late blooming, I thought maybe from my late twenties
+Dialogue: 0,1:49:27.08,1:49:28.92,Default,Tanaka Iori,0,0,60,,to around my thirties,
+Dialogue: 0,1:49:29.00,1:49:31.06,Default,Tanaka Iori,0,0,60,,so I asked, "Oh, how old?"
+Dialogue: 0,1:49:31.14,1:49:33.70,Default,Tanaka Iori,0,0,60,,"Well, for you, 43, and
+Dialogue: 0,1:49:33.78,1:49:37.20,Default,Member,0,0,60,,43 and 60," I was told.
+Dialogue: 0,1:49:37.28,1:49:37.99,Default,Member,0,0,60,,That's late.
+Dialogue: 0,1:49:38.20,1:49:39.24,Default,Member,0,0,60,,Isn't that late? I thought.
+Dialogue: 0,1:49:39.32,1:49:40.70,Default,Ihara Hanna,0,0,60,,What will I be doing, I wonder?
+Dialogue: 0,1:49:40.78,1:49:42.18,Default,Member,0,0,60,,What will I bloom for, I wondered.
+Dialogue: 0,1:49:42.26,1:49:43.08,Default,Akiyoshi Yuka,0,0,60,,Maybe it's better to stay?
+Dialogue: 0,1:49:43.16,1:49:43.62,Default,Member,0,0,60,,Here.
+Dialogue: 0,1:49:44.04,1:49:44.54,Default,Member,0,0,60,,That's true.
+Dialogue: 0,1:49:44.62,1:49:45.16,Default,Member,0,0,60,,43?
+Dialogue: 0,1:49:45.56,1:49:47.00,Default,Member,0,0,60,,Waiting for the flower to bloom.
+Dialogue: 0,1:49:47.08,1:49:47.28,Default,Member,0,0,60,,I see.
+Dialogue: 0,1:49:47.36,1:49:48.28,Default,Akiyoshi Yuka,0,0,60,,Blooming even more, huh.
+Dialogue: 0,1:49:48.36,1:49:48.94,Default,Member,0,0,60,,Is that what it means?
+Dialogue: 0,1:49:49.02,1:49:50.20,Default,Kuriyama Rina,0,0,60,,If you stay until you're forty-something,
+Dialogue: 0,1:49:50.28,1:49:51.94,Default,Kuriyama Rina,0,0,60,,maybe you could become the theater manager?
+Dialogue: 0,1:49:52.02,1:49:52.54,Default,Member,0,0,60,,Is that it?
+Dialogue: 0,1:49:52.62,1:49:53.72,Default,Member,0,0,60,,Is that how the flower blooms?
+Dialogue: 0,1:49:53.80,1:49:55.66,Default,Kuriyama Rina,0,0,60,,By then, maybe you could even be the president of Marking?
+Dialogue: 0,1:49:55.74,1:49:58.94,Default,Tanaka Iori,0,0,60,,Please look forward to me at 43!
+Dialogue: 0,1:50:03.30,1:50:06.32,Default,Kuriyama Rina,0,0,60,,The hairstyle of Yuka's that caught my eye today is
+Dialogue: 0,1:50:07.06,1:50:08.10,Default,Kuriyama Rina,0,0,60,,Is that one of those too?
+Dialogue: 0,1:50:08.18,1:50:12.16,Default,Akiyoshi Yuka,0,0,60,,Today I went to my grandma's house and pounded mochi.
+Dialogue: 0,1:50:12.24,1:50:13.30,Default,Member,0,0,60,,Oh, is that so?
+Dialogue: 0,1:50:14.74,1:50:15.84,Default,Akiyoshi Yuka,0,0,60,,It's kagami-mochi hair.
+Dialogue: 0,1:50:15.92,1:50:17.36,Default,Member,0,0,60,,Cute!
+Dialogue: 0,1:50:18.26,1:50:20.22,Default,Tanaka Iori,0,0,60,,It looks like something's inside,
+Dialogue: 0,1:50:20.30,1:50:22.74,Default,Kuriyama Rina,0,0,60,,like a piece of candy might come out.
+Dialogue: 0,1:50:22.82,1:50:25.00,Default,Akiyoshi Yuka,0,0,60,,During the tour too, unusual hairstyles,
+Dialogue: 0,1:50:25.08,1:50:26.42,Default,Akiyoshi Yuka,0,0,60,,hairstyles themed around something,
+Dialogue: 0,1:50:26.50,1:50:26.92,Default,Member,0,0,60,,That's right.
+Dialogue: 0,1:50:27.00,1:50:28.00,Default,Akiyoshi Yuka,0,0,60,,doing them was a tradition, but
+Dialogue: 0,1:50:28.08,1:50:30.82,Default,Akiyoshi Yuka,0,0,60,,today, when I looked next to me, there was someone with a really weird hairstyle.
+Dialogue: 0,1:50:30.90,1:50:32.40,Default,Member,0,0,60,,Could it be...
+Dialogue: 0,1:50:32.48,1:50:35.13,Default,Akiyoshi Yuka,0,0,60,,From now on, I'd like to keep examining them.
+Dialogue: 0,1:50:35.94,1:50:38.60,Default,Akiyoshi Yuka,0,0,60,,Because it looks like you could steer it somehow.
+Dialogue: 0,1:50:38.68,1:50:41.36,Default,Matsumoto Moka,0,0,60,,No? This is actually a sheep.
+Dialogue: 0,1:50:41.44,1:50:42.42,Default,Member,0,0,60,,The sheep is cute.
+Dialogue: 0,1:50:42.50,1:50:43.78,Default,Matsumoto Moka,0,0,60,,So you can't steer it.
+Dialogue: 0,1:50:43.86,1:50:45.52,Default,Member,0,0,60,,Show us the back a little.
+Dialogue: 0,1:50:45.96,1:50:48.44,Default,Akiyoshi Yuka,0,0,60,,It really looks like you could steer it, doesn't it?
+Dialogue: 0,1:50:48.52,1:50:49.66,Default,Kuriyama Rina,0,0,60,,Like a steering wheel.
+Dialogue: 0,1:50:49.74,1:50:52.00,Default,Matsumoto Moka,0,0,60,,Then please steer it someday.
+Dialogue: 0,1:50:52.76,1:50:55.78,Default,Kuriyama Rina,0,0,60,,So then, of Yuka-tan's future hairstyles,
+Dialogue: 0,1:50:55.86,1:50:58.96,Default,Kuriyama Rina,0,0,60,,does that mean the official successor is Moka-pi?
+Dialogue: 0,1:50:59.60,1:51:00.56,Default,Akiyoshi Yuka,0,0,60,,Then Moka-pi is fine.
+Dialogue: 0,1:51:00.64,1:51:01.22,Default,Member,0,0,60,,No, no.
+Dialogue: 0,1:51:01.30,1:51:01.90,Default,Member,0,0,60,,No, no.
+Dialogue: 0,1:51:02.44,1:51:02.84,Default,Member,0,0,60,,That's casual.
+Dialogue: 0,1:51:02.92,1:51:04.81,Default,Kuriyama Rina,0,0,60,,Then Moka-pi, from now on,
+Dialogue: 0,1:51:04.89,1:51:05.05,Default,Member,0,0,60,,Yes.
+Dialogue: 0,1:51:05.13,1:51:06.41,Default,Matsumoto Moka,0,0,60,,I'll think about it.
+Dialogue: 0,1:51:06.49,1:51:07.23,Default,Member,0,0,60,,Let's do our best.
+Dialogue: 0,1:51:07.31,1:51:07.87,Default,Member,0,0,60,,Try all sorts of things.
+Dialogue: 0,1:51:07.95,1:51:08.31,Default,Member,0,0,60,,Yes.
+Dialogue: 0,1:51:08.39,1:51:09.04,Default,Member,0,0,60,,Understood.
+Dialogue: 0,1:51:09.81,1:51:10.59,Default,Kuriyama Rina,0,0,60,,As for me,
+Dialogue: 0,1:51:10.67,1:51:12.95,Default,Kuriyama Rina,0,0,60,,there's something I'd like everyone to do during the hype after this.
+Dialogue: 0,1:51:13.03,1:51:13.43,Default,Member,0,0,60,,What?
+Dialogue: 0,1:51:14.39,1:51:15.75,Default,Kuriyama Rina,0,0,60,,When I ask something like,
+Dialogue: 0,1:51:15.83,1:51:16.17,Default,Member,0,0,60,,"Is it...?"
+Dialogue: 0,1:51:16.25,1:51:16.91,Default,Kuriyama Rina,0,0,60,,like that,
+Dialogue: 0,1:51:16.99,1:51:18.23,Default,Kuriyama Rina,0,0,60,,please say "Neigh!"
+Dialogue: 0,1:51:19.58,1:51:20.32,Default,Akiyoshi Yuka,0,0,60,,"Neigh," huh.
+Dialogue: 0,1:51:20.40,1:51:20.75,Default,Member,0,0,60,,Yes.
+Dialogue: 0,1:51:20.83,1:51:21.18,Default,Member,0,0,60,,"Neigh," huh.
+Dialogue: 0,1:51:21.26,1:51:21.95,Default,Member,0,0,60,,You can say it, right?
+Dialogue: 0,1:51:23.06,1:51:23.84,Default,Kuriyama Rina,0,0,60,,You said it.
+Dialogue: 0,1:51:23.92,1:51:25.04,Default,Kuriyama Rina,0,0,60,,Even if you use your loudest voice.
+Dialogue: 0,1:51:25.12,1:51:25.72,Default,Kuriyama Rina,0,0,60,,Okay, here we go.
+Dialogue: 0,1:51:25.80,1:51:28.30,Default,Kuriyama Rina,0,0,60,,Can you get excited for the next song too?
+Dialogue: 0,1:51:32.00,1:51:34.84,Default,Kuriyama Rina,0,0,60,,Okay, I'll hype you up just one more time, then we'll go to the next song.
+Dialogue: 0,1:51:34.92,1:51:37.51,Default,Kuriyama Rina,0,0,60,,Can you still get excited for the last part?
+Dialogue: 0,1:51:39.50,1:51:41.69,Default,Kuriyama Rina,0,0,60,,The next song is this one.
+Dialogue: 0,1:59:54.69,1:59:59.43,Default,Takemoto Kurumi,0,0,60,,You've just heard Sukoshi Nigai Jinsei Soudan and Fumou no Tochi wo Mankai ni... back to back.
+Dialogue: 0,1:59:59.51,2:00:01.27,Default,Takemoto Kurumi,0,0,60,,Is everyone getting excited?
+Dialogue: 0,2:00:06.48,2:00:08.12,Default,Takemoto Kurumi,0,0,60,,Next is the last song.
+Dialogue: 0,2:00:09.98,2:00:12.76,Default,Takemoto Kurumi,0,0,60,,Everyone, it's the last one of the year.
+Dialogue: 0,2:00:12.84,2:00:14.14,Default,Takemoto Kurumi,0,0,60,,Are you sad?
+Dialogue: 0,2:00:14.22,2:00:15.64,Default,Akiyoshi Yuka,0,0,60,,We're sad.
+Dialogue: 0,2:00:16.68,2:00:17.44,Default,Takemoto Kurumi,0,0,60,,Everyone,
+Dialogue: 0,2:00:17.53,2:00:19.57,Default,Takemoto Kurumi,0,0,60,,do you love HKT?
+Dialogue: 0,2:00:21.55,2:00:24.13,Default,Takemoto Kurumi,0,0,60,,Do you love KIV?
+Dialogue: 0,2:00:25.41,2:00:28.85,Default,Takemoto Kurumi,0,0,60,,Will you still love us in 2027?
+Dialogue: 0,2:00:30.52,2:00:33.28,Default,Takemoto Kurumi,0,0,60,,Then please send those feelings our way!
+Dialogue: 0,2:00:33.48,2:00:35.32,Default,Takemoto Kurumi,0,0,60,,Now, please listen to the last song.
+Dialogue: 0,2:00:35.40,2:00:37.32,Default,Takemoto Kurumi,0,0,60,,Lastly, idols, please!
+Dialogue: 0,2:03:40.40,2:03:43.72,Default,Imamura Maria,0,0,60,,Thank you very much for coming today.
+Dialogue: 0,2:03:45.20,2:03:46.38,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,2:03:56.65,2:03:59.95,Default,Imamura Maria,0,0,60,,With our gratitude, we will see you off.
+Dialogue: 0,2:04:00.03,2:04:03.09,Default,Imamura Maria,0,0,60,,Please wait where you are until the staff guide you.
+Dialogue: 0,2:04:03.59,2:04:07.43,Default,Imamura Maria,0,0,60,,And once again, thank you very much for 2026.
+Dialogue: 0,2:04:09.17,2:04:09.81,Default,Member,0,0,60,,2026
+Dialogue: 0,2:04:09.89,2:04:11.07,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,2:04:19.65,2:04:22.63,Default,Imamura Maria,0,0,60,,Because we kept you waiting so much this year,
+Dialogue: 0,2:04:22.71,2:04:28.17,Default,Imamura Maria,0,0,60,,in 2027, we want to go out and bring lots of love to all of you,
+Dialogue: 0,2:04:28.25,2:04:34.19,Default,Imamura Maria,0,0,60,,so please continue to support HKT48 and Team KIV in 2027 too!
+Dialogue: 0,2:04:35.43,2:04:36.66,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,2:04:42.49,2:04:45.29,Default,Member,0,0,60,,Thank you in advance!
+Dialogue: 0,2:04:45.38,2:04:46.50,Default,Member,0,0,60,,Thank you very much!
+Dialogue: 0,2:04:46.58,2:04:49.40,Default,Imamura Maria,0,0,60,,And I think you drew a lottery ticket when you entered,
+Dialogue: 0,2:04:49.48,2:04:53.16,Default,Imamura Maria,0,0,60,,so if you won a cheki, please be sure to take it home with you.
+Dialogue: 0,2:04:53.24,2:04:55.18,Default,Imamura Maria,0,0,60,,Now, let's say our final goodbye.
+Dialogue: 0,2:05:35.48,2:05:37.90,Default,Eguchi Kokoha,0,0,60,,Have a happy New Year!
+Dialogue: 0,2:06:46.48,2:06:49.24,Default,Member,0,0,60,,Thank you to everyone watching the stream, too.
+Dialogue: 0,2:06:59.98,2:07:02.66,Default,Member,0,0,60,,Now then, have a happy New Year!
+Dialogue: 0,2:07:43.28,2:07:46.08,Default,Member,0,0,60,,We'll work incredibly hard next year too,
+Dialogue: 0,2:07:46.16,2:07:49.08,Default,Ishii Ayane,0,0,60,,so please support us with all your might!
+Dialogue: 0,2:08:07.40,2:08:10.82,Default,Member,0,0,60,,The last Kokoten of 2026 is over.
+Dialogue: 0,2:08:13.88,2:08:15.76,Default,Imamura Maria,0,0,60,,Everyone, how was it?
+Dialogue: 0,2:08:15.90,2:08:17.36,Default,Member,0,0,60,,It was fun!
+Dialogue: 0,2:08:18.40,2:08:20.88,Default,Imamura Maria,0,0,60,,So, who worked hard in 2026?
+Dialogue: 0,2:08:23.10,2:08:25.06,Default,Imamura Maria,0,0,60,,So, what did you work hard on?
+Dialogue: 0,2:08:25.38,2:08:29.94,Default,Izawa Miyu,0,0,60,,Well, when people asked for a one-shot gag, I did them.
+Dialogue: 0,2:08:30.56,2:08:31.38,Default,Member,0,0,60,,I worked hard.
+Dialogue: 0,2:08:33.15,2:08:36.67,Default,Kuriyama Rina,0,0,60,,Today, when I asked Zawa for help, I couldn't say it, but
+Dialogue: 0,2:08:36.75,2:08:38.52,Default,Member,0,0,60,,she said she'd thought of one.
+Dialogue: 0,2:08:39.37,2:08:40.07,Default,Member,0,0,60,,Then that,
+Dialogue: 0,2:08:40.15,2:08:41.39,Default,Member,0,0,60,,since we're here, please, go ahead.
+Dialogue: 0,2:08:41.47,2:08:42.47,Default,Member,0,0,60,,This year for sure.
+Dialogue: 0,2:08:42.55,2:08:43.77,Default,Member,0,0,60,,Understood.
+Dialogue: 0,2:08:43.85,2:08:44.67,Default,Member,0,0,60,,So,
+Dialogue: 0,2:08:44.81,2:08:50.43,Default,Izawa Miyu,0,0,60,,Well, at last year's last show I was sad, so "neigh," but
+Dialogue: 0,2:08:50.51,2:08:53.74,Default,Izawa Miyu,0,0,60,,I'm looking forward to seeing you again next year, meh!
+Dialogue: 0,2:08:55.59,2:08:56.07,Default,Member,0,0,60,,So,
+Dialogue: 0,2:09:00.82,2:09:03.16,Default,Member,0,0,60,,Who had fun in 2026?
+Dialogue: 0,2:09:05.36,2:09:07.88,Default,Member,0,0,60,,So, Han-chan, what was fun?
+Dialogue: 0,2:09:12.46,2:09:14.20,Default,Member,0,0,60,,Well, for me,
+Dialogue: 0,2:09:15.98,2:09:17.50,Default,Takemoto Kurumi,0,0,60,,There must have been lots!
+Dialogue: 0,2:09:17.58,2:09:20.76,Default,Ihara Hanna,0,0,60,,There were. It was really fun here too,
+Dialogue: 0,2:09:20.84,2:09:27.00,Default,Ihara Hanna,0,0,60,,and it was really fun with the members too, so next year, everyone...
+Dialogue: 0,2:09:27.08,2:09:27.20,Default,Member,0,0,60,,Oh, this way?
+Dialogue: 0,2:09:27.28,2:09:28.32,Default,Member,0,0,60,,Huh? No?
+Dialogue: 0,2:09:28.58,2:09:28.98,Default,Member,0,0,60,,I see.
+Dialogue: 0,2:09:29.06,2:09:33.98,Default,Ihara Hanna,0,0,60,,But next year too, I want to work hard so I can respond to lots of sudden requests.
+Dialogue: 0,2:09:35.66,2:09:39.10,Default,Imamura Maria,0,0,60,,So, who feels like working hard in 2027?
+Dialogue: 0,2:09:41.44,2:09:42.86,Default,Member,0,0,60,,Well, Richaki doesn't.
+Dialogue: 0,2:09:47.30,2:09:52.71,Default,Member,0,0,60,,After all, together with everyone in KIV, I'll work hard so we can bring love to all of you!
+Dialogue: 0,2:09:54.00,2:09:59.66,Default,Imamura Maria,0,0,60,,So, please look forward to HKT48 and Team KIV in 2027 too!
+Dialogue: 0,2:09:59.74,2:10:00.80,Default,Izawa Miyu,0,0,60,,Look forward to it!
+Dialogue: 0,2:10:00.88,2:10:04.60,Default,Izawa Miyu,0,0,60,,Everyone, have a happy New Year!

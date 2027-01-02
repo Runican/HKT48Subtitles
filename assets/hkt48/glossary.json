@@ -7485,6 +7485,57 @@
       "locked": true,
       "updated": "2027-01-01T13:51:00+01:00",
       "updated_by": "verifier"
+    },
+    {
+      "id": "mellojoy",
+      "ja": [
+        "メロジョイ"
+      ],
+      "en": "Mellojoy",
+      "en_full": "Mellojoy (squishy toy brand)",
+      "type": "jargon",
+      "team": null,
+      "reject": [],
+      "note": "Mellojoy brand of handmade squishy toys (スクイーズ); not a character. See sources/q-20270102-kokoten-mellojoy-rokkusate.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T15:14:13+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "nhk-rokkusate",
+      "ja": [
+        "六サテ！",
+        "六サテ",
+        "六サテ！～九州沖縄サテライブ～",
+        "ロクサテ"
+      ],
+      "en": "Rokusate!",
+      "en_full": "Rokusate! ～Kyushu Okinawa Sate Live～",
+      "type": "show",
+      "team": null,
+      "reject": [],
+      "note": "NHK program 六サテ！～九州沖縄サテライブ～. See sources/q-20270102-kokoten-mellojoy-rokkusate.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T15:14:13+01:00",
+      "updated_by": "verifier"
+    },
+    {
+      "id": "monaki",
+      "ja": [
+        "モナキ"
+      ],
+      "en": "Monaki",
+      "en_full": "Monaki",
+      "type": "jargon",
+      "team": null,
+      "reject": [],
+      "note": "Four-member musical group that debuted in 2026. See sources/q-20270102-kokoten-mellojoy-rokkusate.md.",
+      "confidence": "locked",
+      "locked": true,
+      "updated": "2027-01-02T15:14:13+01:00",
+      "updated_by": "verifier"
     }
   ],
   "updated": "2026-12-29T12:53:37+01:00"
