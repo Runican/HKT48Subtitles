@@ -19,6 +19,7 @@ tried (the loud cheer tail can hide a quiet thank-you). Decisions use only heard
 Dry run by default: prints the TSV and writes logs/thankyou_retime_vNN.tsv. --apply applies MOVE proposals
 (and only those) to stitched_<ver>.json, versions/<ver>_cues.json, versions/<ver>.ass and the promoted root
 ASS when it is byte-identical, with the same consistency checks as subs set. DELETE / INSERT stay proposals.
+Moved cues are marked, and every later subs gate carries their current timing into the rebuilt ASS.
 Audio: original.wav, else the talk-segment WAVs (segments/<seg>/original.wav + meta.json offset), else
 crops from the user's PC over the restricted SSH (--remote REL or subs.json remote_media).
 """
@@ -241,6 +242,8 @@ def apply_moves(sh, ver, moves):
     """Retiming through the same files and consistency checks as subs set."""
     from .setcmd import ass_parse, ass_build, sha_b
     from .common import tm
+    from .gate import RETIME_MARK, logged_retimes, legacy_retime
+    legacy = logged_retimes(sh, ver)
     W = sh.w
     cj = W / "versions" / f"{ver}_cues.json"; st = W / f"stitched_{ver}.json"; ass = W / "versions" / f"{ver}.ass"
     files = {p: p.read_bytes() for p in (cj, st) if p.exists()}
@@ -265,13 +268,16 @@ def apply_moves(sh, ver, moves):
         i = hits[0]
         c = C[i]
         if S is not None and abs(S[i]["start"] - c["start"]) > 0.011:
-            raise SystemExit(f"cue {i}: {st.name} and {cj.name} disagree; refusing")
+            recovered = legacy_retime(c, S[i], legacy.get(i))
+            if recovered is None:
+                raise SystemExit(f"cue {i}: {st.name} and {cj.name} disagree; refusing")
         if A is not None and abs(tm(A[2][dl[i]].split(",", 9)[1]) - c["start"]) > 0.011:
             raise SystemExit(f"cue {i}: {ass.name} and {cj.name} disagree; refusing")
         plan.append((i, mv))
     for i, mv in plan:
         for cues in [C] + ([S] if S is not None else []):
             cues[i]["start"], cues[i]["end"] = mv["new_start"], mv["new_end"]
+            cues[i][RETIME_MARK] = True
         if A is not None:
             p = A[2][dl[i]].split(",", 9)
             p[1], p[2] = fmt(mv["new_start"]), fmt(mv["new_end"])

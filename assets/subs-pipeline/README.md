@@ -147,6 +147,11 @@ at temperature 0.4 counts only when 0.0 heard no ありがと at all (0.4 someti
 Dry run prints the TSV and writes `logs/thankyou_retime_V.tsv`. `--apply` retimes only `MOVE` rows, writing
 `stitched_V.json`, `versions/V_cues.json`, `versions/V.ass` and the root `<title>.ass` (only if byte-identical to the
 version ASS) with the same consistency checks as `subs set`, and logs to `logs/set_edits.jsonl`.
+Applied moves are marked in `versions/V_cues.json` (`thankyou_retimed`). Every re-gate carries those cues'
+current start and end times into the rebuilt ASS after its automatic timing fixes, along with the current
+speaker names, before the final onset report and cue checks. Moves recorded by the older retimer are also
+recovered from `logs/set_edits.jsonl` when the stitched cue still holds the recorded move, including moves an
+earlier re-gate reverted; the retimer can reapply such a move despite that specific disagreement.
 Audio: `original.wav`, else `segments/<seg>/original.wav` with `meta.json` offsets, else remote crops from the user's PC
 (`--remote REL` or `subs.json` `remote_media`, `audio-flac-slice`, cached in `crops/thankyou_retime_remote/`).
 Other options: `--no-followup`, `--min-prob P`, `--gap` (CHEER_PINNED gap, default 1.2 as in thankyou-audit).
