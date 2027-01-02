@@ -50,7 +50,6 @@ Outputs go to the workdir unless `--out DIR` is given (use that for dry runs and
 | `subs thankyou-audit [--ver V] [--cues FILE]` | D / review | report-only intro thank-you timing and missing thank-you flags |
 | `subs thankyou-retime --ver V [--apply] [--remote REL]` | D / review | audio-evidence retime proposals for CHEER_PINNED intro thank-you cues (large-v3 crops); dry run unless `--apply` |
 | `subs glossary-view [--seg SEG] [--ver V]` | D / E | compact glossary for this show's cast and cue text (read-only) |
-| `subs soundalike --ver V [--all]` | D / before E | warn about JA text that sounds like a cast name or glossary term but is spelled differently → `logs/soundalike_V.tsv`; never edits cues |
 | `subs cues-diff BEFORE AFTER [--tol S]` | before remap | compare cue count, timings and JA; `ZERO_DIFF` means no Diarizer remap is needed |
 | `subs build V` | E/F | `en_maps/*.tsv` + `edits.json` + `inserts.tsv` → `stitched_V.json`, `versions/V_pre_onset.ass` |
 | `subs remap SEG` / `subs patch-en TSV` | E | keep EN when a segment is re-ASR'd / patch EN rows by `seg:idx` |
@@ -121,29 +120,6 @@ QC scripts are not copied: `check_cues.py`, `onset_gate.py`, `write_ass.py`, `cl
 
 `subs gate` prints a WARNING (never a FAIL) when the finder marked a tail `end_greetings`/`sendoff` span `translate: false` and there is no `logs/endscan_hits.tsv` → run `subs endscan`.
 The screener's `base` model lives in `/workspace/models/hf` (downloaded 2026-12-10, 145 MB, next to large-v3); set `HF_HUB_CACHE=/workspace/models/hf` so faster-whisper finds it there. Without that variable it looks in `~/.cache/huggingface` and downloads it again.
-
-## Sound-alike flags: `subs soundalike`
-
-```bash
-subs soundalike --workdir DIR --ver v01            # top 40 → logs/soundalike_v01.tsv and stdout
-subs soundalike --workdir DIR --ver v01 --all      # every flag
-subs soundalike --workdir DIR --raw                # pre-cleanup segments/*/asr.json text_ja_raw
-```
-
-Flags Japanese ASR text that sounds like a cast member's name or a glossary term but is not spelled as one
-(田中優里 → 田中伊桜莉 / Tanaka Iori). It only warns: it never edits cues, and no check fails because of its output.
-Run it at the end of Pass D, after `subs ja-cues V`, and resolve real errors before Pass E `subs tl-pack`.
-Add unresolved flags to the doubt list by hand; other commands do not read this file automatically.
-
-- **Input:** `versions/V_cues.json`. Without `--ver`, the latest version, else `cues_ja.json` or segment cues, as in `glossary-view`. `--cues FILE` reads an explicit file. `--raw` writes `logs/soundalike_raw.tsv`.
-- **Output:** `time`, `key`, `ja_snippet`, `heard_reading`, `candidate` (ja / en_full), `score`, `reason`. The score is phonetic similarity from 0 to 1; higher is closer. Rows are sorted by score, then by cast, same team, other members and lookalike traps, and terms. The default cap is 40 and applies to both stdout and the file; `--limit N`, `--all`, `--no-write` and `-o FILE` change this.
-- **Readings:** `pykakasi` reads the cue text. Member names use the glossary's romaji `en_full`, and nicknames use the glossary's own kana forms. The distance is between sounds derived from morae, with reduced costs for long vowels, small tsu, voicing, ん, and common confusions (ひ/し, つ/す, り/い). Correct glossary spellings are skipped. Japanese spellings listed in the glossary `reject` lists are flagged directly.
-- **Filters:** names need at least 3 morae and terms at least 4. Ordinary words are listed in `templates/soundalike_stop.json` (`stop`: readings; `stop_surface`: spellings; `stop_pairs`: [heard spelling, candidate]; `plain_words`: ordinary homophones of terms). Songs, show titles, dialect entries and long phrases are not fuzzy-matched.
-- **Limits:** expect false positives on ordinary speech, and repeated occurrences are separate rows. A full show took about 35–45 seconds on CPU in testing.
-
-```bash
-python3 tests/test_soundalike.py
-```
 
 ## Intro thank-you retime: `subs thankyou-retime`
 
