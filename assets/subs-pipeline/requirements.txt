@@ -9,6 +9,7 @@ ctranslate2              # faster-whisper backend (installed with it)
 numpy
 soundfile                # wav reading (needs libsndfile, bundled in the wheel)
 scipy                    # thankyou-fix resampling
+pykakasi>=2.3            # soundalike kana readings (only this command needs it)
 webrtcvad-wheels         # imports as `webrtcvad`; find-segments short-VAD speech density
 
 # thankyou-fix only (speech denoiser dns64 + torch). Large downloads; not needed for the other commands.

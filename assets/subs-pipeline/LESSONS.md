@@ -57,6 +57,7 @@ glossary (`assets/hkt48/glossary.json`, locked/reject win). Show tags in bracket
 - Glossary locked + reject win; never override `locked: true` without the user. Nick/form gate: change an ASR nick only with a glossary lock for that spoken JA, word-level ASR confirmation, or a Loremaster lock — context guesses go on the doubt list.
 - First-time intro catches, specialty lines, theatre catches, nick forms → HKT Loremaster second opinion before treating EN as locked. User ear wins timing/POV; Loremaster wins lore/catch canon.
 - Name-confusion trap families are glossary `traps`, not skill text.
+- ASR often renders the names Mina / Minami as みんな. Where a name fits (birthday congratulations, with さん/ちゃん, someone being addressed), check for Mina/Minami before translating "everyone" (user, 2027-01-02).
 
 ## 7. Speakers
 - Apply Diarizer high + medium hints; unsure top-1 when margin over runner-up ≥ 0.10. Skip only on explicit content evidence (self-naming, named in 3rd person, one continuous turn). Evidence: 250405 medium 98.1 % (108 fixes); 250322 unsure ≥ 0.10 77 %; 250320 medium 97.9 %, unsure top-1 48.5 % overall. No guest-specific rules (guests are rare).
